@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#172554">
+<title>Dashboard Admin · Nihonggo Online Portal</title>
+<style>
+:root{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:#172033;background:#f4f7fb}*{box-sizing:border-box}body{margin:0}.top{background:#172554;color:#fff;padding:22px max(18px,calc((100% - 1100px)/2))}.top a{color:#bfdbfe}.wrap{max-width:1100px;margin:26px auto;padding:0 16px}.panel{background:#fff;border:1px solid #e5eaf2;border-radius:16px;padding:18px;margin:16px 0;box-shadow:0 8px 28px #1725540a}.muted{color:#64748b;line-height:1.5}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.stat{background:#eff6ff;border-radius:12px;padding:15px}.num{font-size:27px;font-weight:800;color:#1d4ed8}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:11px;border-bottom:1px solid #e5eaf2;font-size:14px;vertical-align:top}th{background:#f8fafc}button,.btn{border:0;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer;background:#2563eb;color:white;text-decoration:none;display:inline-block}.secondary{background:#eaf0ff;color:#1d4ed8}.danger{color:#b91c1c}.hidden{display:none!important}.pill{display:inline-block;border-radius:99px;background:#eaf0ff;color:#1d4ed8;padding:4px 9px;font-size:12px}.small{font-size:12px;color:#64748b}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f8fafc;padding:12px;border-radius:10px;font-size:12px}
+</style></head><body>
+<header class="top"><strong>日本語 · オンラインポータル</strong><h2 style="margin:10px 0 4px">Dashboard Admin</h2><div class="small" style="color:#bfdbfe">Nihonggo Online Portal</div><p><a href="index.html">← Kembali ke portal peserta</a></p></header>
+<main class="wrap">
+<section class="panel" id="loading">Memeriksa akun admin…</section>
+<section class="panel hidden" id="denied"><h2 class="danger">Akses ditolak</h2><p class="muted">Halaman ini hanya untuk akun administrator yang terdaftar.</p><button id="backBtn" class="secondary">Kembali ke portal</button></section>
+<section id="dashboard" class="hidden">
+<div class="panel"><div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap"><div><h2 style="margin:0 0 5px">Ringkasan peserta</h2><div class="muted" id="adminIdentity"></div></div><div><button id="refreshBtn">Muat ulang</button> <button id="logoutBtn" class="secondary">Keluar</button></div></div></div>
+<div class="stats"><div class="stat"><div class="small">Jumlah peserta</div><div class="num" id="usersCount">0</div></div><div class="stat"><div class="small">Dokumen progres</div><div class="num" id="attemptsCount">0</div></div><div class="stat"><div class="small">Riwayat selesai</div><div class="num" id="historyCount">0</div></div></div>
+<section class="panel"><h2>Progres peserta</h2><p class="muted">Data yang tersimpan pada koleksi attempts. Klik detail untuk melihat jawaban yang tersimpan.</p><div class="tablewrap"><table><thead><tr><th>Peserta</th><th>Bab</th><th>Mode</th><th>Progres</th><th>Status</th><th>Pembaruan</th><th>Detail</th></tr></thead><tbody id="attemptRows"><tr><td colspan="7">Belum ada data.</td></tr></tbody></table></div></section>
+<section class="panel"><h2>Riwayat pengerjaan selesai</h2><div class="tablewrap"><table><thead><tr><th>Peserta</th><th>Bab</th><th>Benar</th><th>Salah</th><th>Kosong</th><th>Persentase</th><th>Waktu selesai</th></tr></thead><tbody id="historyRows"><tr><td colspan="7">Belum ada riwayat.</td></tr></tbody></table></div></section>
+<section class="panel hidden" id="detailPanel"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h2>Detail jawaban</h2><button class="secondary" id="closeDetail">Tutup</button></div><div class="muted" id="detailTitle"></div><pre id="answerData"></pre></section>
+<div class="small" id="loadStatus" role="status"></div>
+</section></main>
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js';
+import { getAuth, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js';
+import { getFirestore, collection, getDocs } from 'https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js';
+const firebaseConfig={apiKey:'AIzaSyDruw4KDXPsVOfgKycSNhgruRWD4DB-lew',authDomain:'portal-ujian-nihonggo-online.firebaseapp.com',projectId:'portal-ujian-nihonggo-online',storageBucket:'portal-ujian-nihonggo-online.firebasestorage.app',messagingSenderId:'600508555091',appId:'1:600508555091:web:207090faef4d1e12538ba6'};
+const ADMIN_UID='mHoYkHHFu0OADIu4GEbA18evlWy1';const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app);const $=id=>document.getElementById(id);
+function fmt(v){if(!v)return '—';const d=v.toDate?v.toDate():new Date(v);return isNaN(d)?'—':d.toLocaleString('id-ID')}
+function cell(tr,value){const td=document.createElement('td');td.textContent=value==null?'—':String(value);tr.appendChild(td);return td}
+function showDetail(d){$('detailPanel').classList.remove('hidden');$('detailTitle').textContent=(d.displayName||'Peserta')+' · '+(d.chapter||'');$('answerData').textContent=JSON.stringify(d.answers||{},null,2);$('detailPanel').scrollIntoView({behavior:'smooth',block:'start'})}
+async function loadData(){ $('loadStatus').textContent='Mengambil data dari Firestore…';$('refreshBtn').disabled=true;try{
+ const [u,a,h]=await Promise.all([getDocs(collection(db,'users')),getDocs(collection(db,'attempts')),getDocs(collection(db,'attemptHistory'))]);
+ $('usersCount').textContent=u.size;$('attemptsCount').textContent=a.size;$('historyCount').textContent=h.size;
+ const ar=a.docs.map(x=>x.data()).sort((x,y)=>String(y.updatedAt?.toMillis?.()||0).localeCompare(String(x.updatedAt?.toMillis?.()||0)));
+ const tbody=$('attemptRows');tbody.replaceChildren();if(!ar.length){const tr=document.createElement('tr');cell(tr,'Belum ada progres tersimpan');tbody.append(tr)}
+ for(const d of ar){const tr=document.createElement('tr');cell(tr,(d.displayName||'Tanpa nama')+'
+'+(d.email||''));cell(tr,d.chapter);cell(tr,d.mode);cell(tr,(d.answeredCount??0)+' / '+(d.totalQuestions??'?'));cell(tr,d.status);cell(tr,fmt(d.updatedAt));const td=cell(tr,'');const b=document.createElement('button');b.textContent='Lihat';b.className='secondary';b.addEventListener('click',()=>showDetail(d));td.append(b);tbody.append(tr)}
+ const hr=$('historyRows');hr.replaceChildren();if(!h.size){const tr=document.createElement('tr');cell(tr,'Belum ada riwayat ujian selesai');hr.append(tr)}
+ const hist=h.docs.map(x=>x.data()).sort((x,y)=>(y.completedAt?.toMillis?.()||0)-(x.completedAt?.toMillis?.()||0));for(const d of hist){const tr=document.createElement('tr');cell(tr,d.displayName||'Tanpa nama');cell(tr,d.chapter);cell(tr,d.correct);cell(tr,d.wrong);cell(tr,d.empty);cell(tr,d.percentage==null?'—':d.percentage+'%');cell(tr,fmt(d.completedAt));hr.append(tr)}
+ $('loadStatus').textContent='Data berhasil dimuat. Catatan: nilai berasal dari perhitungan di browser peserta dan belum diverifikasi oleh server.';
+ }catch(e){console.error(e);$('loadStatus').textContent='Gagal memuat data ('+(e.code||e.message)+'). Periksa Firestore Rules dan koneksi.'}finally{$('refreshBtn').disabled=false}}
+$('refreshBtn').addEventListener('click',loadData);$('logoutBtn').addEventListener('click',()=>signOut(auth).then(()=>location.href='index.html'));$('backBtn').addEventListener('click',()=>location.href='index.html');$('closeDetail').addEventListener('click',()=>$('detailPanel').classList.add('hidden'));
+onAuthStateChanged(auth,user=>{if(!user){location.replace('index.html?login=required');return}if(user.uid!==ADMIN_UID){$('loading').classList.add('hidden');$('denied').classList.remove('hidden');return}$('loading').classList.add('hidden');$('dashboard').classList.remove('hidden');$('adminIdentity').textContent='Login sebagai '+(user.displayName||'Admin');loadData()});
+</script></body></html>

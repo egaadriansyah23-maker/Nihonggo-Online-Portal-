@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JLPT N4–N5 Kuis Interaktif | Bab 1: 漢字の読み方問題 (120 Soal)</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans JP', 'sans-serif'],
+            jp: ['Noto Sans JP', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans JP', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .jp-text {
+      font-family: 'Noto Sans JP', sans-serif;
+      line-height: 1.85;
+    }
+    /* Custom scrollbar for number grid */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+
+  <style id="portal-return-style">
+    .portal-return{position:fixed;z-index:9999;top:10px;left:10px;display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border-radius:999px;background:#172554;color:#fff;text-decoration:none;font:700 13px system-ui,sans-serif;box-shadow:0 4px 16px #0f172a33}
+    .portal-return:hover{background:#1d4ed8}
+    @media print{.portal-return{display:none}}
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+
+  <!-- TOP NAVBAR -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand / Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-jp font-bold text-lg shadow-sm">
+          漢
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-100">JLPT N4–N5</span>
+            <h1 class="text-sm sm:text-base font-bold text-slate-900 leading-tight">Bab 1: <span class="jp-text">漢字の読み方問題</span></h1>
+          </div>
+          <p class="text-xs text-slate-500">120 Soal Lengkap • Kunci Jawaban & Pembahasan Bahasa Indonesia</p>
+        </div>
+      </div>
+
+      <!-- Mode & Controls -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <!-- Mode Switcher -->
+        <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200">
+          <button id="btnModePractice" onclick="setMode('practice')" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white text-indigo-700 shadow-sm">
+            Mode Latihan
+          </button>
+          <button id="btnModeExam" onclick="setMode('exam')" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all text-slate-600 hover:text-slate-900">
+            Simulasi Ujian
+          </button>
+        </div>
+
+        <!-- Timer Display (visible in Exam mode) -->
+        <div id="examTimerBox" class="hidden items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs sm:text-sm font-bold">
+          <svg class="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span id="timerText">30:00</span>
+        </div>
+
+        <!-- Mobile Drawer Toggle -->
+        <button onclick="toggleDrawer()" class="lg:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-sm hover:bg-slate-800 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <span>Daftar Soal</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- SUB-BAR: Packet Selector & Progress Bar -->
+    <div class="bg-slate-50/90 border-t border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+        <!-- Packet Selector -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-1 sm:pb-0">
+          <span class="text-xs font-semibold text-slate-500 whitespace-nowrap">Paket Soal:</span>
+          <select id="packetSelect" onchange="changePacket(this.value)" class="text-xs sm:text-sm font-semibold bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="all">Semua Soal (No. 1 – 120)</option>
+            <option value="p1">Paket 1 (No. 1 – 30)</option>
+            <option value="p2">Paket 2 (No. 31 – 60)</option>
+            <option value="p3">Paket 3 (No. 61 – 90)</option>
+            <option value="p4">Paket 4 (No. 91 – 120)</option>
+            <option value="shuffle">Acak Semua (120 Soal)</option>
+          </select>
+
+          <button onclick="openResetModal()" class="text-xs font-semibold px-3 py-1.5 rounded-xl border border-rose-200 bg-rose-50 text-rose-700 hover:bg-rose-100 transition whitespace-nowrap">
+            Reset Progres
+          </button>
+        </div>
+
+        <!-- Mini Stats -->
+        <div class="flex items-center gap-3 text-xs font-semibold">
+          <span class="inline-flex items-center gap-1 text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-lg">
+            Benar: <strong id="statCorrect">0</strong>
+          </span>
+          <span class="inline-flex items-center gap-1 text-rose-700 bg-rose-50 border border-rose-200 px-2.5 py-1 rounded-lg">
+            Salah: <strong id="statWrong">0</strong>
+          </span>
+          <span class="inline-flex items-center gap-1 text-slate-700 bg-white border border-slate-200 px-2.5 py-1 rounded-lg">
+            Selesai: <strong id="statAnswered">0</strong>/<span id="statTotal">120</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Thin Progress Bar -->
+      <div class="w-full h-1.5 bg-slate-200 overflow-hidden">
+        <div id="topProgressBar" class="h-full bg-indigo-600 transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+    <!-- LEFT / MAIN QUIZ CARD (8 Columns on Desktop) -->
+    <section class="lg:col-span-8 flex flex-col gap-4">
+
+      <!-- Exam Banner (shown only in Exam Mode before submit) -->
+      <div id="examInfoBanner" class="hidden rounded-2xl bg-indigo-900 text-white p-4 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-sm font-bold flex items-center gap-2">
+            <span>⏱️ Mode Simulasi Ujian Aktif</span>
+          </h2>
+          <p class="text-xs text-indigo-200 mt-0.5">Kunci jawaban dan pembahasan disembunyikan sementara hingga Anda menekan tombol <strong>Selesai & Nilai Ujian</strong>.</p>
+        </div>
+        <button onclick="finishExam()" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm shadow transition whitespace-nowrap">
+          Selesai & Nilai Ujian
+        </button>
+      </div>
+
+      <!-- Empty Filter State -->
+      <div id="emptyFilterCard" class="hidden bg-white rounded-3xl border border-slate-200 p-8 text-center shadow-sm">
+        <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-500 flex items-center justify-center mx-auto mb-3 text-2xl">
+          ✨
+        </div>
+        <h3 class="text-base font-bold text-slate-900">Tidak ada soal pada filter ini</h3>
+        <p class="text-sm text-slate-500 mt-1">Semua soal pada kategori filter yang Anda pilih sudah selesai atau kosong.</p>
+        <button onclick="setFilter('all')" class="mt-4 px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700 transition">
+          Tampilkan Semua Soal
+        </button>
+      </div>
+
+      <!-- Active Question Card -->
+      <div id="questionCard" class="bg-white rounded-3xl border border-slate-200/90 shadow-sm overflow-hidden">
+        <!-- Card Header -->
+        <div class="px-5 sm:px-7 py-4 bg-slate-50/70 border-b border-slate-100 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span id="qBadgeNumber" class="px-3 py-1 rounded-xl bg-indigo-600 text-white text-xs sm:text-sm font-bold shadow-sm">
+              Soal #1
+            </span>
+            <span id="qOriginalNumber" class="text-xs font-medium text-slate-400"></span>
+          </div>
+          <div id="qStatusPill" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-600">
+            Belum Dijawab
+          </div>
+        </div>
+
+        <!-- Question Body -->
+        <div class="p-5 sm:p-8">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">
+            Pilih cara baca atau penulisan huruf yang tepat untuk bagian bertanda kurung:
+          </p>
+
+          <!-- Japanese Sentence -->
+          <div id="questionSentence" class="jp-text text-xl sm:text-2xl md:text-[26px] font-medium text-slate-900 bg-slate-50 border border-slate-200/80 rounded-2xl p-5 sm:p-6 mb-6 tracking-wide">
+            <!-- Injected by JS -->
+          </div>
+
+          <!-- Options Grid -->
+          <div id="optionsContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <!-- Injected by JS -->
+          </div>
+
+          <!-- Explanation Box (Shown after answering in Practice Mode, or after finishing Exam Mode) -->
+          <div id="explanationBox" class="hidden mt-6 rounded-2xl border p-5 transition-all">
+            <div class="flex items-start gap-3">
+              <div id="expIcon" class="w-9 h-9 rounded-xl flex items-center justify-center font-bold text-lg shrink-0 mt-0.5">
+                ✓
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h4 id="expTitle" class="text-sm sm:text-base font-bold">Jawaban Benar!</h4>
+                  <span id="expCorrectAnswer" class="jp-text text-xs sm:text-sm font-bold px-2.5 py-1 rounded-lg bg-white border"></span>
+                </div>
+                <div class="mt-3 space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                  <p><span class="font-bold text-slate-900">Arti Kalimat:</span> <span id="expMeaning"></span></p>
+                  <p><span class="font-bold text-slate-900">Pembahasan:</span> <span id="expDetail"></span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Footer Navigation -->
+        <div class="px-5 sm:px-7 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between gap-3">
+          <button id="btnPrev" onclick="prevQuestion()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-700 text-xs sm:text-sm font-semibold hover:bg-slate-100 disabled:opacity-40 disabled:pointer-events-none transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+            </svg>
+            <span>Sebelumnya</span>
+          </button>
+
+          <span id="positionIndicator" class="text-xs sm:text-sm font-bold text-slate-500">
+            1 / 120
+          </span>
+
+          <button id="btnNext" onclick="nextQuestion()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-600 text-white text-xs sm:text-sm font-semibold hover:bg-indigo-700 disabled:opacity-40 disabled:pointer-events-none shadow-sm transition">
+            <span>Selanjutnya</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT SIDEBAR: QUESTION NAVIGATOR & FILTERS (Desktop Sticky + Mobile Drawer) -->
+    <aside id="navigatorDrawer" class="fixed inset-0 z-40 lg:static lg:z-auto lg:col-span-4 hidden lg:block">
+      <!-- Backdrop for mobile -->
+      <div onclick="toggleDrawer()" class="fixed inset-0 bg-slate-900/50 backdrop-blur-xs lg:hidden"></div>
+
+      <!-- Drawer Panel -->
+      <div class="relative ml-auto lg:ml-0 w-80 sm:w-96 lg:w-full h-full lg:h-auto bg-white lg:rounded-3xl border-l lg:border border-slate-200 shadow-xl lg:shadow-sm flex flex-col max-h-screen lg:max-h-[calc(100vh-145px)] lg:sticky lg:top-[132px]">
+        <!-- Header -->
+        <div class="p-4 sm:p-5 border-b border-slate-100 flex items-center justify-between">
+          <div>
+            <h3 class="text-sm font-bold text-slate-900">Navigasi Nomor Soal</h3>
+            <p class="text-xs text-slate-500 mt-0.5">Klik nomor untuk lompat langsung</p>
+          </div>
+          <button onclick="toggleDrawer()" class="lg:hidden p-2 rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Review Filters -->
+        <div class="px-4 py-3 bg-slate-50/70 border-b border-slate-100">
+          <div class="grid grid-cols-3 gap-1.5 bg-slate-200/70 p-1 rounded-xl">
+            <button id="filterAll" onclick="setFilter('all')" class="py-1.5 px-2 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-xs transition">
+              Semua
+            </button>
+            <button id="filterUnanswered" onclick="setFilter('unanswered')" class="py-1.5 px-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">
+              Belum
+            </button>
+            <button id="filterWrong" onclick="setFilter('wrong')" class="py-1.5 px-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">
+              Salah
+            </button>
+          </div>
+
+          <!-- Legend -->
+          <div class="flex items-center justify-between mt-3 text-[11px] font-medium text-slate-500 px-1">
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>Benar</span>
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>Salah</span>
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span>Dipilih (Ujian)</span>
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>Belum</span>
+          </div>
+        </div>
+
+        <!-- Number Grid -->
+        <div id="numberGrid" class="p-4 overflow-y-auto grid grid-cols-5 sm:grid-cols-6 gap-2 flex-1">
+          <!-- Injected by JS -->
+        </div>
+
+        <!-- Finish Exam Button in Sidebar -->
+        <div id="sidebarExamFooter" class="hidden p-4 border-t border-slate-100 bg-slate-50">
+          <button onclick="finishExam()" class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm transition">
+            Selesai & Lihat Skor Akhir
+          </button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- EXAM PREPARATION MODAL -->
+  <div id="examSetupModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200">
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-12 h-12 rounded-2xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-2xl">📝</div>
+        <div><p class="text-xs font-bold uppercase tracking-wider text-indigo-600">Persiapan ujian</p><h2 class="text-xl font-extrabold text-slate-900">Simulasi Ujian JLPT / JFT</h2></div>
+      </div>
+      <p class="text-sm text-slate-600 leading-relaxed">Pilih jumlah soal. Ujian baru dimulai setelah tombol <b>Mulai Ujian</b> ditekan. Soal akan diacak dari bank soal Bab 1.</p>
+      <div class="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-2" id="examCountChoices">
+        <button type="button" onclick="selectExamCount(30)" data-count="30" class="exam-count-option rounded-xl border-2 border-indigo-600 bg-indigo-50 text-indigo-800 p-3 text-left"><b class="block text-xl">30</b><span class="text-xs">15 menit</span></button>
+        <button type="button" onclick="selectExamCount(60)" data-count="60" class="exam-count-option rounded-xl border-2 border-slate-200 bg-white text-slate-700 p-3 text-left"><b class="block text-xl">60</b><span class="text-xs">30 menit</span></button>
+        <button type="button" onclick="selectExamCount(90)" data-count="90" class="exam-count-option rounded-xl border-2 border-slate-200 bg-white text-slate-700 p-3 text-left"><b class="block text-xl">90</b><span class="text-xs">45 menit</span></button>
+        <button type="button" onclick="selectExamCount(120)" data-count="120" class="exam-count-option rounded-xl border-2 border-slate-200 bg-white text-slate-700 p-3 text-left"><b class="block text-xl">120</b><span class="text-xs">60 menit</span></button>
+      </div>
+      <div class="mt-5 rounded-2xl bg-slate-50 border border-slate-200 p-4 space-y-2 text-sm text-slate-700">
+        <div class="flex justify-between"><span>Jumlah soal</span><b id="setupQuestionCount">30 soal</b></div>
+        <div class="flex justify-between"><span>Waktu pengerjaan</span><b id="setupDuration">15 menit</b></div>
+        <div class="flex justify-between"><span>Metode</span><b>Acak • Pilihan ganda</b></div>
+      </div>
+      <ul class="mt-4 text-xs text-slate-500 space-y-1.5 list-disc pl-5">
+        <li>Waktu mulai berjalan setelah menekan Mulai Ujian.</li>
+        <li>Jawaban dapat diubah selama ujian berlangsung.</li>
+        <li>Nilai dan pembahasan baru ditampilkan setelah ujian dikumpulkan.</li>
+        <li>Ujian otomatis dikumpulkan saat waktu habis.</li>
+      </ul>
+      <div class="mt-6 flex flex-col-reverse sm:flex-row gap-2">
+        <button onclick="cancelExamSetup()" class="flex-1 py-3 px-4 rounded-xl border border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-50">Kembali ke Latihan</button>
+        <button onclick="startExam()" class="flex-1 py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-sm">Mulai Ujian</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXAM RESULT MODAL -->
+  <div id="examResultModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-100 text-center">
+      <div id="resultIcon" class="w-16 h-16 rounded-2xl bg-indigo-100 text-indigo-600 flex items-center justify-center mx-auto mb-4 text-3xl font-bold">
+        🏆
+      </div>
+      <h3 class="text-xl font-extrabold text-slate-900">Hasil Simulasi Ujian</h3>
+      <p id="resultSubtitle" class="text-xs sm:text-sm text-slate-500 mt-1">Bab 1: 漢字の読み方問題</p>
+
+      <div class="my-6 p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+        <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Skor Akhir</div>
+        <div id="resultScoreBig" class="text-4xl font-extrabold text-indigo-600 mt-1">0 / 120</div>
+        <div id="resultPercentage" class="text-sm font-bold text-slate-700 mt-1">Akurasi: 0%</div>
+      </div>
+
+      <div class="grid grid-cols-3 gap-2 text-xs mb-6">
+        <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800">
+          <div class="font-bold text-base" id="resCorrect">0</div>
+          <div>Benar</div>
+        </div>
+        <div class="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-800">
+          <div class="font-bold text-base" id="resWrong">0</div>
+          <div>Salah</div>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-100 border border-slate-200 text-slate-700">
+          <div class="font-bold text-base" id="resEmpty">0</div>
+          <div>Kosong</div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-2.5">
+        <button onclick="closeExamModalAndReview()" class="flex-1 py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition">
+          Lihat Pembahasan
+        </button>
+        <button onclick="closeExamModal()" class="py-2.5 px-4 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold text-sm transition">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESET CONFIRMATION MODAL -->
+  <div id="resetModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-slate-100">
+      <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center mb-4 text-xl font-bold">
+        ⚠️
+      </div>
+      <h3 class="text-lg font-bold text-slate-900">Reset Semua Progres?</h3>
+      <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+        Semua jawaban yang telah Anda kerjakan pada Bab 1 (120 soal) akan dihapus dan dikembalikan ke awal.
+      </p>
+      <div class="mt-6 flex items-center justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold hover:bg-slate-50 transition">
+          Batal
+        </button>
+        <button onclick="confirmResetProgress()" class="px-4 py-2 rounded-xl bg-rose-600 text-white text-sm font-bold hover:bg-rose-700 transition">
+          Ya, Reset Sekarang
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // DATA LENGKAP 120 SOAL BAB 1: 漢字の読み方問題 (TANPA ROMAJI)
+    // =========================================================================
+    const QUESTIONS_DATA = [
+      { id: 1, q: "この町の[入口]はどのぐらいですか。", opts: ["にんこう", "ひとくち", "じんこう", "いりぐち"], ans: 3, meaning: "Seberapa jauh pintu masuk kota ini?", exp: "Kanji 入口 dibaca いりぐち yang berarti pintu masuk atau jalan masuk." },
+      { id: 2, q: "あの人は[かいしゃいん]です。", opts: ["会社員", "会社人", "社会人", "社会員"], ans: 0, meaning: "Orang itu adalah pegawai perusahaan.", exp: "かいしゃいん ditulis 会社員 (pegawai perusahaan). Adapun 社会人 adalah anggota masyarakat yang sudah bekerja." },
+      { id: 3, q: "今、[四時]です。", opts: ["よじ", "しじ", "ようじ", "よんじ"], ans: 0, meaning: "Sekarang pukul 4.", exp: "Untuk menyatakan jam 4, 四時 dibaca よじ (bukan よんじ atau しじ)." },
+      { id: 4, q: "[ことし] 日本へ来ました。", opts: ["来年", "去年", "本年", "今年"], ans: 3, meaning: "Tahun ini saya datang ke Jepang.", exp: "ことし (tahun ini) ditulis dengan kanji 今年. 来年 adalah tahun depan dan 去年 adalah tahun lalu." },
+      { id: 5, q: "[今日]は日曜日で、休みです。", opts: ["きょう", "きゅう", "ほんじつ", "こにち"], ans: 0, meaning: "Hari ini adalah hari Minggu, jadi libur.", exp: "今日 dalam percakapan sehari-hari dibaca きょう (hari ini)." },
+      { id: 6, q: "これから日本語を[勉強]します。", opts: ["ばんきゅう", "べんきょう", "べんきゅう", "ばんきょう"], ans: 1, meaning: "Mulai sekarang saya akan belajar bahasa Jepang.", exp: "Kanji 勉強 dibaca べんきょう yang artinya belajar." },
+      { id: 7, q: "父はフランス語が [じょうず]です。", opts: ["下手", "手上", "手下", "上手"], ans: 3, meaning: "Ayah pandai berbahasa Prancis.", exp: "じょうず (pandai/mahir) ditulis 上手. Lawan katanya adalah 下手 (tidak pandai)." },
+      { id: 8, q: "[駅]まで、タクシーで十分です。", opts: ["いき", "あき", "うき", "えき"], ans: 3, meaning: "Sampai stasiun, naik taksi memakan waktu 10 menit.", exp: "Kanji 駅 dibaca えき yang berarti stasiun kereta." },
+      { id: 9, q: "[けさ]、は七時に おきてジョギングしました。", opts: ["本朝", "分朝", "会朝", "今朝"], ans: 3, meaning: "Tadi pagi saya bangun jam 7 lalu joging.", exp: "けさ (tadi pagi) ditulis dengan kombinasi kanji 今朝." },
+      { id: 10, q: "休みの日は[母]に電話します。", opts: ["はは", "ちち", "まま", "かか"], ans: 0, meaning: "Pada hari libur saya menelepon ibu saya.", exp: "Kanji 母 dibaca はは, digunakan saat menyebut ibu kandung sendiri kepada orang lain." },
+      { id: 11, q: "先生が[学生]に話します。", opts: ["がせい", "がくせい", "がくせん", "がっせい"], ans: 1, meaning: "Guru berbicara kepada siswa.", exp: "Kanji 学生 dibaca がくせい yang berarti pelajar atau mahasiswa." },
+      { id: 12, q: "[ほんや]は駅の前にあります。", opts: ["書店", "書屋", "本店", "本屋"], ans: 3, meaning: "Toko buku ada di depan stasiun.", exp: "ほんや (toko buku) ditulis 本屋. Adapun 書店 dibaca しょてん." },
+      { id: 13, q: "田中さんは[明]るいひとです。", opts: ["あかるい", "あきるい", "あくるい", "あけるい"], ans: 0, meaning: "Saudara Tanaka adalah orang yang ceria.", exp: "Kata sifat 明るい dibaca あかるい yang artinya terang atau ceria." },
+      { id: 14, q: "明日の[ごご]は雨でしょう。", opts: ["午後", "牛後", "牛前", "午前"], ans: 0, meaning: "Besok sore/siang mungkin akan hujan.", exp: "ごご (waktu siang hingga malam / setelah pukul 12 siang) ditulis 午後. Lawannya adalah 午前 (pagi)." },
+      { id: 15, q: "ガソリンが高くても[車]にのります。", opts: ["しゃ", "ちゃ", "くるま", "かるま"], ans: 2, meaning: "Meskipun bensin mahal, saya tetap naik mobil.", exp: "Kanji 車 yang berdiri sendiri dibaca くるま yang berarti mobil." },
+      { id: 16, q: "[先月]、花見をしました。", opts: ["せんげつ", "せんがつ", "さんがつ", "さんげつ"], ans: 0, meaning: "Bulan lalu saya melihat bunga sakura.", exp: "先月 dibaca せんげつ (bulan lalu). Perhatikan bulan dibaca げつ untuk hitungan/urutan bulan relatif." },
+      { id: 17, q: "一か月に[いっかい]、友だちと会います。", opts: ["一度", "一回", "一会", "一目"], ans: 1, meaning: "Dalam satu bulan, saya bertemu teman satu kali.", exp: "いっかい (satu kali) ditulis 一回. Adapun 一度 dibaca いちど." },
+      { id: 18, q: "電車で[新聞]を読みます。", opts: ["しんぶん", "しんむん", "しんもん", "しんぼん"], ans: 0, meaning: "Saya membaca koran di dalam kereta.", exp: "Kanji 新聞 dibaca しんぶん yang berarti surat kabar atau koran." },
+      { id: 19, q: "五時に学校から[かえり]ました。", opts: ["借りました", "入りました", "通りました", "帰りました"], ans: 3, meaning: "Saya pulang dari sekolah pada pukul 5.", exp: "かえりました (pulang) ditulis 帰りました. Hati-hati tertukar dengan 借りました (meminjam)." },
+      { id: 20, q: "あの子は私の[妹]です。", opts: ["いもと", "いもうと", "おとと", "おとうと"], ans: 1, meaning: "Anak perempuan itu adalah adik perempuan saya.", exp: "Kanji 妹 dibaca いもうと (adik perempuan). Perhatikan vokal panjang う." },
+      { id: 21, q: "[英語]の歌を歌いましょう。", opts: ["えご", "えが", "えいご", "えいが"], ans: 2, meaning: "Mari kita menyanyikan lagu berbahasa Inggris.", exp: "Kanji 英語 dibaca えいご (bahasa Inggris). Adapun えいが adalah 映画 (film)." },
+      { id: 22, q: "大きいから半分に[きって]ください。", opts: ["聞って", "来って", "切って", "着って"], ans: 2, meaning: "Karena besar, tolong potong menjadi setengah.", exp: "きって yang berarti memotong ditulis 切って (dari kata kerja 切る)." },
+      { id: 23, q: "あの女の人は[有名]な歌手です。", opts: ["ようめい", "ゆうめい", "ゆうみん", "ようみん"], ans: 1, meaning: "Wanita itu adalah penyanyi yang terkenal.", exp: "Kanji 有名 dibaca ゆうめい yang berarti terkenal." },
+      { id: 24, q: "兄は[きょねん]、大学にはいりました。", opts: ["前年", "今年", "来年", "去年"], ans: 3, meaning: "Kakak laki-laki saya masuk universitas tahun lalu.", exp: "きょねん (tahun lalu) ditulis dengan kanji 去年." },
+      { id: 25, q: "あの林のなかを[歩いて]行きませんか。", opts: ["あぬいて", "あるいて", "あのいて", "あろいて"], ans: 1, meaning: "Maukah berjalan kaki melewati tengah hutan kecil itu?", exp: "Kata kerja 歩いて (dari 歩く) dibaca あるいて yang artinya berjalan kaki." },
+      { id: 26, q: "ここに[名前]と電話番号を書いてください。", opts: ["なめえ", "なまえ", "なめい", "なまい"], ans: 1, meaning: "Tolong tulis nama dan nomor telepon di sini.", exp: "Kanji 名前 dibaca なまえ yang berarti nama." },
+      { id: 27, q: "ちょっと[ちず]を書いてください。", opts: ["地国", "地図", "池国", "池図"], ans: 1, meaning: "Tolong gambarkan peta sebentar.", exp: "ちず (peta) ditulis dengan kanji 地図." },
+      { id: 28, q: "来週、[国]へ帰ります。", opts: ["こに", "にく", "くに", "こく"], ans: 2, meaning: "Minggu depan saya akan pulang ke negara asal.", exp: "Kanji 国 yang berdiri sendiri dibaca くに (negara / kampung halaman)." },
+      { id: 29, q: "図書館で本を[かります]。", opts: ["借ります", "貸ります", "替ります", "更ります"], ans: 0, meaning: "Saya meminjam buku di perpustakaan.", exp: "かります (meminjam) ditulis 借ります. Adapun 貸します (かします) berarti meminjamkan." },
+      { id: 30, q: "弟はレストランで[働いて]います。", opts: ["はらたいて", "はたらいて", "はだらいて", "はらだいて"], ans: 1, meaning: "Adik laki-laki saya bekerja di restoran.", exp: "Kata kerja 働いて (dari 働く) dibaca はたらいて yang berarti bekerja." },
+      { id: 31, q: "A: あと[何分]？ B: 二分", opts: ["なんぶん", "なんふん", "なんぷん", "なにふん"], ans: 2, meaning: "A: Tinggal berapa menit lagi? B: Dua menit.", exp: "何分 dibaca なんぷん (mengalami perubahan bunyi menjadi ぷん)." },
+      { id: 32, q: "それは[じどう]ドアです。", opts: ["自動", "自家", "手動", "手火"], ans: 0, meaning: "Itu adalah pintu otomatis.", exp: "じどう (otomatis) ditulis 自動. Lawannya adalah 手動 (しゅどう / manual)." },
+      { id: 33, q: "[毎月]、銀行へ行きます。", opts: ["まいつき", "まいがつ", "めいがつ", "めいつき"], ans: 0, meaning: "Setiap bulan saya pergi ke bank.", exp: "Kanji 毎月 dibaca まいつき yang berarti setiap bulan." },
+      { id: 34, q: "百万円あったら、何に[つかいます]か。", opts: ["使います", "作います", "用います", "利います"], ans: 0, meaning: "Kalau punya satu juta yen, akan digunakan untuk apa?", exp: "つかいます (menggunakan/memakai) ditulis 使います." },
+      { id: 35, q: "お[姉]さんはお元気ですか。", opts: ["おねいさん", "おにいさん", "おねえさん", "おあねさん"], ans: 2, meaning: "Apakah kakak perempuan Anda sehat?", exp: "お姉さん dibaca おねえさん (kakak perempuan orang lain). Vokal panjang menggunakan え." },
+      { id: 36, q: "A: このワインはいくらですか。 B: [千六百円]です。", opts: ["せんろくひゃくえん", "せんろっぴゃくえん", "せんろくぴゃくえん", "せんろくびゃくえん"], ans: 1, meaning: "A: Anggur ini harganya berapa? B: 1.600 yen.", exp: "六百 mengalami peluluhan bunyi menjadi ろっぴゃく, sehingga 千六百円 dibaca せんろっぴゃくえん." },
+      { id: 37, q: "姉は八時に家を[でます]。", opts: ["発ます", "去ます", "出ます", "着ます"], ans: 2, meaning: "Kakak perempuan saya keluar rumah pada pukul 8.", exp: "でます (keluar) ditulis 出ます." },
+      { id: 38, q: "あの木のしたで[少し]休みましょう。", opts: ["すこし", "すくし", "しこし", "そこし"], ans: 0, meaning: "Mari beristirahat sebentar di bawah pohon itu.", exp: "Kanji 少し dibaca すこし yang berarti sedikit atau sebentar." },
+      { id: 39, q: "あの男の人は[あし]が長いです。", opts: ["兄", "足", "歩", "首"], ans: 1, meaning: "Laki-laki itu kakinya panjang.", exp: "あし (kaki) ditulis dengan kanji 足." },
+      { id: 40, q: "[海]や川で魚をとります。", opts: ["うめ", "かわ", "うみ", "やま"], ans: 2, meaning: "Menangkap ikan di laut dan sungai.", exp: "Kanji 海 dibaca うみ (laut). Adapun うめ adalah 梅 (bunga/buah plum)." },
+      { id: 41, q: "夏休みにはいつも家族で[旅行]します。", opts: ["りょうこ", "りょうこう", "りょこ", "りょこう"], ans: 3, meaning: "Saat libur musim panas, saya selalu berwisata bersama keluarga.", exp: "Kanji 旅行 dibaca りょこう (vokal pendek pada りょ dan panjang pada こう)." },
+      { id: 42, q: "うさぎは[め]が赤い。", opts: ["目", "耳", "首", "足"], ans: 0, meaning: "Kelinci matanya berwarna merah.", exp: "め (mata) ditulis dengan kanji 目." },
+      { id: 43, q: "走ったら8時のバスに[間に合う]かもしれない。", opts: ["めにあう", "みにあう", "まにあう", "もにあう"], ans: 2, meaning: "Kalau berlari, mungkin bisa terkejar bus jam 8.", exp: "Ungkapan 間に合う dibaca まにあう yang artinya tepat waktu atau terkejar." },
+      { id: 44, q: "今、何と[いいました]か。", opts: ["話いました", "白いました", "言いました", "語いました"], ans: 2, meaning: "Tadi Anda berkata apa?", exp: "いいました (berkata/mengatakan) ditulis 言いました (dari kata kerja 言う)." },
+      { id: 45, q: "あの木には[小鳥]がたくさんいます。", opts: ["こちょう", "おとり", "ちどり", "ことり"], ans: 3, meaning: "Di pohon itu ada banyak burung kecil.", exp: "Kanji 小鳥 dibaca ことり yang berarti burung kecil." },
+      { id: 46, q: "あそこの[店員]さんは親切です。", opts: ["てんにん", "てんいん", "でんいん", "でんにん"], ans: 1, meaning: "Pelayan toko di sana ramah.", exp: "Kanji 店員 dibaca てんいん yang berarti pegawai atau pelayan toko." },
+      { id: 47, q: "だれかが門の前に[たって]いる。", opts: ["立って", "建って", "待って", "出って"], ans: 0, meaning: "Seseorang sedang berdiri di depan gerbang.", exp: "たっている (sedang berdiri) ditulis 立っている. Adapun 建てる berarti membangun gedung." },
+      { id: 48, q: "もう一度大きい[声]で言ってください。", opts: ["おと", "こと", "こえ", "おん"], ans: 2, meaning: "Tolong katakan sekali lagi dengan suara yang keras.", exp: "Kanji 声 dibaca こえ (suara makhluk hidup/manusia). Adapun 音 (おと) adalah bunyi benda." },
+      { id: 49, q: "あの[みせ]で飲み物を買いましょう。", opts: ["館", "家", "屋", "店"], ans: 3, meaning: "Mari beli minuman di toko itu.", exp: "みせ (toko) ditulis dengan kanji 店." },
+      { id: 50, q: "社長は[京都]へ行きました。", opts: ["きょうと", "きょうど", "きゅうと", "きゅうど"], ans: 0, meaning: "Direktur pergi ke Kyoto.", exp: "Nama kota 京都 dibaca きょうと." },
+      { id: 51, q: "このへんは古い[建物]が多い。", opts: ["たでもの", "だてもの", "けんぶつ", "たてもの"], ans: 3, meaning: "Di sekitar sini banyak bangunan tua.", exp: "Kanji 建物 dibaca たてもの yang berarti bangunan atau gedung." },
+      { id: 52, q: "いっしょに[ひる]ご飯をたべませんか。", opts: ["晩", "夕", "昼", "夜"], ans: 2, meaning: "Maukah makan siang bersama?", exp: "ひる (siang) ditulis dengan kanji 昼, sehingga ひるご飯 adalah 昼ご飯 (makan siang)." },
+      { id: 53, q: "学生のころ、東京に[住んで]いました。", opts: ["つんで", "すんで", "そんで", "しんで"], ans: 1, meaning: "Ketika masih mahasiswa, saya tinggal di Tokyo.", exp: "Kata kerja 住んで (dari 住む) dibaca すんで yang artinya tinggal atau menetap." },
+      { id: 54, q: "[ふゆ]休みに山へ行きます。", opts: ["秋", "春", "夏", "冬"], ans: 3, meaning: "Pada libur musim dingin saya pergi ke gunung.", exp: "ふゆ (musim dingin) ditulis 冬. 春 (musim semi), 夏 (musim panas), 秋 (musim gugur)." },
+      { id: 55, q: "あの道は今、水道の[工事]をしています。", opts: ["こおじ", "こうじ", "くうじ", "こんじ"], ans: 1, meaning: "Jalan itu sekarang sedang ada pekerjaan perbaikan saluran air.", exp: "Kanji 工事 dibaca こうじ yang berarti pekerjaan konstruksi atau perbaikan." },
+      { id: 56, q: "およいだら、耳にみずが[入った]。", opts: ["いった", "はいった", "へいった", "へえった"], ans: 1, meaning: "Saat berenang, telinga saya kemasukan air.", exp: "Kata kerja 入った (dari 入る) dibaca はいった yang artinya masuk." },
+      { id: 57, q: "白い洋服を[きている]ひとはだれですか。", opts: ["着ている", "切ている", "来ている", "気ている"], ans: 0, meaning: "Orang yang sedang memakai baju putih itu siapa?", exp: "きている yang berarti memakai pakaian ditulis 着ている (dari kata kerja 着る)." },
+      { id: 58, q: "金曜日の[夜]九時から、テレビを見ます。", opts: ["ひる", "ゆる", "よる", "やる"], ans: 2, meaning: "Pada hari Jumat pukul 9 malam, saya menonton TV.", exp: "Kanji 夜 dibaca よる yang berarti malam." },
+      { id: 59, q: "右と左をよく見て、[みち]をわたろう。", opts: ["道", "町", "進", "歩"], ans: 0, meaning: "Lihat kanan dan kiri baik-baik, mari menyeberang jalan.", exp: "みち (jalan) ditulis dengan kanji 道." },
+      { id: 60, q: "楽しい時間は[短い]です。", opts: ["みちかい", "みじかい", "まちかい", "まじかい"], ans: 1, meaning: "Waktu yang menyenangkan terasa singkat.", exp: "Kata sifat 短い dibaca みじかい yang berarti pendek atau singkat." },
+      { id: 61, q: "日本の[映画]が好きです。", opts: ["えが", "かいが", "えいが", "ようが"], ans: 2, meaning: "Saya suka film Jepang.", exp: "Kanji 映画 dibaca えいが yang berarti film." },
+      { id: 62, q: "この店は日曜日以外は[あいて]います。", opts: ["開いて", "働いて", "会いて", "業いて"], ans: 0, meaning: "Toko ini buka selain hari Minggu.", exp: "あいています (buka/terbuka) ditulis 開いています (dari kata kerja 開く)." },
+      { id: 63, q: "この[時計]は5分進んでいます。", opts: ["とけえ", "とけい", "とかい", "ときい"], ans: 1, meaning: "Jam ini lebih cepat 5 menit.", exp: "Kanji 時計 dibaca とけい yang berarti jam (dinding/tangan)." },
+      { id: 64, q: "駅の[にしぐち]で三時に会おう。", opts: ["東口", "北口", "南口", "西口"], ans: 3, meaning: "Mari bertemu di pintu keluar barat stasiun pada pukul 3.", exp: "にしぐち (pintu barat) ditulis 西口. 東 (timur), 南 (selatan), 北 (utara)." },
+      { id: 65, q: "今、[食堂]はこんでいます。", opts: ["しょくとう", "しゅくとう", "しょくどう", "しゅくどう"], ans: 2, meaning: "Sekarang kantin sedang ramai.", exp: "Kanji 食堂 dibaca しょくどう yang berarti kantin atau ruang makan." },
+      { id: 66, q: "青森[けん]はりんごがゆうめいです。", opts: ["県", "村", "町", "市"], ans: 0, meaning: "Prefektur Aomori terkenal dengan buah apelnya.", exp: "けん (prefektur) ditulis dengan kanji 県." },
+      { id: 67, q: "昼間は暑いですが、[夕方]はすずしいです。", opts: ["ゆうがた", "よがた", "ようがた", "ゆかた"], ans: 0, meaning: "Siang hari panas, tetapi sore hari sejuk.", exp: "Kanji 夕方 dibaca ゆうがた yang berarti sore atau menjelang petang." },
+      { id: 68, q: "あなたの言うことは[ただしい]と思います。", opts: ["新しい", "楽しい", "正しい", "真しい"], ans: 2, meaning: "Saya pikir apa yang Anda katakan itu benar.", exp: "ただしい (benar/tepat) ditulis dengan kanji 正しい." },
+      { id: 69, q: "私はいつも土日に[洗濯]をします。", opts: ["せんよう", "せっだく", "せんだく", "せんたく"], ans: 3, meaning: "Saya selalu mencuci pakaian pada hari Sabtu dan Minggu.", exp: "Kanji 洗濯 dibaca せんたく yang berarti mencuci pakaian." },
+      { id: 70, q: "あなたの町はどんな[産業]がさかんですか。", opts: ["せんぎゅう", "せんぎょう", "さんぎょう", "ざんぎょう"], ans: 2, meaning: "Industri apa yang maju di kota Anda?", exp: "Kanji 産業 dibaca さんぎょう yang berarti industri. Adapun ざんぎょう adalah 残業 (lembur)." },
+      { id: 71, q: "あのスーパーは近いし、安いし、[しなもの]がいい。", opts: ["品物", "商品", "売物", "買物"], ans: 0, meaning: "Supermarket itu dekat, murah, dan barang-barangnya bagus.", exp: "しなもの (barang-barang) ditulis dengan kanji 品物." },
+      { id: 72, q: "手紙の書き方を[教えて]ください。", opts: ["かんがえて", "おしえて", "こたえて", "きこえて"], ans: 1, meaning: "Tolong ajari saya cara menulis surat.", exp: "Kata kerja 教えて (dari 教える) dibaca おしえて yang berarti mengajar atau memberi tahu." },
+      { id: 73, q: "[くび]の長い動物はなんですか。", opts: ["頭", "耳", "目", "首"], ans: 3, meaning: "Hewan apa yang lehernya panjang?", exp: "くび (leher) ditulis dengan kanji 首." },
+      { id: 74, q: "お昼ごろから天気が[悪く]なった。", opts: ["くらく", "さむく", "わるく", "おもく"], ans: 2, meaning: "Sejak sekitar tengah hari cuaca menjadi buruk.", exp: "Kata sifat 悪く (dari 悪い) dibaca わるく yang artinya buruk atau jelek." },
+      { id: 75, q: "[急に]大きい音がして、びっくりした。", opts: ["くうに", "きゅうに", "きょうに", "いそぎに"], ans: 1, meaning: "Tiba-tiba terdengar suara keras, saya pun terkejut.", exp: "Kanji 急に dibaca きゅうに yang artinya tiba-tiba atau mendadak." },
+      { id: 76, q: "いい病院を[しり]ませんか。", opts: ["知りませんか", "働きませんか", "割りませんか", "有りませんか"], ans: 0, meaning: "Apakah Anda tidak tahu rumah sakit yang bagus?", exp: "しりませんか (tidak tahu/kenal) ditulis 知りませんか (dari kata kerja 知る)." },
+      { id: 77, q: "住所はえーっと、京都府東京[市]南区…。", opts: ["し", "こ", "く", "じ"], ans: 0, meaning: "Alamatnya hmm..., Prefektur Kyoto Kota Tokyo Distrik Minami...", exp: "Kanji 市 untuk akhiran nama kota dibaca し." },
+      { id: 78, q: "駅の北口のきっさ店で[まって]います。", opts: ["持って", "待って", "取って", "特て"], ans: 1, meaning: "Saya sedang menunggu di kedai kopi pintu utara stasiun.", exp: "まっています (sedang menunggu) ditulis 待っています (dari kata kerja 待つ)." },
+      { id: 79, q: "秋に、音楽ホールで[市民]のためのコンサートがある。", opts: ["いちみん", "ちみん", "しみん", "じみん"], ans: 2, meaning: "Pada musim gugur, ada konser untuk warga kota di aula musik.", exp: "Kanji 市民 dibaca しみん yang berarti warga kota." },
+      { id: 80, q: "コンビニの近くに住んでいるので[便利]です。", opts: ["びんり", "ぶんり", "ばんり", "べんり"], ans: 3, meaning: "Karena tinggal di dekat minimarket, jadi praktis.", exp: "Kanji 便利 dibaca べんり yang berarti praktis atau memudahkan." },
+      { id: 81, q: "[かない]は学者です。", opts: ["店内", "家内", "屋内", "室内"], ans: 1, meaning: "Istri saya adalah seorang peneliti/akademisi.", exp: "かない (istri sendiri) ditulis dengan kanji 家内." },
+      { id: 82, q: "茶色の[太った]ねこがいます。", opts: ["ふとった", "ふどった", "ふたった", "ふだった"], ans: 0, meaning: "Ada kucing gemuk berwarna cokelat.", exp: "Kata kerja 太った (dari 太る) dibaca ふとった yang berarti gemuk." },
+      { id: 83, q: "医者に病気について[しつもん]をした。", opts: ["質問", "質管", "質間", "質耳"], ans: 0, meaning: "Saya mengajukan pertanyaan kepada dokter mengenai penyakit.", exp: "しつもん (pertanyaan) ditulis dengan kanji 質問." },
+      { id: 84, q: "この村は町から[遠くて]不便です。", opts: ["とうくて", "とおくて", "ちかくて", "しかくて"], ans: 1, meaning: "Desa ini jauh dari kota sehingga tidak praktis.", exp: "Kata sifat 遠くて (dari 遠い) dibaca とおくて yang berarti jauh." },
+      { id: 85, q: "[寒い]から、牛乳をあたためてのみましょう。", opts: ["つめたい", "みじかい", "あつい", "さむい"], ans: 3, meaning: "Karena dingin, mari hangatkan susu lalu minum.", exp: "Kanji 寒い dibaca さむい (dingin untuk cuaca/suhu udara). Adapun つめたい (冷たい) untuk benda/minuman." },
+      { id: 86, q: "しゅっぱつしますから、早く[のって]ください。", opts: ["急って", "乗って", "走って", "歩って"], ans: 1, meaning: "Karena akan segera berangkat, tolong cepat naik.", exp: "のってください (tolong naik kendaraan) ditulis 乗ってください (dari kata kerja 乗る)." },
+      { id: 87, q: "私の国はコーヒーの[生産]が世界でいちばんです。", opts: ["せいさん", "せいぞう", "せんさん", "しょうさん"], ans: 0, meaning: "Produksi kopi negara saya adalah nomor satu di dunia.", exp: "Kanji 生産 dibaca せいさん yang berarti produksi." },
+      { id: 88, q: "池の魚がぜんぶ[しんで]しまいました。", opts: ["病んで", "法んで", "強んで", "死んで"], ans: 3, meaning: "Ikan di kolam semuanya telah mati.", exp: "しんでしまいました (telah mati) ditulis 死んでしまいました (dari kata kerja 死ぬ)." },
+      { id: 89, q: "みんなが[集まったら]、仕事を始めます。", opts: ["まとまったら", "あつまったら", "かたまったら", "はじまったら"], ans: 1, meaning: "Kalau semua sudah berkumpul, pekerjaan akan dimulai.", exp: "Kata kerja 集まったら (dari 集まる) dibaca あつまったら yang berarti berkumpul." },
+      { id: 90, q: "あの方は[研究者]です。", opts: ["けんきゅうしゃ", "かんきょうしゃ", "かんきゅうしゃ", "けんきょうしゃ"], ans: 0, meaning: "Beliau adalah seorang peneliti.", exp: "Kanji 研究者 dibaca けんきゅうしゃ yang berarti peneliti." },
+      { id: 91, q: "特に[いけん]はありません。", opts: ["意味", "意思", "意県", "意見"], ans: 3, meaning: "Tidak ada pendapat khusus.", exp: "いけん (pendapat) ditulis dengan kanji 意見." },
+      { id: 92, q: "この研究室は[広い]。", opts: ["ふとい", "せまい", "ひろい", "くらい"], ans: 2, meaning: "Ruang penelitian ini luas.", exp: "Kanji 広い dibaca ひろい yang berarti luas." },
+      { id: 93, q: "漢字の[いみ]をしらべなさい。", opts: ["意味", "位味", "意見", "以見"], ans: 0, meaning: "Periksalah arti dari kanji tersebut.", exp: "いみ (arti/makna) ditulis dengan kanji 意味." },
+      { id: 94, q: "引っ越しのにもつはこの[住所]におくってください。", opts: ["じゅしょ", "ちゅうしょ", "じゅうしょ", "しゅうしょ"], ans: 2, meaning: "Barang-barang pindahan tolong kirim ke alamat ini.", exp: "Kanji 住所 dibaca じゅうしょ (vokal panjang pada じゅう, pendek pada しょ)." },
+      { id: 95, q: "つぎの駅で降りて、[地下鉄]に乗り換えましょう。", opts: ["ちがてつ", "ちかてつ", "じかてつ", "じがてつ"], ans: 1, meaning: "Turun di stasiun berikutnya, lalu mari transit ke kereta bawah tanah.", exp: "Kanji 地下鉄 dibaca ちかてつ yang berarti kereta bawah tanah." },
+      { id: 96, q: "けがが[かるくて]、安心しました。", opts: ["暗くて", "重くて", "狭くて", "軽くて"], ans: 3, meaning: "Lukanya ringan, jadi saya merasa lega.", exp: "かるくて (ringan) ditulis 軽くて (dari kata sifat 軽い). Lawannya adalah 重い (berat)." },
+      { id: 97, q: "[用事]が終わるまでまってください。", opts: ["ぎょうじ", "そうじ", "ゆうじ", "ようじ"], ans: 3, meaning: "Tolong tunggu sampai urusan saya selesai.", exp: "Kanji 用事 dibaca ようじ yang berarti urusan atau keperluan." },
+      { id: 98, q: "問題のこたえは[べつ]のかみに書きなさい。", opts: ["外", "別", "特", "同"], ans: 1, meaning: "Tulislah jawaban soal di kertas yang terpisah/lain.", exp: "べつ (lain/terpisah) ditulis dengan kanji 別." },
+      { id: 99, q: "薬をもらうために、2週間に1回、病院に[通って]います。", opts: ["とおって", "うたって", "かよって", "おこなって"], ans: 2, meaning: "Untuk mendapatkan obat, saya rutin pergi ke rumah sakit 2 minggu sekali.", exp: "Kata kerja 通っています (rutin pulang-pergi ke suatu tempat) dibaca かよっています. Adapun とおる berarti melewati." },
+      { id: 100, q: "工場を建てる[計画]が中止になった。", opts: ["けかく", "けいが", "けいかく", "けいがく"], ans: 2, meaning: "Rencana membangun pabrik dibatalkan.", exp: "Kanji 計画 dibaca けいかく yang berarti rencana." },
+      { id: 101, q: "春と秋に[しあい]があります。", opts: ["仕会", "試会", "仕合", "試合"], ans: 3, meaning: "Ada pertandingan pada musim semi dan musim gugur.", exp: "しあい (pertandingan) ditulis dengan kanji 試合." },
+      { id: 102, q: "この[黄色い]くすりは寝る前に飲んでください。", opts: ["きろい", "くろい", "くいろい", "きいろい"], ans: 3, meaning: "Obat berwarna kuning ini tolong diminum sebelum tidur.", exp: "Kata sifat 黄色い dibaca きいろい yang berarti berwarna kuning." },
+      { id: 103, q: "そんな自転車はどこで[うって]いますか。", opts: ["売って", "買って", "作って", "乗って"], ans: 0, meaning: "Sepeda seperti itu dijual di mana?", exp: "うっています (menjual) ditulis 売っています (dari kata kerja 売る)." },
+      { id: 104, q: "風が[強い]ので、運転に注意して下さい。", opts: ["よわい", "つよい", "こわい", "きつい"], ans: 1, meaning: "Karena anginnya kencang, harap berhati-hati saat menyetir.", exp: "Kanji 強い dibaca つよい yang berarti kuat atau kencang." },
+      { id: 105, q: "ちちは毎晩、すこし[おさけ]を飲んで寝ます。", opts: ["おこめ", "おなべ", "おつり", "おさけ"], ans: 3, meaning: "Ayah setiap malam minum sedikit sake lalu tidur.", exp: "おさけ (minuman beralkohol/sake) ditulis お酒." },
+      { id: 106, q: "[ならった]後で試験を受けました。", opts: ["習った", "教った", "学った", "考った"], ans: 0, meaning: "Setelah mempelajarinya, saya mengikuti ujian.", exp: "ならった (mempelajari dari guru/orang lain) ditulis 習った (dari kata kerja 習う)." },
+      { id: 107, q: "この[時代]の小説の文章は読みにくい。", opts: ["じだい", "じたい", "しだい", "じでい"], ans: 0, meaning: "Kalimat novel pada zaman ini sulit dibaca.", exp: "Kanji 時代 dibaca じだい yang berarti era atau zaman." },
+      { id: 108, q: "[くらい]空に星がひかっている。", opts: ["黒い", "天い", "夜い", "暗い"], ans: 3, meaning: "Bintang bersinar di langit yang gelap.", exp: "くらい (gelap) ditulis dengan kanji 暗い." },
+      { id: 109, q: "部長のとなりに[座って]いる人は奥さんです。", opts: ["さわって", "そわって", "しあって", "すわって"], ans: 3, meaning: "Orang yang sedang duduk di sebelah kepala bagian adalah istrinya.", exp: "Kata kerja 座っている (dari 座る) dibaca すわっている yang berarti duduk." },
+      { id: 110, q: "主人は[野菜]しか食べません。", opts: ["やそい", "やさい", "やせい", "やすい"], ans: 1, meaning: "Suami saya hanya makan sayuran saja.", exp: "Kanji 野菜 dibaca やさい yang berarti sayuran." },
+      { id: 111, q: "どんな作文を書くか[かんがえて]います。", opts: ["思えて", "研えて", "死えて", "考えて"], ans: 3, meaning: "Saya sedang memikirkan karangan seperti apa yang akan ditulis.", exp: "かんがえています (sedang berpikir/mempertimbangkan) ditulis 考えています (dari kata kerja 考える)." },
+      { id: 112, q: "[台所]で料理をします。", opts: ["だいところ", "たいしょ", "だいじょ", "だいどころ"], ans: 3, meaning: "Saya memasak di dapur.", exp: "Kanji 台所 dibaca だいどころ (mengalami perubahan bunyi menjadi どころ) yang berarti dapur." },
+      { id: 113, q: "フライパンを[ひ]にかけて、肉をやきます。", opts: ["木", "火", "水", "土"], ans: 1, meaning: "Menaruh wajan di atas api, lalu memanggang daging.", exp: "ひ (api) ditulis dengan kanji 火." },
+      { id: 114, q: "子どものときは[体]が弱かったです。", opts: ["からだ", "かだら", "かなだ", "かだな"], ans: 0, meaning: "Waktu kecil tubuh saya lemah.", exp: "Kanji 体 dibaca からだ yang berarti tubuh atau badan." },
+      { id: 115, q: "それとこれは同じ場所の[写真]ですね。", opts: ["しゃじん", "しゃしん", "ちゃしん", "じゃしん"], ans: 1, meaning: "Itu dan ini adalah foto dari tempat yang sama, ya.", exp: "Kanji 写真 dibaca しゃしん yang berarti foto." },
+      { id: 116, q: "この和室の雨戸は古くて重いので[しめる]のに力がいります。", opts: ["始める", "述める", "閉める", "座める"], ans: 2, meaning: "Pintu penahan hujan kamar bergaya Jepang ini tua dan berat, sehingga butuh tenaga untuk menutupnya.", exp: "しめる (menutup pintu/jendela) ditulis 閉める." },
+      { id: 117, q: "うちの犬は毎朝新聞を[取って]きてくれます。", opts: ["もって", "とって", "つって", "そって"], ans: 1, meaning: "Anjing kami setiap pagi mengambilkan koran untuk kami.", exp: "Kata kerja 取って (dari 取る) dibaca とって yang berarti mengambil." },
+      { id: 118, q: "その真ん中の黒いボタンを[おして]ください。", opts: ["押して", "貸して", "葉して", "出して"], ans: 0, meaning: "Tolong tekan tombol hitam yang berada di tengah itu.", exp: "おしてください (tolong tekan) ditulis 押してください (dari kata kerja 押す)." },
+      { id: 119, q: "一人で重いので、ちょっと手を[かして]ください。", opts: ["かして", "だして", "たして", "さして"], ans: 0, meaning: "Karena berat kalau sendirian, tolong bantu sebentar.", exp: "Ungkapan 手を貸してください dibaca てをかしてください yang artinya tolong bantu sebentar." },
+      { id: 120, q: "このパソコンは[新しい]です。", opts: ["あたらしい", "ふるい", "やさしい", "あたらし"], ans: 0, meaning: "Komputer pribadi ini baru.", exp: "Kanji 新しい dibaca あたらしい yang berarti baru." }
+    ];
+
+    // =========================================================================
+    // STATE APLIKASI & PENYIMPANAN LOKAL
+    // =========================================================================
+    const STORAGE_KEY = "jlpt_n4_n5_bab1_progress_v1";
+    const LABELS = ["A", "B", "C", "D"];
+
+    let state = {
+      mode: "practice",         // 'practice' | 'exam'
+      packet: "all",            // 'all' | 'p1' | 'p2' | 'p3' | 'p4' | 'shuffle'
+      filter: "all",            // 'all' | 'unanswered' | 'wrong'
+      activeIds: [],            // Daftar ID soal sesuai paket yang aktif
+      currentIndex: 0,          // Indeks pada daftar soal terfilter
+      answers: {},              // { [questionId]: selectedOptionIndex }
+      examSubmitted: false,     // Status selesai ujian pada mode exam
+      examStarted: false,       // Ujian hanya berjalan setelah konfirmasi Mulai Ujian
+      examQuestionCount: 30,    // Pilihan 30/60/90/120 soal
+      practiceAnswersBackup: null,
+      examSecondsLeft: 15 * 60, // 30 detik per soal
+    };
+
+    let timerInterval = null;
+
+    // Muat progres dari localStorage
+    function loadProgress() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (parsed && typeof parsed.answers === "object") {
+            state.answers = parsed.answers;
+          }
+        }
+      } catch (e) {
+        console.warn("Gagal membaca localStorage:", e);
+      }
+    }
+
+    // Simpan progres ke localStorage
+    function saveProgress() {
+      if (state.mode === "exam") return;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({ answers: state.answers }));
+      } catch (e) {
+        console.warn("Gagal menyimpan localStorage:", e);
+      }
+    }
+
+    // Dapatkan objek soal berdasarkan ID
+    function getQuestionById(id) {
+      return QUESTIONS_DATA.find((item) => item.id === id);
+    }
+
+    // Bangun daftar ID berdasarkan pilihan paket
+    function buildPacketIds(packet) {
+      if (packet === "p1") return QUESTIONS_DATA.slice(0, 30).map((q) => q.id);
+      if (packet === "p2") return QUESTIONS_DATA.slice(30, 60).map((q) => q.id);
+      if (packet === "p3") return QUESTIONS_DATA.slice(60, 90).map((q) => q.id);
+      if (packet === "p4") return QUESTIONS_DATA.slice(90, 120).map((q) => q.id);
+      if (packet === "shuffle") {
+        const ids = QUESTIONS_DATA.map((q) => q.id);
+        for (let i = ids.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [ids[i], ids[j]] = [ids[j], ids[i]];
+        }
+        return ids;
+      }
+      return QUESTIONS_DATA.map((q) => q.id);
+    }
+
+    // Dapatkan daftar ID setelah diterapkan filter ('all' | 'unanswered' | 'wrong')
+    function getFilteredIds() {
+      return state.activeIds.filter((id) => {
+        const userAns = state.answers[id];
+        const q = getQuestionById(id);
+        if (state.filter === "unanswered") {
+          return userAns === undefined;
+        }
+        if (state.filter === "wrong") {
+          // Pada mode exam sebelum submit, belum dikoreksi
+          if (state.mode === "exam" && !state.examSubmitted) return false;
+          return userAns !== undefined && userAns !== q.ans;
+        }
+        return true;
+      });
+    }
+
+    // Format kalimat dengan sorotan pada kata di dalam [ ... ]
+    function formatSentence(rawText) {
+      return rawText.replace(
+        /\[([^\]]+)\]/g,
+        '<span class="inline-block px-2 py-0.5 mx-0.5 rounded-lg bg-indigo-50 text-indigo-800 font-bold border-b-2 border-indigo-500">$1</span>'
+      );
+    }
+
+    // =========================================================================
+    // KONTROL MODE, PAKET, DAN FILTER
+    // =========================================================================
+    function setMode(newMode) {
+      if (state.mode === newMode) return;
+      stopTimer();
+      state.mode = newMode;
+      state.examSubmitted = false;
+      state.examStarted = false;
+      const btnPractice = document.getElementById("btnModePractice");
+      const btnExam = document.getElementById("btnModeExam");
+      const timerBox = document.getElementById("examTimerBox");
+      document.getElementById("examInfoBanner").classList.add("hidden");
+      document.getElementById("sidebarExamFooter").classList.add("hidden");
+      document.getElementById("packetSelect").disabled = newMode === "exam";
+      document.getElementById("packetSelect").classList.toggle("opacity-50", newMode === "exam");
+      if (newMode === "practice") {
+        if (state.practiceAnswersBackup !== null) {
+          state.answers = state.practiceAnswersBackup;
+          state.practiceAnswersBackup = null;
+          saveProgress();
+        }
+        btnPractice.className = "px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white text-indigo-700 shadow-sm";
+        btnExam.className = "px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all text-slate-600 hover:text-slate-900";
+        timerBox.classList.add("hidden"); timerBox.classList.remove("flex");
+        state.activeIds = buildPacketIds(state.packet);
+        state.currentIndex = 0;
+      } else {
+        btnExam.className = "px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white text-indigo-700 shadow-sm";
+        btnPractice.className = "px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all text-slate-600 hover:text-slate-900";
+        timerBox.classList.remove("hidden"); timerBox.classList.add("flex");
+        state.examQuestionCount = 30;
+        updateExamSetupSummary();
+        showExamSetup();
+      }
+      state.filter = "all";
+      renderAll();
+    }
+
+    function showExamSetup() {
+      const modal = document.getElementById("examSetupModal");
+      modal.classList.remove("hidden"); modal.classList.add("flex");
+      selectExamCount(state.examQuestionCount || 30);
+    }
+
+    function hideExamSetup() {
+      const modal = document.getElementById("examSetupModal");
+      modal.classList.add("hidden"); modal.classList.remove("flex");
+    }
+
+    function selectExamCount(count) {
+      state.examQuestionCount = Number(count);
+      document.querySelectorAll(".exam-count-option").forEach((button) => {
+        const active = Number(button.dataset.count) === state.examQuestionCount;
+        button.className = active
+          ? "exam-count-option rounded-xl border-2 border-indigo-600 bg-indigo-50 text-indigo-800 p-3 text-left"
+          : "exam-count-option rounded-xl border-2 border-slate-200 bg-white text-slate-700 p-3 text-left";
+      });
+      updateExamSetupSummary();
+    }
+
+    function updateExamSetupSummary() {
+      const count = state.examQuestionCount || 30;
+      const mins = count / 2; // 30 detik per soal
+      document.getElementById("setupQuestionCount").textContent = `${count} soal`;
+      document.getElementById("setupDuration").textContent = `${mins} menit`;
+    }
+
+    function cancelExamSetup() {
+      hideExamSetup();
+      setMode("practice");
+    }
+
+    function startExam() {
+      const ids = QUESTIONS_DATA.map((q) => q.id);
+      for (let i = ids.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [ids[i], ids[j]] = [ids[j], ids[i]];
+      }
+      state.activeIds = ids.slice(0, state.examQuestionCount);
+      state.practiceAnswersBackup = { ...state.answers };
+      state.answers = {};
+      state.currentIndex = 0;
+      state.filter = "all";
+      state.examSubmitted = false;
+      state.examStarted = true;
+      state.examSecondsLeft = state.examQuestionCount * 30;
+      hideExamSetup();
+      document.getElementById("examInfoBanner").classList.remove("hidden");
+      document.getElementById("sidebarExamFooter").classList.remove("hidden");
+      startTimer();
+      renderAll();
+    }
+
+    function changePacket(packetValue) {
+      if (state.mode === "exam" && state.examStarted && !state.examSubmitted) return;
+      state.packet = packetValue;
+      state.activeIds = buildPacketIds(packetValue);
+      state.currentIndex = 0;
+      state.examSubmitted = false;
+      renderAll();
+    }
+
+    function setFilter(filterValue) {
+      state.filter = filterValue;
+      state.currentIndex = 0;
+
+      const stylesActive = "py-1.5 px-2 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-xs transition";
+      const stylesInactive = "py-1.5 px-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition";
+
+      document.getElementById("filterAll").className = filterValue === "all" ? stylesActive : stylesInactive;
+      document.getElementById("filterUnanswered").className = filterValue === "unanswered" ? stylesActive : stylesInactive;
+      document.getElementById("filterWrong").className = filterValue === "wrong" ? stylesActive : stylesInactive;
+
+      renderAll();
+    }
+
+    // =========================================================================
+    // TIMER UJIAN
+    // =========================================================================
+    function startTimer() {
+      stopTimer();
+      updateTimerDisplay();
+      timerInterval = setInterval(() => {
+        if (state.examSecondsLeft <= 0) {
+          stopTimer();
+          finishExam();
+          return;
+        }
+        state.examSecondsLeft--;
+        updateTimerDisplay();
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+    }
+
+    function updateTimerDisplay() {
+      const mins = Math.floor(state.examSecondsLeft / 60);
+      const secs = state.examSecondsLeft % 60;
+      document.getElementById("timerText").textContent =
+        `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+    }
+
+    function finishExam() {
+      if (state.mode !== "exam" || !state.examStarted || state.examSubmitted) return;
+      if (state.examSecondsLeft > 0 && !window.confirm("Kumpulkan jawaban dan akhiri ujian sekarang? Jawaban tidak dapat diubah setelah dikumpulkan.")) return;
+      stopTimer();
+      state.examStarted = false;
+      state.examSubmitted = true;
+      document.getElementById("examInfoBanner").classList.add("hidden");
+      document.getElementById("sidebarExamFooter").classList.add("hidden");
+
+      // Hitung skor pada paket aktif
+      let correct = 0;
+      let wrong = 0;
+      let empty = 0;
+      state.activeIds.forEach((id) => {
+        const q = getQuestionById(id);
+        const ans = state.answers[id];
+        if (ans === undefined) empty++;
+        else if (ans === q.ans) correct++;
+        else wrong++;
+      });
+
+      const total = state.activeIds.length;
+      const pct = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+      document.getElementById("resultScoreBig").textContent = `${correct} / ${total}`;
+      document.getElementById("resultPercentage").textContent = `Akurasi: ${pct}%`;
+      document.getElementById("resCorrect").textContent = correct;
+      document.getElementById("resWrong").textContent = wrong;
+      document.getElementById("resEmpty").textContent = empty;
+
+      const modal = document.getElementById("examResultModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+
+      renderAll();
+    }
+
+    function closeExamModal() {
+      const modal = document.getElementById("examResultModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function closeExamModalAndReview() {
+      closeExamModal();
+      state.currentIndex = 0;
+      renderAll();
+    }
+
+    // =========================================================================
+    // INTERAKSI MENJAWAB & NAVIGASI
+    // =========================================================================
+    function selectOption(questionId, optionIndex) {
+      // Pada mode latihan, jika sudah dijawab tetap boleh ganti atau dikunci?
+      // Dikunci agar hasil latihan jelas (bisa diulang via Reset Progres), kecuali di Mode Ujian bisa diubah sebelum selesai.
+      if (state.mode === "practice" && state.answers[questionId] !== undefined) {
+        return;
+      }
+      if (state.mode === "exam" && (!state.examStarted || state.examSubmitted)) {
+        return;
+      }
+
+      state.answers[questionId] = optionIndex;
+      saveProgress();
+      renderAll();
+    }
+
+    function prevQuestion() {
+      if (state.currentIndex > 0) {
+        state.currentIndex--;
+        renderAll();
+      }
+    }
+
+    function nextQuestion() {
+      const filtered = getFilteredIds();
+      if (state.currentIndex < filtered.length - 1) {
+        state.currentIndex++;
+        renderAll();
+      }
+    }
+
+    function jumpToQuestionId(id) {
+      // Jika sedang dalam filter yang menyembunyikan soal ini, kembalikan filter ke 'all'
+      let filtered = getFilteredIds();
+      let idx = filtered.indexOf(id);
+      if (idx === -1) {
+        setFilter("all");
+        filtered = getFilteredIds();
+        idx = filtered.indexOf(id);
+      }
+      if (idx !== -1) {
+        state.currentIndex = idx;
+        renderAll();
+      }
+      // Tutup drawer jika di mobile
+      const drawer = document.getElementById("navigatorDrawer");
+      if (!drawer.classList.contains("hidden") && window.innerWidth < 1024) {
+        drawer.classList.add("hidden");
+      }
+    }
+
+    function toggleDrawer() {
+      const drawer = document.getElementById("navigatorDrawer");
+      drawer.classList.toggle("hidden");
+    }
+
+    // Modal Reset
+    function openResetModal() {
+      const modal = document.getElementById("resetModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeResetModal() {
+      const modal = document.getElementById("resetModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function confirmResetProgress() {
+      state.answers = {};
+      state.examSubmitted = false;
+      state.currentIndex = 0;
+      saveProgress();
+      closeResetModal();
+
+      if (state.mode === "exam") {
+        stopTimer();
+        state.examStarted = false;
+        state.practiceAnswersBackup = {};
+        setMode("practice");
+      }
+      renderAll();
+    }
+
+    // =========================================================================
+    // RENDER UI UTAMA
+    // =========================================================================
+    function renderStats() {
+      let correct = 0;
+      let wrong = 0;
+      let answered = 0;
+
+      state.activeIds.forEach((id) => {
+        const ans = state.answers[id];
+        if (ans !== undefined) {
+          answered++;
+          const q = getQuestionById(id);
+          if (ans === q.ans) correct++;
+          else wrong++;
+        }
+      });
+
+      const total = state.activeIds.length;
+      const showCorrection = state.mode === "practice" || state.examSubmitted;
+
+      document.getElementById("statCorrect").textContent = showCorrection ? correct : "-";
+      document.getElementById("statWrong").textContent = showCorrection ? wrong : "-";
+      document.getElementById("statAnswered").textContent = answered;
+      document.getElementById("statTotal").textContent = total;
+
+      const progressPct = total > 0 ? Math.round((answered / total) * 100) : 0;
+      document.getElementById("topProgressBar").style.width = `${progressPct}%`;
+    }
+
+    function renderNumberGrid() {
+      const grid = document.getElementById("numberGrid");
+      const filteredIds = getFilteredIds();
+      const activeQuestionId = filteredIds[state.currentIndex];
+      const showCorrection = state.mode === "practice" || state.examSubmitted;
+
+      grid.innerHTML = state.activeIds
+        .map((id, idx) => {
+          const q = getQuestionById(id);
+          const userAns = state.answers[id];
+          const isCurrent = id === activeQuestionId;
+
+          let btnClass = "bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200";
+          if (userAns !== undefined) {
+            if (!showCorrection) {
+              btnClass = "bg-indigo-100 text-indigo-800 border-indigo-300 font-bold";
+            } else if (userAns === q.ans) {
+              btnClass = "bg-emerald-500 text-white border-emerald-600 font-bold";
+            } else {
+              btnClass = "bg-rose-500 text-white border-rose-600 font-bold";
+            }
+          }
+
+          if (isCurrent) {
+            btnClass += " ring-2 ring-offset-1 ring-indigo-600 scale-105";
+          }
+
+          return `
+            <button
+              onclick="jumpToQuestionId(${id})"
+              title="Soal Nomor ${id}"
+              class="h-10 rounded-xl border text-xs transition-all flex items-center justify-center ${btnClass}"
+            >
+              ${id}
+            </button>
+          `;
+        })
+        .join("");
+    }
+
+    function renderQuestionCard() {
+      const filteredIds = getFilteredIds();
+      const emptyCard = document.getElementById("emptyFilterCard");
+      const qCard = document.getElementById("questionCard");
+
+      if (filteredIds.length === 0) {
+        emptyCard.classList.remove("hidden");
+        qCard.classList.add("hidden");
+        return;
+      }
+
+      emptyCard.classList.add("hidden");
+      qCard.classList.remove("hidden");
+
+      // Pastikan indeks valid
+      if (state.currentIndex >= filteredIds.length) {
+        state.currentIndex = Math.max(0, filteredIds.length - 1);
+      }
+
+      const currentId = filteredIds[state.currentIndex];
+      const q = getQuestionById(currentId);
+      const userAns = state.answers[currentId];
+      const showFeedback = (state.mode === "practice" && userAns !== undefined) || (state.mode === "exam" && state.examSubmitted);
+
+      // Header badges
+      document.getElementById("qBadgeNumber").textContent = `Soal #${q.id}`;
+      document.getElementById("qOriginalNumber").textContent =
+        state.packet === "shuffle" ? `(Urutan ${state.currentIndex + 1} dari ${filteredIds.length})` : "";
+
+      const statusPill = document.getElementById("qStatusPill");
+      if (userAns === undefined) {
+        statusPill.className = "text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-600";
+        statusPill.textContent = "Belum Dijawab";
+      } else if (!showFeedback) {
+        statusPill.className = "text-xs font-bold px-3 py-1 rounded-full bg-indigo-100 text-indigo-700";
+        statusPill.textContent = `Terpilih: ${LABELS[userAns]}`;
+      } else if (userAns === q.ans) {
+        statusPill.className = "text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-700";
+        statusPill.textContent = "✓ Jawaban Benar";
+      } else {
+        statusPill.className = "text-xs font-bold px-3 py-1 rounded-full bg-rose-100 text-rose-700";
+        statusPill.textContent = "✕ Jawaban Salah";
+      }
+
+      // Kalimat Soal
+      document.getElementById("questionSentence").innerHTML = formatSentence(q.q);
+
+      // Opsi Jawaban
+      const optionsContainer = document.getElementById("optionsContainer");
+      optionsContainer.innerHTML = q.opts
+        .map((optText, idx) => {
+          const isSelected = userAns === idx;
+          const isCorrectOpt = q.ans === idx;
+
+          let cardStyle = "border-slate-200 bg-white hover:border-indigo-400 hover:bg-indigo-50/40 text-slate-800";
+          let badgeStyle = "bg-slate-100 text-slate-700 border-slate-200";
+          let rightIcon = "";
+
+          if (!showFeedback) {
+            if (isSelected) {
+              cardStyle = "border-indigo-600 bg-indigo-50 text-indigo-950 ring-2 ring-indigo-600/20";
+              badgeStyle = "bg-indigo-600 text-white border-indigo-600";
+            }
+          } else {
+            if (isCorrectOpt) {
+              cardStyle = "border-emerald-500 bg-emerald-50/90 text-emerald-950 ring-2 ring-emerald-500/20";
+              badgeStyle = "bg-emerald-600 text-white border-emerald-600";
+              rightIcon = '<span class="text-emerald-600 font-bold text-base">✓</span>';
+            } else if (isSelected && !isCorrectOpt) {
+              cardStyle = "border-rose-500 bg-rose-50/90 text-rose-950 ring-2 ring-rose-500/20";
+              badgeStyle = "bg-rose-600 text-white border-rose-600";
+              rightIcon = '<span class="text-rose-600 font-bold text-base">✕</span>';
+            } else {
+              cardStyle = "border-slate-200 bg-slate-50/60 text-slate-400 opacity-75";
+              badgeStyle = "bg-slate-100 text-slate-400 border-slate-200";
+            }
+          }
+
+          const cursorClass = showFeedback ? "cursor-default" : "cursor-pointer active:scale-[0.99]";
+
+          return `
+            <button
+              type="button"
+              onclick="selectOption(${q.id}, ${idx})"
+              class="w-full text-left p-4 rounded-2xl border-2 transition-all flex items-center justify-between gap-3 ${cardStyle} ${cursorClass}"
+            >
+              <div class="flex items-center gap-3.5 min-w-0">
+                <span class="w-9 h-9 rounded-xl border flex items-center justify-center font-bold text-sm shrink-0 transition-colors ${badgeStyle}">
+                  ${LABELS[idx]}
+                </span>
+                <span class="jp-text text-lg sm:text-xl font-bold truncate">${optText}</span>
+              </div>
+              ${rightIcon}
+            </button>
+          `;
+        })
+        .join("");
+
+      // Kotak Pembahasan
+      const expBox = document.getElementById("explanationBox");
+      if (showFeedback) {
+        expBox.classList.remove("hidden");
+        const isCorrect = userAns === q.ans;
+
+        if (isCorrect) {
+          expBox.className = "mt-6 rounded-2xl border border-emerald-200 bg-emerald-50/80 p-5 transition-all";
+          document.getElementById("expIcon").className = "w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold text-lg shrink-0 mt-0.5";
+          document.getElementById("expIcon").textContent = "✓";
+          document.getElementById("expTitle").className = "text-sm sm:text-base font-bold text-emerald-900";
+          document.getElementById("expTitle").textContent = "Tepat Sekali! Jawaban Anda Benar";
+          document.getElementById("expCorrectAnswer").className = "jp-text text-xs sm:text-sm font-bold px-3 py-1 rounded-lg bg-white border border-emerald-300 text-emerald-800";
+        } else {
+          expBox.className = "mt-6 rounded-2xl border border-rose-200 bg-rose-50/80 p-5 transition-all";
+          document.getElementById("expIcon").className = "w-9 h-9 rounded-xl bg-rose-600 text-white flex items-center justify-center font-bold text-lg shrink-0 mt-0.5";
+          document.getElementById("expIcon").textContent = "!";
+          document.getElementById("expTitle").className = "text-sm sm:text-base font-bold text-rose-900";
+          document.getElementById("expTitle").textContent = userAns === undefined ? "Tidak Dijawab" : "Kurang Tepat";
+          document.getElementById("expCorrectAnswer").className = "jp-text text-xs sm:text-sm font-bold px-3 py-1 rounded-lg bg-white border border-rose-300 text-rose-800";
+        }
+
+        document.getElementById("expCorrectAnswer").textContent = `Kunci: ${LABELS[q.ans]}. ${q.opts[q.ans]}`;
+        document.getElementById("expMeaning").textContent = q.meaning;
+        document.getElementById("expDetail").textContent = q.exp;
+      } else {
+        expBox.classList.add("hidden");
+      }
+
+      // Tombol Navigasi Bawah
+      document.getElementById("positionIndicator").textContent = `${state.currentIndex + 1} / ${filteredIds.length}`;
+      document.getElementById("btnPrev").disabled = state.currentIndex === 0;
+      document.getElementById("btnNext").disabled = state.currentIndex >= filteredIds.length - 1;
+    }
+
+    function renderAll() {
+      renderStats();
+      renderNumberGrid();
+      renderQuestionCard();
+    }
+
+    // Keyboard navigation (Panah Kiri/Kanan dan A/B/C/D)
+    document.addEventListener("keydown", (e) => {
+      if (state.mode === "exam" && !state.examStarted) return;
+      if (e.key === "ArrowLeft") {
+        prevQuestion();
+      } else if (e.key === "ArrowRight") {
+        nextQuestion();
+      } else if (["1", "2", "3", "4"].includes(e.key)) {
+        const filteredIds = getFilteredIds();
+        const currentId = filteredIds[state.currentIndex];
+        if (currentId !== undefined) {
+          selectOption(currentId, parseInt(e.key, 10) - 1);
+        }
+      }
+    });
+
+    // Inisialisasi saat halaman dimuat
+    window.addEventListener("DOMContentLoaded", () => {
+      loadProgress();
+      state.activeIds = buildPacketIds("all");
+      renderAll();
+    });
+  </script>
+</body>
+</html>

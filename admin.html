@@ -32,7 +32,7 @@ async function loadData(){ $('loadStatus').textContent='Mengambil data dari Fire
  $('usersCount').textContent=u.size;$('attemptsCount').textContent=a.size;$('historyCount').textContent=h.size;
  const ar=a.docs.map(x=>x.data()).sort((x,y)=>String(y.updatedAt?.toMillis?.()||0).localeCompare(String(x.updatedAt?.toMillis?.()||0)));
  const tbody=$('attemptRows');tbody.replaceChildren();if(!ar.length){const tr=document.createElement('tr');cell(tr,'Belum ada progres tersimpan');tbody.append(tr)}
- for(const d of ar){const tr=document.createElement('tr');cell(tr,(d.displayName||'Tanpa nama')+'
+ for(const d of ar){const tr=document.createElement('tr');cell(tr,(d.displayName||'Tanpa nama')+' ·
 '+(d.email||''));cell(tr,d.chapter);cell(tr,d.mode);cell(tr,(d.answeredCount??0)+' / '+(d.totalQuestions??'?'));cell(tr,d.status);cell(tr,fmt(d.updatedAt));const td=cell(tr,'');const b=document.createElement('button');b.textContent='Lihat';b.className='secondary';b.addEventListener('click',()=>showDetail(d));td.append(b);tbody.append(tr)}
  const hr=$('historyRows');hr.replaceChildren();if(!h.size){const tr=document.createElement('tr');cell(tr,'Belum ada riwayat ujian selesai');hr.append(tr)}
  const hist=h.docs.map(x=>x.data()).sort((x,y)=>(y.completedAt?.toMillis?.()||0)-(x.completedAt?.toMillis?.()||0));for(const d of hist){const tr=document.createElement('tr');cell(tr,d.displayName||'Tanpa nama');cell(tr,d.chapter);cell(tr,d.correct);cell(tr,d.wrong);cell(tr,d.empty);cell(tr,d.percentage==null?'—':d.percentage+'%');cell(tr,fmt(d.completedAt));hr.append(tr)}

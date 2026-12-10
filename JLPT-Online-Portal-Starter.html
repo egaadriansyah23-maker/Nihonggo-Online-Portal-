@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <title>JLPT Online Portal</title>
+  <style>
+    :root{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:#172033;background:#f4f7fb}
+    *{box-sizing:border-box} body{margin:0} .top{background:#172554;color:white;padding:22px max(20px,calc((100% - 1050px)/2))}
+    .top small{opacity:.8}.wrap{max-width:1050px;margin:28px auto;padding:0 18px}
+    .hero{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;border-radius:22px;padding:28px;margin-bottom:22px}
+    .hero h1{margin:0 0 8px;font-size:clamp(25px,5vw,38px)} .hero p{margin:0;color:#dbeafe;line-height:1.6}
+    .panel{background:white;border:1px solid #e5eaf2;border-radius:18px;padding:22px;margin-bottom:18px;box-shadow:0 8px 28px #1725540a}
+    h2{font-size:20px;margin:0 0 14px}.muted{color:#64748b;line-height:1.6}
+    button{border:0;border-radius:12px;padding:12px 17px;font-weight:700;cursor:pointer}
+    .primary{background:#2563eb;color:white}.secondary{background:#eaf0ff;color:#1d4ed8}
+    .google{background:#fff;border:1px solid #cbd5e1;color:#172033;display:flex;align-items:center;gap:10px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+    .lesson{border:1px solid #e5eaf2;border-radius:15px;padding:18px}
+    .lesson .tag{font-size:12px;color:#1d4ed8;font-weight:800;letter-spacing:.04em}
+    .lesson h3{margin:8px 0}.lesson p{color:#64748b;min-height:44px;font-size:14px;line-height:1.5}
+    .row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    #status{margin-top:12px;font-size:14px;color:#475569} #userBox{display:none}
+    .hidden{display:none!important}.pill{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:5px 10px;border-radius:99px;font-size:12px;font-weight:700}
+    footer{text-align:center;color:#94a3b8;font-size:12px;padding:25px}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <strong>日本語 · JLPT ONLINE</strong><br>
+    <small>Portal latihan dan simulasi JLPT N4–N5</small>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Belajar Bahasa Jepang, selangkah demi selangkah.</h1>
+      <p>Satu akun untuk mengakses latihan bab, simulasi ujian, dan melihat perkembangan belajar.</p>
+    </section>
+
+    <section class="panel" id="loginPanel">
+      <h2>Masuk ke portal</h2>
+      <p class="muted">Gunakan akun Google untuk masuk. Profil peserta akan menggunakan nama dan email dari akun Google.</p>
+      <button class="google" id="loginBtn"><span style="font-size:20px;font-weight:800">G</span> Masuk dengan Google</button>
+      <div id="status" role="status">Menghubungkan ke layanan login…</div>
+    </section>
+
+    <section class="panel hidden" id="userBox">
+      <div class="row">
+        <div>
+          <span class="pill">Berhasil masuk</span>
+          <h2 id="welcome" style="margin:10px 0 4px">Selamat datang</h2>
+          <div class="muted" id="email"></div>
+        </div>
+        <button class="secondary" id="logoutBtn">Keluar</button>
+      </div>
+    </section>
+
+    <section class="panel hidden" id="coursePanel">
+      <div class="row">
+        <div><h2>Materi latihan</h2><div class="muted">Pilih bab yang ingin dikerjakan.</div></div>
+        <span class="pill">JLPT N4–N5</span>
+      </div>
+      <div class="grid">
+        <article class="lesson">
+          <div class="tag">BAB 1</div><h3>漢字の読み方問題</h3>
+          <p>Latihan membaca kanji. Sistem ujian dari file Bab 1 akan dihubungkan di tahap integrasi.</p>
+          <button class="primary" disabled>Segera tersedia</button>
+        </article>
+        <article class="lesson">
+          <div class="tag">BAB 2</div><h3>言葉の使い方問題</h3>
+          <p>Latihan penggunaan kosakata. Sistem ujian dari file Bab 2 akan dihubungkan di tahap integrasi.</p>
+          <button class="primary" disabled>Segera tersedia</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel hidden" id="adminPanel">
+      <h2>Area admin</h2>
+      <p class="muted">Akses admin akan diaktifkan setelah UID admin ditetapkan dan aturan keamanan Firestore dipasang. Peserta tidak dapat menaikkan hak aksesnya sendiri.</p>
+    </section>
+  </main>
+  <footer>JLPT Online Portal · Versi pengembangan</footer>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+    import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
+    import { getFirestore, doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+
+    // Konfigurasi dari Firebase Console milik proyek JLPT Online Portal.
+    const firebaseConfig = {
+      apiKey: "AIzaSyDruw4KDXPsVOfgKycSNhgruRWD4DB-lew",
+      authDomain: "portal-ujian-nihonggo-online.firebaseapp.com",
+      projectId: "portal-ujian-nihonggo-online",
+      storageBucket: "portal-ujian-nihonggo-online.firebasestorage.app",
+      messagingSenderId: "600508555091",
+      appId: "1:600508555091:web:207090faef4d1e12538ba6"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+    const provider = new GoogleAuthProvider();
+
+    const $ = (id) => document.getElementById(id);
+    const showStatus = (message) => $("status").textContent = message;
+
+    $("loginBtn").addEventListener("click", async () => {
+      try {
+        showStatus("Membuka login Google…");
+        await signInWithPopup(auth, provider);
+      } catch (error) {
+        console.error(error);
+        showStatus("Login belum berhasil: " + (error.message || error.code));
+      }
+    });
+
+    $("logoutBtn").addEventListener("click", async () => {
+      try { await signOut(auth); } catch (error) { showStatus("Gagal keluar: " + error.message); }
+    });
+
+    onAuthStateChanged(auth, async (user) => {
+      if (!user) {
+        $("loginPanel").classList.remove("hidden");
+        $("userBox").classList.add("hidden");
+        $("coursePanel").classList.add("hidden");
+        $("adminPanel").classList.add("hidden");
+        showStatus("Silakan masuk menggunakan akun Google.");
+        return;
+      }
+
+      $("loginPanel").classList.add("hidden");
+      $("userBox").classList.remove("hidden");
+      $("coursePanel").classList.remove("hidden");
+      $("welcome").textContent = "Halo, " + (user.displayName || "peserta") + "!";
+      $("email").textContent = user.email || "";
+
+      // Simpan profil dasar. Hak akses tidak pernah ditentukan dari data yang dikirim peserta.
+      try {
+        await setDoc(doc(db, "users", user.uid), {
+          uid: user.uid,
+          displayName: user.displayName || "",
+          email: user.email || "",
+          photoURL: user.photoURL || "",
+          lastLoginAt: serverTimestamp()
+        }, { merge: true });
+        showStatus("Login berhasil. Profil dasar tersimpan.");
+      } catch (error) {
+        console.error(error);
+        showStatus("Login berhasil, tetapi penyimpanan profil menunggu Security Rules Firestore. (" + (error.code || "error") + ")");
+      }
+    });
+  </script>
+</body>
+</html>

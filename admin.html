@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard Admin - Nihonggo Online Portal</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#182033;--muted:#697386;--line:#e7eaf1;--primary:#3157d5;--soft:#eef2ff;--green:#16845b;--orange:#a65b08;--red:#b42318}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+.wrap{max-width:1150px;margin:0 auto;padding:22px 16px 48px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+h1{font-size:24px;margin:0 0 6px}.sub,.muted{color:var(--muted);font-size:14px}
+button{border:0;border-radius:10px;padding:11px 15px;background:var(--primary);color:#fff;font-weight:700;cursor:pointer}
+button.secondary{background:#e9edf7;color:#27334e}button:disabled{opacity:.6;cursor:wait}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.card,.panel{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:17px;box-shadow:0 3px 14px #17255408}
+.stat-label{font-size:13px;color:var(--muted)}.stat-value{font-size:28px;font-weight:800;margin-top:7px}
+.panel{margin-top:16px;overflow:hidden}.panel h2{font-size:18px;margin:0 0 14px}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:650px;font-size:14px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f8f9fc;color:#4b5568;font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+tr:last-child td{border-bottom:0}.pill{display:inline-block;padding:5px 9px;border-radius:20px;background:var(--soft);color:#304db1;font-size:12px;font-weight:700}
+.pill.green{background:#e7f7ef;color:var(--green)}.pill.orange{background:#fff3df;color:var(--orange)}
+.hidden{display:none!important}.center{text-align:center;padding:55px 20px}.error{color:var(--red)}
+.detail-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.answer-letter{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:30px;border-radius:8px;background:#edf1ff;color:#263fa8;font-weight:800}
+.empty{padding:20px;text-align:center;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:12px;margin-top:25px}
+@media(max-width:600px){.wrap{padding:16px 11px 35px}h1{font-size:21px}.stat-value{font-size:24px}}
+</style></head>
+<body><div class="wrap">
+<section id="loading" class="center card"><h2>Memeriksa akun admin…</h2><p class="muted">Mohon tunggu sebentar.</p></section>
+<section id="denied" class="center card hidden"><h2>Akses tidak diizinkan</h2><p class="muted">Halaman ini hanya dapat dibuka oleh akun administrator.</p><button id="backBtn" class="secondary">Kembali ke portal</button></section>
+<main id="dashboard" class="hidden">
+<div class="top"><div><h1>Dashboard Admin</h1><div class="sub">Nihonggo Online Portal · <span id="adminIdentity"></span></div></div>
+<div><button id="refreshBtn">Muat ulang data</button> <button id="logoutBtn" class="secondary">Keluar</button></div></div>
+<div id="status" class="muted" aria-live="polite">Memuat data…</div>
+<div class="grid">
+<div class="card"><div class="stat-label">Total peserta terdaftar</div><div class="stat-value" id="statUsers">0</div></div>
+<div class="card"><div class="stat-label">Data progres tersimpan</div><div class="stat-value" id="statAttempts">0</div></div>
+<div class="card"><div class="stat-label">Total jawaban terisi</div><div class="stat-value" id="statAnswered">0</div></div>
+<div class="card"><div class="stat-label">Riwayat ujian</div><div class="stat-value" id="statHistory">0</div></div>
+</div>
+<section class="panel"><h2>Progres peserta</h2><div class="table-wrap"><table><thead><tr><th>Nama peserta</th><th>Bab</th><th>Mode</th><th>Terjawab</th><th>Status</th><th>Pembaruan</th><th>Detail</th></tr></thead><tbody id="attemptRows"></tbody></table></div><div id="attemptEmpty" class="empty hidden">Belum ada data progres.</div></section>
+<section id="detailPanel" class="panel hidden"><div class="detail-head"><div><h2>Detail jawaban peserta</h2><div id="detailTitle" class="muted"></div></div><button id="closeDetail" class="secondary">Tutup detail</button></div>
+<p class="muted">Konversi pilihan: 0 = A, 1 = B, 2 = C, 3 = D.</p>
+<div class="table-wrap"><table style="min-width:300px"><thead><tr><th>Nomor soal</th><th>Jawaban peserta</th></tr></thead><tbody id="answerRows"></tbody></table></div><div id="answerEmpty" class="empty hidden">Belum ada jawaban yang tersimpan.</div></section>
+<section class="panel"><h2>Riwayat pengerjaan</h2><div class="table-wrap"><table><thead><tr><th>Nama peserta</th><th>Bab</th><th>Mode</th><th>Jumlah jawaban</th><th>Status</th><th>Waktu</th></tr></thead><tbody id="historyRows"></tbody></table></div><div id="historyEmpty" class="empty hidden">Belum ada riwayat pengerjaan.</div></section>
+<footer>Nihonggo Online Portal · Dashboard administrator</footer></main></div>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
+import { getFirestore, collection, getDocs } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+const firebaseConfig={apiKey:"AIzaSyDruw4KDXPsVOfgKycSNhgruRWD4DB-lew",authDomain:"portal-ujian-nihonggo-online.firebaseapp.com",projectId:"portal-ujian-nihonggo-online",storageBucket:"portal-ujian-nihonggo-online.firebasestorage.app",messagingSenderId:"600508555091",appId:"1:600508555091:web:207090faef4d1e12538ba6"};
+const ADMIN_UID="mHoYkHHFu0OADIu4GEbA18evlWy1";
+const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app),$=id=>document.getElementById(id);
+let attemptsCache=[];
+function safe(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function dateText(v){if(!v)return "-";const d=v?.toDate?v.toDate():(v instanceof Date?v:new Date(v));return Number.isNaN(d.getTime())?"-":d.toLocaleString("id-ID");}
+function chapterText(v){const s=String(v||"-");return /^bab/i.test(s)?s.replace(/^bab/i,"Bab "):s;}
+function answerLetter(v){const n=Number(v);return Number.isInteger(n)&&n>=0&&n<=3?"ABCD"[n]:null;}
+function getAnswers(d){const a=d?.answers;if(Array.isArray(a))return a.map((v,i)=>[String(i+1),v]);if(a&&typeof a==="object")return Object.entries(a).sort((x,y)=>Number(x[0])-Number(y[0]));return [];}
+function showDetail(d){$("detailPanel").classList.remove("hidden");$("detailTitle").textContent=`${d.displayName||"Peserta"} · ${chapterText(d.chapter)} · ${d.mode||"-"}`;
+const rows=getAnswers(d);$("answerRows").innerHTML=rows.map(([num,val])=>{const letter=answerLetter(val);const shown=letter?`<span class="answer-letter">${letter}</span>`:`<span class="muted">${safe(val)}</span>`;return `<tr><td>${safe(num)}</td><td>${shown}</td></tr>`;}).join("");$("answerEmpty").classList.toggle("hidden",rows.length!==0);$("detailPanel").scrollIntoView({behavior:"smooth",block:"start"});}
+function renderAttempts(){$("attemptRows").innerHTML=attemptsCache.map((d,i)=>{const answered=Number(d.answeredCount??getAnswers(d).length);const st=String(d.status||"-");return `<tr><td><strong>${safe(d.displayName||"Tanpa nama")}</strong><div class="muted">${safe(d.email||"")}</div></td><td>${safe(chapterText(d.chapter))}</td><td>${safe(d.mode||"-")}</td><td>${answered} / ${safe(d.totalQuestions??"-")}</td><td><span class="pill ${st.toLowerCase().includes("completed")||st.toLowerCase().includes("selesai")?"green":"orange"}">${safe(st)}</span></td><td>${safe(dateText(d.updatedAt))}</td><td><button class="detailBtn" data-index="${i}">Lihat</button></td></tr>`;}).join("");$("attemptEmpty").classList.toggle("hidden",attemptsCache.length!==0);document.querySelectorAll(".detailBtn").forEach(b=>b.addEventListener("click",()=>showDetail(attemptsCache[Number(b.dataset.index)])));}
+async function loadData(){$("status").textContent="Mengambil data dari Firestore…";$("refreshBtn").disabled=true;try{
+const [u,a,h]=await Promise.all([getDocs(collection(db,"users")),getDocs(collection(db,"attempts")),getDocs(collection(db,"attemptHistory"))]);
+const users=u.docs.map(x=>x.data());attemptsCache=a.docs.map(x=>x.data()).sort((x,y)=>(y.updatedAt?.toMillis?.()??0)-(x.updatedAt?.toMillis?.()??0));
+const history=h.docs.map(x=>x.data()).sort((x,y)=>(y.completedAt?.toMillis?.()??y.createdAt?.toMillis?.()??0)-(x.completedAt?.toMillis?.()??x.createdAt?.toMillis?.()??0));
+$("statUsers").textContent=users.length;$("statAttempts").textContent=attemptsCache.length;$("statAnswered").textContent=attemptsCache.reduce((s,d)=>s+Number(d.answeredCount??getAnswers(d).length),0);$("statHistory").textContent=history.length;renderAttempts();
+$("historyRows").innerHTML=history.map(d=>`<tr><td>${safe(d.displayName||"Tanpa nama")}</td><td>${safe(chapterText(d.chapter))}</td><td>${safe(d.mode||"-")}</td><td>${safe(d.answeredCount??getAnswers(d).length)}</td><td>${safe(d.status||"-")}</td><td>${safe(dateText(d.completedAt||d.createdAt||d.updatedAt))}</td></tr>`).join("");$("historyEmpty").classList.toggle("hidden",history.length!==0);
+$("status").textContent=`Data berhasil dimuat · ${new Date().toLocaleTimeString("id-ID")}`;
+}catch(e){console.error(e);$("status").innerHTML=`<span class="error">Gagal memuat data: ${safe(e.message||e)}</span>`;}finally{$("refreshBtn").disabled=false;}}
+onAuthStateChanged(auth,user=>{if(!user){location.replace("index.html?login=required");return;}if(user.uid!==ADMIN_UID){$("loading").classList.add("hidden");$("denied").classList.remove("hidden");return;}$("loading").classList.add("hidden");$("dashboard").classList.remove("hidden");$("adminIdentity").textContent=user.displayName||"Administrator";loadData();});
+$("refreshBtn").addEventListener("click",loadData);$("closeDetail").addEventListener("click",()=>$("detailPanel").classList.add("hidden"));$("logoutBtn").addEventListener("click",async()=>{await signOut(auth);location.replace("index.html");});$("backBtn").addEventListener("click",()=>location.replace("index.html"));
+</script></body></html>

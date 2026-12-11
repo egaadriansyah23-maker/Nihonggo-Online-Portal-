@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <title>Dashboard Admin - Nihonggo Online Portal</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172033;background:#f3f6fb}
+    *{box-sizing:border-box}
+    body{margin:0}
+    header{background:#172554;color:#fff;padding:22px 16px}
+    header .wrap,main{max-width:1100px;margin:auto}
+    h1{font-size:1.35rem;margin:0 0 5px}
+    header p{margin:0;color:#dbeafe;font-size:.94rem}
+    main{padding:20px 14px 48px}
+    .panel{background:#fff;border:1px solid #e3e8f0;border-radius:15px;padding:17px;margin:0 0 16px;box-shadow:0 3px 12px rgba(15,23,42,.04)}
+    .muted{color:#64748b}
+    .hidden{display:none!important}
+    .status{padding:13px;border-radius:10px;background:#eff6ff;color:#1e40af;overflow-wrap:anywhere}
+    .danger{color:#b91c1c}
+    .success{color:#166534}
+    button{border:0;border-radius:10px;padding:11px 15px;font-weight:700;cursor:pointer;background:#1d4ed8;color:white}
+    button.secondary{background:#e8eef8;color:#172554}
+    button:disabled{opacity:.55;cursor:wait}
+    .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:16px}
+    .stat{background:#fff;border:1px solid #e3e8f0;border-radius:14px;padding:15px}
+    .stat span{display:block;color:#64748b;font-size:.9rem}
+    .stat strong{display:block;font-size:1.7rem;margin-top:5px}
+    h2{font-size:1.08rem;margin:0 0 12px}
+    .table-wrap{overflow-x:auto}
+    table{border-collapse:collapse;width:100%;min-width:680px;font-size:.9rem}
+    th,td{padding:10px 9px;border-bottom:1px solid #e8edf4;text-align:left;vertical-align:top}
+    th{background:#f8fafc;color:#475569;white-space:nowrap}
+    td{overflow-wrap:anywhere}
+    pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f8fafc;padding:12px;border-radius:10px}
+    .actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+    footer{text-align:center;color:#64748b;font-size:.82rem;padding:12px}
+  </style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Dashboard Admin</h1>
+  <p>Nihonggo Online Portal · Pemantauan peserta dan progres latihan</p>
+</div></header>
+
+<main>
+  <section class="panel" id="loading">
+    <div class="status" id="loadingMessage">Memeriksa akun admin…</div>
+  </section>
+
+  <section class="panel hidden" id="loginPanel">
+    <h2>Login administrator</h2>
+    <p class="muted">Silakan masuk menggunakan akun Google administrator.</p>
+    <div class="status hidden" id="loginError"></div>
+    <button id="loginBtn">Login dengan Google</button>
+    <div class="actions"><button class="secondary" id="backLoginBtn">Kembali ke portal</button></div>
+  </section>
+
+  <section class="panel hidden" id="denied">
+    <h2 class="danger">Akses ditolak</h2>
+    <p class="muted">Akun Google yang sedang digunakan bukan akun administrator yang terdaftar.</p>
+    <p id="deniedIdentity"></p>
+    <div class="actions">
+      <button id="switchAccountBtn">Keluar dan ganti akun</button>
+      <button class="secondary" id="backDeniedBtn">Kembali ke portal</button>
+    </div>
+  </section>
+
+  <section id="dashboard" class="hidden">
+    <section class="panel">
+      <strong id="adminIdentity">Administrator</strong>
+      <p class="muted">Data hanya dapat dibaca oleh akun administrator.</p>
+      <div class="actions">
+        <button id="refreshBtn">Muat ulang data</button>
+        <button class="secondary" id="logoutBtn">Keluar</button>
+        <button class="secondary" id="portalBtn">Kembali ke portal</button>
+      </div>
+      <p id="loadStatus" class="status" aria-live="polite">Menyiapkan dashboard…</p>
+    </section>
+
+    <div class="stats">
+      <div class="stat"><span>Total akun peserta</span><strong id="usersCount">—</strong></div>
+      <div class="stat"><span>Data progres latihan</span><strong id="attemptsCount">—</strong></div>
+      <div class="stat"><span>Riwayat ujian selesai</span><strong id="historyCount">—</strong></div>
+    </div>
+
+    <section class="panel">
+      <h2>Progres peserta</h2>
+      <p class="muted">Satu baris mewakili satu dokumen progres peserta pada bab tertentu.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Peserta</th><th>Bab</th><th>Mode</th><th>Terjawab</th><th>Status</th><th>Pembaruan</th><th>Detail</th></tr></thead>
+        <tbody id="attemptRows"><tr><td colspan="7">Belum dimuat.</td></tr></tbody>
+      </table></div>
+    </section>
+
+    <section class="panel">
+      <h2>Riwayat ujian selesai</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Peserta</th><th>Bab</th><th>Benar</th><th>Salah</th><th>Kosong</th><th>Nilai</th><th>Selesai</th></tr></thead>
+        <tbody id="historyRows"><tr><td colspan="7">Belum dimuat.</td></tr></tbody>
+      </table></div>
+    </section>
+
+    <section class="panel hidden" id="detailPanel">
+      <h2>Detail jawaban</h2>
+      <p id="detailTitle" class="muted"></p>
+      <pre id="answerData"></pre>
+    </section>
+  </section>
+</main>
+<footer>Nihonggo Online Portal</footer>
+
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js';
+import {
+  getAuth, onAuthStateChanged, GoogleAuthProvider,
+  signInWithPopup, signOut
+} from 'https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js';
+import {
+  getFirestore, collection, getDocs
+} from 'https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js';
+
+const firebaseConfig = {
+  apiKey: 'AIzaSyDruw4KDXPsVOfgKycSNhgruRWD4DB-lew',
+  authDomain: 'portal-ujian-nihonggo-online.firebaseapp.com',
+  projectId: 'portal-ujian-nihonggo-online',
+  storageBucket: 'portal-ujian-nihonggo-online.firebasestorage.app',
+  messagingSenderId: '600508555091',
+  appId: '1:600508555091:web:207090faef4d1e12538ba6'
+};
+const ADMIN_UID = 'mHoYkHHFu0OADIu4GEbA18evlWy1';
+
+const $ = id => document.getElementById(id);
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+const provider = new GoogleAuthProvider();
+
+function showOnly(id) {
+  ['loading','loginPanel','denied','dashboard'].forEach(name => $(name).classList.toggle('hidden', name !== id));
+}
+function setLoading(message) {
+  $('loadingMessage').textContent = message;
+}
+function fmt(value) {
+  if (!value) return '—';
+  try {
+    const date = typeof value.toDate === 'function' ? value.toDate() : new Date(value);
+    return Number.isNaN(date.getTime()) ? '—' : date.toLocaleString('id-ID');
+  } catch { return '—'; }
+}
+function addCell(row, value) {
+  const td = document.createElement('td');
+  td.textContent = value == null ? '—' : String(value);
+  row.appendChild(td);
+  return td;
+}
+function showDetail(data) {
+  $('detailPanel').classList.remove('hidden');
+  $('detailTitle').textContent = (data.displayName || 'Peserta') + ' · ' + (data.chapter || '');
+  $('answerData').textContent = JSON.stringify(data.answers || {}, null, 2);
+  $('detailPanel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+async function loadData() {
+  $('loadStatus').textContent = 'Mengambil data dari Firestore…';
+  $('refreshBtn').disabled = true;
+  try {
+    const [usersSnapshot, attemptsSnapshot, historySnapshot] = await Promise.all([
+      getDocs(collection(db, 'users')),
+      getDocs(collection(db, 'attempts')),
+      getDocs(collection(db, 'attemptHistory'))
+    ]);
+
+    $('usersCount').textContent = usersSnapshot.size;
+    $('attemptsCount').textContent = attemptsSnapshot.size;
+    $('historyCount').textContent = historySnapshot.size;
+
+    const attempts = attemptsSnapshot.docs
+      .map(doc => doc.data())
+      .sort((a, b) => (b.updatedAt?.toMillis?.() || 0) - (a.updatedAt?.toMillis?.() || 0));
+
+    const attemptRows = $('attemptRows');
+    attemptRows.replaceChildren();
+    if (!attempts.length) {
+      const row = document.createElement('tr');
+      const td = addCell(row, 'Belum ada progres tersimpan');
+      td.colSpan = 7;
+      attemptRows.appendChild(row);
+    }
+
+    for (const data of attempts) {
+      const row = document.createElement('tr');
+      addCell(row, (data.displayName || 'Tanpa nama') + ' · ' + (data.email || ''));
+      addCell(row, data.chapter);
+      addCell(row, data.mode);
+      addCell(row, (data.answeredCount ?? 0) + ' / ' + (data.totalQuestions ?? '?'));
+      addCell(row, data.status);
+      addCell(row, fmt(data.updatedAt));
+      const actionCell = addCell(row, '');
+      const button = document.createElement('button');
+      button.className = 'secondary';
+      button.textContent = 'Lihat';
+      button.addEventListener('click', () => showDetail(data));
+      actionCell.appendChild(button);
+      attemptRows.appendChild(row);
+    }
+
+    const historyRows = $('historyRows');
+    historyRows.replaceChildren();
+    const history = historySnapshot.docs
+      .map(doc => doc.data())
+      .sort((a, b) => (b.completedAt?.toMillis?.() || 0) - (a.completedAt?.toMillis?.() || 0));
+
+    if (!history.length) {
+      const row = document.createElement('tr');
+      const td = addCell(row, 'Belum ada riwayat ujian selesai');
+      td.colSpan = 7;
+      historyRows.appendChild(row);
+    }
+    for (const data of history) {
+      const row = document.createElement('tr');
+      addCell(row, data.displayName || 'Tanpa nama');
+      addCell(row, data.chapter);
+      addCell(row, data.correct);
+      addCell(row, data.wrong);
+      addCell(row, data.empty);
+      addCell(row, data.percentage == null ? '—' : data.percentage + '%');
+      addCell(row, fmt(data.completedAt));
+      historyRows.appendChild(row);
+    }
+    $('loadStatus').textContent = 'Data berhasil dimuat.';
+    $('loadStatus').classList.remove('danger');
+  } catch (error) {
+    console.error('Gagal memuat data admin:', error);
+    $('loadStatus').textContent = 'Gagal memuat data: ' + (error.code || error.message || 'Kesalahan tidak diketahui') + '. Periksa Firestore Rules dan koneksi internet.';
+    $('loadStatus').classList.add('danger');
+  } finally {
+    $('refreshBtn').disabled = false;
+  }
+}
+
+$('loginBtn').addEventListener('click', async () => {
+  $('loginBtn').disabled = true;
+  $('loginError').classList.add('hidden');
+  try {
+    await signInWithPopup(auth, provider);
+  } catch (error) {
+    $('loginError').textContent = 'Login gagal: ' + (error.code || error.message);
+    $('loginError').classList.remove('hidden');
+  } finally {
+    $('loginBtn').disabled = false;
+  }
+});
+$('switchAccountBtn').addEventListener('click', async () => {
+  try { await signOut(auth); showOnly('loginPanel'); }
+  catch (error) { $('deniedIdentity').textContent = 'Gagal keluar: ' + (error.code || error.message); }
+});
+$('backLoginBtn').addEventListener('click', () => location.href = 'index.html');
+$('backDeniedBtn').addEventListener('click', () => location.href = 'index.html');
+$('portalBtn').addEventListener('click', () => location.href = 'index.html');
+$('logoutBtn').addEventListener('click', async () => {
+  try { await signOut(auth); }
+  catch (error) { $('loadStatus').textContent = 'Gagal keluar: ' + (error.code || error.message); }
+});
+$('refreshBtn').addEventListener('click', loadData);
+
+let authResolved = false;
+const authTimeout = setTimeout(() => {
+  if (!authResolved) {
+    setLoading('Pemeriksaan login terlalu lama. Muat ulang halaman atau periksa koneksi internet.');
+  }
+}, 12000);
+
+onAuthStateChanged(auth, user => {
+  authResolved = true;
+  clearTimeout(authTimeout);
+  if (!user) {
+    showOnly('loginPanel');
+    return;
+  }
+  if (user.uid !== ADMIN_UID) {
+    $('deniedIdentity').textContent = 'Akun terdeteksi: ' + (user.email || user.uid);
+    showOnly('denied');
+    return;
+  }
+  $('adminIdentity').textContent = 'Login sebagai ' + (user.displayName || user.email || 'Admin');
+  showOnly('dashboard');
+  loadData();
+}, error => {
+  authResolved = true;
+  clearTimeout(authTimeout);
+  console.error('Pemeriksaan autentikasi gagal:', error);
+  showOnly('loginPanel');
+  $('loginError').textContent = 'Tidak dapat memeriksa login: ' + (error.code || error.message);
+  $('loginError').classList.remove('hidden');
+});
+</script>
+</body>
+</html>

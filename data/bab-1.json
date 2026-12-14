@@ -1,0 +1,1570 @@
+{
+  "title": "JLPT N4–N5 — 漢字の読み方問題",
+  "subtitle": "Latihan Kanji dan Cara Baca",
+  "level": "N4-N5",
+  "category": "漢字の読み方問題",
+  "source": "JLPT N4-N5, 漢字の読み方問題",
+  "totalQuestions": 120,
+  "questions": [
+    {
+      "id": 1,
+      "question": "この町の[入口]はどのぐらいですか。",
+      "options": [
+        "にんこう",
+        "ひとくち",
+        "じんこう",
+        "いりぐち"
+      ],
+      "answer": 3,
+      "meaning": "Seberapa jauh pintu masuk kota ini?",
+      "explanation": "Kanji 入口 dibaca いりぐち yang berarti pintu masuk atau jalan masuk."
+    },
+    {
+      "id": 2,
+      "question": "あの人は[かいしゃいん]です。",
+      "options": [
+        "会社員",
+        "会社人",
+        "社会人",
+        "社会員"
+      ],
+      "answer": 0,
+      "meaning": "Orang itu adalah pegawai perusahaan.",
+      "explanation": "かいしゃいん ditulis 会社員 (pegawai perusahaan). Adapun 社会人 adalah anggota masyarakat yang sudah bekerja."
+    },
+    {
+      "id": 3,
+      "question": "今、[四時]です。",
+      "options": [
+        "よじ",
+        "しじ",
+        "ようじ",
+        "よんじ"
+      ],
+      "answer": 0,
+      "meaning": "Sekarang pukul 4.",
+      "explanation": "Untuk menyatakan jam 4, 四時 dibaca よじ (bukan よんじ atau しじ)."
+    },
+    {
+      "id": 4,
+      "question": "[ことし] 日本へ来ました。",
+      "options": [
+        "来年",
+        "去年",
+        "本年",
+        "今年"
+      ],
+      "answer": 3,
+      "meaning": "Tahun ini saya datang ke Jepang.",
+      "explanation": "ことし (tahun ini) ditulis dengan kanji 今年. 来年 adalah tahun depan dan 去年 adalah tahun lalu."
+    },
+    {
+      "id": 5,
+      "question": "[今日]は日曜日で、休みです。",
+      "options": [
+        "きょう",
+        "きゅう",
+        "ほんじつ",
+        "こにち"
+      ],
+      "answer": 0,
+      "meaning": "Hari ini adalah hari Minggu, jadi libur.",
+      "explanation": "今日 dalam percakapan sehari-hari dibaca きょう (hari ini)."
+    },
+    {
+      "id": 6,
+      "question": "これから日本語を[勉強]します。",
+      "options": [
+        "ばんきゅう",
+        "べんきょう",
+        "べんきゅう",
+        "ばんきょう"
+      ],
+      "answer": 1,
+      "meaning": "Mulai sekarang saya akan belajar bahasa Jepang.",
+      "explanation": "Kanji 勉強 dibaca べんきょう yang artinya belajar."
+    },
+    {
+      "id": 7,
+      "question": "父はフランス語が [じょうず]です。",
+      "options": [
+        "下手",
+        "手上",
+        "手下",
+        "上手"
+      ],
+      "answer": 3,
+      "meaning": "Ayah pandai berbahasa Prancis.",
+      "explanation": "じょうず (pandai/mahir) ditulis 上手. Lawan katanya adalah 下手 (tidak pandai)."
+    },
+    {
+      "id": 8,
+      "question": "[駅]まで、タクシーで十分です。",
+      "options": [
+        "いき",
+        "あき",
+        "うき",
+        "えき"
+      ],
+      "answer": 3,
+      "meaning": "Sampai stasiun, naik taksi memakan waktu 10 menit.",
+      "explanation": "Kanji 駅 dibaca えき yang berarti stasiun kereta."
+    },
+    {
+      "id": 9,
+      "question": "[けさ]、は七時に おきてジョギングしました。",
+      "options": [
+        "本朝",
+        "分朝",
+        "会朝",
+        "今朝"
+      ],
+      "answer": 3,
+      "meaning": "Tadi pagi saya bangun jam 7 lalu joging.",
+      "explanation": "けさ (tadi pagi) ditulis dengan kombinasi kanji 今朝."
+    },
+    {
+      "id": 10,
+      "question": "休みの日は[母]に電話します。",
+      "options": [
+        "はは",
+        "ちち",
+        "まま",
+        "かか"
+      ],
+      "answer": 0,
+      "meaning": "Pada hari libur saya menelepon ibu saya.",
+      "explanation": "Kanji 母 dibaca はは, digunakan saat menyebut ibu kandung sendiri kepada orang lain."
+    },
+    {
+      "id": 11,
+      "question": "先生が[学生]に話します。",
+      "options": [
+        "がせい",
+        "がくせい",
+        "がくせん",
+        "がっせい"
+      ],
+      "answer": 1,
+      "meaning": "Guru berbicara kepada siswa.",
+      "explanation": "Kanji 学生 dibaca がくせい yang berarti pelajar atau mahasiswa."
+    },
+    {
+      "id": 12,
+      "question": "[ほんや]は駅の前にあります。",
+      "options": [
+        "書店",
+        "書屋",
+        "本店",
+        "本屋"
+      ],
+      "answer": 3,
+      "meaning": "Toko buku ada di depan stasiun.",
+      "explanation": "ほんや (toko buku) ditulis 本屋. Adapun 書店 dibaca しょてん."
+    },
+    {
+      "id": 13,
+      "question": "田中さんは[明]るいひとです。",
+      "options": [
+        "あかるい",
+        "あきるい",
+        "あくるい",
+        "あけるい"
+      ],
+      "answer": 0,
+      "meaning": "Saudara Tanaka adalah orang yang ceria.",
+      "explanation": "Kata sifat 明るい dibaca あかるい yang artinya terang atau ceria."
+    },
+    {
+      "id": 14,
+      "question": "明日の[ごご]は雨でしょう。",
+      "options": [
+        "午後",
+        "牛後",
+        "牛前",
+        "午前"
+      ],
+      "answer": 0,
+      "meaning": "Besok sore/siang mungkin akan hujan.",
+      "explanation": "ごご (waktu siang hingga malam / setelah pukul 12 siang) ditulis 午後. Lawannya adalah 午前 (pagi)."
+    },
+    {
+      "id": 15,
+      "question": "ガソリンが高くても[車]にのります。",
+      "options": [
+        "しゃ",
+        "ちゃ",
+        "くるま",
+        "かるま"
+      ],
+      "answer": 2,
+      "meaning": "Meskipun bensin mahal, saya tetap naik mobil.",
+      "explanation": "Kanji 車 yang berdiri sendiri dibaca くるま yang berarti mobil."
+    },
+    {
+      "id": 16,
+      "question": "[先月]、花見をしました。",
+      "options": [
+        "せんげつ",
+        "せんがつ",
+        "さんがつ",
+        "さんげつ"
+      ],
+      "answer": 0,
+      "meaning": "Bulan lalu saya melihat bunga sakura.",
+      "explanation": "先月 dibaca せんげつ (bulan lalu). Perhatikan bulan dibaca げつ untuk hitungan/urutan bulan relatif."
+    },
+    {
+      "id": 17,
+      "question": "一か月に[いっかい]、友だちと会います。",
+      "options": [
+        "一度",
+        "一回",
+        "一会",
+        "一目"
+      ],
+      "answer": 1,
+      "meaning": "Dalam satu bulan, saya bertemu teman satu kali.",
+      "explanation": "いっかい (satu kali) ditulis 一回. Adapun 一度 dibaca いちど."
+    },
+    {
+      "id": 18,
+      "question": "電車で[新聞]を読みます。",
+      "options": [
+        "しんぶん",
+        "しんむん",
+        "しんもん",
+        "しんぼん"
+      ],
+      "answer": 0,
+      "meaning": "Saya membaca koran di dalam kereta.",
+      "explanation": "Kanji 新聞 dibaca しんぶん yang berarti surat kabar atau koran."
+    },
+    {
+      "id": 19,
+      "question": "五時に学校から[かえり]ました。",
+      "options": [
+        "借りました",
+        "入りました",
+        "通りました",
+        "帰りました"
+      ],
+      "answer": 3,
+      "meaning": "Saya pulang dari sekolah pada pukul 5.",
+      "explanation": "かえりました (pulang) ditulis 帰りました. Hati-hati tertukar dengan 借りました (meminjam)."
+    },
+    {
+      "id": 20,
+      "question": "あの子は私の[妹]です。",
+      "options": [
+        "いもと",
+        "いもうと",
+        "おとと",
+        "おとうと"
+      ],
+      "answer": 1,
+      "meaning": "Anak perempuan itu adalah adik perempuan saya.",
+      "explanation": "Kanji 妹 dibaca いもうと (adik perempuan). Perhatikan vokal panjang う."
+    },
+    {
+      "id": 21,
+      "question": "[英語]の歌を歌いましょう。",
+      "options": [
+        "えご",
+        "えが",
+        "えいご",
+        "えいが"
+      ],
+      "answer": 2,
+      "meaning": "Mari kita menyanyikan lagu berbahasa Inggris.",
+      "explanation": "Kanji 英語 dibaca えいご (bahasa Inggris). Adapun えいが adalah 映画 (film)."
+    },
+    {
+      "id": 22,
+      "question": "大きいから半分に[きって]ください。",
+      "options": [
+        "聞って",
+        "来って",
+        "切って",
+        "着って"
+      ],
+      "answer": 2,
+      "meaning": "Karena besar, tolong potong menjadi setengah.",
+      "explanation": "きって yang berarti memotong ditulis 切って (dari kata kerja 切る)."
+    },
+    {
+      "id": 23,
+      "question": "あの女の人は[有名]な歌手です。",
+      "options": [
+        "ようめい",
+        "ゆうめい",
+        "ゆうみん",
+        "ようみん"
+      ],
+      "answer": 1,
+      "meaning": "Wanita itu adalah penyanyi yang terkenal.",
+      "explanation": "Kanji 有名 dibaca ゆうめい yang berarti terkenal."
+    },
+    {
+      "id": 24,
+      "question": "兄は[きょねん]、大学にはいりました。",
+      "options": [
+        "前年",
+        "今年",
+        "来年",
+        "去年"
+      ],
+      "answer": 3,
+      "meaning": "Kakak laki-laki saya masuk universitas tahun lalu.",
+      "explanation": "きょねん (tahun lalu) ditulis dengan kanji 去年."
+    },
+    {
+      "id": 25,
+      "question": "あの林のなかを[歩いて]行きませんか。",
+      "options": [
+        "あぬいて",
+        "あるいて",
+        "あのいて",
+        "あろいて"
+      ],
+      "answer": 1,
+      "meaning": "Maukah berjalan kaki melewati tengah hutan kecil itu?",
+      "explanation": "Kata kerja 歩いて (dari 歩く) dibaca あるいて yang artinya berjalan kaki."
+    },
+    {
+      "id": 26,
+      "question": "ここに[名前]と電話番号を書いてください。",
+      "options": [
+        "なめえ",
+        "なまえ",
+        "なめい",
+        "なまい"
+      ],
+      "answer": 1,
+      "meaning": "Tolong tulis nama dan nomor telepon di sini.",
+      "explanation": "Kanji 名前 dibaca なまえ yang berarti nama."
+    },
+    {
+      "id": 27,
+      "question": "ちょっと[ちず]を書いてください。",
+      "options": [
+        "地国",
+        "地図",
+        "池国",
+        "池図"
+      ],
+      "answer": 1,
+      "meaning": "Tolong gambarkan peta sebentar.",
+      "explanation": "ちず (peta) ditulis dengan kanji 地図."
+    },
+    {
+      "id": 28,
+      "question": "来週、[国]へ帰ります。",
+      "options": [
+        "こに",
+        "にく",
+        "くに",
+        "こく"
+      ],
+      "answer": 2,
+      "meaning": "Minggu depan saya akan pulang ke negara asal.",
+      "explanation": "Kanji 国 yang berdiri sendiri dibaca くに (negara / kampung halaman)."
+    },
+    {
+      "id": 29,
+      "question": "図書館で本を[かります]。",
+      "options": [
+        "借ります",
+        "貸ります",
+        "替ります",
+        "更ります"
+      ],
+      "answer": 0,
+      "meaning": "Saya meminjam buku di perpustakaan.",
+      "explanation": "かります (meminjam) ditulis 借ります. Adapun 貸します (かします) berarti meminjamkan."
+    },
+    {
+      "id": 30,
+      "question": "弟はレストランで[働いて]います。",
+      "options": [
+        "はらたいて",
+        "はたらいて",
+        "はだらいて",
+        "はらだいて"
+      ],
+      "answer": 1,
+      "meaning": "Adik laki-laki saya bekerja di restoran.",
+      "explanation": "Kata kerja 働いて (dari 働く) dibaca はたらいて yang berarti bekerja."
+    },
+    {
+      "id": 31,
+      "question": "A: あと[何分]？ B: 二分",
+      "options": [
+        "なんぶん",
+        "なんふん",
+        "なんぷん",
+        "なにふん"
+      ],
+      "answer": 2,
+      "meaning": "A: Tinggal berapa menit lagi? B: Dua menit.",
+      "explanation": "何分 dibaca なんぷん (mengalami perubahan bunyi menjadi ぷん)."
+    },
+    {
+      "id": 32,
+      "question": "それは[じどう]ドアです。",
+      "options": [
+        "自動",
+        "自家",
+        "手動",
+        "手火"
+      ],
+      "answer": 0,
+      "meaning": "Itu adalah pintu otomatis.",
+      "explanation": "じどう (otomatis) ditulis 自動. Lawannya adalah 手動 (しゅどう / manual)."
+    },
+    {
+      "id": 33,
+      "question": "[毎月]、銀行へ行きます。",
+      "options": [
+        "まいつき",
+        "まいがつ",
+        "めいがつ",
+        "めいつき"
+      ],
+      "answer": 0,
+      "meaning": "Setiap bulan saya pergi ke bank.",
+      "explanation": "Kanji 毎月 dibaca まいつき yang berarti setiap bulan."
+    },
+    {
+      "id": 34,
+      "question": "百万円あったら、何に[つかいます]か。",
+      "options": [
+        "使います",
+        "作います",
+        "用います",
+        "利います"
+      ],
+      "answer": 0,
+      "meaning": "Kalau punya satu juta yen, akan digunakan untuk apa?",
+      "explanation": "つかいます (menggunakan/memakai) ditulis 使います."
+    },
+    {
+      "id": 35,
+      "question": "お[姉]さんはお元気ですか。",
+      "options": [
+        "おねいさん",
+        "おにいさん",
+        "おねえさん",
+        "おあねさん"
+      ],
+      "answer": 2,
+      "meaning": "Apakah kakak perempuan Anda sehat?",
+      "explanation": "お姉さん dibaca おねえさん (kakak perempuan orang lain). Vokal panjang menggunakan え."
+    },
+    {
+      "id": 36,
+      "question": "A: このワインはいくらですか。 B: [千六百円]です。",
+      "options": [
+        "せんろくひゃくえん",
+        "せんろっぴゃくえん",
+        "せんろくぴゃくえん",
+        "せんろくびゃくえん"
+      ],
+      "answer": 1,
+      "meaning": "A: Anggur ini harganya berapa? B: 1.600 yen.",
+      "explanation": "六百 mengalami peluluhan bunyi menjadi ろっぴゃく, sehingga 千六百円 dibaca せんろっぴゃくえん."
+    },
+    {
+      "id": 37,
+      "question": "姉は八時に家を[でます]。",
+      "options": [
+        "発ます",
+        "去ます",
+        "出ます",
+        "着ます"
+      ],
+      "answer": 2,
+      "meaning": "Kakak perempuan saya keluar rumah pada pukul 8.",
+      "explanation": "でます (keluar) ditulis 出ます."
+    },
+    {
+      "id": 38,
+      "question": "あの木のしたで[少し]休みましょう。",
+      "options": [
+        "すこし",
+        "すくし",
+        "しこし",
+        "そこし"
+      ],
+      "answer": 0,
+      "meaning": "Mari beristirahat sebentar di bawah pohon itu.",
+      "explanation": "Kanji 少し dibaca すこし yang berarti sedikit atau sebentar."
+    },
+    {
+      "id": 39,
+      "question": "あの男の人は[あし]が長いです。",
+      "options": [
+        "兄",
+        "足",
+        "歩",
+        "首"
+      ],
+      "answer": 1,
+      "meaning": "Laki-laki itu kakinya panjang.",
+      "explanation": "あし (kaki) ditulis dengan kanji 足."
+    },
+    {
+      "id": 40,
+      "question": "[海]や川で魚をとります。",
+      "options": [
+        "うめ",
+        "かわ",
+        "うみ",
+        "やま"
+      ],
+      "answer": 2,
+      "meaning": "Menangkap ikan di laut dan sungai.",
+      "explanation": "Kanji 海 dibaca うみ (laut). Adapun うめ adalah 梅 (bunga/buah plum)."
+    },
+    {
+      "id": 41,
+      "question": "夏休みにはいつも家族で[旅行]します。",
+      "options": [
+        "りょうこ",
+        "りょうこう",
+        "りょこ",
+        "りょこう"
+      ],
+      "answer": 3,
+      "meaning": "Saat libur musim panas, saya selalu berwisata bersama keluarga.",
+      "explanation": "Kanji 旅行 dibaca りょこう (vokal pendek pada りょ dan panjang pada こう)."
+    },
+    {
+      "id": 42,
+      "question": "うさぎは[め]が赤い。",
+      "options": [
+        "目",
+        "耳",
+        "首",
+        "足"
+      ],
+      "answer": 0,
+      "meaning": "Kelinci matanya berwarna merah.",
+      "explanation": "め (mata) ditulis dengan kanji 目."
+    },
+    {
+      "id": 43,
+      "question": "走ったら8時のバスに[間に合う]かもしれない。",
+      "options": [
+        "めにあう",
+        "みにあう",
+        "まにあう",
+        "もにあう"
+      ],
+      "answer": 2,
+      "meaning": "Kalau berlari, mungkin bisa terkejar bus jam 8.",
+      "explanation": "Ungkapan 間に合う dibaca まにあう yang artinya tepat waktu atau terkejar."
+    },
+    {
+      "id": 44,
+      "question": "今、何と[いいました]か。",
+      "options": [
+        "話いました",
+        "白いました",
+        "言いました",
+        "語いました"
+      ],
+      "answer": 2,
+      "meaning": "Tadi Anda berkata apa?",
+      "explanation": "いいました (berkata/mengatakan) ditulis 言いました (dari kata kerja 言う)."
+    },
+    {
+      "id": 45,
+      "question": "あの木には[小鳥]がたくさんいます。",
+      "options": [
+        "こちょう",
+        "おとり",
+        "ちどり",
+        "ことり"
+      ],
+      "answer": 3,
+      "meaning": "Di pohon itu ada banyak burung kecil.",
+      "explanation": "Kanji 小鳥 dibaca ことり yang berarti burung kecil."
+    },
+    {
+      "id": 46,
+      "question": "あそこの[店員]さんは親切です。",
+      "options": [
+        "てんにん",
+        "てんいん",
+        "でんいん",
+        "でんにん"
+      ],
+      "answer": 1,
+      "meaning": "Pelayan toko di sana ramah.",
+      "explanation": "Kanji 店員 dibaca てんいん yang berarti pegawai atau pelayan toko."
+    },
+    {
+      "id": 47,
+      "question": "だれかが門の前に[たって]いる。",
+      "options": [
+        "立って",
+        "建って",
+        "待って",
+        "出って"
+      ],
+      "answer": 0,
+      "meaning": "Seseorang sedang berdiri di depan gerbang.",
+      "explanation": "たっている (sedang berdiri) ditulis 立っている. Adapun 建てる berarti membangun gedung."
+    },
+    {
+      "id": 48,
+      "question": "もう一度大きい[声]で言ってください。",
+      "options": [
+        "おと",
+        "こと",
+        "こえ",
+        "おん"
+      ],
+      "answer": 2,
+      "meaning": "Tolong katakan sekali lagi dengan suara yang keras.",
+      "explanation": "Kanji 声 dibaca こえ (suara makhluk hidup/manusia). Adapun 音 (おと) adalah bunyi benda."
+    },
+    {
+      "id": 49,
+      "question": "あの[みせ]で飲み物を買いましょう。",
+      "options": [
+        "館",
+        "家",
+        "屋",
+        "店"
+      ],
+      "answer": 3,
+      "meaning": "Mari beli minuman di toko itu.",
+      "explanation": "みせ (toko) ditulis dengan kanji 店."
+    },
+    {
+      "id": 50,
+      "question": "社長は[京都]へ行きました。",
+      "options": [
+        "きょうと",
+        "きょうど",
+        "きゅうと",
+        "きゅうど"
+      ],
+      "answer": 0,
+      "meaning": "Direktur pergi ke Kyoto.",
+      "explanation": "Nama kota 京都 dibaca きょうと."
+    },
+    {
+      "id": 51,
+      "question": "このへんは古い[建物]が多い。",
+      "options": [
+        "たでもの",
+        "だてもの",
+        "けんぶつ",
+        "たてもの"
+      ],
+      "answer": 3,
+      "meaning": "Di sekitar sini banyak bangunan tua.",
+      "explanation": "Kanji 建物 dibaca たてもの yang berarti bangunan atau gedung."
+    },
+    {
+      "id": 52,
+      "question": "いっしょに[ひる]ご飯をたべませんか。",
+      "options": [
+        "晩",
+        "夕",
+        "昼",
+        "夜"
+      ],
+      "answer": 2,
+      "meaning": "Maukah makan siang bersama?",
+      "explanation": "ひる (siang) ditulis dengan kanji 昼, sehingga ひるご飯 adalah 昼ご飯 (makan siang)."
+    },
+    {
+      "id": 53,
+      "question": "学生のころ、東京に[住んで]いました。",
+      "options": [
+        "つんで",
+        "すんで",
+        "そんで",
+        "しんで"
+      ],
+      "answer": 1,
+      "meaning": "Ketika masih mahasiswa, saya tinggal di Tokyo.",
+      "explanation": "Kata kerja 住んで (dari 住む) dibaca すんで yang artinya tinggal atau menetap."
+    },
+    {
+      "id": 54,
+      "question": "[ふゆ]休みに山へ行きます。",
+      "options": [
+        "秋",
+        "春",
+        "夏",
+        "冬"
+      ],
+      "answer": 3,
+      "meaning": "Pada libur musim dingin saya pergi ke gunung.",
+      "explanation": "ふゆ (musim dingin) ditulis 冬. 春 (musim semi), 夏 (musim panas), 秋 (musim gugur)."
+    },
+    {
+      "id": 55,
+      "question": "あの道は今、水道の[工事]をしています。",
+      "options": [
+        "こおじ",
+        "こうじ",
+        "くうじ",
+        "こんじ"
+      ],
+      "answer": 1,
+      "meaning": "Jalan itu sekarang sedang ada pekerjaan perbaikan saluran air.",
+      "explanation": "Kanji 工事 dibaca こうじ yang berarti pekerjaan konstruksi atau perbaikan."
+    },
+    {
+      "id": 56,
+      "question": "およいだら、耳にみずが[入った]。",
+      "options": [
+        "いった",
+        "はいった",
+        "へいった",
+        "へえった"
+      ],
+      "answer": 1,
+      "meaning": "Saat berenang, telinga saya kemasukan air.",
+      "explanation": "Kata kerja 入った (dari 入る) dibaca はいった yang artinya masuk."
+    },
+    {
+      "id": 57,
+      "question": "白い洋服を[きている]ひとはだれですか。",
+      "options": [
+        "着ている",
+        "切ている",
+        "来ている",
+        "気ている"
+      ],
+      "answer": 0,
+      "meaning": "Orang yang sedang memakai baju putih itu siapa?",
+      "explanation": "きている yang berarti memakai pakaian ditulis 着ている (dari kata kerja 着る)."
+    },
+    {
+      "id": 58,
+      "question": "金曜日の[夜]九時から、テレビを見ます。",
+      "options": [
+        "ひる",
+        "ゆる",
+        "よる",
+        "やる"
+      ],
+      "answer": 2,
+      "meaning": "Pada hari Jumat pukul 9 malam, saya menonton TV.",
+      "explanation": "Kanji 夜 dibaca よる yang berarti malam."
+    },
+    {
+      "id": 59,
+      "question": "右と左をよく見て、[みち]をわたろう。",
+      "options": [
+        "道",
+        "町",
+        "進",
+        "歩"
+      ],
+      "answer": 0,
+      "meaning": "Lihat kanan dan kiri baik-baik, mari menyeberang jalan.",
+      "explanation": "みち (jalan) ditulis dengan kanji 道."
+    },
+    {
+      "id": 60,
+      "question": "楽しい時間は[短い]です。",
+      "options": [
+        "みちかい",
+        "みじかい",
+        "まちかい",
+        "まじかい"
+      ],
+      "answer": 1,
+      "meaning": "Waktu yang menyenangkan terasa singkat.",
+      "explanation": "Kata sifat 短い dibaca みじかい yang berarti pendek atau singkat."
+    },
+    {
+      "id": 61,
+      "question": "日本の[映画]が好きです。",
+      "options": [
+        "えが",
+        "かいが",
+        "えいが",
+        "ようが"
+      ],
+      "answer": 2,
+      "meaning": "Saya suka film Jepang.",
+      "explanation": "Kanji 映画 dibaca えいが yang berarti film."
+    },
+    {
+      "id": 62,
+      "question": "この店は日曜日以外は[あいて]います。",
+      "options": [
+        "開いて",
+        "働いて",
+        "会いて",
+        "業いて"
+      ],
+      "answer": 0,
+      "meaning": "Toko ini buka selain hari Minggu.",
+      "explanation": "あいています (buka/terbuka) ditulis 開いています (dari kata kerja 開く)."
+    },
+    {
+      "id": 63,
+      "question": "この[時計]は5分進んでいます。",
+      "options": [
+        "とけえ",
+        "とけい",
+        "とかい",
+        "ときい"
+      ],
+      "answer": 1,
+      "meaning": "Jam ini lebih cepat 5 menit.",
+      "explanation": "Kanji 時計 dibaca とけい yang berarti jam (dinding/tangan)."
+    },
+    {
+      "id": 64,
+      "question": "駅の[にしぐち]で三時に会おう。",
+      "options": [
+        "東口",
+        "北口",
+        "南口",
+        "西口"
+      ],
+      "answer": 3,
+      "meaning": "Mari bertemu di pintu keluar barat stasiun pada pukul 3.",
+      "explanation": "にしぐち (pintu barat) ditulis 西口. 東 (timur), 南 (selatan), 北 (utara)."
+    },
+    {
+      "id": 65,
+      "question": "今、[食堂]はこんでいます。",
+      "options": [
+        "しょくとう",
+        "しゅくとう",
+        "しょくどう",
+        "しゅくどう"
+      ],
+      "answer": 2,
+      "meaning": "Sekarang kantin sedang ramai.",
+      "explanation": "Kanji 食堂 dibaca しょくどう yang berarti kantin atau ruang makan."
+    },
+    {
+      "id": 66,
+      "question": "青森[けん]はりんごがゆうめいです。",
+      "options": [
+        "県",
+        "村",
+        "町",
+        "市"
+      ],
+      "answer": 0,
+      "meaning": "Prefektur Aomori terkenal dengan buah apelnya.",
+      "explanation": "けん (prefektur) ditulis dengan kanji 県."
+    },
+    {
+      "id": 67,
+      "question": "昼間は暑いですが、[夕方]はすずしいです。",
+      "options": [
+        "ゆうがた",
+        "よがた",
+        "ようがた",
+        "ゆかた"
+      ],
+      "answer": 0,
+      "meaning": "Siang hari panas, tetapi sore hari sejuk.",
+      "explanation": "Kanji 夕方 dibaca ゆうがた yang berarti sore atau menjelang petang."
+    },
+    {
+      "id": 68,
+      "question": "あなたの言うことは[ただしい]と思います。",
+      "options": [
+        "新しい",
+        "楽しい",
+        "正しい",
+        "真しい"
+      ],
+      "answer": 2,
+      "meaning": "Saya pikir apa yang Anda katakan itu benar.",
+      "explanation": "ただしい (benar/tepat) ditulis dengan kanji 正しい."
+    },
+    {
+      "id": 69,
+      "question": "私はいつも土日に[洗濯]をします。",
+      "options": [
+        "せんよう",
+        "せっだく",
+        "せんだく",
+        "せんたく"
+      ],
+      "answer": 3,
+      "meaning": "Saya selalu mencuci pakaian pada hari Sabtu dan Minggu.",
+      "explanation": "Kanji 洗濯 dibaca せんたく yang berarti mencuci pakaian."
+    },
+    {
+      "id": 70,
+      "question": "あなたの町はどんな[産業]がさかんですか。",
+      "options": [
+        "せんぎゅう",
+        "せんぎょう",
+        "さんぎょう",
+        "ざんぎょう"
+      ],
+      "answer": 2,
+      "meaning": "Industri apa yang maju di kota Anda?",
+      "explanation": "Kanji 産業 dibaca さんぎょう yang berarti industri. Adapun ざんぎょう adalah 残業 (lembur)."
+    },
+    {
+      "id": 71,
+      "question": "あのスーパーは近いし、安いし、[しなもの]がいい。",
+      "options": [
+        "品物",
+        "商品",
+        "売物",
+        "買物"
+      ],
+      "answer": 0,
+      "meaning": "Supermarket itu dekat, murah, dan barang-barangnya bagus.",
+      "explanation": "しなもの (barang-barang) ditulis dengan kanji 品物."
+    },
+    {
+      "id": 72,
+      "question": "手紙の書き方を[教えて]ください。",
+      "options": [
+        "かんがえて",
+        "おしえて",
+        "こたえて",
+        "きこえて"
+      ],
+      "answer": 1,
+      "meaning": "Tolong ajari saya cara menulis surat.",
+      "explanation": "Kata kerja 教えて (dari 教える) dibaca おしえて yang berarti mengajar atau memberi tahu."
+    },
+    {
+      "id": 73,
+      "question": "[くび]の長い動物はなんですか。",
+      "options": [
+        "頭",
+        "耳",
+        "目",
+        "首"
+      ],
+      "answer": 3,
+      "meaning": "Hewan apa yang lehernya panjang?",
+      "explanation": "くび (leher) ditulis dengan kanji 首."
+    },
+    {
+      "id": 74,
+      "question": "お昼ごろから天気が[悪く]なった。",
+      "options": [
+        "くらく",
+        "さむく",
+        "わるく",
+        "おもく"
+      ],
+      "answer": 2,
+      "meaning": "Sejak sekitar tengah hari cuaca menjadi buruk.",
+      "explanation": "Kata sifat 悪く (dari 悪い) dibaca わるく yang artinya buruk atau jelek."
+    },
+    {
+      "id": 75,
+      "question": "[急に]大きい音がして、びっくりした。",
+      "options": [
+        "くうに",
+        "きゅうに",
+        "きょうに",
+        "いそぎに"
+      ],
+      "answer": 1,
+      "meaning": "Tiba-tiba terdengar suara keras, saya pun terkejut.",
+      "explanation": "Kanji 急に dibaca きゅうに yang artinya tiba-tiba atau mendadak."
+    },
+    {
+      "id": 76,
+      "question": "いい病院を[しり]ませんか。",
+      "options": [
+        "知りませんか",
+        "働きませんか",
+        "割りませんか",
+        "有りませんか"
+      ],
+      "answer": 0,
+      "meaning": "Apakah Anda tidak tahu rumah sakit yang bagus?",
+      "explanation": "しりませんか (tidak tahu/kenal) ditulis 知りませんか (dari kata kerja 知る)."
+    },
+    {
+      "id": 77,
+      "question": "住所はえーっと、京都府東京[市]南区…。",
+      "options": [
+        "し",
+        "こ",
+        "く",
+        "じ"
+      ],
+      "answer": 0,
+      "meaning": "Alamatnya hmm..., Prefektur Kyoto Kota Tokyo Distrik Minami...",
+      "explanation": "Kanji 市 untuk akhiran nama kota dibaca し."
+    },
+    {
+      "id": 78,
+      "question": "駅の北口のきっさ店で[まって]います。",
+      "options": [
+        "持って",
+        "待って",
+        "取って",
+        "特て"
+      ],
+      "answer": 1,
+      "meaning": "Saya sedang menunggu di kedai kopi pintu utara stasiun.",
+      "explanation": "まっています (sedang menunggu) ditulis 待っています (dari kata kerja 待つ)."
+    },
+    {
+      "id": 79,
+      "question": "秋に、音楽ホールで[市民]のためのコンサートがある。",
+      "options": [
+        "いちみん",
+        "ちみん",
+        "しみん",
+        "じみん"
+      ],
+      "answer": 2,
+      "meaning": "Pada musim gugur, ada konser untuk warga kota di aula musik.",
+      "explanation": "Kanji 市民 dibaca しみん yang berarti warga kota."
+    },
+    {
+      "id": 80,
+      "question": "コンビニの近くに住んでいるので[便利]です。",
+      "options": [
+        "びんり",
+        "ぶんり",
+        "ばんり",
+        "べんり"
+      ],
+      "answer": 3,
+      "meaning": "Karena tinggal di dekat minimarket, jadi praktis.",
+      "explanation": "Kanji 便利 dibaca べんり yang berarti praktis atau memudahkan."
+    },
+    {
+      "id": 81,
+      "question": "[かない]は学者です。",
+      "options": [
+        "店内",
+        "家内",
+        "屋内",
+        "室内"
+      ],
+      "answer": 1,
+      "meaning": "Istri saya adalah seorang peneliti/akademisi.",
+      "explanation": "かない (istri sendiri) ditulis dengan kanji 家内."
+    },
+    {
+      "id": 82,
+      "question": "茶色の[太った]ねこがいます。",
+      "options": [
+        "ふとった",
+        "ふどった",
+        "ふたった",
+        "ふだった"
+      ],
+      "answer": 0,
+      "meaning": "Ada kucing gemuk berwarna cokelat.",
+      "explanation": "Kata kerja 太った (dari 太る) dibaca ふとった yang berarti gemuk."
+    },
+    {
+      "id": 83,
+      "question": "医者に病気について[しつもん]をした。",
+      "options": [
+        "質問",
+        "質管",
+        "質間",
+        "質耳"
+      ],
+      "answer": 0,
+      "meaning": "Saya mengajukan pertanyaan kepada dokter mengenai penyakit.",
+      "explanation": "しつもん (pertanyaan) ditulis dengan kanji 質問."
+    },
+    {
+      "id": 84,
+      "question": "この村は町から[遠くて]不便です。",
+      "options": [
+        "とうくて",
+        "とおくて",
+        "ちかくて",
+        "しかくて"
+      ],
+      "answer": 1,
+      "meaning": "Desa ini jauh dari kota sehingga tidak praktis.",
+      "explanation": "Kata sifat 遠くて (dari 遠い) dibaca とおくて yang berarti jauh."
+    },
+    {
+      "id": 85,
+      "question": "[寒い]から、牛乳をあたためてのみましょう。",
+      "options": [
+        "つめたい",
+        "みじかい",
+        "あつい",
+        "さむい"
+      ],
+      "answer": 3,
+      "meaning": "Karena dingin, mari hangatkan susu lalu minum.",
+      "explanation": "Kanji 寒い dibaca さむい (dingin untuk cuaca/suhu udara). Adapun つめたい (冷たい) untuk benda/minuman."
+    },
+    {
+      "id": 86,
+      "question": "しゅっぱつしますから、早く[のって]ください。",
+      "options": [
+        "急って",
+        "乗って",
+        "走って",
+        "歩って"
+      ],
+      "answer": 1,
+      "meaning": "Karena akan segera berangkat, tolong cepat naik.",
+      "explanation": "のってください (tolong naik kendaraan) ditulis 乗ってください (dari kata kerja 乗る)."
+    },
+    {
+      "id": 87,
+      "question": "私の国はコーヒーの[生産]が世界でいちばんです。",
+      "options": [
+        "せいさん",
+        "せいぞう",
+        "せんさん",
+        "しょうさん"
+      ],
+      "answer": 0,
+      "meaning": "Produksi kopi negara saya adalah nomor satu di dunia.",
+      "explanation": "Kanji 生産 dibaca せいさん yang berarti produksi."
+    },
+    {
+      "id": 88,
+      "question": "池の魚がぜんぶ[しんで]しまいました。",
+      "options": [
+        "病んで",
+        "法んで",
+        "強んで",
+        "死んで"
+      ],
+      "answer": 3,
+      "meaning": "Ikan di kolam semuanya telah mati.",
+      "explanation": "しんでしまいました (telah mati) ditulis 死んでしまいました (dari kata kerja 死ぬ)."
+    },
+    {
+      "id": 89,
+      "question": "みんなが[集まったら]、仕事を始めます。",
+      "options": [
+        "まとまったら",
+        "あつまったら",
+        "かたまったら",
+        "はじまったら"
+      ],
+      "answer": 1,
+      "meaning": "Kalau semua sudah berkumpul, pekerjaan akan dimulai.",
+      "explanation": "Kata kerja 集まったら (dari 集まる) dibaca あつまったら yang berarti berkumpul."
+    },
+    {
+      "id": 90,
+      "question": "あの方は[研究者]です。",
+      "options": [
+        "けんきゅうしゃ",
+        "かんきょうしゃ",
+        "かんきゅうしゃ",
+        "けんきょうしゃ"
+      ],
+      "answer": 0,
+      "meaning": "Beliau adalah seorang peneliti.",
+      "explanation": "Kanji 研究者 dibaca けんきゅうしゃ yang berarti peneliti."
+    },
+    {
+      "id": 91,
+      "question": "特に[いけん]はありません。",
+      "options": [
+        "意味",
+        "意思",
+        "意県",
+        "意見"
+      ],
+      "answer": 3,
+      "meaning": "Tidak ada pendapat khusus.",
+      "explanation": "いけん (pendapat) ditulis dengan kanji 意見."
+    },
+    {
+      "id": 92,
+      "question": "この研究室は[広い]。",
+      "options": [
+        "ふとい",
+        "せまい",
+        "ひろい",
+        "くらい"
+      ],
+      "answer": 2,
+      "meaning": "Ruang penelitian ini luas.",
+      "explanation": "Kanji 広い dibaca ひろい yang berarti luas."
+    },
+    {
+      "id": 93,
+      "question": "漢字の[いみ]をしらべなさい。",
+      "options": [
+        "意味",
+        "位味",
+        "意見",
+        "以見"
+      ],
+      "answer": 0,
+      "meaning": "Periksalah arti dari kanji tersebut.",
+      "explanation": "いみ (arti/makna) ditulis dengan kanji 意味."
+    },
+    {
+      "id": 94,
+      "question": "引っ越しのにもつはこの[住所]におくってください。",
+      "options": [
+        "じゅしょ",
+        "ちゅうしょ",
+        "じゅうしょ",
+        "しゅうしょ"
+      ],
+      "answer": 2,
+      "meaning": "Barang-barang pindahan tolong kirim ke alamat ini.",
+      "explanation": "Kanji 住所 dibaca じゅうしょ (vokal panjang pada じゅう, pendek pada しょ)."
+    },
+    {
+      "id": 95,
+      "question": "つぎの駅で降りて、[地下鉄]に乗り換えましょう。",
+      "options": [
+        "ちがてつ",
+        "ちかてつ",
+        "じかてつ",
+        "じがてつ"
+      ],
+      "answer": 1,
+      "meaning": "Turun di stasiun berikutnya, lalu mari transit ke kereta bawah tanah.",
+      "explanation": "Kanji 地下鉄 dibaca ちかてつ yang berarti kereta bawah tanah."
+    },
+    {
+      "id": 96,
+      "question": "けがが[かるくて]、安心しました。",
+      "options": [
+        "暗くて",
+        "重くて",
+        "狭くて",
+        "軽くて"
+      ],
+      "answer": 3,
+      "meaning": "Lukanya ringan, jadi saya merasa lega.",
+      "explanation": "かるくて (ringan) ditulis 軽くて (dari kata sifat 軽い). Lawannya adalah 重い (berat)."
+    },
+    {
+      "id": 97,
+      "question": "[用事]が終わるまでまってください。",
+      "options": [
+        "ぎょうじ",
+        "そうじ",
+        "ゆうじ",
+        "ようじ"
+      ],
+      "answer": 3,
+      "meaning": "Tolong tunggu sampai urusan saya selesai.",
+      "explanation": "Kanji 用事 dibaca ようじ yang berarti urusan atau keperluan."
+    },
+    {
+      "id": 98,
+      "question": "問題のこたえは[べつ]のかみに書きなさい。",
+      "options": [
+        "外",
+        "別",
+        "特",
+        "同"
+      ],
+      "answer": 1,
+      "meaning": "Tulislah jawaban soal di kertas yang terpisah/lain.",
+      "explanation": "べつ (lain/terpisah) ditulis dengan kanji 別."
+    },
+    {
+      "id": 99,
+      "question": "薬をもらうために、2週間に1回、病院に[通って]います。",
+      "options": [
+        "とおって",
+        "うたって",
+        "かよって",
+        "おこなって"
+      ],
+      "answer": 2,
+      "meaning": "Untuk mendapatkan obat, saya rutin pergi ke rumah sakit 2 minggu sekali.",
+      "explanation": "Kata kerja 通っています (rutin pulang-pergi ke suatu tempat) dibaca かよっています. Adapun とおる berarti melewati."
+    },
+    {
+      "id": 100,
+      "question": "工場を建てる[計画]が中止になった。",
+      "options": [
+        "けかく",
+        "けいが",
+        "けいかく",
+        "けいがく"
+      ],
+      "answer": 2,
+      "meaning": "Rencana membangun pabrik dibatalkan.",
+      "explanation": "Kanji 計画 dibaca けいかく yang berarti rencana."
+    },
+    {
+      "id": 101,
+      "question": "春と秋に[しあい]があります。",
+      "options": [
+        "仕会",
+        "試会",
+        "仕合",
+        "試合"
+      ],
+      "answer": 3,
+      "meaning": "Ada pertandingan pada musim semi dan musim gugur.",
+      "explanation": "しあい (pertandingan) ditulis dengan kanji 試合."
+    },
+    {
+      "id": 102,
+      "question": "この[黄色い]くすりは寝る前に飲んでください。",
+      "options": [
+        "きろい",
+        "くろい",
+        "くいろい",
+        "きいろい"
+      ],
+      "answer": 3,
+      "meaning": "Obat berwarna kuning ini tolong diminum sebelum tidur.",
+      "explanation": "Kata sifat 黄色い dibaca きいろい yang berarti berwarna kuning."
+    },
+    {
+      "id": 103,
+      "question": "そんな自転車はどこで[うって]いますか。",
+      "options": [
+        "売って",
+        "買って",
+        "作って",
+        "乗って"
+      ],
+      "answer": 0,
+      "meaning": "Sepeda seperti itu dijual di mana?",
+      "explanation": "うっています (menjual) ditulis 売っています (dari kata kerja 売る)."
+    },
+    {
+      "id": 104,
+      "question": "風が[強い]ので、運転に注意して下さい。",
+      "options": [
+        "よわい",
+        "つよい",
+        "こわい",
+        "きつい"
+      ],
+      "answer": 1,
+      "meaning": "Karena anginnya kencang, harap berhati-hati saat menyetir.",
+      "explanation": "Kanji 強い dibaca つよい yang berarti kuat atau kencang."
+    },
+    {
+      "id": 105,
+      "question": "ちちは毎晩、すこし[おさけ]を飲んで寝ます。",
+      "options": [
+        "おこめ",
+        "おなべ",
+        "おつり",
+        "おさけ"
+      ],
+      "answer": 3,
+      "meaning": "Ayah setiap malam minum sedikit sake lalu tidur.",
+      "explanation": "おさけ (minuman beralkohol/sake) ditulis お酒."
+    },
+    {
+      "id": 106,
+      "question": "[ならった]後で試験を受けました。",
+      "options": [
+        "習った",
+        "教った",
+        "学った",
+        "考った"
+      ],
+      "answer": 0,
+      "meaning": "Setelah mempelajarinya, saya mengikuti ujian.",
+      "explanation": "ならった (mempelajari dari guru/orang lain) ditulis 習った (dari kata kerja 習う)."
+    },
+    {
+      "id": 107,
+      "question": "この[時代]の小説の文章は読みにくい。",
+      "options": [
+        "じだい",
+        "じたい",
+        "しだい",
+        "じでい"
+      ],
+      "answer": 0,
+      "meaning": "Kalimat novel pada zaman ini sulit dibaca.",
+      "explanation": "Kanji 時代 dibaca じだい yang berarti era atau zaman."
+    },
+    {
+      "id": 108,
+      "question": "[くらい]空に星がひかっている。",
+      "options": [
+        "黒い",
+        "天い",
+        "夜い",
+        "暗い"
+      ],
+      "answer": 3,
+      "meaning": "Bintang bersinar di langit yang gelap.",
+      "explanation": "くらい (gelap) ditulis dengan kanji 暗い."
+    },
+    {
+      "id": 109,
+      "question": "部長のとなりに[座って]いる人は奥さんです。",
+      "options": [
+        "さわって",
+        "そわって",
+        "しあって",
+        "すわって"
+      ],
+      "answer": 3,
+      "meaning": "Orang yang sedang duduk di sebelah kepala bagian adalah istrinya.",
+      "explanation": "Kata kerja 座っている (dari 座る) dibaca すわっている yang berarti duduk."
+    },
+    {
+      "id": 110,
+      "question": "主人は[野菜]しか食べません。",
+      "options": [
+        "やそい",
+        "やさい",
+        "やせい",
+        "やすい"
+      ],
+      "answer": 1,
+      "meaning": "Suami saya hanya makan sayuran saja.",
+      "explanation": "Kanji 野菜 dibaca やさい yang berarti sayuran."
+    },
+    {
+      "id": 111,
+      "question": "どんな作文を書くか[かんがえて]います。",
+      "options": [
+        "思えて",
+        "研えて",
+        "死えて",
+        "考えて"
+      ],
+      "answer": 3,
+      "meaning": "Saya sedang memikirkan karangan seperti apa yang akan ditulis.",
+      "explanation": "かんがえています (sedang berpikir/mempertimbangkan) ditulis 考えています (dari kata kerja 考える)."
+    },
+    {
+      "id": 112,
+      "question": "[台所]で料理をします。",
+      "options": [
+        "だいところ",
+        "たいしょ",
+        "だいじょ",
+        "だいどころ"
+      ],
+      "answer": 3,
+      "meaning": "Saya memasak di dapur.",
+      "explanation": "Kanji 台所 dibaca だいどころ (mengalami perubahan bunyi menjadi どころ) yang berarti dapur."
+    },
+    {
+      "id": 113,
+      "question": "フライパンを[ひ]にかけて、肉をやきます。",
+      "options": [
+        "木",
+        "火",
+        "水",
+        "土"
+      ],
+      "answer": 1,
+      "meaning": "Menaruh wajan di atas api, lalu memanggang daging.",
+      "explanation": "ひ (api) ditulis dengan kanji 火."
+    },
+    {
+      "id": 114,
+      "question": "子どものときは[体]が弱かったです。",
+      "options": [
+        "からだ",
+        "かだら",
+        "かなだ",
+        "かだな"
+      ],
+      "answer": 0,
+      "meaning": "Waktu kecil tubuh saya lemah.",
+      "explanation": "Kanji 体 dibaca からだ yang berarti tubuh atau badan."
+    },
+    {
+      "id": 115,
+      "question": "それとこれは同じ場所の[写真]ですね。",
+      "options": [
+        "しゃじん",
+        "しゃしん",
+        "ちゃしん",
+        "じゃしん"
+      ],
+      "answer": 1,
+      "meaning": "Itu dan ini adalah foto dari tempat yang sama, ya.",
+      "explanation": "Kanji 写真 dibaca しゃしん yang berarti foto."
+    },
+    {
+      "id": 116,
+      "question": "この和室の雨戸は古くて重いので[しめる]のに力がいります。",
+      "options": [
+        "始める",
+        "述める",
+        "閉める",
+        "座める"
+      ],
+      "answer": 2,
+      "meaning": "Pintu penahan hujan kamar bergaya Jepang ini tua dan berat, sehingga butuh tenaga untuk menutupnya.",
+      "explanation": "しめる (menutup pintu/jendela) ditulis 閉める."
+    },
+    {
+      "id": 117,
+      "question": "うちの犬は毎朝新聞を[取って]きてくれます。",
+      "options": [
+        "もって",
+        "とって",
+        "つって",
+        "そって"
+      ],
+      "answer": 1,
+      "meaning": "Anjing kami setiap pagi mengambilkan koran untuk kami.",
+      "explanation": "Kata kerja 取って (dari 取る) dibaca とって yang berarti mengambil."
+    },
+    {
+      "id": 118,
+      "question": "その真ん中の黒いボタンを[おして]ください。",
+      "options": [
+        "押して",
+        "貸して",
+        "葉して",
+        "出して"
+      ],
+      "answer": 0,
+      "meaning": "Tolong tekan tombol hitam yang berada di tengah itu.",
+      "explanation": "おしてください (tolong tekan) ditulis 押してください (dari kata kerja 押す)."
+    },
+    {
+      "id": 119,
+      "question": "一人で重いので、ちょっと手を[かして]ください。",
+      "options": [
+        "かして",
+        "だして",
+        "たして",
+        "さして"
+      ],
+      "answer": 0,
+      "meaning": "Karena berat kalau sendirian, tolong bantu sebentar.",
+      "explanation": "Ungkapan 手を貸してください dibaca てをかしてください yang artinya tolong bantu sebentar."
+    },
+    {
+      "id": 120,
+      "question": "このパソコンは[新しい]です。",
+      "options": [
+        "あたらしい",
+        "ふるい",
+        "やさしい",
+        "あたらし"
+      ],
+      "answer": 0,
+      "meaning": "Komputer pribadi ini baru.",
+      "explanation": "Kanji 新しい dibaca あたらしい yang berarti baru."
+    }
+  ]
+}

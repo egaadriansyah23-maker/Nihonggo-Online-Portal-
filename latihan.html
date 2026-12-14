@@ -12,12 +12,24 @@
 .top strong{font-size:16px}.top a{color:#dbeafe;text-decoration:none;font-weight:700;font-size:14px}
 .wrap{max-width:760px;margin:24px auto;padding:0 14px}
 .panel{background:#fff;border:1px solid #e5eaf2;border-radius:18px;padding:22px;margin-bottom:16px;box-shadow:0 8px 28px #1725540a}
-h1{font-size:clamp(21px,5vw,28px);margin:0 0 6px}h2{font-size:19px;margin:0 0 10px}
+h1{font-size:clamp(21px,5vw,28px);margin:0 0 6px}h2{font-size:19px;margin:0 0 10px}h2.sec{font-size:15px;margin:22px 0 10px;color:#334155}
 .muted{color:#64748b;line-height:1.6;font-size:14px}.hidden{display:none!important}
 button,.btn{border:0;border-radius:12px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
-.primary{background:#2563eb;color:#fff}.secondary{background:#eaf0ff;color:#1d4ed8}
+button:disabled{opacity:.45;cursor:not-allowed}
+.primary{background:#2563eb;color:#fff}.secondary{background:#eaf0ff;color:#1d4ed8}.warn{background:#f59e0b;color:#fff}.danger{background:#dc2626;color:#fff}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 label.chk{display:flex;gap:8px;align-items:center;margin-top:14px;font-size:14px;color:#334155}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mode{background:#fff;border:2px solid #dbe3f0;color:#172033;text-align:left;padding:16px;border-radius:16px}
+.mode h3{margin:0 0 4px;font-size:16px}.mode p{margin:0;font-size:13px;color:#64748b;font-weight:500;line-height:1.5}
+.mode.sel{border-color:#2563eb;background:#f5f9ff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:2px solid #dbe3f0;color:#172033;padding:10px 16px;border-radius:12px;min-width:84px}
+.chip small{display:block;font-size:11px;color:#64748b;font-weight:600;margin-top:2px}
+.chip.sel{border-color:#2563eb;background:#eff6ff;color:#1d4ed8}
+.rules{margin-top:18px;background:#f8fafc;border:1px solid #e5eaf2;border-radius:14px;padding:14px 16px;font-size:13.5px;line-height:1.7;color:#334155}
+.rules ul{margin:6px 0 0;padding-left:20px}
+.resume{background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:14px 16px;margin-top:16px;font-size:14px;line-height:1.6}
 .bar{height:8px;background:#e5eaf2;border-radius:99px;overflow:hidden;margin:8px 0 18px}.bar i{display:block;height:100%;width:0;background:#2563eb;transition:width .25s}
 .meta{display:flex;justify-content:space-between;font-size:13px;color:#64748b;font-weight:600}
 .q{font-size:clamp(20px,5vw,26px);font-weight:700;line-height:1.7;margin:4px 0 18px;white-space:pre-line;word-break:break-word}
@@ -26,16 +38,46 @@ label.chk{display:flex;gap:8px;align-items:center;margin-top:14px;font-size:14px
 .opt{width:100%;text-align:left;background:#fff;border:2px solid #dbe3f0;color:#172033;font-size:17px;padding:14px 16px;display:flex;gap:12px;align-items:center}
 .opt b{flex:none;width:28px;height:28px;border-radius:50%;background:#eef2f7;color:#475569;display:grid;place-items:center;font-size:13px}
 .opt:not(:disabled):hover{border-color:#93c5fd;background:#f5f9ff}
-.opt:disabled{cursor:default}
+.opt:disabled{cursor:default;opacity:1}
 .opt.correct{border-color:#16a34a;background:#f0fdf4}.opt.correct b{background:#16a34a;color:#fff}
 .opt.wrong{border-color:#dc2626;background:#fef2f2}.opt.wrong b{background:#dc2626;color:#fff}
+.opt.picked{border-color:#2563eb;background:#eff6ff}.opt.picked b{background:#2563eb;color:#fff}
 .fb{margin-top:16px;border-radius:14px;padding:14px 16px;font-size:14px;line-height:1.7}
 .fb.ok{background:#f0fdf4;border:1px solid #bbf7d0}.fb.no{background:#fef2f2;border:1px solid #fecaca}
 .fb .head{font-weight:800;margin-bottom:4px}.fb .mean{font-weight:700;font-size:16px;margin:2px 0 6px;color:#172554}
+/* ---- ujian ---- */
+.ebar{position:sticky;top:0;z-index:20;background:#172554;color:#fff;padding:10px max(14px,calc((100% - 760px)/2));display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ebar .t{font-size:13px;opacity:.85;line-height:1.3}.ebar .t b{display:block;font-size:15px;opacity:1}
+.timer{font-variant-numeric:tabular-nums;font-size:24px;font-weight:800;letter-spacing:.02em}
+.timer.low{color:#fca5a5;animation:blink 1s steps(2,start) infinite}@keyframes blink{50%{opacity:.35}}
+.eno{display:inline-block;background:#172554;color:#fff;border-radius:8px;padding:4px 12px;font-weight:800;font-size:14px;margin-bottom:12px}
+.navrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.navrow button{flex:1;min-width:120px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:8px;margin-top:10px}
+.gn{height:44px;padding:0;border-radius:10px;border:2px solid #dbe3f0;background:#fff;color:#172033;font-size:14px}
+.gn.done{background:#2563eb;border-color:#2563eb;color:#fff}
+.gn.flag{border-color:#f59e0b;box-shadow:inset 0 0 0 2px #f59e0b}
+.gn.cur{outline:3px solid #172554;outline-offset:2px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:#64748b;margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;border:2px solid #dbe3f0;vertical-align:-2px;margin-right:5px}
+.legend .d{background:#2563eb;border-color:#2563eb}.legend .f{border-color:#f59e0b}
+body.exam-mode .top,body.exam-mode footer{display:none}
+body.exam-mode .wrap{margin-top:14px}
+.noselect,.noselect *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.modal{position:fixed;inset:0;background:#0f172acc;display:grid;place-items:center;z-index:60;padding:16px}
+.modal .box{background:#fff;border-radius:18px;padding:24px;max-width:430px;width:100%;line-height:1.6}
+.modal h3{margin:0 0 8px;font-size:18px}.modal p{margin:0;color:#475569;font-size:14.5px}
+/* ---- hasil ---- */
 .score{font-size:48px;font-weight:800;color:#2563eb;margin:6px 0}
+.verdict{display:inline-block;padding:6px 14px;border-radius:99px;font-weight:800;font-size:13px;margin:4px 0 6px}
+.verdict.ok{background:#dcfce7;color:#166534}.verdict.no{background:#fee2e2;color:#991b1b}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 4px}
+.stat{background:#f8fafc;border:1px solid #e5eaf2;border-radius:12px;padding:10px 6px;text-align:center}
+.stat b{display:block;font-size:20px}.stat span{font-size:11.5px;color:#64748b}
+.note{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:10px 14px;font-size:13.5px;margin-top:10px;line-height:1.6}
 .wr{border-top:1px solid #e5eaf2;padding:14px 0;font-size:14px;line-height:1.7}.wr .qq{font-weight:700;font-size:16px;white-space:pre-line}
 .wr .you{color:#dc2626}.wr .right{color:#16a34a;font-weight:700}
 footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px}
+@media(max-width:520px){.modes{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -50,14 +92,36 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px}
   <a class="btn primary" href="index.html">Kembali ke Menu</a>
 </section>
 
+<section class="panel hidden" id="login">
+  <h2>Masuk untuk Mengerjakan Soal</h2>
+  <p class="muted">Hasil latihan dan simulasi ujian disimpan per akun agar bisa dipantau admin.</p>
+  <div class="row"><button class="primary" id="loginBtn">Masuk dengan Google</button><a class="btn secondary" href="index.html">Kembali</a></div>
+  <div class="muted" id="loginMsg" style="margin-top:10px"></div>
+</section>
+
+<!-- ============ PILIH MODE ============ -->
 <section class="panel hidden" id="start">
   <h1 id="title"></h1>
   <div class="muted" id="subtitle"></div>
-  <div class="row" style="margin-top:12px"><span class="muted" id="info"></span></div>
-  <label class="chk"><input type="checkbox" id="shuffle"> Acak urutan soal</label>
-  <div class="row"><button class="primary" id="startBtn">Mulai Latihan</button><a class="btn secondary" id="backStart" href="index.html">Kembali</a></div>
+  <div class="muted" id="who" style="font-size:12.5px;margin-top:2px"></div>
+  <div class="resume hidden" id="resumeBox">
+    <b>Ada ujian yang belum selesai.</b><br>
+    Waktu tetap berjalan sejak kamu meninggalkan halaman. Memuat ulang halaman dihitung 1 pelanggaran.
+    <div class="row" style="margin-top:10px"><button class="warn" id="resumeBtn">Lanjutkan Ujian</button></div>
+  </div>
+  <h2 class="sec">1. Pilih Mode</h2>
+  <div class="modes">
+    <button class="mode sel" data-mode="latihan"><h3>📝 Latihan</h3><p>Jawaban langsung dibahas setelah dipilih. Tanpa batas waktu.</p></button>
+    <button class="mode" data-mode="ujian"><h3>⏱️ Simulasi Ujian</h3><p>Seperti ujian JLPT: ada waktu, lembar jawaban, pembahasan setelah selesai.</p></button>
+  </div>
+  <h2 class="sec">2. Jumlah Soal</h2>
+  <div class="chips" id="chips"></div>
+  <label class="chk" id="shuffleWrap"><input type="checkbox" id="shuffle"> Acak urutan soal</label>
+  <div class="rules" id="rules"></div>
+  <div class="row"><button class="primary" id="startBtn">Mulai</button><a class="btn secondary" id="backStart" href="index.html">Kembali</a></div>
 </section>
 
+<!-- ============ LATIHAN ============ -->
 <section class="panel hidden" id="quiz">
   <div class="meta"><span id="qTitle"></span><span id="qCount"></span></div>
   <div class="bar"><i id="barFill"></i></div>
@@ -67,42 +131,127 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px}
   <div class="row"><button class="primary hidden" id="nextBtn"></button></div>
 </section>
 
+<!-- ============ SIMULASI UJIAN ============ -->
+<section class="hidden noselect" id="exam" style="margin:-14px -14px 0">
+  <div class="ebar">
+    <div class="t"><b id="eTitle"></b><span id="eProg"></span></div>
+    <div style="text-align:right"><div class="timer" id="timer">--:--</div><div class="t" id="eViol"></div></div>
+  </div>
+  <div style="padding:14px">
+    <div class="panel">
+      <span class="eno" id="eNo"></span>
+      <div class="q" id="eText"></div>
+      <div class="opts" id="eOpts"></div>
+      <div class="navrow">
+        <button class="secondary" id="prevBtn">← Sebelumnya</button>
+        <button class="secondary" id="flagBtn"></button>
+        <button class="primary" id="nextEBtn">Berikutnya →</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Lembar Jawaban</h2>
+      <div class="muted">Ketuk nomor untuk berpindah soal. Ketuk jawaban yang sama sekali lagi untuk membatalkannya.</div>
+      <div class="grid" id="grid"></div>
+      <div class="legend"><span><i class="d"></i>Terjawab</span><span><i></i>Belum</span><span><i class="f"></i>Ragu-ragu</span></div>
+      <div class="row"><button class="danger" id="submitBtn">Kumpulkan Jawaban</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HASIL ============ -->
 <section class="panel hidden" id="result">
-  <h2>Hasil Latihan</h2>
+  <h2 id="resTitle">Hasil Latihan</h2>
   <div class="score" id="score"></div>
+  <div id="verdictWrap"></div>
   <div class="muted" id="scoreText"></div>
+  <div id="examStats"></div>
+  <div class="muted" id="saveNote" style="margin-top:10px"></div>
   <div class="row">
-    <button class="primary" id="againBtn">Ulangi Semua</button>
-    <button class="secondary hidden" id="wrongBtn">Ulangi yang Salah</button>
+    <button class="primary" id="againBtn">Kembali ke Pilihan Mode</button>
+    <button class="secondary hidden" id="wrongBtn">Latihan Soal yang Salah</button>
     <a class="btn secondary" id="backEnd" href="index.html">Kembali ke Menu</a>
   </div>
 </section>
-<section class="panel hidden" id="review"><h2>Pembahasan Soal yang Salah</h2><div id="reviewList"></div></section>
+<section class="panel hidden" id="review"><h2>Pembahasan Soal yang Salah / Kosong</h2><div id="reviewList"></div></section>
 
 </main>
 <footer>Nihonggo Online Portal · Portal Materi, Latihan, dan Simulasi Ujian Nihonggo</footer>
 
+<!-- dialog -->
+<div class="modal hidden" id="warnModal"><div class="box"><h3>⚠️ Peringatan</h3><p id="warnText"></p><div class="row"><button class="primary" id="warnOk">Saya Mengerti</button></div></div></div>
+<div class="modal hidden" id="fsModal"><div class="box"><h3>⚠️ Kembali ke Layar Penuh</h3><p id="fsText"></p><div class="row"><button class="primary" id="fsBtn">Kembali ke Layar Penuh</button></div></div></div>
+<div class="modal hidden" id="confirmModal"><div class="box"><h3>Kumpulkan jawaban?</h3><p id="confirmText"></p><div class="row"><button class="secondary" id="confirmNo">Lanjut Mengerjakan</button><button class="danger" id="confirmYes">Ya, Kumpulkan</button></div></div></div>
+
 <script>
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-// [kata] pada soal ditampilkan bergaris bawah
-const fmtQ = s => esc(s).replace(/\[([^\]]+)\]/g, "<u>$1</u>");
+const fmtQ = s => esc(s).replace(/\[([^\]]+)\]/g, "<u>$1</u>");   // [kata] -> bergaris bawah
 const LETTERS = ["A","B","C","D","E","F"];
 
+/* ---------- pengaturan ---------- */
+const SEC_PER_Q = 60;   // detik per soal pada simulasi ujian
+const MAX_VIOL  = 3;    // batas pelanggaran sebelum ujian otomatis dikumpulkan
+const PASS_PCT  = 60;   // batas lulus simulasi (%)
+
 const name = (new URLSearchParams(location.search).get("data") || "").trim().toLowerCase();
-// Halaman menu tempat peserta kembali
 const backHref = "index.html#" + (name === "bab-2" ? "kotobaPanel" : "kanjiPanel");
 ["backTop","backStart","backEnd"].forEach(id => $(id).href = backHref);
+const SAVE_KEY = "ujian:" + name;
 
-let all = [], list = [], idx = 0, score = 0, wrongs = [], locked = false, deckTitle = "";
+let all = [], deckTitle = "";
+let mode = "latihan", count = 0;
+// latihan
+let list = [], idx = 0, score = 0, wrongs = [], locked = false;
+// ujian
+let ex = null, examActive = false, timerId = null, lastViol = 0, fsEntered = false;
+// penyimpanan ke Firestore (dipantau admin)
+let booted = false, syncTimer = null, syncTarget = null, practiceAnswers = {};
+
+const fsSupported = !!(document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen);
+const inFs = () => !!(document.fullscreenElement || document.webkitFullscreenElement);
+const fsRequest = () => { const el = document.documentElement, f = el.requestFullscreen || el.webkitRequestFullscreen;
+  if (f) { try { const p = f.call(el); if (p && p.catch) p.catch(() => {}); } catch (e) {} } };
+const fsExit = () => { const f = document.exitFullscreen || document.webkitExitFullscreen;
+  if (f && inFs()) { try { const p = f.call(document); if (p && p.catch) p.catch(() => {}); } catch (e) {} } };
 
 function show(id) {
-  ["loading","error","start","quiz","result","review"].forEach(x => $(x).classList.toggle("hidden", x !== id));
+  ["loading","error","login","start","quiz","exam","result","review"].forEach(x => $(x).classList.toggle("hidden", x !== id));
   window.scrollTo(0, 0);
 }
 function fail(msg) { $("errorText").textContent = msg; show("error"); }
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function fmtTime(s) { const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), d = s % 60;
+  return (h ? h + ":" + String(m).padStart(2, "0") : String(m).padStart(2, "0")) + ":" + String(d).padStart(2, "0"); }
+function pick(n, keepOrder) { if (n >= all.length) return keepOrder ? all.slice() : shuffle(all); return shuffle(all).slice(0, n); }
 
+/* ---------- simpan ke Firestore (skema sama dengan halaman bab & dashboard admin) ---------- */
+const cloud = () => window.cloud || null;
+const chapterKey = name.replace(/^bab-(\d+)$/, "bab$1");   // tetap nyambung dengan data lama: bab1, bab2
+function practicePayload(extra) {
+  return Object.assign({ chapter: chapterKey, deckId: name, deckTitle, mode: "practice", answers: practiceAnswers,
+    totalQuestions: list.length, status: "practice", violations: 0, timeLimitSec: 0 }, extra);
+}
+function examPayload(e, extra) {
+  const answers = {}; e.list.forEach((q, i) => { if (e.ans[i] !== null) answers[q.id] = e.ans[i]; });
+  return Object.assign({ chapter: chapterKey, deckId: name, deckTitle, mode: "exam", answers,
+    totalQuestions: e.list.length, status: "in_progress", violations: e.viol, timeLimitSec: e.list.length * SEC_PER_Q }, extra);
+}
+function syncNow() {
+  clearTimeout(syncTimer); syncTimer = null;
+  if (!cloud()) return;
+  if (syncTarget === "exam" && ex) cloud().save(examPayload(ex));
+  else if (syncTarget === "practice") cloud().save(practicePayload());
+}
+function queueSync() { if (syncTarget && !syncTimer) syncTimer = setTimeout(syncNow, 8000); }
+async function finalSave(payload) {
+  clearTimeout(syncTimer); syncTimer = null; syncTarget = null;
+  if (!cloud()) { $("saveNote").textContent = ""; return; }
+  $("saveNote").textContent = "Menyimpan hasil…";
+  const ok = await cloud().save(payload);
+  $("saveNote").textContent = ok ? "✓ Hasil tersimpan dan bisa dilihat admin." : "⚠ Hasil belum tersimpan ke server. Periksa koneksi internet.";
+}
+
+/* ---------- muat data ---------- */
 async function load() {
   if (!/^[a-z0-9-]+$/.test(name)) return fail("Alamat tidak lengkap. Pilih kategori soal dari halaman utama.");
   try {
@@ -114,23 +263,53 @@ async function load() {
     deckTitle = d.title || "Latihan";
     document.title = deckTitle + " · Nihonggo Online Portal";
     $("title").textContent = deckTitle;
-    $("subtitle").textContent = d.subtitle || "";
-    $("info").textContent = all.length + " soal";
+    $("subtitle").textContent = (d.subtitle || "") + (d.subtitle ? " · " : "") + all.length + " soal tersedia";
+    buildChips();
+    renderStart();
+    if (checkSaved()) return;
     show("start");
-  } catch (e) {
-    console.error(e);
-    fail("Soal tidak dapat dimuat. Periksa koneksi atau format file JSON.");
-  }
+  } catch (e) { console.error(e); fail("Soal tidak dapat dimuat. Periksa koneksi atau format file JSON."); }
 }
 
-function begin(questions, doShuffle) {
-  list = doShuffle ? shuffle(questions) : questions.slice();
-  idx = 0; score = 0; wrongs = [];
+/* ---------- layar pilihan mode ---------- */
+function buildChips() {
+  const sizes = [10, 20, 30, 50, 100, 200].filter(n => n < all.length).concat(all.length);
+  count = sizes.includes(20) ? 20 : all.length;
+  $("chips").innerHTML = sizes.map(n => `<button class="chip" data-n="${n}"></button>`).join("");
+}
+function renderStart() {
+  document.querySelectorAll(".mode").forEach(b => b.classList.toggle("sel", b.dataset.mode === mode));
+  document.querySelectorAll(".chip").forEach(b => {
+    const n = +b.dataset.n;
+    b.classList.toggle("sel", n === count);
+    b.innerHTML = (n === all.length ? "Semua (" + n + ")" : n + " soal") +
+      (mode === "ujian" ? `<small>⏱ ${n * SEC_PER_Q / 60} menit</small>` : "");
+  });
+  $("shuffleWrap").classList.toggle("hidden", mode !== "latihan");
+  $("startBtn").textContent = mode === "ujian" ? "Mulai Simulasi Ujian" : "Mulai Latihan";
+  const minutes = count * SEC_PER_Q / 60;
+  $("rules").innerHTML = mode === "latihan"
+    ? `<b>Mode Latihan</b><ul><li>${count} soal, tanpa batas waktu.</li><li>Setelah memilih jawaban, langsung muncul benar/salah, arti, dan pembahasan.</li></ul>`
+    : `<b>Aturan Simulasi Ujian</b><ul>
+        <li>${count} soal dengan waktu <b>${minutes} menit</b>. Hitung mundur terus berjalan walau halaman ditutup atau dimuat ulang.</li>
+        <li>Tidak ada benar/salah selama ujian. Jawaban boleh diganti dan ditandai ragu-ragu. Nilai dan pembahasan muncul setelah dikumpulkan.</li>
+        <li>${fsSupported ? "Ujian berjalan dalam <b>layar penuh</b>." : "Perangkat ini tidak mendukung layar penuh; pemantauan pindah tab tetap aktif."}
+            Berpindah tab/aplikasi, keluar layar penuh, atau memuat ulang halaman dicatat sebagai <b>pelanggaran</b>.</li>
+        <li>Setelah <b>${MAX_VIOL} pelanggaran</b> atau waktu habis, jawaban dikumpulkan otomatis.</li></ul>`;
+}
+document.querySelectorAll(".mode").forEach(b => b.addEventListener("click", () => { mode = b.dataset.mode; renderStart(); }));
+$("chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if (b) { count = +b.dataset.n; renderStart(); } });
+$("startBtn").addEventListener("click", () => mode === "ujian" ? startExam() : begin(pick(count, !$("shuffle").checked)));
+$("againBtn").addEventListener("click", () => { renderStart(); show("start"); });
+$("wrongBtn").addEventListener("click", () => begin(wrongs.map(w => w.q)));
+
+/* ======================= MODE LATIHAN ======================= */
+function begin(questions) {
+  list = questions.slice(); idx = 0; score = 0; wrongs = [];
+  practiceAnswers = {}; syncTarget = "practice"; syncNow();
   $("qTitle").textContent = deckTitle;
-  render();
-  show("quiz");
+  render(); show("quiz");
 }
-
 function render() {
   const q = list[idx]; locked = false;
   $("qCount").textContent = "Soal " + (idx + 1) + " / " + list.length;
@@ -138,18 +317,16 @@ function render() {
   $("qText").innerHTML = fmtQ(q.question);
   $("opts").innerHTML = q.options.map((o, i) =>
     `<button class="opt" data-i="${i}"><b>${LETTERS[i] || i + 1}</b><span>${esc(o)}</span></button>`).join("");
-  $("fb").classList.add("hidden");
-  $("nextBtn").classList.add("hidden");
+  $("fb").classList.add("hidden"); $("nextBtn").classList.add("hidden");
 }
-
 function choose(i) {
   if (locked) return; locked = true;
   const q = list[idx], ok = i === q.answer;
   if (ok) score++; else wrongs.push({ q, chosen: i });
-  document.querySelectorAll(".opt").forEach((b, k) => {
+  practiceAnswers[q.id] = i; queueSync();
+  document.querySelectorAll("#opts .opt").forEach((b, k) => {
     b.disabled = true;
-    if (k === q.answer) b.classList.add("correct");
-    else if (k === i) b.classList.add("wrong");
+    if (k === q.answer) b.classList.add("correct"); else if (k === i) b.classList.add("wrong");
   });
   const fb = $("fb");
   fb.className = "fb " + (ok ? "ok" : "no");
@@ -160,28 +337,249 @@ function choose(i) {
   $("nextBtn").classList.remove("hidden");
   $("nextBtn").scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
+$("opts").addEventListener("click", e => { const b = e.target.closest(".opt"); if (b) choose(+b.dataset.i); });
+$("nextBtn").addEventListener("click", () => { if (idx + 1 < list.length) { idx++; render(); window.scrollTo(0, 0); } else finishPractice(); });
 
-function finish() {
-  const pct = Math.round(score / list.length * 100);
+/* ---------- hasil (dipakai kedua mode) ---------- */
+function showResult(opts) {
+  const total = list.length, pct = Math.round(score / total * 100);
+  $("resTitle").textContent = opts.title;
   $("score").textContent = pct + "%";
-  $("scoreText").textContent = "Benar " + score + " dari " + list.length + " soal.";
+  $("scoreText").textContent = "Benar " + score + " dari " + total + " soal.";
+  $("verdictWrap").innerHTML = opts.verdict ? `<span class="verdict ${pct >= PASS_PCT ? "ok" : "no"}">${pct >= PASS_PCT ? "LULUS" : "BELUM LULUS"} (batas simulasi ${PASS_PCT}%)</span>` : "";
+  $("examStats").innerHTML = opts.statsHtml || "";
   $("wrongBtn").classList.toggle("hidden", !wrongs.length);
   $("reviewList").innerHTML = wrongs.map(w => `
     <div class="wr"><div class="qq">${fmtQ(w.q.question)}</div>
-    <div class="you">Jawabanmu: ${esc(w.q.options[w.chosen])}</div>
+    <div class="you">${w.chosen === null ? "Tidak dijawab" : "Jawabanmu: " + esc(w.q.options[w.chosen])}</div>
     <div class="right">Jawaban benar: ${esc(w.q.options[w.q.answer])}</div>
     ${w.q.meaning ? `<div><b>${esc(w.q.meaning)}</b></div>` : ""}
     ${w.q.explanation ? `<div class="muted">${esc(w.q.explanation)}</div>` : ""}</div>`).join("");
   show("result");
   $("review").classList.toggle("hidden", !wrongs.length);
 }
+function finishPractice() {
+  showResult({ title: "Hasil Latihan" });
+  finalSave(practicePayload({ status: "completed", completed: true,
+    result: { correct: score, wrong: wrongs.length, empty: 0, percentage: Math.round(score / list.length * 100) } }));
+}
 
-$("opts").addEventListener("click", e => { const b = e.target.closest(".opt"); if (b) choose(+b.dataset.i); });
-$("nextBtn").addEventListener("click", () => { if (idx + 1 < list.length) { idx++; render(); window.scrollTo(0, 0); } else finish(); });
-$("startBtn").addEventListener("click", () => begin(all, $("shuffle").checked));
-$("againBtn").addEventListener("click", () => begin(all, $("shuffle").checked));
-$("wrongBtn").addEventListener("click", () => begin(wrongs.map(w => w.q), $("shuffle").checked));
-load();
+/* ======================= SIMULASI UJIAN ======================= */
+function save() {
+  if (!ex) return;
+  try { localStorage.setItem(SAVE_KEY, JSON.stringify({ ids: ex.list.map(q => q.id), ans: ex.ans, flag: ex.flag, cur: ex.cur, start: ex.start, end: ex.end, viol: ex.viol })); } catch (e) {}
+}
+function clearSaved() { try { localStorage.removeItem(SAVE_KEY); } catch (e) {} }
+function readSaved() {
+  try {
+    const s = JSON.parse(localStorage.getItem(SAVE_KEY) || "null");
+    if (!s || !Array.isArray(s.ids) || s.ids.length !== s.ans.length) return null;
+    const byId = new Map(all.map(q => [q.id, q]));
+    const qs = s.ids.map(i => byId.get(i));
+    if (qs.some(q => !q)) return null;
+    return { list: qs, ans: s.ans, flag: s.flag, cur: Math.min(s.cur || 0, qs.length - 1), start: s.start, end: s.end, viol: s.viol || 0 };
+  } catch (e) { return null; }
+}
+// Ada ujian tersimpan? Selesaikan otomatis bila waktunya habis, atau tawarkan melanjutkan.
+function checkSaved() {
+  const s = readSaved();
+  if (!s) { clearSaved(); return false; }
+  ex = s;
+  if (Date.now() >= ex.end) { examActive = true; finishExam("Waktu habis saat kamu tidak berada di halaman ujian."); return true; }
+  $("resumeBox").classList.remove("hidden");
+  show("start");
+  return true;
+}
+$("resumeBtn").addEventListener("click", () => {
+  if (!ex) return;
+  ex.viol++; lastViol = Date.now();
+  if (ex.viol >= MAX_VIOL) { examActive = true; finishExam("Halaman dimuat ulang dan pelanggaran mencapai batas."); return; }
+  enterExam(); showWarn("Halaman ujian dimuat ulang. Pelanggaran " + ex.viol + "/" + MAX_VIOL + ".");
+});
+
+function startExam() {
+  const picked = pick(count, true), n = picked.length, now = Date.now();
+  ex = { list: picked, ans: Array(n).fill(null), flag: Array(n).fill(false), cur: 0, start: now, end: now + n * SEC_PER_Q * 1000, viol: 0 };
+  enterExam();
+}
+function enterExam() {
+  examActive = true; fsEntered = false;
+  document.body.classList.add("exam-mode");
+  fsRequest();
+  try { history.pushState({ exam: 1 }, ""); } catch (e) {}
+  save(); renderExam(); show("exam");
+  syncTarget = "exam"; syncNow();
+  clearInterval(timerId); tick(); timerId = setInterval(tick, 250);
+}
+function tick() {
+  if (!examActive || !ex) return;
+  const left = Math.max(0, Math.ceil((ex.end - Date.now()) / 1000));
+  const t = $("timer"); t.textContent = fmtTime(left);
+  t.classList.toggle("low", left <= Math.min(300, ex.list.length * SEC_PER_Q * 0.2));
+  if (left <= 0) finishExam("Waktu habis.");
+}
+function renderExam() {
+  const i = ex.cur, q = ex.list[i], n = ex.list.length;
+  $("eTitle").textContent = deckTitle;
+  $("eNo").textContent = "問題 " + (i + 1) + " / " + n;
+  $("eText").innerHTML = fmtQ(q.question);
+  $("eOpts").innerHTML = q.options.map((o, k) =>
+    `<button class="opt ${ex.ans[i] === k ? "picked" : ""}" data-i="${k}"><b>${k + 1}</b><span>${esc(o)}</span></button>`).join("");
+  $("flagBtn").textContent = ex.flag[i] ? "★ Hapus Tanda Ragu-ragu" : "☆ Tandai Ragu-ragu";
+  $("prevBtn").disabled = i === 0; $("nextEBtn").disabled = i === n - 1;
+  renderGrid();
+}
+function renderGrid() {
+  const answered = ex.ans.filter(a => a !== null).length;
+  $("eProg").textContent = answered + " / " + ex.list.length + " terjawab";
+  $("eViol").textContent = "Pelanggaran: " + ex.viol + "/" + MAX_VIOL;
+  $("grid").innerHTML = ex.list.map((_, k) =>
+    `<button class="gn ${ex.ans[k] !== null ? "done" : ""} ${ex.flag[k] ? "flag" : ""} ${k === ex.cur ? "cur" : ""}" data-k="${k}">${k + 1}</button>`).join("");
+}
+function go(k) { if (k < 0 || k >= ex.list.length) return; ex.cur = k; save(); renderExam(); window.scrollTo(0, 0); }
+function answer(k) { const i = ex.cur; ex.ans[i] = ex.ans[i] === k ? null : k; save(); renderExam(); queueSync(); }
+
+$("eOpts").addEventListener("click", e => { const b = e.target.closest(".opt"); if (b && examActive) answer(+b.dataset.i); });
+$("grid").addEventListener("click", e => { const b = e.target.closest(".gn"); if (b && examActive) go(+b.dataset.k); });
+$("prevBtn").addEventListener("click", () => go(ex.cur - 1));
+$("nextEBtn").addEventListener("click", () => go(ex.cur + 1));
+$("flagBtn").addEventListener("click", () => { ex.flag[ex.cur] = !ex.flag[ex.cur]; save(); renderExam(); });
+$("submitBtn").addEventListener("click", () => {
+  const blank = ex.ans.filter(a => a === null).length, flagged = ex.flag.filter(Boolean).length;
+  $("confirmText").innerHTML = "Setelah dikumpulkan, jawaban tidak bisa diubah." +
+    (blank ? `<br><b>${blank} soal belum dijawab.</b>` : "") + (flagged ? `<br>${flagged} soal masih ditandai ragu-ragu.` : "") +
+    `<br>Sisa waktu: <b>${fmtTime(Math.max(0, Math.ceil((ex.end - Date.now()) / 1000)))}</b>`;
+  $("confirmModal").classList.remove("hidden");
+});
+$("confirmNo").addEventListener("click", () => $("confirmModal").classList.add("hidden"));
+$("confirmYes").addEventListener("click", () => { $("confirmModal").classList.add("hidden"); finishExam(""); });
+
+function finishExam(reason) {
+  if (!examActive || !ex) return;
+  examActive = false; clearInterval(timerId); clearSaved(); fsExit();
+  ["warnModal","fsModal","confirmModal"].forEach(id => $(id).classList.add("hidden"));
+  document.body.classList.remove("exam-mode");
+  const n = ex.list.length; let c = 0, w = 0, b = 0; wrongs = [];
+  ex.list.forEach((q, i) => {
+    const a = ex.ans[i];
+    if (a === null) { b++; wrongs.push({ q, chosen: null }); }
+    else if (a === q.answer) c++;
+    else { w++; wrongs.push({ q, chosen: a }); }
+  });
+  list = ex.list; score = c;
+  const used = Math.round((Math.min(Date.now(), ex.end) - ex.start) / 1000);
+  const stats = `<div class="stats">
+      <div class="stat"><b>${c}</b><span>Benar</span></div><div class="stat"><b>${w}</b><span>Salah</span></div>
+      <div class="stat"><b>${b}</b><span>Kosong</span></div><div class="stat"><b>${fmtTime(used)}</b><span>Waktu terpakai</span></div></div>` +
+    (reason ? `<div class="note">ℹ️ Ujian dikumpulkan otomatis: ${esc(reason)}</div>` : "") +
+    (ex.viol ? `<div class="note">Pelanggaran tercatat: ${ex.viol} (pindah tab/jendela, keluar layar penuh, atau memuat ulang).</div>` : "");
+  showResult({ title: "Hasil Simulasi Ujian", verdict: true, statsHtml: stats });
+  const pct = Math.round(c / n * 100);
+  finalSave(examPayload(ex, { status: "completed", completed: true,
+    result: { correct: c, wrong: w, empty: b, percentage: pct, passed: pct >= PASS_PCT, durationSec: used, autoSubmitReason: reason || "" } }));
+  ex = null;
+}
+
+/* ---------- pengawasan: jangan keluar dari ujian ---------- */
+function showWarn(msg) { $("warnText").textContent = msg; $("warnModal").classList.remove("hidden"); }
+$("warnOk").addEventListener("click", () => { $("warnModal").classList.add("hidden"); if (fsSupported && examActive && !inFs()) fsRequest(); });
+function violation(reason, isFs) {
+  if (!examActive || !ex) return;
+  const now = Date.now(), counted = now - lastViol > 1500;
+  if (counted) {
+    lastViol = now; ex.viol++; save(); renderGrid();
+    if (ex.viol >= MAX_VIOL) { finishExam("Pelanggaran mencapai batas (" + MAX_VIOL + "x)."); return; }
+    syncNow();
+  }
+  const msg = reason + ". Pelanggaran " + ex.viol + "/" + MAX_VIOL + ". Jika mencapai " + MAX_VIOL + ", ujian otomatis dikumpulkan.";
+  if (isFs) { $("fsText").textContent = msg; $("fsModal").classList.remove("hidden"); }
+  else if (counted) showWarn(msg);
+}
+$("fsBtn").addEventListener("click", () => { fsRequest(); $("fsModal").classList.add("hidden"); });
+function onFs() {
+  if (inFs()) { fsEntered = true; $("fsModal").classList.add("hidden"); return; }
+  if (examActive && fsSupported && fsEntered) violation("Kamu keluar dari layar penuh", true);
+}
+document.addEventListener("fullscreenchange", onFs);
+document.addEventListener("webkitfullscreenchange", onFs);
+document.addEventListener("visibilitychange", () => { if (document.hidden) violation("Kamu berpindah tab atau meninggalkan halaman ujian"); });
+window.addEventListener("blur", () => { if (examActive) setTimeout(() => { if (examActive && !document.hasFocus()) violation("Kamu berpindah ke jendela lain"); }, 400); });
+window.addEventListener("beforeunload", e => { if (examActive) { e.preventDefault(); e.returnValue = ""; } });
+window.addEventListener("popstate", () => { if (examActive) { try { history.pushState({ exam: 1 }, ""); } catch (e) {} showWarn("Tombol kembali dinonaktifkan selama ujian. Gunakan “Kumpulkan Jawaban” untuk mengakhiri."); } });
+["contextmenu","copy","cut","paste","dragstart"].forEach(t => document.addEventListener(t, e => { if (examActive) e.preventDefault(); }));
+document.addEventListener("keydown", e => {
+  if (!examActive || !ex) return;
+  if (!$("confirmModal").classList.contains("hidden") || !$("fsModal").classList.contains("hidden") || !$("warnModal").classList.contains("hidden")) return;
+  if (/^[1-9]$/.test(e.key) && +e.key <= ex.list[ex.cur].options.length) answer(+e.key - 1);
+  else if (e.key === "ArrowRight") go(ex.cur + 1);
+  else if (e.key === "ArrowLeft") go(ex.cur - 1);
+});
+
+/* ---------- login ---------- */
+function boot() {
+  const run = () => window.cloud.onUser(user => {
+    if (!user) { if (examActive) return; booted = false; show("login"); return; }
+    $("who").textContent = "Masuk sebagai " + (user.displayName || user.email || "peserta");
+    if (!booted) { booted = true; load(); }
+  });
+  if (window.cloud) run();
+  else {
+    window.addEventListener("cloud-ready", run, { once: true });
+    setTimeout(() => { if (!window.cloud) fail("Layanan login tidak dapat dimuat. Periksa koneksi internet lalu muat ulang halaman."); }, 10000);
+  }
+}
+$("loginBtn").addEventListener("click", async () => {
+  try { $("loginMsg").textContent = "Membuka pilihan akun Google…"; await window.cloud.login(); }
+  catch (e) { $("loginMsg").textContent = "Login belum berhasil: " + (e.code || e.message || "error"); }
+});
+boot();
+</script>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
+import { getFirestore, doc, collection, setDoc, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+const firebaseConfig = {
+  apiKey: "AIzaSyDruw4KDXPsVOfgKycSNhgruRWD4DB-lew",
+  authDomain: "portal-ujian-nihonggo-online.firebaseapp.com",
+  projectId: "portal-ujian-nihonggo-online",
+  storageBucket: "portal-ujian-nihonggo-online.firebasestorage.app",
+  messagingSenderId: "600508555091",
+  appId: "1:600508555091:web:207090faef4d1e12538ba6"
+};
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+const provider = new GoogleAuthProvider();
+provider.setCustomParameters({ prompt: "select_account" });
+
+// Skema sama dengan bab-1.html / bab-2.html agar terbaca dashboard admin:
+//   attempts/{uid}_{bab}_current  -> progres terakhir peserta (ditimpa tiap pengerjaan)
+//   attemptHistory/{auto}         -> satu baris setiap latihan/ujian selesai
+window.cloud = {
+  onUser: cb => onAuthStateChanged(auth, cb),
+  login: () => signInWithPopup(auth, provider),
+  async save(p) {
+    const u = auth.currentUser;
+    if (!u) return false;
+    const base = {
+      uid: u.uid, chapter: p.chapter, deckId: p.deckId, deckTitle: p.deckTitle,
+      displayName: u.displayName || "", email: u.email || "",
+      mode: p.mode, answers: p.answers, answeredCount: Object.keys(p.answers).length,
+      totalQuestions: p.totalQuestions, status: p.status,
+      violations: p.violations || 0, timeLimitSec: p.timeLimitSec || 0,
+      updatedAt: serverTimestamp()
+    };
+    try {
+      await setDoc(doc(db, "attempts", u.uid + "_" + p.chapter + "_current"), base);
+      if (p.completed) {
+        await addDoc(collection(db, "attemptHistory"), { ...base, ...p.result, scoreSource: "client_unverified", completedAt: serverTimestamp() });
+      }
+      return true;
+    } catch (e) { console.error("Gagal menyimpan ke Firestore:", e); return false; }
+  }
+};
+window.dispatchEvent(new Event("cloud-ready"));
 </script>
 </body>
 </html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latihan Kanji N5 | Nihonggo Online Portal</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#f4f7fb;color:#172033}
+    header{background:#172554;color:#fff;padding:18px 20px}header a{color:#bfdbfe;text-decoration:none;font-size:14px}
+    main{max-width:850px;margin:24px auto;padding:0 16px}.panel{background:#fff;border:1px solid #e5eaf2;border-radius:18px;padding:22px;margin-bottom:16px;box-shadow:0 8px 28px #1725540a}
+    .muted{color:#64748b}.topline,.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .badge{background:#eff6ff;color:#1d4ed8;padding:5px 10px;border-radius:99px;font-size:12px;font-weight:700}
+    #question{font-size:28px;font-weight:700;line-height:1.6;margin:22px 0;text-align:center}
+    #options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    button{border:0;border-radius:12px;padding:13px 16px;font-weight:700;cursor:pointer;font-size:15px}
+    .option{background:#f8fafc;border:1px solid #cbd5e1;color:#172033}.option:disabled{cursor:default;opacity:1}
+    .option.correct{background:#dcfce7;border-color:#16a34a}.option.wrong{background:#fee2e2;border-color:#dc2626}
+    .primary{background:#2563eb;color:white}.secondary{background:#eaf0ff;color:#1d4ed8}
+    #feedback{margin-top:16px;padding:14px;border-radius:12px;background:#f8fafc;line-height:1.6;display:none}
+    .hidden{display:none!important}footer{text-align:center;color:#94a3b8;padding:24px;font-size:12px}
+    @media(max-width:560px){#options{grid-template-columns:1fr}#question{font-size:24px}.panel{padding:17px}}
+  </style>
+</head>
+<body>
+<header>
+  <strong>日本語 · Nihonggo Online Portal</strong><br>
+  <span class="muted" style="color:#cbd5e1">Latihan membaca Kanji N5</span><br>
+  <a href="index.html">← Kembali ke halaman utama</a>
+</header>
+<main>
+  <section class="panel">
+    <div class="topline"><div><h2 id="title">Kanji N5</h2><div class="muted" id="description">Memuat soal…</div></div><span class="badge">MODE LATIHAN</span></div>
+    <div class="topline" style="margin-top:18px"><span class="muted" id="counter">Soal 0 / 0</span><span class="muted" id="score">Benar: 0</span></div>
+    <div id="question">Memuat soal…</div>
+    <div id="options"></div>
+    <div id="feedback" aria-live="polite"></div>
+    <div class="actions" style="margin-top:20px"><button class="secondary" id="prevBtn">Sebelumnya</button><button class="primary" id="nextBtn">Selanjutnya</button></div>
+  </section>
+  <section class="panel"><strong>Catatan</strong><p class="muted">Ini adalah versi uji coba pembaca JSON. Belum terhubung ke login Google, Firebase, riwayat ujian, atau dashboard admin. Halaman lama tetap digunakan selama pengujian.</p></section>
+</main>
+<footer>Nihonggo Online Portal</footer>
+<script>
+const params = new URLSearchParams(location.search);
+const dataFile = params.get('data') || 'kanji-n5';
+let questions = [], index = 0, answers = {}, correctCount = 0;
+const $ = id => document.getElementById(id);
+async function init(){
+  try {
+    const response = await fetch(`data/${encodeURIComponent(dataFile)}.json`);
+    if(!response.ok) throw new Error(`File data tidak ditemukan (${response.status})`);
+    const data = await response.json();
+    questions = Array.isArray(data.questions) ? data.questions : [];
+    $('title').textContent = data.title || 'Latihan';
+    $('description').textContent = data.description || 'Pilih jawaban yang tepat.';
+    if(!questions.length) throw new Error('Belum ada soal di file JSON.');
+    render();
+  } catch(error) {
+    $('question').textContent = 'Gagal memuat soal';
+    $('description').textContent = error.message;
+    $('options').innerHTML = '';
+    $('counter').textContent = 'Periksa file JSON dan nama file.';
+  }
+}
+function render(){
+  const q = questions[index];
+  $('counter').textContent = `Soal ${index+1} / ${questions.length}`;
+  $('score').textContent = `Benar: ${correctCount}`;
+  $('question').textContent = q.question;
+  $('options').innerHTML = '';
+  q.options.forEach((option,i)=>{
+    const button=document.createElement('button');
+    button.className='option'; button.textContent=`${String.fromCharCode(65+i)}. ${option}`;
+    button.disabled=answers[index]!==undefined;
+    if(answers[index]!==undefined){
+      if(i===q.answer) button.classList.add('correct');
+      else if(i===answers[index]) button.classList.add('wrong');
+    }
+    button.addEventListener('click',()=>choose(i));
+    $('options').appendChild(button);
+  });
+  const chosen=answers[index];
+  $('feedback').style.display=chosen===undefined?'none':'block';
+  if(chosen!==undefined){
+    $('feedback').textContent=`${chosen===q.answer?'Benar!':'Belum tepat.'} Jawaban: ${q.options[q.answer]}. ${q.explanation||''} ${q.meaning||''}`;
+  }
+  $('prevBtn').disabled=index===0;
+  $('nextBtn').textContent=index===questions.length-1?'Ulangi dari awal':'Selanjutnya';
+}
+function choose(choice){
+  if(answers[index]!==undefined)return;
+  answers[index]=choice;
+  if(choice===questions[index].answer)correctCount++;
+  render();
+}
+$('prevBtn').addEventListener('click',()=>{if(index>0){index--;render();}});
+$('nextBtn').addEventListener('click',()=>{
+  if(index<questions.length-1){index++;render();}
+  else {index=0;answers={};correctCount=0;render();}
+});
+init();
+</script>
+</body>
+</html>

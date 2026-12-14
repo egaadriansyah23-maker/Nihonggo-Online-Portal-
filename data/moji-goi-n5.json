@@ -163,16 +163,16 @@
     {
       "id": 12,
       "mondai": "Mondai 1",
-      "question": "きょうは 元気が いいですね。",
+      "question": "きょうは 天気が いいですね。",
       "options": [
         "けんき",
         "げんき",
         "でんき",
         "てんき"
       ],
-      "answer": 1,
+      "answer": 3,
       "meaning": "",
-      "explanation": "元気 の読み方は「げんき」です。"
+      "explanation": "天気 の読み方は「てんき」です。"
     }
   ]
 }

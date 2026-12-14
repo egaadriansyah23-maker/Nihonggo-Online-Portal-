@@ -1,0 +1,1570 @@
+{
+  "title": "JLPT N4–N5 — 言葉の使い方問題",
+  "subtitle": "Latihan Penggunaan Kata",
+  "level": "N4-N5",
+  "category": "言葉の使い方問題",
+  "source": "JLPT N4-N5, 言葉の使い方問題",
+  "totalQuestions": 120,
+  "questions": [
+    {
+      "id": 1,
+      "question": "暑いですね。エアコンを＿＿＿＿。",
+      "options": [
+        "つけましょう",
+        "あけましょう",
+        "おしましょう",
+        "ひらきましょう"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "Untuk menyalakan AC (エアコン) digunakan kata kerja つける (つけましょう)."
+    },
+    {
+      "id": 2,
+      "question": "ああ、のどが＿＿＿＿。つめたい水が飲みたい。",
+      "options": [
+        "いたかった",
+        "かわいた",
+        "すいた",
+        "ぬれた"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "のどがかわいた berarti haus (tenggorokan kering)."
+    },
+    {
+      "id": 3,
+      "question": "すみません、お手洗いを＿＿＿＿ください。",
+      "options": [
+        "かけて",
+        "かりて",
+        "かえして",
+        "かして"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お手洗いをかしてください adalah ungkapan sopan untuk meminjam/menggunakan toilet."
+    },
+    {
+      "id": 4,
+      "question": "あの先生の授業は＿＿＿＿。",
+      "options": [
+        "つまる",
+        "つまらない",
+        "つもる",
+        "つもらない"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "つまらない berarti membosankan."
+    },
+    {
+      "id": 5,
+      "question": "これは＿＿＿＿食べられない。",
+      "options": [
+        "まずくて",
+        "おいしくて",
+        "やすくて",
+        "きらくて"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "まずくて berarti rasanya tidak enak sehingga tidak bisa dimakan."
+    },
+    {
+      "id": 6,
+      "question": "今日が＿＿＿＿で、あしたがみっかです。",
+      "options": [
+        "はつか",
+        "ふつか",
+        "よっか",
+        "はたち"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "Karena besok tanggal 3 (みっか), maka hari ini adalah tanggal 2 (ふつか)."
+    },
+    {
+      "id": 7,
+      "question": "A:「東京まであとどのぐらいかかりますか。」\nB:「もうすぐ＿＿＿＿よ。」",
+      "options": [
+        "つきます",
+        "でます",
+        "うごきます",
+        "かえります"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "つきます (着きます) berarti tiba atau sampai."
+    },
+    {
+      "id": 8,
+      "question": "＿＿＿＿、しつれいですが、田中さんではありませんか。",
+      "options": [
+        "ええ",
+        "あのう",
+        "ああ",
+        "じゃあ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "あのう digunakan untuk menyapa atau memulai pembicaraan dengan sopan."
+    },
+    {
+      "id": 9,
+      "question": "チャンネルをかえるから、テレビの＿＿＿＿をとってください。",
+      "options": [
+        "リモコン",
+        "パソコン",
+        "エアコン",
+        "コンピューター"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "リモコン adalah remot kontrol TV."
+    },
+    {
+      "id": 10,
+      "question": "A:「ただいま。」\nB:「＿＿＿＿。」",
+      "options": [
+        "いってきます",
+        "いただきます",
+        "いらっしゃいませ",
+        "おかえりなさい"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "Balasan untuk ただいま (saya pulang) adalah おかえりなさい (selamat datang kembali)."
+    },
+    {
+      "id": 11,
+      "question": "いい天気だから、どこかへ＿＿＿＿か。",
+      "options": [
+        "でかけません",
+        "でません",
+        "あそびません",
+        "きません"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "でかけませんか berarti 'bagaimana kalau pergi keluar jalan-jalan?'."
+    },
+    {
+      "id": 12,
+      "question": "朝7時に＿＿＿＿、8時に仕事に行きます。",
+      "options": [
+        "おいて",
+        "おきて",
+        "おこして",
+        "おして"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "おきて (起きて) berarti bangun tidur."
+    },
+    {
+      "id": 13,
+      "question": "このかみは、＿＿＿＿ですが、とてもじょうぶです。",
+      "options": [
+        "うすい",
+        "あつい",
+        "こい",
+        "すずしい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "うすい (薄い) berarti tipis, kontras dengan じょうぶ (kuat/awet)."
+    },
+    {
+      "id": 14,
+      "question": "赤ちゃんのなきごえが＿＿＿＿、ねられなかった。",
+      "options": [
+        "げんきで",
+        "うるさくて",
+        "にぎやかで",
+        "いそがしくて"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "うるさくて berarti berisik/bising sehingga tidak bisa tidur."
+    },
+    {
+      "id": 15,
+      "question": "明日は雪が＿＿＿＿そうですよ。",
+      "options": [
+        "おりる",
+        "ふる",
+        "おちる",
+        "とまる"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "Untuk turun hujan atau salju digunakan kata kerja ふる (降る)."
+    },
+    {
+      "id": 16,
+      "question": "このへやは、だんぼうが入っていて、＿＿＿＿です。",
+      "options": [
+        "さむい",
+        "つめたい",
+        "あたたかい",
+        "すずしい"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "Karena pemanas ruangan (だんぼう) menyala, ruangan menjadi hangat (あたたかい)."
+    },
+    {
+      "id": 17,
+      "question": "ここから駅までどのぐらい時間が＿＿＿＿か。",
+      "options": [
+        "かけます",
+        "かかります",
+        "あります",
+        "すぎます"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "時間がかかります berarti memakan waktu."
+    },
+    {
+      "id": 18,
+      "question": "＿＿＿＿がないから、洗えないよ。",
+      "options": [
+        "せんざい",
+        "せんたく",
+        "クリーニング",
+        "そうじ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "せんざい (洗剤) berarti deterjen atau sabun cuci."
+    },
+    {
+      "id": 19,
+      "question": "あ、この車、ガソリンがほとんど＿＿＿＿いないよ。",
+      "options": [
+        "かって",
+        "はいって",
+        "いれて",
+        "なくなって"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ガソリンが入っていない berarti bensinnya hampir tidak terisi/kosong."
+    },
+    {
+      "id": 20,
+      "question": "明日はテストがあるから、がっこうへいくのが＿＿＿＿です。",
+      "options": [
+        "いや",
+        "ひどい",
+        "むり",
+        "きらい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "いやです berarti enggan atau tidak mau."
+    },
+    {
+      "id": 21,
+      "question": "このベッドは＿＿＿＿一人で動かせない。",
+      "options": [
+        "あつくて",
+        "おもくて",
+        "おおくて",
+        "かたくて"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "おもくて (重くて) berarti berat sehingga tidak bisa dipindahkan sendirian."
+    },
+    {
+      "id": 22,
+      "question": "A:「新しい仕事はどうですか。」\nB:「うーん、あんまり＿＿＿＿。」",
+      "options": [
+        "いそがないんです",
+        "いそがしいんです",
+        "ゆっくりなんです",
+        "おもしろくないんです"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "あんまり diikuti bentuk negatif: おもしろくないんです (tidak begitu menarik)."
+    },
+    {
+      "id": 23,
+      "question": "荷物をたくさん持ってかさを＿＿＿＿のはたいへんだ。",
+      "options": [
+        "あける",
+        "さす",
+        "つける",
+        "はく"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "Untuk memakai payung digunakan kata kerja さす (かさをさす)."
+    },
+    {
+      "id": 24,
+      "question": "ねつが＿＿＿＿ましたか。",
+      "options": [
+        "さがり",
+        "さげ",
+        "おり",
+        "おち"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ねつがさがります berarti demamnya turun."
+    },
+    {
+      "id": 25,
+      "question": "わたしは3人＿＿＿＿のまんなかです。",
+      "options": [
+        "こども",
+        "ふうふ",
+        "きょうだい",
+        "かぞく"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "3人きょうだい berarti tiga bersaudara."
+    },
+    {
+      "id": 26,
+      "question": "このビルは、＿＿＿＿ですね。何階まであるのでしょうか。",
+      "options": [
+        "たかい",
+        "ほそい",
+        "ふとい",
+        "ながい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "Gedung bertingkat dinyatakan tinggi dengan kata たかい (高い)."
+    },
+    {
+      "id": 27,
+      "question": "会社まで遠いので、毎日電車で＿＿＿＿のはたいへんです。",
+      "options": [
+        "つとめる",
+        "はたらく",
+        "のる",
+        "かよう"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "かよう (通う) berarti pulang-pergi rutin ke kantor atau sekolah."
+    },
+    {
+      "id": 28,
+      "question": "＿＿＿＿家ですが、一度遊びに来てください。",
+      "options": [
+        "ほそい",
+        "せまい",
+        "すくない",
+        "ちょっと"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "せまい家 adalah ungkapan merendah untuk menyebut rumah sendiri yang sempit."
+    },
+    {
+      "id": 29,
+      "question": "このたなはとても＿＿＿＿使いやすいです。",
+      "options": [
+        "だいじょうぶで",
+        "たいへんで",
+        "じょうぶで",
+        "よわくて"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "じょうぶで (丈夫で) berarti kokoh/kuat."
+    },
+    {
+      "id": 30,
+      "question": "ここまで遠かったでしょう。＿＿＿＿いらっしゃいました。",
+      "options": [
+        "こんなに",
+        "いつも",
+        "とても",
+        "よく"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "よくいらっしゃいました adalah ungkapan selamat datang untuk tamu yang datang dari jauh."
+    },
+    {
+      "id": 31,
+      "question": "A:「田中さん、お昼ご飯、たべにいかない?」\nB:「今日は＿＿＿＿を持ってきたの。」",
+      "options": [
+        "おべんとう",
+        "ばんごはん",
+        "ランチ",
+        "おみやげ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "おべんとう berarti bekal makan siang."
+    },
+    {
+      "id": 32,
+      "question": "公園のベンチに、＿＿＿＿が二人すわっています。",
+      "options": [
+        "としをとるひと",
+        "ふるいひと",
+        "おとしより",
+        "ふるいおじいさん"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おとしより (お年寄り) adalah sebutan sopan untuk orang lanjut usia."
+    },
+    {
+      "id": 33,
+      "question": "ぼくのしゅみはやまに＿＿＿＿ことです。",
+      "options": [
+        "あるく",
+        "のぼる",
+        "おりる",
+        "わたる"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "やまにのぼる (山に登る) berarti mendaki gunung."
+    },
+    {
+      "id": 34,
+      "question": "＿＿＿＿を教えてください。メールします。",
+      "options": [
+        "名前",
+        "アドレス",
+        "電話番号",
+        "住所"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "Karena akan mengirim email (メールします), yang ditanyakan adalah アドレス (alamat email)."
+    },
+    {
+      "id": 35,
+      "question": "鳥がたくさん空を＿＿＿＿います。",
+      "options": [
+        "さんぽして",
+        "はしって",
+        "あそんで",
+        "とんで"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "空をとんでいます (飛んでいます) berarti terbang di langit."
+    },
+    {
+      "id": 36,
+      "question": "まちがえたら、けしゴムできれいに＿＿＿＿ください。",
+      "options": [
+        "きえて",
+        "けして",
+        "きって",
+        "けって"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "けして (消して) berarti hapuslah."
+    },
+    {
+      "id": 37,
+      "question": "そとは暑いですよ。ぼうしを＿＿＿＿ほうがいいですよ。",
+      "options": [
+        "きた",
+        "かぶった",
+        "つけた",
+        "かけた"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "Untuk memakai topi digunakan kata kerja かぶる (ぼうしをかぶる)."
+    },
+    {
+      "id": 38,
+      "question": "A:「まどを開けましょうか。」\nB:「はい、＿＿＿＿。」",
+      "options": [
+        "おねがいします",
+        "どうぞ",
+        "わかりました",
+        "もちろん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "おねがいします digunakan untuk menerima tawaran bantuan dengan sopan."
+    },
+    {
+      "id": 39,
+      "question": "このスーパーは、夜＿＿＿＿まで開いているので便利です。",
+      "options": [
+        "やすく",
+        "とおく",
+        "おそく",
+        "ひろく"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "夜おそくまで berarti hingga larut malam."
+    },
+    {
+      "id": 40,
+      "question": "先週は、一週間の中＿＿＿＿も休んでしまった。",
+      "options": [
+        "よっか",
+        "ようか",
+        "ここのか",
+        "ついたち"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "Dalam satu minggu (7 hari), jumlah hari yang masuk akal adalah よっか (4 hari)."
+    },
+    {
+      "id": 41,
+      "question": "ゆうべは何度も目が＿＿＿＿。",
+      "options": [
+        "あけました",
+        "さめました",
+        "とまりました",
+        "おきました"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "目がさめる (目が覚める) berarti terbangun dari tidur."
+    },
+    {
+      "id": 42,
+      "question": "ご＿＿＿＿はお元気ですか。",
+      "options": [
+        "いもうと",
+        "かあさま",
+        "おくさん",
+        "りょうしん"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ごりょうしん (ご両親) adalah bentuk sopan untuk menanyakan kedua orang tua lawan bicara."
+    },
+    {
+      "id": 43,
+      "question": "最近タバコを＿＿＿＿人は減りました。",
+      "options": [
+        "くう",
+        "すう",
+        "ふく",
+        "はく"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "タバコをすう (吸う) berarti merokok."
+    },
+    {
+      "id": 44,
+      "question": "＿＿＿＿が悪いんです。早く帰ってもいいですか。",
+      "options": [
+        "からだ",
+        "げんき",
+        "くうき",
+        "きぶん"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "きぶんが悪い (気分が悪い) berarti merasa tidak enak badan."
+    },
+    {
+      "id": 45,
+      "question": "あのう、ここに＿＿＿＿いいですか。",
+      "options": [
+        "すわっても",
+        "さわっても",
+        "まわっても",
+        "わっても"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ここにすわってもいいですか berarti 'bolehkah saya duduk di sini?'."
+    },
+    {
+      "id": 46,
+      "question": "くつをぬいで、スリッパに＿＿＿＿ください。",
+      "options": [
+        "ぬぎかえて",
+        "いれてあけて",
+        "きがえて",
+        "はきかえて"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "はきかえる (履き替える) berarti mengganti alas kaki."
+    },
+    {
+      "id": 47,
+      "question": "＿＿＿＿を引いて、がっこうを休みました。",
+      "options": [
+        "けが",
+        "りょこう",
+        "びょうき",
+        "かぜ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "かぜを引く (風邪を引く) berarti masuk angin atau terkena flu."
+    },
+    {
+      "id": 48,
+      "question": "休みの日は家で音楽を聞いたりギターを＿＿＿＿しています。",
+      "options": [
+        "つけたり",
+        "ひいたり",
+        "おしたり",
+        "ふいたり"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "Untuk memainkan gitar digunakan kata kerja ひく (弾く)."
+    },
+    {
+      "id": 49,
+      "question": "お客さんが来るから、窓ガラスを＿＿＿＿。",
+      "options": [
+        "みがきましょう",
+        "せんたくしましょう",
+        "かたづけましょう",
+        "けしましょう"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "みがく (磨く) berarti menggosok atau membersihkan hingga mengilap."
+    },
+    {
+      "id": 50,
+      "question": "このプールはまんなかがいちばん＿＿＿＿から、気を付けてください。",
+      "options": [
+        "とおい",
+        "あさい",
+        "ふかい",
+        "あんぜん"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ふかい (深い) berarti dalam."
+    },
+    {
+      "id": 51,
+      "question": "さあ、ピアノに合わせて大きな声で＿＿＿＿。",
+      "options": [
+        "つくりましょう",
+        "だしましょう",
+        "おどりましょう",
+        "うたいましょう"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "うたいましょう (歌いましょう) berarti mari bernyanyi."
+    },
+    {
+      "id": 52,
+      "question": "A:「このトマト、どこで買ったの。」\nB:「駅前の＿＿＿＿さん。」",
+      "options": [
+        "さかや",
+        "やおや",
+        "さかなや",
+        "やさいや"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "やおや (八百屋) adalah toko sayur dan buah."
+    },
+    {
+      "id": 53,
+      "question": "かびんに花をきれいに＿＿＿＿。",
+      "options": [
+        "うえました",
+        "きりました",
+        "とりました",
+        "かざりました"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "かざる (飾る) berarti memajang atau menghias."
+    },
+    {
+      "id": 54,
+      "question": "ここから駅まで約300＿＿＿＿です。",
+      "options": [
+        "メートル",
+        "センチ",
+        "グラム",
+        "キロ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "Jarak dekat sekitar 300 ke stasiun dinyatakan dengan メートル (meter)."
+    },
+    {
+      "id": 55,
+      "question": "A:「じゃ、また明日。」\nB:「＿＿＿＿。」",
+      "options": [
+        "おかげさま",
+        "ただいま",
+        "あとで",
+        "おやすみなさい"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "おやすみなさい digunakan saat berpisah di malam hari."
+    },
+    {
+      "id": 56,
+      "question": "スーツケースからくつを＿＿＿＿。",
+      "options": [
+        "はきました",
+        "だしました",
+        "いれました",
+        "みせました"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "だしました (出しました) berarti mengeluarkan dari koper."
+    },
+    {
+      "id": 57,
+      "question": "台風で庭の木が＿＿＿＿しまった。",
+      "options": [
+        "こわれて",
+        "ふんで",
+        "にげて",
+        "おれて"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "おれる (折れる) digunakan untuk batang pohon atau dahan yang patah."
+    },
+    {
+      "id": 58,
+      "question": "分からないところをせんせいに＿＿＿＿した。",
+      "options": [
+        "もんだい",
+        "ふくしゅう",
+        "れんしゅう",
+        "しつもん"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "しつもんした (質問した) berarti bertanya."
+    },
+    {
+      "id": 59,
+      "question": "早くかえって、明日の旅行の＿＿＿＿をしなきゃ。",
+      "options": [
+        "あんない",
+        "かんけい",
+        "よてい",
+        "したく"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "したく (支度) berarti persiapan."
+    },
+    {
+      "id": 60,
+      "question": "さあ、おさらをだして。おはしもちゃんと＿＿＿＿ね。",
+      "options": [
+        "ならべて",
+        "ならんで",
+        "ならって",
+        "ならして"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ならべる (並べる) berarti menata atau menyusun."
+    },
+    {
+      "id": 61,
+      "question": "A:「もう1ぱいいかがですか。」\nB:「もう＿＿＿＿です。」",
+      "options": [
+        "おおい",
+        "けっこう",
+        "だいぶ",
+        "ずいぶん"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "もうけっこうです berarti 'sudah cukup, terima kasih'."
+    },
+    {
+      "id": 62,
+      "question": "A:「乾杯しましょう。さん。ビールでいいですか。」\nB:「すみません、わたし、＿＿＿＿が飲めないんです。」",
+      "options": [
+        "おさけ",
+        "ワイン",
+        "にほんしゅ",
+        "ウイスキー"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "おさけ (お酒) mencakup semua minuman beralkohol secara umum."
+    },
+    {
+      "id": 63,
+      "question": "はい、試験を始めます。よく＿＿＿＿から答えを書いてください。",
+      "options": [
+        "おもって",
+        "しらせて",
+        "ならって",
+        "かんがえて"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "よくかんがえて berarti berpikir dengan matang."
+    },
+    {
+      "id": 64,
+      "question": "お待ちしていました。どうぞ、＿＿＿＿。",
+      "options": [
+        "あっちへ",
+        "こちらへ",
+        "どちらへ",
+        "どなたへ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "どうぞ、こちらへ adalah ungkapan sopan untuk mempersilakan tamu ke arah sini."
+    },
+    {
+      "id": 65,
+      "question": "A:「今度、＿＿＿＿んですよ。」\nB:「そうですか。どちらのほうへ?」",
+      "options": [
+        "けっこんする",
+        "そつぎょうする",
+        "ひっこす",
+        "うまれる"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "Karena responsnya menanyakan arah/tempat (どちらのほうへ), kata yang tepat adalah ひっこす (pindah rumah)."
+    },
+    {
+      "id": 66,
+      "question": "昨日、勉強したのに、もう＿＿＿＿。",
+      "options": [
+        "わすれちゃった",
+        "おもちゃった",
+        "おぼえちゃった",
+        "わかっちゃった"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "わすれちゃった adalah bentuk kasual dari 忘れてしまった (sudah lupa)."
+    },
+    {
+      "id": 67,
+      "question": "みんなの前で間違えてとても＿＿＿＿。",
+      "options": [
+        "きらいだった",
+        "はずかしかった",
+        "きもちわるかった",
+        "さびしかった"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "はずかしかった (恥ずかしかった) berarti merasa malu."
+    },
+    {
+      "id": 68,
+      "question": "知らないことばは自分で辞書を＿＿＿＿。",
+      "options": [
+        "おぼえましょう",
+        "みつけましょう",
+        "しらべましょう",
+        "ひきましょう"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "Untuk mencari kata di kamus digunakan ungkapan 辞書をひく."
+    },
+    {
+      "id": 69,
+      "question": "私は父によく＿＿＿＿と言われます。",
+      "options": [
+        "まちがえる",
+        "くらべる",
+        "にている",
+        "そだてる"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "にている (似ている) berarti mirip."
+    },
+    {
+      "id": 70,
+      "question": "ぼくは、人の＿＿＿＿仕事がしたいです。",
+      "options": [
+        "たいせつな",
+        "まじめな",
+        "やくにたつ",
+        "うれしい"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "やくにたつ (役に立つ) berarti bermanfaat atau berguna."
+    },
+    {
+      "id": 71,
+      "question": "A:「すみません。熱があるので今日はやすみます。」\nB:「分かりました。ゆっくり＿＿＿＿ください。」",
+      "options": [
+        "やすんで",
+        "あそんで",
+        "とまって",
+        "たのしんで"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ゆっくりやすんでください berarti 'silakan beristirahat dengan tenang'."
+    },
+    {
+      "id": 72,
+      "question": "このごろ、いそがしくてメールを＿＿＿＿していません。",
+      "options": [
+        "レポート",
+        "ノート",
+        "チェック",
+        "メモ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "メールをチェックする berarti memeriksa email."
+    },
+    {
+      "id": 73,
+      "question": "私はいつもパンにジャムを＿＿＿＿たべます。",
+      "options": [
+        "ぬって",
+        "うつして",
+        "はこんで",
+        "つつんで"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ぬる (塗る) berarti mengoleskan selai pada roti."
+    },
+    {
+      "id": 74,
+      "question": "A:「だれかの携帯が＿＿＿＿いるよ。」\nB:「あ、わたしのだ。」",
+      "options": [
+        "おとして",
+        "さわいで",
+        "かけて",
+        "なって"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "なる (鳴る) berarti berdering atau berbunyi."
+    },
+    {
+      "id": 75,
+      "question": "すみません、土曜日は＿＿＿＿が悪いんですよ。",
+      "options": [
+        "しごと",
+        "つごう",
+        "ばあい",
+        "やくそく"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "つごうが悪い (都合が悪い) berarti berhalangan atau tidak sempat."
+    },
+    {
+      "id": 76,
+      "question": "かさがなかったので、雨に＿＿＿＿帰りました。",
+      "options": [
+        "なれて",
+        "ふって",
+        "ぬれて",
+        "やんで"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "雨にぬれる (雨に濡れる) berarti kehujanan atau basah terkena hujan."
+    },
+    {
+      "id": 77,
+      "question": "A:「このコーヒー、＿＿＿＿よ。」\nB:「そう? じゃ、もっとさとうを入れたらどう?」",
+      "options": [
+        "にがい",
+        "あまい",
+        "からい",
+        "くらい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "にがい (苦い) berarti pahit sehingga disarankan menambah gula."
+    },
+    {
+      "id": 78,
+      "question": "このはがきはきってを＿＿＿＿必要がありません。",
+      "options": [
+        "つける",
+        "おく",
+        "やく",
+        "はる"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "Untuk menempelkan prangko digunakan kata kerja はる (切手を貼る)."
+    },
+    {
+      "id": 79,
+      "question": "おゆが＿＿＿＿よ。",
+      "options": [
+        "わいた",
+        "あびた",
+        "いれた",
+        "もどった"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "おゆがわく (お湯が沸く) berarti air mendidih."
+    },
+    {
+      "id": 80,
+      "question": "A:「むすこは今度結婚するんです。」\nB:「それは＿＿＿＿ね。」",
+      "options": [
+        "いいでしょう",
+        "よろしいでしょう",
+        "いいと思いました",
+        "よかったですね"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "それはよかったですね digunakan untuk ikut berbahagia atas kabar baik lawan bicara."
+    },
+    {
+      "id": 81,
+      "question": "A:「この間のどろぼうが＿＿＿＿そうですよ。」\nB:「よかったですね。」",
+      "options": [
+        "にげた",
+        "ぬすんだ",
+        "とった",
+        "つかまった"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "つかまった (捕まった) berarti pencurinya sudah tertangkap."
+    },
+    {
+      "id": 82,
+      "question": "昨日、先生のお宅に＿＿＿＿。",
+      "options": [
+        "うかがいました",
+        "おっしゃいました",
+        "もうしあげました",
+        "はいけんしました"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "うかがいました adalah bentuk merendah (kenjougo) dari 行く/訪問する (berkunjung)."
+    },
+    {
+      "id": 83,
+      "question": "郵便局ですか。あの交差点を右に＿＿＿＿左側にあります。",
+      "options": [
+        "まわると",
+        "まがると",
+        "まわすと",
+        "まげると"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "右にまがる (右に曲がる) berarti belok ke kanan."
+    },
+    {
+      "id": 84,
+      "question": "いいマンションが＿＿＿＿から、今度ひっこしするんです。",
+      "options": [
+        "みつかった",
+        "さがした",
+        "たてた",
+        "あけた"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "みつかった (見つかった) berarti sudah ditemukan."
+    },
+    {
+      "id": 85,
+      "question": "A:「この牛乳、へんな＿＿＿＿がしているよ。」\nB:「ほんとうだ。くさい。」",
+      "options": [
+        "ねだん",
+        "かたち",
+        "におい",
+        "いろ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "においがする berarti tercium bau."
+    },
+    {
+      "id": 86,
+      "question": "どうしたんだろう? 鏡が＿＿＿＿。",
+      "options": [
+        "われている",
+        "うつしている",
+        "おれている",
+        "こわしている"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "われている (割れている) digunakan untuk kaca atau cermin yang pecah/retak."
+    },
+    {
+      "id": 87,
+      "question": "最近、3キロも太っちゃった。＿＿＿＿。",
+      "options": [
+        "おどろかなくちゃ",
+        "こまらなくちゃ",
+        "よろこばなくちゃ",
+        "やせなくちゃ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "やせなくちゃ berarti 'harus menurunkan berat badan / menjadi kurus'."
+    },
+    {
+      "id": 88,
+      "question": "友だちと駅で＿＿＿＿から一人でデパートに行きました。",
+      "options": [
+        "なくなって",
+        "わかれて",
+        "むかえて",
+        "まちあわせて"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "わかれる (別れる) berarti berpisah jalan."
+    },
+    {
+      "id": 89,
+      "question": "田中さんはまだ＿＿＿＿から、その経験がないんだよ。",
+      "options": [
+        "ふるい",
+        "わかい",
+        "めずらしい",
+        "きびしい"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "わかい (若い) berarti masih muda."
+    },
+    {
+      "id": 90,
+      "question": "お母さん、今度海に＿＿＿＿。",
+      "options": [
+        "もっていって",
+        "むかえにいって",
+        "おくりにいって",
+        "つれていって"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "つれていく (連れて行く) digunakan untuk mengajak orang lain pergi ke suatu tempat."
+    },
+    {
+      "id": 91,
+      "question": "あなたはこの計画について＿＿＿＿思いますか。",
+      "options": [
+        "どうやって",
+        "どう",
+        "なんで",
+        "なにが"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "どう思いますか berarti 'bagaimana pendapat Anda?'."
+    },
+    {
+      "id": 92,
+      "question": "難しい試験だったのに、＿＿＿＿がんばりましたね。",
+      "options": [
+        "よく",
+        "もっと",
+        "もう",
+        "まだ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "よくがんばりましたね berarti 'kamu sudah berusaha dengan sangat baik'."
+    },
+    {
+      "id": 93,
+      "question": "あのう、＿＿＿＿さんではありませんか。",
+      "options": [
+        "ごめんなさいが",
+        "しつれいですが",
+        "すみませんですが",
+        "わるいですが"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "しつれいですが berarti 'permisi / maaf sebelumnya'."
+    },
+    {
+      "id": 94,
+      "question": "コンピューターはソフトがないと＿＿＿＿。",
+      "options": [
+        "かわらない",
+        "とどかない",
+        "ふえない",
+        "うごかない"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "うごかない (動かない) berarti tidak dapat berjalan/berfungsi."
+    },
+    {
+      "id": 95,
+      "question": "田中さんは＿＿＿＿帰りましたよ。",
+      "options": [
+        "じゃあ",
+        "もうすぐ",
+        "これから",
+        "さっき"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "さっき berarti baru saja (tadi)."
+    },
+    {
+      "id": 96,
+      "question": "病気のおじさんの＿＿＿＿に行きました。",
+      "options": [
+        "おみまい",
+        "おはなし",
+        "おれい",
+        "おいわい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "おみまい (お見舞い) berarti menjenguk orang sakit."
+    },
+    {
+      "id": 97,
+      "question": "太りすぎなので、甘いものを＿＿＿＿なりません。",
+      "options": [
+        "やめなければ",
+        "やすまなければ",
+        "とまらなければ",
+        "やせなければ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "やめなければなりません berarti harus berhenti mengonsumsi makanan manis."
+    },
+    {
+      "id": 98,
+      "question": "家のすぐそばにコンビニが＿＿＿＿とても便利になった。",
+      "options": [
+        "みつけて",
+        "やって",
+        "できて",
+        "たてて"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "コンビニができて berarti minimarket baru selesai dibangun/buka."
+    },
+    {
+      "id": 99,
+      "question": "これはもういらないから、＿＿＿＿。",
+      "options": [
+        "すてます",
+        "なげます",
+        "はらいます",
+        "ひろいます"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "すてます (捨てます) berarti membuang."
+    },
+    {
+      "id": 100,
+      "question": "日本語は前より＿＿＿＿わかるようになりました。",
+      "options": [
+        "きっと",
+        "かならず",
+        "もう",
+        "ずっと"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "前よりずっと berarti jauh lebih (dipahami) dibandingkan sebelumnya."
+    },
+    {
+      "id": 101,
+      "question": "A:「味、どう?」\nB:「ちょっと塩が＿＿＿＿と思うよ。」",
+      "options": [
+        "のらない",
+        "たりない",
+        "いれたい",
+        "あまる"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "たりない (足りない) berarti kurang (garamnya kurang)."
+    },
+    {
+      "id": 102,
+      "question": "夕飯は、いつも何時ごろ＿＿＿＿。",
+      "options": [
+        "めしあがりますか",
+        "おっしゃいますか",
+        "ごちそうしますか",
+        "まいりますか"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "めしあがりますか (召し上がりますか) adalah bentuk hormat dari 食べますか."
+    },
+    {
+      "id": 103,
+      "question": "A:「母の具合がわるいんです。」\nB:「それは＿＿＿＿。お大事に。」",
+      "options": [
+        "ざんねんです",
+        "すごいです",
+        "いけませんね",
+        "すみません"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "それはいけませんね adalah ungkapan simpati saat mendengar kabar buruk/sakit."
+    },
+    {
+      "id": 104,
+      "question": "あのホテルは＿＿＿＿しないと泊まれませんよ。",
+      "options": [
+        "けいかく",
+        "よてい",
+        "じゅんび",
+        "よやく"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "よやく (予約) berarti reservasi atau pemesanan."
+    },
+    {
+      "id": 105,
+      "question": "A:「すみません。部長のカップをわってしまいました。」\nB:「ああ、そう…。＿＿＿＿。」",
+      "options": [
+        "ごめんなさい",
+        "しかたがないね",
+        "だめになったよ",
+        "あぶないよ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "しかたがないね berarti 'mau bagaimana lagi / sudahlah'."
+    },
+    {
+      "id": 106,
+      "question": "A:「いっしょに行ってくださいますか。」\nB:「ええ、＿＿＿＿。」",
+      "options": [
+        "よろこんで",
+        "たのしんで",
+        "わすれないで",
+        "おかげさま"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ええ、よろこんで berarti 'ya, dengan senang hati'."
+    },
+    {
+      "id": 107,
+      "question": "これは、ずいぶん＿＿＿＿の話です。",
+      "options": [
+        "ひさしぶり",
+        "このあいだ",
+        "むかし",
+        "このごろ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ずいぶんむかしの話 berarti cerita yang sudah sangat lama (masa lampau)."
+    },
+    {
+      "id": 108,
+      "question": "＿＿＿＿しないでめしあがってください。",
+      "options": [
+        "けっこう",
+        "えんりょ",
+        "そんけい",
+        "ていねい"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "えんりょしないで (遠慮しないで) berarti jangan sungkan."
+    },
+    {
+      "id": 109,
+      "question": "＿＿＿＿日本語が話せませんでした。",
+      "options": [
+        "はじめは",
+        "はじめて",
+        "はじめに",
+        "はじまって"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "はじめは berarti pada awalnya."
+    },
+    {
+      "id": 110,
+      "question": "＿＿＿＿だめでしたか。残念です。",
+      "options": [
+        "やっぱり",
+        "やっと",
+        "きっと",
+        "かならず"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "やっぱり berarti ternyata memang (sesuai dugaan)."
+    },
+    {
+      "id": 111,
+      "question": "＿＿＿＿ください。この病気はすぐになおりますよ。",
+      "options": [
+        "びっくりして",
+        "おどろいて",
+        "しんぱいしないで",
+        "あんしんして"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "しんぱいしないでください berarti 'jangan khawatir'."
+    },
+    {
+      "id": 112,
+      "question": "この答えは本当に＿＿＿＿でしょうか。",
+      "options": [
+        "ただしい",
+        "やさしい",
+        "あう",
+        "ちょうどいい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ただしい (正しい) berarti benar."
+    },
+    {
+      "id": 113,
+      "question": "急がないと会議に＿＿＿＿よ。",
+      "options": [
+        "おそくなります",
+        "おくれます",
+        "まてません",
+        "まにあいます"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "会議におくれる (遅れる) berarti terlambat rapat."
+    },
+    {
+      "id": 114,
+      "question": "田中さん、＿＿＿＿よく遅刻しますね。",
+      "options": [
+        "さいきん",
+        "さっき",
+        "しばらく",
+        "こんど"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "さいきん (最近) berarti akhir-akhir ini."
+    },
+    {
+      "id": 115,
+      "question": "では、明日の4時ごろ事務所で＿＿＿＿。",
+      "options": [
+        "ごらんになります",
+        "おいでになります",
+        "おまちしています",
+        "いらっしゃいます"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おまちしています (お待ちしています) berarti 'saya tunggu di kantor'."
+    },
+    {
+      "id": 116,
+      "question": "動物を＿＿＿＿いけません。",
+      "options": [
+        "こわしては",
+        "しんでは",
+        "なくしては",
+        "いじめては"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "いじめる berarti menyiksa atau mengganggu."
+    },
+    {
+      "id": 117,
+      "question": "＿＿＿＿さむくなっていますね。",
+      "options": [
+        "だいたい",
+        "たいてい",
+        "ずいぶん",
+        "きっと"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ずいぶん berarti cukup/sangat (cuaca sudah menjadi cukup dingin)."
+    },
+    {
+      "id": 118,
+      "question": "今日は、一日＿＿＿＿雨がふっていました。",
+      "options": [
+        "かん",
+        "ちゅう",
+        "くらい",
+        "じゅう"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "一日じゅう (一日中) berarti sepanjang hari."
+    },
+    {
+      "id": 119,
+      "question": "A:「先月は、ありがとうございました。」\nB:「＿＿＿＿。」",
+      "options": [
+        "おかげさま",
+        "こちらこそ",
+        "おきのどくに",
+        "ごめんください"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "こちらこそ berarti 'sama-sama / saya juga berterima kasih'."
+    },
+    {
+      "id": 120,
+      "question": "A:「ごはん、まだ?」\nB:「あとちょっとで＿＿＿＿よ。」",
+      "options": [
+        "うまい",
+        "やれる",
+        "できる",
+        "あがる"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "あとちょっとでできるよ berarti 'sebentar lagi matang/siap'."
+    }
+  ]
+}

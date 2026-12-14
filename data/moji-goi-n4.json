@@ -1,0 +1,219 @@
+{
+  "title": "Moji Goi N4 — Mondai 1 & 2",
+  "level": "N4",
+  "category": "Moji Goi",
+  "source": "Moji Goi N4.pdf, Mondai 1 and Mondai 2",
+  "totalQuestions": 15,
+  "questions": [
+    {
+      "id": 1,
+      "mondai": "Mondai 1",
+      "question": "あした、試験が あります。",
+      "options": [
+        "じけん",
+        "しけん",
+        "じっけん",
+        "しっけん"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "試験 の読み方は「しけん」です。"
+    },
+    {
+      "id": 2,
+      "mondai": "Mondai 1",
+      "question": "つぎの 電車は 特急です。",
+      "options": [
+        "とくきゅう",
+        "とくきゅ",
+        "とっきゅう",
+        "とっきゅ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "特急 の読み方は「とっきゅう」です。"
+    },
+    {
+      "id": 3,
+      "mondai": "Mondai 1",
+      "question": "きのうの 昼間は 出かけていました。",
+      "options": [
+        "ひるかん",
+        "ちゅうかん",
+        "ちゅうま",
+        "ひるま"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "昼間 の読み方は「ひるま」です。"
+    },
+    {
+      "id": 4,
+      "mondai": "Mondai 1",
+      "question": "あの 店員に きいてみましょう。",
+      "options": [
+        "てんいん",
+        "てんにん",
+        "みせいん",
+        "みせにん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "店員 の読み方は「てんいん」です。"
+    },
+    {
+      "id": 5,
+      "mondai": "Mondai 1",
+      "question": "わたしは しょうらい 医者に なりたいです。",
+      "options": [
+        "いさ",
+        "いしゃ",
+        "いっしゃ",
+        "いっさ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "医者 の読み方は「いしゃ」です。"
+    },
+    {
+      "id": 6,
+      "mondai": "Mondai 1",
+      "question": "この 花の 名前を しっていますか。",
+      "options": [
+        "はな",
+        "くさ",
+        "あな",
+        "ちゃ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "花 の読み方は「はな」です。"
+    },
+    {
+      "id": 7,
+      "mondai": "Mondai 1",
+      "question": "夕飯までに 家に かえります。",
+      "options": [
+        "ゆうはん",
+        "ゆはん",
+        "ばんごはん",
+        "ばんはん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "夕飯 の読み方は「ゆうはん」です。"
+    },
+    {
+      "id": 8,
+      "mondai": "Mondai 1",
+      "question": "きょうは 暑いですね。",
+      "options": [
+        "はやい",
+        "さむい",
+        "あつい",
+        "おそい"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "暑い の読み方は「あつい」です。"
+    },
+    {
+      "id": 9,
+      "mondai": "Mondai 1",
+      "question": "車が たくさん 通っています。",
+      "options": [
+        "わたって",
+        "はしって",
+        "とおって",
+        "とまって"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "通って の読み方は「とおって」です。"
+    },
+    {
+      "id": 10,
+      "mondai": "Mondai 2",
+      "question": "ゆうべ 近じょで 火事が ありました。",
+      "options": [
+        "家事",
+        "家字",
+        "火事",
+        "火字"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "火事 の書き方は「火事」です。"
+    },
+    {
+      "id": 11,
+      "mondai": "Mondai 2",
+      "question": "にもつを すぐに おくってください。",
+      "options": [
+        "近って",
+        "送って",
+        "運って",
+        "返って"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "おくって は「送って」と書きます。"
+    },
+    {
+      "id": 12,
+      "mondai": "Mondai 2",
+      "question": "スピーチは みじかい ほうが いいです。",
+      "options": [
+        "短い",
+        "長い",
+        "遠い",
+        "高い"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "みじかい は「短い」と書きます。"
+    },
+    {
+      "id": 13,
+      "mondai": "Mondai 2",
+      "question": "かいじょうは どこですか。",
+      "options": [
+        "合場",
+        "会所",
+        "開場",
+        "会場"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "かいじょう は「会場」と書きます。"
+    },
+    {
+      "id": 14,
+      "mondai": "Mondai 2",
+      "question": "駅まで あるきました。",
+      "options": [
+        "走きました",
+        "歩きました",
+        "赤きました",
+        "美きました"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "あるきました は「歩きました」と書きます。"
+    },
+    {
+      "id": 15,
+      "mondai": "Mondai 2",
+      "question": "この 国は もりが たくさん あります。",
+      "options": [
+        "林",
+        "地",
+        "森",
+        "海"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "もり は「森」と書きます。"
+    }
+  ]
+}

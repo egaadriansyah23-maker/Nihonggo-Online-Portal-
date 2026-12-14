@@ -76,6 +76,37 @@ body.exam-mode .wrap{margin-top:14px}
 .note{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:10px 14px;font-size:13.5px;margin-top:10px;line-height:1.6}
 .wr{border-top:1px solid #e5eaf2;padding:14px 0;font-size:14px;line-height:1.7}.wr .qq{font-weight:700;font-size:16px;white-space:pre-line}
 .wr .you{color:#dc2626}.wr .right{color:#16a34a;font-weight:700}
+.chart{margin-top:16px;background:#f8fafc;border:1px solid #e5eaf2;border-radius:14px;padding:14px 16px}
+.chart h3{margin:0 0 12px;font-size:15px}
+.crow{margin-bottom:12px}.clab{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;margin-bottom:5px}
+.ctrack{position:relative;height:14px;background:#e5eaf2;border-radius:99px}
+.ctrack i{display:block;height:100%;border-radius:99px}
+.ctrack i.ok{background:#16a34a}.ctrack i.no{background:#f59e0b}
+.ctrack em{position:absolute;top:-4px;bottom:-4px;width:2px;background:#172554}
+.jcard{background:#fff;border:1px solid #dbe3f0;border-radius:18px;padding:18px;margin:6px 0 16px}
+.jhead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid #e5eaf2;padding-bottom:10px;font-size:14px}
+.jhead span{color:#64748b}
+.jwho{display:flex;align-items:center;gap:14px;margin:14px 0}
+.jph{width:72px;height:72px;border-radius:12px;object-fit:cover;border:1px solid #dbe3f0;flex:none}
+.jini{display:grid;place-items:center;background:#eef2ff;color:#1d4ed8;font-size:28px;font-weight:800}
+.jname{font-size:18px;font-weight:800}
+.jinfo{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 14px}
+.jinfo dt{font-size:12px;color:#64748b}.jinfo dd{margin:2px 0 0;font-weight:700;font-size:14px}
+.jscore{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.jscore>div>span{font-size:13px;color:#64748b}
+.jbig{font-size:40px;font-weight:800;color:#172554;line-height:1.1}.jbig small{font-size:15px;color:#64748b;margin-left:4px}
+.jlvl{padding:8px 16px;border-radius:99px;font-weight:800;font-size:14px}
+.jlvl.ok{background:#dcfce7;color:#166534}.jlvl.no{background:#fee2e2;color:#991b1b}
+.jscale{margin:18px 0 6px}
+.jtrack{position:relative;height:16px;border-radius:99px;background:linear-gradient(90deg,#fecaca,#fde68a 55%,#bbf7d0);}
+.jtrack i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:#2563eb;opacity:.35}
+.jtrack b{position:absolute;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:#172554;border:3px solid #fff;box-shadow:0 1px 4px #0003}
+.jtrack em{position:absolute;top:-5px;bottom:-5px;width:2px;background:#172554}
+.jticks{position:relative;height:18px;font-size:12px;color:#64748b;margin-top:4px}
+.jticks span{position:absolute;transform:translateX(-50%)}
+.jticks span:first-child{transform:none}.jticks span:last-child{transform:translateX(-100%)}
+.jfoot{margin-top:10px;font-size:13px}
+@media(max-width:520px){.jinfo{grid-template-columns:1fr}}
 footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px}
 @media(max-width:520px){.modes{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
 </style>
@@ -204,6 +235,7 @@ let mode = "latihan", count = 0;
 let list = [], idx = 0, score = 0, wrongs = [], locked = false;
 // ujian
 let ex = null, examActive = false, timerId = null, lastViol = 0, fsEntered = false;
+let me = null;   // akun yang sedang login (nama, email, foto)
 // penyimpanan ke Firestore (dipantau admin)
 let booted = false, syncTimer = null, syncTarget = null, practiceAnswers = {};
 
@@ -340,6 +372,34 @@ function choose(i) {
 $("opts").addEventListener("click", e => { const b = e.target.closest(".opt"); if (b) choose(+b.dataset.i); });
 $("nextBtn").addEventListener("click", () => { if (idx + 1 < list.length) { idx++; render(); window.scrollTo(0, 0); } else finishPractice(); });
 
+/* ---------- kartu hasil simulasi ujian ---------- */
+function resultCard(c, n, used) {
+  const pct = n ? Math.round(c / n * 100) : 0;
+  const pass = pct >= PASS_PCT;
+  const name = (me && me.displayName) || "Peserta";
+  const email = (me && me.email) || "";
+  const photo = me && me.photoURL
+    ? `<img class="jph" src="${esc(me.photoURL)}" alt="Foto peserta" referrerpolicy="no-referrer">`
+    : `<div class="jph jini">${esc(name.charAt(0).toUpperCase())}</div>`;
+  const when = new Date().toLocaleString("id-ID", { dateStyle: "long", timeStyle: "short" });
+  return `<div class="jcard">
+    <div class="jhead"><b>Hasil Simulasi Ujian</b><span>${esc(when)}</span></div>
+    <div class="jwho">${photo}<div><div class="jname">${esc(name)}</div><div class="muted">${esc(email)}</div></div></div>
+    <dl class="jinfo">
+      <div><dt>Nama soal</dt><dd>${esc(deckTitle)}</dd></div>
+      <div><dt>Jumlah soal</dt><dd>${n}</dd></div>
+      <div><dt>Waktu terpakai</dt><dd>${fmtTime(used)}</dd></div>
+    </dl>
+    <div class="jscore"><div><span>Total nilai</span><div class="jbig">${pct}<small>/ 100</small></div></div>
+      <div class="jlvl ${pass ? "ok" : "no"}">${pass ? "LULUS" : "BELUM LULUS"}</div></div>
+    <div class="jscale">
+      <div class="jtrack"><i style="width:${pct}%"></i><b style="left:${pct}%"></b><em style="left:${PASS_PCT}%"></em></div>
+      <div class="jticks"><span style="left:0%">0</span><span style="left:${PASS_PCT}%">${PASS_PCT}</span><span style="left:100%">100</span></div>
+    </div>
+    <div class="muted jfoot">Garis tegak = batas lulus ${PASS_PCT}. ${c} dari ${n} soal benar.</div>
+  </div>`;
+}
+
 /* ---------- hasil (dipakai kedua mode) ---------- */
 function showResult(opts) {
   const total = list.length, pct = Math.round(score / total * 100);
@@ -472,7 +532,8 @@ function finishExam(reason) {
       <div class="stat"><b>${c}</b><span>Benar</span></div><div class="stat"><b>${w}</b><span>Salah</span></div>
       <div class="stat"><b>${b}</b><span>Kosong</span></div><div class="stat"><b>${fmtTime(used)}</b><span>Waktu terpakai</span></div></div>` +
     (reason ? `<div class="note">ℹ️ Ujian dikumpulkan otomatis: ${esc(reason)}</div>` : "") +
-    (ex.viol ? `<div class="note">Pelanggaran tercatat: ${ex.viol} (pindah tab/jendela, keluar layar penuh, atau memuat ulang).</div>` : "");
+    (ex.viol ? `<div class="note">Pelanggaran tercatat: ${ex.viol} (pindah tab/jendela, keluar layar penuh, atau memuat ulang).</div>` : "") +
+    resultCard(c, n, used);
   showResult({ title: "Hasil Simulasi Ujian", verdict: true, statsHtml: stats });
   const pct = Math.round(c / n * 100);
   finalSave(examPayload(ex, { status: "completed", completed: true,
@@ -519,6 +580,7 @@ document.addEventListener("keydown", e => {
 function boot() {
   const run = () => window.cloud.onUser(user => {
     if (!user) { if (examActive) return; booted = false; show("login"); return; }
+    me = user;
     $("who").textContent = "Masuk sebagai " + (user.displayName || user.email || "peserta");
     if (!booted) { booted = true; load(); }
   });

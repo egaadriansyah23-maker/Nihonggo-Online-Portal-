@@ -26,6 +26,10 @@ tr:last-child td{border-bottom:0}.pill{display:inline-block;padding:5px 9px;bord
 .empty{padding:20px;text-align:center;color:var(--muted)}
 footer{text-align:center;color:var(--muted);font-size:12px;margin-top:25px}
 @media(max-width:600px){.wrap{padding:16px 11px 35px}h1{font-size:21px}.stat-value{font-size:24px}}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0}
+.toolbar input{flex:1;min-width:220px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+.toolbar button{white-space:nowrap}
+.toolbar select{padding:11px 13px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
 </style>
 </head>
 <body>
@@ -47,23 +51,28 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:25px}
       <div class="card"><div class="stat-label">Total peserta terdaftar</div><div class="stat-value" id="statUsers">0</div></div>
       <div class="card"><div class="stat-label">Data progres tersimpan</div><div class="stat-value" id="statAttempts">0</div></div>
       <div class="card"><div class="stat-label">Total jawaban terisi</div><div class="stat-value" id="statAnswered">0</div></div>
-      <div class="card"><div class="stat-label">Riwayat ujian</div><div class="stat-value" id="statHistory">0</div></div>
+      <div class="card"><div class="stat-label">Riwayat latihan &amp; ujian</div><div class="stat-value" id="statHistory">0</div></div>
+    </div>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Cari nama, email, atau soal…" aria-label="Cari peserta">
+      <select id="modeFilter" aria-label="Filter mode"><option value="">Semua mode</option><option value="practice">Latihan</option><option value="exam">Simulasi ujian</option></select>
+      <button id="exportBtn" class="secondary">Ekspor riwayat (CSV)</button>
     </div>
     <section class="panel">
       <h2>Progres peserta</h2>
-      <div class="table-wrap"><table><thead><tr><th>Nama peserta</th><th>Bab</th><th>Mode</th><th>Terjawab</th><th>Status</th><th>Pembaruan</th><th>Detail</th></tr></thead><tbody id="attemptRows"></tbody></table></div>
+      <div class="table-wrap"><table><thead><tr><th>Nama peserta</th><th>Soal</th><th>Mode</th><th>Terjawab</th><th>Pelanggaran</th><th>Status</th><th>Pembaruan</th><th>Detail</th></tr></thead><tbody id="attemptRows"></tbody></table></div>
       <div id="attemptEmpty" class="empty hidden">Belum ada data progres.</div>
     </section>
     <section id="detailPanel" class="panel hidden">
       <div class="detail-head"><div><h2>Detail jawaban peserta</h2><div id="detailTitle" class="muted"></div></div><button id="closeDetail" class="secondary">Tutup detail</button></div>
-      <p class="muted">Huruf pilihan mengikuti penyimpanan jawaban: 0 = A, 1 = B, 2 = C, 3 = D.</p>
-      <div class="table-wrap"><table style="min-width:300px"><thead><tr><th>Nomor soal</th><th>Jawaban peserta</th></tr></thead><tbody id="answerRows"></tbody></table></div>
+      <p class="muted">Teks soal diambil dari file soal di folder data. Pilihan A = 1, B = 2, C = 3, D = 4.</p>
+      <div class="table-wrap"><table style="min-width:760px"><thead><tr><th>Nomor</th><th>Soal</th><th>Jawaban peserta</th><th>Jawaban benar</th><th>Hasil</th></tr></thead><tbody id="answerRows"></tbody></table></div>
       <div id="answerEmpty" class="empty hidden">Belum ada jawaban yang tersimpan.</div>
     </section>
     <section class="panel">
-      <h2>Rekap nilai ujian</h2>
-      <p class="muted">Setiap baris menunjukkan satu percobaan ujian yang selesai. Riwayat lama yang belum memiliki data nilai akan ditandai dengan "—".</p>
-      <div class="table-wrap"><table style="min-width:900px"><thead><tr><th>Nama peserta</th><th>Bab</th><th>Benar</th><th>Salah</th><th>Kosong</th><th>Nilai</th><th>Waktu pengerjaan</th></tr></thead><tbody id="historyRows"></tbody></table></div>
+      <h2>Riwayat latihan dan ujian</h2>
+      <p class="muted">Setiap baris adalah satu latihan atau ujian yang sudah selesai. Data lama yang belum punya kolom tertentu ditandai dengan "—".</p>
+      <div class="table-wrap"><table style="min-width:1100px"><thead><tr><th>Nama peserta</th><th>Soal</th><th>Mode</th><th>Benar</th><th>Salah</th><th>Kosong</th><th>Nilai</th><th>Lulus</th><th>Pelanggaran</th><th>Durasi</th><th>Waktu selesai</th></tr></thead><tbody id="historyRows"></tbody></table></div>
       <div id="historyEmpty" class="empty hidden">Belum ada riwayat pengerjaan.</div>
     </section>
     <footer>Nihonggo Online Portal · Dashboard administrator</footer>
@@ -88,7 +97,22 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
 const $ = id => document.getElementById(id);
-let attemptsCache = [];
+let attemptsCache = [], attemptsView = [], historyCache = [], historyView = [];
+
+function modeLabel(m) { return m === "exam" ? "Simulasi ujian" : m === "practice" ? "Latihan" : (m || "-"); }
+function statusLabel(s) { return ({ practice: "Latihan", completed: "Selesai", in_progress: "Berlangsung" })[s] || s || "-"; }
+function durText(sec) {
+  if (sec == null) return "—";
+  const m = Math.floor(sec / 60), d = sec % 60;
+  return m + ":" + String(d).padStart(2, "0");
+}
+function matches(d) {
+  const mf = $("modeFilter").value;
+  if (mf && d.mode !== mf) return false;
+  const t = ($("search").value || "").trim().toLowerCase();
+  if (!t) return true;
+  return [d.displayName, d.email, deckLabel(d)].some(x => String(x || "").toLowerCase().includes(t));
+}
 
 function safe(value) {
   return String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -102,6 +126,10 @@ function chapterText(v) {
   const s = String(v || "-");
   return /^bab/i.test(s) ? s.replace(/^bab/i,"Bab ") : s;
 }
+function deckLabel(d) {
+  // Data baru menyimpan deckTitle; data lama hanya punya chapter (bab1, bab2).
+  return d?.deckTitle || chapterText(d?.chapter);
+}
 function answerLetter(value) {
   // Data answers menyimpan indeks pilihan mulai dari nol: 0=A, 1=B, 2=C, 3=D.
   const n = Number(value);
@@ -113,33 +141,96 @@ function getAnswers(data) {
   if (raw && typeof raw === "object") return Object.entries(raw).sort((a,b)=>Number(a[0])-Number(b[0]));
   return [];
 }
-function showDetail(data) {
+const deckCache = {};
+function deckFile(d) {
+  if (d.deckId) return d.deckId;
+  const c = String(d.chapter || "");
+  return /^bab\d+$/.test(c) ? c.replace(/^bab(\d+)$/, "bab-$1") : c;   // data lama: bab1 -> bab-1
+}
+async function loadDeck(id) {
+  if (!id || !/^[a-z0-9-]+$/.test(id)) return null;
+  if (!(id in deckCache)) {
+    try {
+      const r = await fetch("data/" + id + ".json", { cache: "no-cache" });
+      deckCache[id] = r.ok ? ((await r.json()).questions || []) : null;
+    } catch (e) { deckCache[id] = null; }
+  }
+  return deckCache[id];
+}
+function multiline(text) { return safe(text).replace(/\n/g, "<br>").replace(/\[([^\]]+)\]/g, "<u>$1</u>"); }
+async function showDetail(data) {
   $("detailPanel").classList.remove("hidden");
-  $("detailTitle").textContent = `${data.displayName || "Peserta"} · ${chapterText(data.chapter)} · ${data.mode || "-"}`;
+  $("detailTitle").textContent = `${data.displayName || "Peserta"} · ${deckLabel(data)} · ${modeLabel(data.mode)}`;
+  const qs = await loadDeck(deckFile(data));
+  const byId = new Map((qs || []).map(q => [String(q.id), q]));
   const rows = getAnswers(data);
-  $("answerRows").innerHTML = rows.map(([number,value]) => {
+  $("answerRows").innerHTML = rows.map(([number, value]) => {
+    const q = byId.get(String(number));
     const letter = answerLetter(value);
-    const shown = letter ? `<span class="answer-letter">${letter}</span>` : `<span class="muted">${safe(String(value))}</span>`;
-    return `<tr><td>${safe(number)}</td><td>${shown}</td></tr>`;
+    const chosen = letter ? `<span class="answer-letter">${letter}</span>` : `<span class="muted">${safe(String(value))}</span>`;
+    if (!q) return `<tr><td>${safe(number)}</td><td class="muted">Teks soal tidak ditemukan</td><td>${chosen}</td><td>—</td><td>—</td></tr>`;
+    const ok = Number(value) === q.answer;
+    const hasil = value == null ? "—" : ok ? '<span class="pill green">Benar</span>' : '<span class="pill orange">Salah</span>';
+    return `<tr>
+      <td>${safe(number)}</td>
+      <td style="min-width:260px">${multiline(q.question)}<div class="muted">${q.options.map((o, i) => "ABCD"[i] + ". " + safe(o)).join(" · ")}</div></td>
+      <td>${chosen}</td>
+      <td><span class="answer-letter">${"ABCD"[q.answer]}</span></td>
+      <td>${hasil}</td></tr>`;
   }).join("");
   $("answerEmpty").classList.toggle("hidden", rows.length !== 0);
-  $("detailPanel").scrollIntoView({behavior:"smooth",block:"start"});
+  $("detailPanel").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 function renderAttempts() {
-  $("attemptRows").innerHTML = attemptsCache.map((d,i) => {
+  attemptsView = attemptsCache.filter(matches);
+  $("attemptRows").innerHTML = attemptsView.map((d,i) => {
     const answered = Number(d.answeredCount ?? getAnswers(d).length ?? 0);
     const status = String(d.status || "-");
+    const done = /complet|finish|selesai/i.test(status);
     return `<tr>
       <td><strong>${safe(d.displayName || "Tanpa nama")}</strong><div class="muted">${safe(d.email || "")}</div></td>
-      <td>${safe(chapterText(d.chapter))}</td><td>${safe(d.mode || "-")}</td>
+      <td>${safe(deckLabel(d))}</td><td>${safe(modeLabel(d.mode))}</td>
       <td>${answered} / ${safe(d.totalQuestions ?? "-")}</td>
-      <td><span class="pill ${status.toLowerCase().includes("finish") || status.toLowerCase().includes("selesai") ? "green" : "orange"}">${safe(status)}</span></td>
+      <td>${d.violations == null ? "—" : safe(d.violations)}</td>
+      <td><span class="pill ${done ? "green" : "orange"}">${safe(statusLabel(status))}</span></td>
       <td>${safe(dateText(d.updatedAt))}</td>
       <td><button class="detailBtn" data-index="${i}">Lihat</button></td>
     </tr>`;
   }).join("");
-  $("attemptEmpty").classList.toggle("hidden", attemptsCache.length !== 0);
-  document.querySelectorAll(".detailBtn").forEach(btn => btn.addEventListener("click", () => showDetail(attemptsCache[Number(btn.dataset.index)])));
+  $("attemptEmpty").classList.toggle("hidden", attemptsView.length !== 0);
+  document.querySelectorAll(".detailBtn").forEach(btn => btn.addEventListener("click", () => showDetail(attemptsView[Number(btn.dataset.index)])));
+}
+function renderHistory() {
+  historyView = historyCache.filter(matches);
+  $("historyRows").innerHTML = historyView.map(d => `<tr>
+    <td><strong>${safe(d.displayName || "Tanpa nama")}</strong><div class="muted">${safe(d.email || "")}</div></td>
+    <td>${safe(deckLabel(d))}</td>
+    <td>${safe(modeLabel(d.mode))}</td>
+    <td>${d.correct == null ? "—" : safe(d.correct)}</td>
+    <td>${d.wrong == null ? "—" : safe(d.wrong)}</td>
+    <td>${d.empty == null ? "—" : safe(d.empty)}</td>
+    <td><strong>${d.percentage == null ? "—" : safe(d.percentage) + "%"}</strong></td>
+    <td>${d.mode !== "exam" || d.passed == null ? "—" : (d.passed ? '<span class="pill green">Lulus</span>' : '<span class="pill orange">Belum lulus</span>')}</td>
+    <td>${d.violations == null ? "—" : safe(d.violations)}</td>
+    <td>${safe(durText(d.durationSec))}</td>
+    <td>${safe(dateText(d.completedAt || d.createdAt || d.updatedAt))}</td>
+  </tr>`).join("");
+  $("historyEmpty").classList.toggle("hidden", historyView.length !== 0);
+}
+function exportCsv() {
+  const cell = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const head = ["Nama","Email","Soal","Mode","Benar","Salah","Kosong","Nilai","Lulus","Pelanggaran","Durasi (detik)","Waktu selesai"];
+  const lines = historyView.map(d => [
+    d.displayName, d.email, deckLabel(d), modeLabel(d.mode), d.correct, d.wrong, d.empty, d.percentage,
+    d.mode === "exam" && d.passed != null ? (d.passed ? "Lulus" : "Belum lulus") : "",
+    d.violations, d.durationSec, dateText(d.completedAt || d.createdAt || d.updatedAt)
+  ].map(cell).join(","));
+  const blob = new Blob(["\ufeff" + [head.map(cell).join(",")].concat(lines).join("\r\n")], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "riwayat-latihan-" + new Date().toISOString().slice(0, 10) + ".csv";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 async function loadData() {
   $("status").textContent = "Mengambil data dari Firestore…";
@@ -165,16 +256,8 @@ async function loadData() {
     $("statAnswered").textContent = attemptsCache.reduce((sum,d)=>sum+Number(d.answeredCount ?? getAnswers(d).length),0);
     $("statHistory").textContent = history.length;
     renderAttempts();
-    $("historyRows").innerHTML = history.map(d=>`<tr>
-      <td><strong>${safe(d.displayName || "Tanpa nama")}</strong><div class="muted">${safe(d.email || "")}</div></td>
-      <td>${safe(chapterText(d.chapter))}</td>
-      <td>${d.correct == null ? "—" : safe(d.correct)}</td>
-      <td>${d.wrong == null ? "—" : safe(d.wrong)}</td>
-      <td>${d.empty == null ? "—" : safe(d.empty)}</td>
-      <td><strong>${d.percentage == null ? "—" : safe(d.percentage) + "%"}</strong></td>
-      <td>${safe(dateText(d.completedAt || d.createdAt || d.updatedAt))}</td>
-    </tr>`).join("");
-    $("historyEmpty").classList.toggle("hidden", history.length !== 0);
+    historyCache = history;
+    renderHistory();
     $("status").textContent = `Data berhasil dimuat · diperbarui ${new Date().toLocaleTimeString("id-ID")}`;
   } catch (err) {
     console.error(err);
@@ -196,6 +279,9 @@ onAuthStateChanged(auth, user => {
   loadData();
 });
 $("refreshBtn").addEventListener("click", loadData);
+$("search").addEventListener("input", () => { renderAttempts(); renderHistory(); });
+$("modeFilter").addEventListener("change", () => { renderAttempts(); renderHistory(); });
+$("exportBtn").addEventListener("click", exportCsv);
 $("closeDetail").addEventListener("click", ()=>$("detailPanel").classList.add("hidden"));
 $("logoutBtn").addEventListener("click", async()=>{await signOut(auth);location.replace("index.html");});
 $("backBtn").addEventListener("click",()=>location.replace("index.html"));

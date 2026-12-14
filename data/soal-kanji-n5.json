@@ -1,0 +1,2844 @@
+{
+  "title": "Soal Kanji N5 (ankideck)",
+  "subtitle": "Latihan Kanji N5 - Pilih cara baca yang tepat",
+  "level": "N5",
+  "category": "Kanji",
+  "source": "Anki deck Philia Space Bahasa Indonesia Kotoba N5-N1 (N5)",
+  "totalQuestions": 218,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「お兄さん」の読み方は？",
+      "options": [
+        "おにいざん",
+        "おにいさあん",
+        "おにいっさん",
+        "おにいさん"
+      ],
+      "answer": 3,
+      "meaning": "お兄さん（おにいさん）= kakak, kakak laki-laki, pemuda",
+      "explanation": "お兄さん dibaca 「おにいさん」 yang berarti kakak; kakak laki-laki, pemuda (vokatif); sobat; kawan; laddie. Kanji: 兄 - kakak laki-laki, kakak laki-laki."
+    },
+    {
+      "id": 2,
+      "question": "「お姉さん」の読み方は？",
+      "options": [
+        "おねえっさん",
+        "おねいえさん",
+        "おねえさん",
+        "おねえざん"
+      ],
+      "answer": 2,
+      "meaning": "お姉さん（おねえさん）= kakak perempuan, nona muda, nona",
+      "explanation": "お姉さん dibaca 「おねえさん」 yang berarti kakak perempuan, nona muda (vokatif), nona (mengacu pada pelayan, dll.), nyonya (digunakan oleh geisha untuk menyebut atasan mereka), gadis yang lebih tua (tidak ada hubungan keluarga). Kanji: 姉 - kakak perempuan."
+    },
+    {
+      "id": 3,
+      "question": "「お手洗い」の読み方は？",
+      "options": [
+        "おであらい",
+        "おてあらあい",
+        "おてあらい",
+        "おってあらい"
+      ],
+      "answer": 2,
+      "meaning": "お手洗い（おてあらい）= toilet, kamar kecil, WC",
+      "explanation": "お手洗い dibaca 「おてあらい」 yang berarti toilet; kamar kecil; WC; kamar mandi. Kanji: 手 - tangan; 洗 - menyelidiki, memeriksa, mencuci."
+    },
+    {
+      "id": 4,
+      "question": "「お母さん」の読み方は？",
+      "options": [
+        "おかさん",
+        "おかあさん",
+        "おっかあさん",
+        "おがあさん"
+      ],
+      "answer": 1,
+      "meaning": "お母さん（おかあさん）= ibu",
+      "explanation": "お母さん dibaca 「おかあさん」 yang berarti (terhormat) ibu. Kanji: 母 - ibu."
+    },
+    {
+      "id": 5,
+      "question": "「お父さん」の読み方は？",
+      "options": [
+        "おどうさん",
+        "おとうさあん",
+        "おとうっさん",
+        "おとうさん"
+      ],
+      "answer": 3,
+      "meaning": "お父さん（おとうさん）= ayah",
+      "explanation": "お父さん dibaca 「おとうさん」 yang berarti (terhormat) ayah. Kanji: 父 - ayah."
+    },
+    {
+      "id": 6,
+      "question": "「お茶」の読み方は？",
+      "options": [
+        "おっちゃ",
+        "おちょ",
+        "おちゃ",
+        "おち"
+      ],
+      "answer": 2,
+      "meaning": "お茶（おちゃ）= teh, istirahat minum teh, upacara minum teh",
+      "explanation": "お茶 dibaca 「おちゃ」 yang berarti teh (usu. hijau), istirahat minum teh (di tempat kerja), upacara minum teh. Kanji: 茶 - teh."
+    },
+    {
+      "id": 7,
+      "question": "「お金」の読み方は？",
+      "options": [
+        "おっかね",
+        "おかねい",
+        "おかね",
+        "おがね"
+      ],
+      "answer": 2,
+      "meaning": "お金（おかね）= uang",
+      "explanation": "お金 dibaca 「おかね」 yang berarti uang. Kanji: 金 - emas."
+    },
+    {
+      "id": 8,
+      "question": "「一」の読み方は？",
+      "options": [
+        "いち",
+        "いっち",
+        "まいにち",
+        "いえ・うち"
+      ],
+      "answer": 0,
+      "meaning": "一（いち）= satu",
+      "explanation": "一 dibaca 「いち」 yang berarti satu. Kanji: 一 - satu, satu radikal (no.1)."
+    },
+    {
+      "id": 9,
+      "question": "「一つ」の読み方は？",
+      "options": [
+        "ぴとつ",
+        "ひっとつ",
+        "ひとうつ",
+        "ひとつ"
+      ],
+      "answer": 3,
+      "meaning": "一つ（ひとつ）= satu",
+      "explanation": "一つ dibaca 「ひとつ」 yang berarti satu. Kanji: 一 - satu, satu radikal (no.1)."
+    },
+    {
+      "id": 10,
+      "question": "「一人」の読み方は？",
+      "options": [
+        "ひとり",
+        "ひっとり",
+        "ひとうり",
+        "びとり"
+      ],
+      "answer": 0,
+      "meaning": "一人（ひとり）= satu orang",
+      "explanation": "一人 dibaca 「ひとり」 yang berarti satu orang. Kanji: 一 - satu, satu radikal (no.1); 人 - orang."
+    },
+    {
+      "id": 11,
+      "question": "「一分」の読み方は？",
+      "options": [
+        "いっぷん",
+        "いっぶん",
+        "いぷん",
+        "いっふん"
+      ],
+      "answer": 0,
+      "meaning": "一分（いっぷん）= satu menit",
+      "explanation": "一分 dibaca 「いっぷん」 yang berarti satu menit. Kanji: 一 - satu, satu radikal (no.1); 分 - 1%, peluang, derajat."
+    },
+    {
+      "id": 12,
+      "question": "「一日」の読み方は？",
+      "options": [
+        "いちにち・ついだち",
+        "いちにち・ついたあち",
+        "いちにち・ついたち",
+        "いちにち・ついたっち"
+      ],
+      "answer": 2,
+      "meaning": "一日（いちにち・ついたち）= satu hari, pertama setiap bulan",
+      "explanation": "一日 dibaca 「いちにち・ついたち」 yang berarti satu hari (いちにち), pertama setiap bulan (ついたち). Kanji: 一 - satu, satu radikal (no.1); 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 13,
+      "question": "「一月」の読み方は？",
+      "options": [
+        "ひとうつき・いちがつ",
+        "ひとつき・いちゃがつ",
+        "ひっとつき・いちがつ",
+        "ひとつき・いちがつ"
+      ],
+      "answer": 3,
+      "meaning": "一月（ひとつき・いちがつ）= satu bulan, Januari",
+      "explanation": "一月 dibaca 「ひとつき・いちがつ」 yang berarti satu bulan, Januari. Kanji: 一 - satu, satu radikal (no.1); 月 - bulan, bulan."
+    },
+    {
+      "id": 14,
+      "question": "「七」の読み方は？",
+      "options": [
+        "しち・ななあ",
+        "しち・なな",
+        "しっち・なな",
+        "しゃち・なな"
+      ],
+      "answer": 1,
+      "meaning": "七（しち・なな）= Tujuh",
+      "explanation": "七 dibaca 「しち・なな」 yang berarti Tujuh. Kanji: 七 - tujuh."
+    },
+    {
+      "id": 15,
+      "question": "「七つ」の読み方は？",
+      "options": [
+        "ななつ",
+        "ななっつ",
+        "ななあつ",
+        "ななあっつ"
+      ],
+      "answer": 0,
+      "meaning": "七つ（ななつ）= tujuh",
+      "explanation": "七つ dibaca 「ななつ」 yang berarti tujuh. Kanji: 七 - tujuh."
+    },
+    {
+      "id": 16,
+      "question": "「七分」の読み方は？",
+      "options": [
+        "ななふん",
+        "ななあふん",
+        "ななぷん",
+        "ななぶん"
+      ],
+      "answer": 0,
+      "meaning": "七分（ななふん）= tujuh menit",
+      "explanation": "七分 dibaca 「ななふん」 yang berarti tujuh menit. Kanji: 七 - tujuh; 分 - 1%, peluang, derajat."
+    },
+    {
+      "id": 17,
+      "question": "「七日」の読み方は？",
+      "options": [
+        "なのか",
+        "なのが",
+        "なのっか",
+        "なのうか"
+      ],
+      "answer": 0,
+      "meaning": "七日（なのか）= tujuh hari, hari ketujuh",
+      "explanation": "七日 dibaca 「なのか」 yang berarti tujuh hari, hari ketujuh. Kanji: 七 - tujuh; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 18,
+      "question": "「万」の読み方は？",
+      "options": [
+        "はん",
+        "せん",
+        "まえ",
+        "まん"
+      ],
+      "answer": 3,
+      "meaning": "万（まん）= sepuluh ribu",
+      "explanation": "万 dibaca 「まん」 yang berarti sepuluh ribu. Kanji: 万 - 10.000, sepuluh ribu."
+    },
+    {
+      "id": 19,
+      "question": "「三」の読み方は？",
+      "options": [
+        "ざん",
+        "さん",
+        "さんぷん",
+        "おねえさん"
+      ],
+      "answer": 1,
+      "meaning": "三（さん）= Tiga",
+      "explanation": "三 dibaca 「さん」 yang berarti Tiga. Kanji: 三 - tiga."
+    },
+    {
+      "id": 20,
+      "question": "「三つ」の読み方は？",
+      "options": [
+        "みっつ",
+        "みつ",
+        "みっか",
+        "むっつ"
+      ],
+      "answer": 0,
+      "meaning": "三つ（みっつ）= tiga",
+      "explanation": "三つ dibaca 「みっつ」 yang berarti tiga. Kanji: 三 - tiga."
+    },
+    {
+      "id": 21,
+      "question": "「三分」の読み方は？",
+      "options": [
+        "さんぶん",
+        "さんぷん",
+        "さんふん",
+        "ざんぷん"
+      ],
+      "answer": 1,
+      "meaning": "三分（さんぷん）= tiga menit",
+      "explanation": "三分 dibaca 「さんぷん」 yang berarti tiga menit. Kanji: 三 - tiga; 分 - 1%, peluang, derajat."
+    },
+    {
+      "id": 22,
+      "question": "「三日」の読み方は？",
+      "options": [
+        "みか",
+        "みっが",
+        "みっかあ",
+        "みっか"
+      ],
+      "answer": 3,
+      "meaning": "三日（みっか）= tiga hari, hari ketiga setiap bulan",
+      "explanation": "三日 dibaca 「みっか」 yang berarti tiga hari, hari ketiga setiap bulan. Kanji: 三 - tiga; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 23,
+      "question": "「上」の読み方は？",
+      "options": [
+        "うえ・っかみ・じょう",
+        "うえ・かみ・しょう",
+        "うえ・かみ・じょう",
+        "うえ・かみ・じゃう"
+      ],
+      "answer": 2,
+      "meaning": "上（うえ・かみ・じょう）= di atas",
+      "explanation": "上 dibaca 「うえ・かみ・じょう」 yang berarti di atas. Kanji: 上 - di atas, atas."
+    },
+    {
+      "id": 24,
+      "question": "「下」の読み方は？",
+      "options": [
+        "した・げい・しも",
+        "しゃた・げ・しも",
+        "した・げ・じも",
+        "した・げ・しも"
+      ],
+      "answer": 3,
+      "meaning": "下（した・げ・しも）= Di bawah",
+      "explanation": "下 dibaca 「した・げ・しも」 yang berarti Di bawah. Kanji: 下 - di bawah, turun, turun."
+    },
+    {
+      "id": 25,
+      "question": "「中」の読み方は？",
+      "options": [
+        "なか・ちゅう",
+        "なが・ちゅう",
+        "なか・ちゃう",
+        "なか・っちゅう"
+      ],
+      "answer": 0,
+      "meaning": "中（なか・ちゅう）= tengah",
+      "explanation": "中 dibaca 「なか・ちゅう」 yang berarti tengah. Kanji: 中 - tengah, dalam, dalam."
+    },
+    {
+      "id": 26,
+      "question": "「乗る」の読み方は？",
+      "options": [
+        "のる",
+        "のむ",
+        "はる",
+        "うる"
+      ],
+      "answer": 0,
+      "meaning": "乗る（のる）= untuk naik, untuk masuk, untuk mengambil",
+      "explanation": "乗る dibaca 「のる」 yang berarti untuk naik (kereta api, pesawat, bus, kapal laut, dll.); untuk masuk; untuk naik; untuk mengambil; untuk memulai, untuk melanjutkan (misalnya tumpuan kaki); untuk melangkah; untuk melompat; untuk duduk; untuk menaiki, untuk mencapai. Kanji: 乗 - papan, penghitung kendaraan, bergabung."
+    },
+    {
+      "id": 27,
+      "question": "「九」の読み方は？",
+      "options": [
+        "ぎゅう・く",
+        "きゅう・っく",
+        "きゅう・く",
+        "きう・く"
+      ],
+      "answer": 2,
+      "meaning": "九（きゅう・く）= Sembilan",
+      "explanation": "九 dibaca 「きゅう・く」 yang berarti Sembilan. Kanji: 九 - sembilan."
+    },
+    {
+      "id": 28,
+      "question": "「九つ」の読み方は？",
+      "options": [
+        "こごのつ",
+        "ここのっつ",
+        "ここうのつ",
+        "ここのつ"
+      ],
+      "answer": 3,
+      "meaning": "九つ（ここのつ）= Sembilan",
+      "explanation": "九つ dibaca 「ここのつ」 yang berarti Sembilan. Kanji: 九 - sembilan."
+    },
+    {
+      "id": 29,
+      "question": "「九分」の読み方は？",
+      "options": [
+        "きょうふん",
+        "きゅうぶん",
+        "きゅうふん",
+        "きうふん"
+      ],
+      "answer": 2,
+      "meaning": "九分（きゅうふん）= sembilan menit",
+      "explanation": "九分 dibaca 「きゅうふん」 yang berarti sembilan menit. Kanji: 九 - sembilan; 分 - 1%, peluang, derajat."
+    },
+    {
+      "id": 30,
+      "question": "「九日」の読み方は？",
+      "options": [
+        "ここうのか",
+        "こごのか",
+        "ここのっか",
+        "ここのか"
+      ],
+      "answer": 3,
+      "meaning": "九日（ここのか）= sembilan hari, hari kesembilan",
+      "explanation": "九日 dibaca 「ここのか」 yang berarti sembilan hari, hari kesembilan. Kanji: 九 - sembilan; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 31,
+      "question": "「二」の読み方は？",
+      "options": [
+        "にく",
+        "に",
+        "あに",
+        "くに"
+      ],
+      "answer": 1,
+      "meaning": "二（に）= dua",
+      "explanation": "二 dibaca 「に」 yang berarti dua. Kanji: 二 - dua, dua radikal (no. 7)."
+    },
+    {
+      "id": 32,
+      "question": "「二つ」の読み方は？",
+      "options": [
+        "ふたあつ",
+        "ぶたつ",
+        "ふたつ",
+        "ふったつ"
+      ],
+      "answer": 2,
+      "meaning": "二つ（ふたつ）= dua",
+      "explanation": "二つ dibaca 「ふたつ」 yang berarti dua. Kanji: 二 - dua, dua radikal (no. 7)."
+    },
+    {
+      "id": 33,
+      "question": "「二人」の読み方は？",
+      "options": [
+        "ぷたり",
+        "ふたり",
+        "ふったり",
+        "ふたあり"
+      ],
+      "answer": 1,
+      "meaning": "二人（ふたり）= dua orang",
+      "explanation": "二人 dibaca 「ふたり」 yang berarti dua orang. Kanji: 二 - dua, dua radikal (no. 7); 人 - orang."
+    },
+    {
+      "id": 34,
+      "question": "「二分」の読み方は？",
+      "options": [
+        "にぷん",
+        "にふん",
+        "にぶん",
+        "にっぷん"
+      ],
+      "answer": 1,
+      "meaning": "二分（にふん）= dua menit",
+      "explanation": "二分 dibaca 「にふん」 yang berarti dua menit. Kanji: 二 - dua, dua radikal (no. 7); 分 - 1%, peluang, derajat."
+    },
+    {
+      "id": 35,
+      "question": "「二十日」の読み方は？",
+      "options": [
+        "はつかあ",
+        "はつっか",
+        "はつが",
+        "はつか"
+      ],
+      "answer": 3,
+      "meaning": "二十日（はつか）= dua puluh hari, kedua puluh",
+      "explanation": "二十日 dibaca 「はつか」 yang berarti dua puluh hari, kedua puluh. Kanji: 二 - dua, dua radikal (no. 7); 十 - sepuluh; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 36,
+      "question": "「二日」の読み方は？",
+      "options": [
+        "ふつかあ",
+        "ふつか",
+        "ふっつか",
+        "ふつが"
+      ],
+      "answer": 1,
+      "meaning": "二日（ふつか）= dua hari, hari kedua setiap bulan",
+      "explanation": "二日 dibaca 「ふつか」 yang berarti dua hari, hari kedua setiap bulan. Kanji: 二 - dua, dua radikal (no. 7); 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 37,
+      "question": "「五」の読み方は？",
+      "options": [
+        "ごご",
+        "ご",
+        "えいご",
+        "ごぜん"
+      ],
+      "answer": 1,
+      "meaning": "五（ご）= Lima",
+      "explanation": "五 dibaca 「ご」 yang berarti Lima. Kanji: 五 - lima."
+    },
+    {
+      "id": 38,
+      "question": "「五つ」の読み方は？",
+      "options": [
+        "いっつつ",
+        "いつっつ",
+        "いっつっつ",
+        "いつつ"
+      ],
+      "answer": 3,
+      "meaning": "五つ（いつつ）= lima",
+      "explanation": "五つ dibaca 「いつつ」 yang berarti lima. Kanji: 五 - lima."
+    },
+    {
+      "id": 39,
+      "question": "「五分」の読み方は？",
+      "options": [
+        "ごぷん",
+        "こふん",
+        "ごぶん",
+        "ごふん"
+      ],
+      "answer": 3,
+      "meaning": "五分（ごふん）= lima menit",
+      "explanation": "五分 dibaca 「ごふん」 yang berarti lima menit. Kanji: 五 - lima; 分 - 1%, peluang, derajat."
+    },
+    {
+      "id": 40,
+      "question": "「五日」の読み方は？",
+      "options": [
+        "いつが",
+        "いつか",
+        "いつかあ",
+        "いっつか"
+      ],
+      "answer": 1,
+      "meaning": "五日（いつか）= lima hari, hari kelima",
+      "explanation": "五日 dibaca 「いつか」 yang berarti lima hari, hari kelima. Kanji: 五 - lima; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 41,
+      "question": "「人」の読み方は？",
+      "options": [
+        "ひと",
+        "ひっと",
+        "びと",
+        "ひとう"
+      ],
+      "answer": 0,
+      "meaning": "人（ひと）= orang",
+      "explanation": "人 dibaca 「ひと」 yang berarti orang. Kanji: 人 - orang."
+    },
+    {
+      "id": 42,
+      "question": "「今」の読み方は？",
+      "options": [
+        "いまあ",
+        "まん",
+        "まえ",
+        "いま"
+      ],
+      "answer": 3,
+      "meaning": "今（いま）= sekarang",
+      "explanation": "今 dibaca 「いま」 yang berarti sekarang. Kanji: 今 - sekarang."
+    },
+    {
+      "id": 43,
+      "question": "「今年」の読み方は？",
+      "options": [
+        "ことし",
+        "ことっし",
+        "ことじ",
+        "ことうし"
+      ],
+      "answer": 0,
+      "meaning": "今年（ことし）= tahun ini",
+      "explanation": "今年 dibaca 「ことし」 yang berarti tahun ini. Kanji: 今 - sekarang; 年 - penghitung tahun, tahun."
+    },
+    {
+      "id": 44,
+      "question": "「今日」の読み方は？",
+      "options": [
+        "ぎょう",
+        "きょう",
+        "きう",
+        "きゃう"
+      ],
+      "answer": 1,
+      "meaning": "今日（きょう）= Hari ini",
+      "explanation": "今日 dibaca 「きょう」 yang berarti Hari ini. Kanji: 今 - sekarang; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 45,
+      "question": "「今月」の読み方は？",
+      "options": [
+        "こんげつ",
+        "ごんげつ",
+        "こんげっつ",
+        "こんげいつ"
+      ],
+      "answer": 0,
+      "meaning": "今月（こんげつ）= bulan ini",
+      "explanation": "今月 dibaca 「こんげつ」 yang berarti bulan ini. Kanji: 今 - sekarang; 月 - bulan, bulan."
+    },
+    {
+      "id": 46,
+      "question": "「今週」の読み方は？",
+      "options": [
+        "こんしょう",
+        "こんじゅう",
+        "こんしゃう",
+        "こんしゅう"
+      ],
+      "answer": 3,
+      "meaning": "今週（こんしゅう）= minggu ini",
+      "explanation": "今週 dibaca 「こんしゅう」 yang berarti minggu ini. Kanji: 今 - sekarang; 週 - minggu."
+    },
+    {
+      "id": 47,
+      "question": "「仕事」の読み方は？",
+      "options": [
+        "しごど",
+        "しごと",
+        "しゃごと",
+        "しごっと"
+      ],
+      "answer": 1,
+      "meaning": "仕事（しごと）= bekerja, pekerjaan, bisnis",
+      "explanation": "仕事 dibaca 「しごと」 yang berarti bekerja; pekerjaan; bisnis; pekerjaan; pekerjaan; pekerjaan; tugas, pekerjaan. Kanji: 仕 - hadir, melakukan, resmi; 事 - bisnis, fakta, penting."
+    },
+    {
+      "id": 48,
+      "question": "「休み」の読み方は？",
+      "options": [
+        "やっすみ",
+        "やずみ",
+        "やすみ",
+        "やっずみ"
+      ],
+      "answer": 2,
+      "meaning": "休み（やすみ）= istirahat, liburan",
+      "explanation": "休み dibaca 「やすみ」 yang berarti istirahat, liburan. Kanji: 休 - hari libur, istirahat, pensiun."
+    },
+    {
+      "id": 49,
+      "question": "「休む」の読み方は？",
+      "options": [
+        "やっすむ",
+        "やずむ",
+        "やっずむ",
+        "やすむ"
+      ],
+      "answer": 3,
+      "meaning": "休む（やすむ）= untuk beristirahat",
+      "explanation": "休む dibaca 「やすむ」 yang berarti untuk beristirahat. Kanji: 休 - hari libur, istirahat, pensiun."
+    },
+    {
+      "id": 50,
+      "question": "「会う」の読み方は？",
+      "options": [
+        "あらう",
+        "うた",
+        "あう",
+        "うる"
+      ],
+      "answer": 2,
+      "meaning": "会う（あう）= bertemu, melihat",
+      "explanation": "会う dibaca 「あう」 yang berarti bertemu, melihat. Kanji: 会 - asosiasi, wawancara, bergabung."
+    },
+    {
+      "id": 51,
+      "question": "「会社」の読み方は？",
+      "options": [
+        "かいしゃ",
+        "がいしゃ",
+        "かいっしゃ",
+        "かいしゅ"
+      ],
+      "answer": 0,
+      "meaning": "会社（かいしゃ）= perusahaan, korporasi",
+      "explanation": "会社 dibaca 「かいしゃ」 yang berarti perusahaan, korporasi. Kanji: 会 - asosiasi, wawancara, bergabung; 社 - asosiasi, perusahaan, firma."
+    },
+    {
+      "id": 52,
+      "question": "「何」の読み方は？",
+      "options": [
+        "なん・なに",
+        "なん・なあに",
+        "おんな",
+        "ななつ"
+      ],
+      "answer": 0,
+      "meaning": "何（なん・なに）= apa",
+      "explanation": "何 dibaca 「なん・なに」 yang berarti apa. Kanji: 何 - apa."
+    },
+    {
+      "id": 53,
+      "question": "「元気」の読み方は？",
+      "options": [
+        "げんき",
+        "げんぎ",
+        "けんき",
+        "けんぎ"
+      ],
+      "answer": 0,
+      "meaning": "元気（げんき）= hidup, penuh semangat, energik",
+      "explanation": "元気 dibaca 「げんき」 yang berarti hidup; penuh semangat; energik; kuat; vital; bersemangat, sehat; Sehat; bugar; dalam keadaan sehat. Kanji: 元 - awal, masa lalu, asal; 気 - udara, atmosfer, pikiran."
+    },
+    {
+      "id": 54,
+      "question": "「兄」の読み方は？",
+      "options": [
+        "に",
+        "あに",
+        "あう",
+        "にく"
+      ],
+      "answer": 1,
+      "meaning": "兄（あに）= kakak, kakak laki-laki",
+      "explanation": "兄 dibaca 「あに」 yang berarti kakak; kakak laki-laki. Kanji: 兄 - kakak laki-laki, kakak laki-laki."
+    },
+    {
+      "id": 55,
+      "question": "「先」の読み方は？",
+      "options": [
+        "ざき",
+        "さき",
+        "さっき",
+        "さぎ"
+      ],
+      "answer": 1,
+      "meaning": "先（さき）= masa depan, sebelumnya",
+      "explanation": "先 dibaca 「さき」 yang berarti masa depan, sebelumnya. Kanji: 先 - depan, sebelumnya, masa depan."
+    },
+    {
+      "id": 56,
+      "question": "「先月」の読み方は？",
+      "options": [
+        "せんげつ",
+        "せんげいつ",
+        "せんげっつ",
+        "せんけつ"
+      ],
+      "answer": 0,
+      "meaning": "先月（せんげつ）= bulan lalu",
+      "explanation": "先月 dibaca 「せんげつ」 yang berarti bulan lalu. Kanji: 先 - depan, sebelumnya, masa depan; 月 - bulan, bulan."
+    },
+    {
+      "id": 57,
+      "question": "「先生」の読み方は？",
+      "options": [
+        "せんせ",
+        "ぜんせい",
+        "せんせい",
+        "せんぜい"
+      ],
+      "answer": 2,
+      "meaning": "先生（せんせい）= guru, dokter",
+      "explanation": "先生 dibaca 「せんせい」 yang berarti guru, dokter. Kanji: 先 - depan, sebelumnya, masa depan; 生 - kelahiran, asli, kehidupan."
+    },
+    {
+      "id": 58,
+      "question": "「入る」の読み方は？",
+      "options": [
+        "はいる・いる",
+        "ぱいる・いる",
+        "ばいる・いる",
+        "はる"
+      ],
+      "answer": 0,
+      "meaning": "入る（はいる・いる）= untuk masuk, untuk menampung",
+      "explanation": "入る dibaca 「はいる・いる」 yang berarti untuk masuk, untuk menampung. Kanji: 入 - masuk, masukkan."
+    },
+    {
+      "id": 59,
+      "question": "「入れる」の読み方は？",
+      "options": [
+        "いれいる",
+        "いれる",
+        "いきる",
+        "わすれる"
+      ],
+      "answer": 1,
+      "meaning": "入れる（いれる）= untuk memasukkan",
+      "explanation": "入れる dibaca 「いれる」 yang berarti untuk memasukkan. Kanji: 入 - masuk, masukkan."
+    },
+    {
+      "id": 60,
+      "question": "「八」の読み方は？",
+      "options": [
+        "はっち",
+        "ばち",
+        "ぱち",
+        "はち"
+      ],
+      "answer": 3,
+      "meaning": "八（はち）= delapan",
+      "explanation": "八 dibaca 「はち」 yang berarti delapan. Kanji: 八 - delapan, delapan radikal (no. 12)."
+    },
+    {
+      "id": 61,
+      "question": "「八つ」の読み方は？",
+      "options": [
+        "やつ",
+        "やっつ",
+        "みっつ",
+        "むっつ"
+      ],
+      "answer": 1,
+      "meaning": "八つ（やっつ）= delapan",
+      "explanation": "八つ dibaca 「やっつ」 yang berarti delapan. Kanji: 八 - delapan, delapan radikal (no. 12)."
+    },
+    {
+      "id": 62,
+      "question": "「八円」の読み方は？",
+      "options": [
+        "ばちえん",
+        "はちゃえん",
+        "はっちえん",
+        "はちえん"
+      ],
+      "answer": 3,
+      "meaning": "八円（はちえん）= delapan yen",
+      "explanation": "八円 dibaca 「はちえん」 yang berarti delapan yen. Kanji: 八 - delapan, delapan radikal (no. 12); 円 - lingkaran, bulat, yen."
+    },
+    {
+      "id": 63,
+      "question": "「八分」の読み方は？",
+      "options": [
+        "ぱっぷん",
+        "はっぷん",
+        "はぷん",
+        "はっぶん"
+      ],
+      "answer": 1,
+      "meaning": "八分（はっぷん）= delapan menit",
+      "explanation": "八分 dibaca 「はっぷん」 yang berarti delapan menit. Kanji: 八 - delapan, delapan radikal (no. 12); 分 - 1%, peluang, derajat."
+    },
+    {
+      "id": 64,
+      "question": "「八日」の読み方は？",
+      "options": [
+        "よか",
+        "ようっか",
+        "ようが",
+        "ようか"
+      ],
+      "answer": 3,
+      "meaning": "八日（ようか）= delapan hari, hari kedelapan setiap bulan",
+      "explanation": "八日 dibaca 「ようか」 yang berarti delapan hari, hari kedelapan setiap bulan. Kanji: 八 - delapan, delapan radikal (no. 12); 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 65,
+      "question": "「六」の読み方は？",
+      "options": [
+        "ろぐ",
+        "ろく",
+        "ろっく",
+        "ろっぐ"
+      ],
+      "answer": 1,
+      "meaning": "六（ろく）= enam",
+      "explanation": "六 dibaca 「ろく」 yang berarti enam. Kanji: 六 - enam."
+    },
+    {
+      "id": 66,
+      "question": "「六つ」の読み方は？",
+      "options": [
+        "むつ",
+        "みっつ",
+        "むっつ",
+        "よっつ"
+      ],
+      "answer": 2,
+      "meaning": "六つ（むっつ）= enam",
+      "explanation": "六つ dibaca 「むっつ」 yang berarti enam. Kanji: 六 - enam."
+    },
+    {
+      "id": 67,
+      "question": "「六分」の読み方は？",
+      "options": [
+        "ろっふん",
+        "ろっぷん",
+        "ろぷん",
+        "ろっぶん"
+      ],
+      "answer": 1,
+      "meaning": "六分（ろっぷん）= enam menit",
+      "explanation": "六分 dibaca 「ろっぷん」 yang berarti enam menit. Kanji: 六 - enam; 分 - 1%, peluang, derajat."
+    },
+    {
+      "id": 68,
+      "question": "「六日」の読み方は？",
+      "options": [
+        "むいが",
+        "むいかあ",
+        "むいか",
+        "むいっか"
+      ],
+      "answer": 2,
+      "meaning": "六日（むいか）= enam hari, hari keenam setiap bulan",
+      "explanation": "六日 dibaca 「むいか」 yang berarti enam hari, hari keenam setiap bulan. Kanji: 六 - enam; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 69,
+      "question": "「冬」の読み方は？",
+      "options": [
+        "ぷゆ",
+        "ふゆ",
+        "ぶゆ",
+        "ゆき"
+      ],
+      "answer": 1,
+      "meaning": "冬（ふゆ）= musim dingin",
+      "explanation": "冬 dibaca 「ふゆ」 yang berarti musim dingin. Kanji: 冬 - musim dingin."
+    },
+    {
+      "id": 70,
+      "question": "「出かける」の読み方は？",
+      "options": [
+        "でかける",
+        "でかあける",
+        "てかける",
+        "でかっける"
+      ],
+      "answer": 0,
+      "meaning": "出かける（でかける）= keluar",
+      "explanation": "出かける dibaca 「でかける」 yang berarti keluar. Kanji: 出 - keluar, keluar, keluar."
+    },
+    {
+      "id": 71,
+      "question": "「出す」の読み方は？",
+      "options": [
+        "だす",
+        "だっす",
+        "だず",
+        "たす"
+      ],
+      "answer": 0,
+      "meaning": "出す（だす）= untuk memadamkan",
+      "explanation": "出す dibaca 「だす」 yang berarti untuk memadamkan. Kanji: 出 - keluar, keluar, keluar."
+    },
+    {
+      "id": 72,
+      "question": "「出る」の読み方は？",
+      "options": [
+        "てる",
+        "でかける",
+        "でる",
+        "はる"
+      ],
+      "answer": 2,
+      "meaning": "出る（でる）= muncul, keluar",
+      "explanation": "出る dibaca 「でる」 yang berarti muncul, keluar. Kanji: 出 - keluar, keluar, keluar."
+    },
+    {
+      "id": 73,
+      "question": "「初めて」の読み方は？",
+      "options": [
+        "はじめいて",
+        "はじゃめて",
+        "はじめて",
+        "はじめで"
+      ],
+      "answer": 2,
+      "meaning": "初めて（はじめて）= untuk pertama kalinya, hanya setelah ... apakah itu, hanya ketika ... kamu",
+      "explanation": "初めて dibaca 「はじめて」 yang berarti untuk pertama kalinya, hanya setelah ... apakah itu ...; hanya ketika ... kamu .... Kanji: 初 - permulaan, pertama kali."
+    },
+    {
+      "id": 74,
+      "question": "「前」の読み方は？",
+      "options": [
+        "なまえ",
+        "まえ",
+        "まん",
+        "えき"
+      ],
+      "answer": 1,
+      "meaning": "前（まえ）= sebelum",
+      "explanation": "前 dibaca 「まえ」 yang berarti sebelum. Kanji: 前 - sebelumnya, di depan."
+    },
+    {
+      "id": 75,
+      "question": "「北」の読み方は？",
+      "options": [
+        "きった",
+        "きたあ",
+        "ぎた",
+        "きた"
+      ],
+      "answer": 3,
+      "meaning": "北（きた）= Utara",
+      "explanation": "北 dibaca 「きた」 yang berarti Utara. Kanji: 北 - utara."
+    },
+    {
+      "id": 76,
+      "question": "「十」の読み方は？",
+      "options": [
+        "じゅう・とお",
+        "しゅう・とお",
+        "じゃう・とお",
+        "じゅう・っとお"
+      ],
+      "answer": 0,
+      "meaning": "十（じゅう・とお）= Sepuluh",
+      "explanation": "十 dibaca 「じゅう・とお」 yang berarti Sepuluh. Kanji: 十 - sepuluh."
+    },
+    {
+      "id": 77,
+      "question": "「十日」の読み方は？",
+      "options": [
+        "とおっか",
+        "どおか",
+        "とおかあ",
+        "とおか"
+      ],
+      "answer": 3,
+      "meaning": "十日（とおか）= sepuluh hari, hari kesepuluh",
+      "explanation": "十日 dibaca 「とおか」 yang berarti sepuluh hari, hari kesepuluh. Kanji: 十 - sepuluh; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 78,
+      "question": "「千」の読み方は？",
+      "options": [
+        "せん",
+        "ぜん",
+        "せんげつ",
+        "せんせい"
+      ],
+      "answer": 0,
+      "meaning": "千（せん）= Ribu",
+      "explanation": "千 dibaca 「せん」 yang berarti Ribu. Kanji: 千 - ribu."
+    },
+    {
+      "id": 79,
+      "question": "「午前」の読み方は？",
+      "options": [
+        "こぜん",
+        "ごぜん",
+        "ごぜいん",
+        "ごせん"
+      ],
+      "answer": 1,
+      "meaning": "午前（ごぜん）= pagi",
+      "explanation": "午前 dibaca 「ごぜん」 yang berarti pagi. Kanji: 午 - 11.00-13.00, siang, tanda ketujuh zodiak Cina; 前 - sebelumnya, di depan."
+    },
+    {
+      "id": 80,
+      "question": "「午後」の読み方は？",
+      "options": [
+        "ごごう",
+        "こご",
+        "ごご",
+        "ごこ"
+      ],
+      "answer": 2,
+      "meaning": "午後（ごご）= sore",
+      "explanation": "午後 dibaca 「ごご」 yang berarti sore. Kanji: 午 - 11.00-13.00, siang, tanda ketujuh zodiak Cina; 後 - kembali, di belakang, nanti."
+    },
+    {
+      "id": 81,
+      "question": "「半」の読み方は？",
+      "options": [
+        "ぱん",
+        "はん",
+        "ばん",
+        "はっぷん"
+      ],
+      "answer": 1,
+      "meaning": "半（はん）= setengah",
+      "explanation": "半 dibaca 「はん」 yang berarti setengah. Kanji: 半 - setengah, tengah, bilangan ganjil."
+    },
+    {
+      "id": 82,
+      "question": "「南」の読み方は？",
+      "options": [
+        "みなみ",
+        "みなあみ",
+        "みみ",
+        "なつ"
+      ],
+      "answer": 0,
+      "meaning": "南（みなみ）= selatan",
+      "explanation": "南 dibaca 「みなみ」 yang berarti selatan. Kanji: 南 - selatan."
+    },
+    {
+      "id": 83,
+      "question": "「友達」の読み方は？",
+      "options": [
+        "ともうだち",
+        "ともだっち",
+        "ともだち",
+        "どもだち"
+      ],
+      "answer": 2,
+      "meaning": "友達（ともだち）= teman, pendamping",
+      "explanation": "友達 dibaca 「ともだち」 yang berarti teman; pendamping. Kanji: 友 - teman; 達 - tercapai, tiba, mencapai."
+    },
+    {
+      "id": 84,
+      "question": "「取る」の読み方は？",
+      "options": [
+        "どる",
+        "とまる",
+        "とる",
+        "とき"
+      ],
+      "answer": 2,
+      "meaning": "取る（とる）= untuk mengambil, untuk memanen, untuk mendapatkan",
+      "explanation": "取る dibaca 「とる」 yang berarti untuk mengambil; untuk mengambil; untuk memanen; untuk mendapatkan; untuk menang; memilih, mencuri, makan; untuk makan (makan), melepas (kacamata, dll.), berkompetisi (dalam sumo, kartu, dll.). Kanji: 取 - mengambil, mengambil, mengambil."
+    },
+    {
+      "id": 85,
+      "question": "「口」の読み方は？",
+      "options": [
+        "ぐち",
+        "くっち",
+        "くち",
+        "ぐっち"
+      ],
+      "answer": 2,
+      "meaning": "口（くち）= mulut, pembukaan, lubang",
+      "explanation": "口 dibaca 「くち」 yang berarti mulut, pembukaan; lubang; celah; lubang, mulut (dari botol); menyemburkan; nosel; corong, gerbang; pintu; pintu masuk; keluar, berbicara; pidato; bicara (yaitu gosip), rasa; langit-langit mulut, mulut (untuk memberi makan), pembukaan (yaitu kekosongan). Kanji: 口 - mulut."
+    },
+    {
+      "id": 86,
+      "question": "「古い」の読み方は？",
+      "options": [
+        "ぷるい",
+        "ぶるい",
+        "ふゆ",
+        "ふるい"
+      ],
+      "answer": 3,
+      "meaning": "古い（ふるい）= tua, kuno",
+      "explanation": "古い dibaca 「ふるい」 yang berarti tua (bukan orang), tua, kuno. Kanji: 古 - tua."
+    },
+    {
+      "id": 87,
+      "question": "「右」の読み方は？",
+      "options": [
+        "みき",
+        "みっき",
+        "みず",
+        "みぎ"
+      ],
+      "answer": 3,
+      "meaning": "右（みぎ）= sisi kanan",
+      "explanation": "右 dibaca 「みぎ」 yang berarti sisi kanan. Kanji: 右 - kanan."
+    },
+    {
+      "id": 88,
+      "question": "「名前」の読み方は？",
+      "options": [
+        "なまあえ",
+        "なまえ",
+        "まえ",
+        "まん"
+      ],
+      "answer": 1,
+      "meaning": "名前（なまえ）= nama",
+      "explanation": "名前 dibaca 「なまえ」 yang berarti nama. Kanji: 名 - dibedakan, nama, dicatat; 前 - sebelum, di depan."
+    },
+    {
+      "id": 89,
+      "question": "「四」の読み方は？",
+      "options": [
+        "よん・し",
+        "よん・じ",
+        "よん・っし",
+        "よん・っじ"
+      ],
+      "answer": 0,
+      "meaning": "四（よん・し）= Empat",
+      "explanation": "四 dibaca 「よん・し」 yang berarti Empat. Kanji: 四 - empat."
+    },
+    {
+      "id": 90,
+      "question": "「四つ」の読み方は？",
+      "options": [
+        "よつ",
+        "みっつ",
+        "よっつ",
+        "よっか"
+      ],
+      "answer": 2,
+      "meaning": "四つ（よっつ）= empat",
+      "explanation": "四つ dibaca 「よっつ」 yang berarti empat. Kanji: 四 - empat."
+    },
+    {
+      "id": 91,
+      "question": "「四分」の読み方は？",
+      "options": [
+        "よんぷん",
+        "よんふん",
+        "よんぶん",
+        "さんぷん"
+      ],
+      "answer": 0,
+      "meaning": "四分（よんぷん）= empat menit",
+      "explanation": "四分 dibaca 「よんぷん」 yang berarti empat menit. Kanji: 四 - empat; 分 - 1%, peluang, derajat."
+    },
+    {
+      "id": 92,
+      "question": "「四日」の読み方は？",
+      "options": [
+        "よっかあ",
+        "よっか",
+        "よか",
+        "よっが"
+      ],
+      "answer": 1,
+      "meaning": "四日（よっか）= empat hari, hari keempat setiap bulan",
+      "explanation": "四日 dibaca 「よっか」 yang berarti empat hari, hari keempat setiap bulan. Kanji: 四 - empat; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 93,
+      "question": "「国」の読み方は？",
+      "options": [
+        "ぐに",
+        "くに",
+        "に",
+        "かく"
+      ],
+      "answer": 1,
+      "meaning": "国（くに）= Negara",
+      "explanation": "国 dibaca 「くに」 yang berarti Negara. Kanji: 国 - negara."
+    },
+    {
+      "id": 94,
+      "question": "「土曜日」の読み方は？",
+      "options": [
+        "どよび",
+        "とようび",
+        "どようび",
+        "どようぴ"
+      ],
+      "answer": 2,
+      "meaning": "土曜日（どようび）= Sabtu",
+      "explanation": "土曜日 dibaca 「どようび」 yang berarti Sabtu. Kanji: 土 - Turki, bumi, tanah; 曜 - hari kerja; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 95,
+      "question": "「売る」の読み方は？",
+      "options": [
+        "うまれる",
+        "うた",
+        "あう",
+        "うる"
+      ],
+      "answer": 3,
+      "meaning": "売る（うる）= untuk menjual",
+      "explanation": "売る dibaca 「うる」 yang berarti untuk menjual. Kanji: 売 - menjual."
+    },
+    {
+      "id": 96,
+      "question": "「夏」の読み方は？",
+      "options": [
+        "なっつ",
+        "なつ",
+        "ななつ",
+        "たつ"
+      ],
+      "answer": 1,
+      "meaning": "夏（なつ）= musim panas",
+      "explanation": "夏 dibaca 「なつ」 yang berarti musim panas. Kanji: 夏 - musim panas."
+    },
+    {
+      "id": 97,
+      "question": "「外」の読み方は？",
+      "options": [
+        "そと・ほうか",
+        "そと・ほっか",
+        "そと・ほか",
+        "そと・ぼか"
+      ],
+      "answer": 2,
+      "meaning": "外（そと・ほか）= Di luar",
+      "explanation": "外 dibaca 「そと・ほか」 yang berarti Di luar. Kanji: 外 - di luar."
+    },
+    {
+      "id": 98,
+      "question": "「外国」の読み方は？",
+      "options": [
+        "がいこく",
+        "がいっこく",
+        "がいこうく",
+        "かいこく"
+      ],
+      "answer": 0,
+      "meaning": "外国（がいこく）= negara asing",
+      "explanation": "外国 dibaca 「がいこく」 yang berarti negara asing. Kanji: 外 - di luar; 国 - negara."
+    },
+    {
+      "id": 99,
+      "question": "「外国人」の読み方は？",
+      "options": [
+        "がいこぐじん",
+        "がいこうくじん",
+        "がいこくじん",
+        "がいこくじゃん"
+      ],
+      "answer": 2,
+      "meaning": "外国人（がいこくじん）= Orang asing",
+      "explanation": "外国人 dibaca 「がいこくじん」 yang berarti Orang asing. Kanji: 外 - luar; 国 - negara; 人 - orang."
+    },
+    {
+      "id": 100,
+      "question": "「多い」の読み方は？",
+      "options": [
+        "おおきい",
+        "おおい",
+        "おそい",
+        "とおい"
+      ],
+      "answer": 1,
+      "meaning": "多い（おおい）= banyak",
+      "explanation": "多い dibaca 「おおい」 yang berarti banyak. Kanji: 多 - ​​sering, banyak, banyak."
+    },
+    {
+      "id": 101,
+      "question": "「大きい」の読み方は？",
+      "options": [
+        "おおぎい",
+        "おおっきい",
+        "おおっぎい",
+        "おおきい"
+      ],
+      "answer": 3,
+      "meaning": "大きい（おおきい）= besar",
+      "explanation": "大きい dibaca 「おおきい」 yang berarti besar. Kanji: 大 - besar, besar."
+    },
+    {
+      "id": 102,
+      "question": "「大きな」の読み方は？",
+      "options": [
+        "おおっきな",
+        "おおぎな",
+        "おおきなあ",
+        "おおきな"
+      ],
+      "answer": 3,
+      "meaning": "大きな（おおきな）= besar",
+      "explanation": "大きな dibaca 「おおきな」 yang berarti besar. Kanji: 大 - besar, besar."
+    },
+    {
+      "id": 103,
+      "question": "「大人」の読み方は？",
+      "options": [
+        "おとな",
+        "おどな",
+        "おとなあ",
+        "おっとな"
+      ],
+      "answer": 0,
+      "meaning": "大人（おとな）= Dewasa",
+      "explanation": "大人 dibaca 「おとな」 yang berarti Dewasa. Kanji: 大 - besar, besar; 人 - orang."
+    },
+    {
+      "id": 104,
+      "question": "「大学」の読み方は？",
+      "options": [
+        "だいがく",
+        "だいがっく",
+        "だいがあく",
+        "たいがく"
+      ],
+      "answer": 0,
+      "meaning": "大学（だいがく）= universitas",
+      "explanation": "大学 dibaca 「だいがく」 yang berarti universitas. Kanji: 大 - besar, besar; 学 - belajar, sains, belajar."
+    },
+    {
+      "id": 105,
+      "question": "「天気」の読み方は？",
+      "options": [
+        "てんぎ",
+        "でんぎ",
+        "てんき",
+        "げんき"
+      ],
+      "answer": 2,
+      "meaning": "天気（てんき）= cuaca",
+      "explanation": "天気 dibaca 「てんき」 yang berarti cuaca. Kanji: 天 - langit, kekaisaran, langit; 気 - udara, atmosfer, pikiran."
+    },
+    {
+      "id": 106,
+      "question": "「女」の読み方は？",
+      "options": [
+        "おんなあ",
+        "おんなのこ",
+        "おんな",
+        "おとな"
+      ],
+      "answer": 2,
+      "meaning": "女（おんな）= Wanita",
+      "explanation": "女 dibaca 「おんな」 yang berarti Wanita. Kanji: 女 - wanita, wanita."
+    },
+    {
+      "id": 107,
+      "question": "「女の子」の読み方は？",
+      "options": [
+        "おんなのっこ",
+        "おんなのうこ",
+        "おんなのこ",
+        "おんなのご"
+      ],
+      "answer": 2,
+      "meaning": "女の子（おんなのこ）= Gadis",
+      "explanation": "女の子 dibaca 「おんなのこ」 yang berarti Gadis. Kanji: 女 - perempuan, wanita; 子 - 23.00-01.00, anak, tanda pertama zodiak Tiongkok."
+    },
+    {
+      "id": 108,
+      "question": "「好き」の読み方は？",
+      "options": [
+        "すぎ",
+        "すっき",
+        "すき",
+        "ずき"
+      ],
+      "answer": 2,
+      "meaning": "好き（すき）= menyukai, kesukaan, cinta",
+      "explanation": "好き dibaca 「すき」 yang berarti menyukai; kesukaan; cinta. Kanji: 好 - menyukai, menyukai sesuatu, menyenangkan."
+    },
+    {
+      "id": 109,
+      "question": "「妹」の読み方は？",
+      "options": [
+        "いもうっと",
+        "いもうど",
+        "いもうと",
+        "いもと"
+      ],
+      "answer": 2,
+      "meaning": "妹（いもうと）= adik perempuan, sayang, tunanganku",
+      "explanation": "妹 dibaca 「いもうと」 yang berarti adik perempuan, sayang (hanya untuk seorang wanita); Sayang; Sayang; tunanganku, saudara perempuan, teman. Kanji: 妹 - adik perempuan."
+    },
+    {
+      "id": 110,
+      "question": "「子」の読み方は？",
+      "options": [
+        "ねこ",
+        "おとこ",
+        "ことし",
+        "こ"
+      ],
+      "answer": 3,
+      "meaning": "子（こ）= anak, muda, wanita muda",
+      "explanation": "子 dibaca 「こ」 yang berarti anak, muda (hewan), wanita muda; geisha muda, cabang, bunga, saham baru, pemain yang bukan dealer (dalam kartu, mahjong, dll.). Kanji: 子 - 23.00-01.00, anak, tanda pertama zodiak Tiongkok."
+    },
+    {
+      "id": 111,
+      "question": "「学校」の読み方は？",
+      "options": [
+        "かっこう",
+        "がっこう",
+        "がこう",
+        "がっこ"
+      ],
+      "answer": 1,
+      "meaning": "学校（がっこう）= Sekolah",
+      "explanation": "学校 dibaca 「がっこう」 yang berarti Sekolah. Kanji: 学 - pembelajaran, sains, pembelajaran; 校 - koreksi, ujian, pencetakan."
+    },
+    {
+      "id": 112,
+      "question": "「学生」の読み方は？",
+      "options": [
+        "がくせ",
+        "がぐせい",
+        "がくっせい",
+        "がくせい"
+      ],
+      "answer": 3,
+      "meaning": "学生（がくせい）= Siswa",
+      "explanation": "学生 dibaca 「がくせい」 yang berarti Siswa. Kanji: 学 - pembelajaran, sains, studi; 生 - kelahiran, asli, kehidupan."
+    },
+    {
+      "id": 113,
+      "question": "「安い」の読み方は？",
+      "options": [
+        "やっすい",
+        "やずい",
+        "やすい",
+        "やっずい"
+      ],
+      "answer": 2,
+      "meaning": "安い（やすい）= murah, tenang",
+      "explanation": "安い dibaca 「やすい」 yang berarti murah; murah, tenang; tenang; tenang. Kanji: 安 - murah, puas, rendah."
+    },
+    {
+      "id": 114,
+      "question": "「家」の読み方は？",
+      "options": [
+        "いえ・うっち",
+        "いち",
+        "まいにち",
+        "いえ・うち"
+      ],
+      "answer": 3,
+      "meaning": "家（いえ・うち）= rumah, tempat tinggal, keluarga",
+      "explanation": "家 dibaca 「いえ・うち」 yang berarti rumah; tempat tinggal; tempat tinggal, keluarga; rumah tangga, garis keturunan; nama keluarga, rumah; rumah (milik sendiri), keluarga (seseorang); rumah tangga (seseorang). Kanji: 家 - ahli, keluarga, rumah."
+    },
+    {
+      "id": 115,
+      "question": "「寒い」の読み方は？",
+      "options": [
+        "さむい",
+        "ざむい",
+        "むいか",
+        "むずかしい"
+      ],
+      "answer": 0,
+      "meaning": "寒い（さむい）= dingin, tidak menarik, cacat",
+      "explanation": "寒い dibaca 「さむい」 yang berarti dingin (misalnya cuaca), tidak menarik (khususnya lelucon); cacat; membosankan; lemah; klise. Kanji: 寒 - dingin."
+    },
+    {
+      "id": 116,
+      "question": "「小さい」の読み方は？",
+      "options": [
+        "ちゃいさい",
+        "ちいっさい",
+        "ちいさい",
+        "ちいさあい"
+      ],
+      "answer": 2,
+      "meaning": "小さい（ちいさい）= kecil",
+      "explanation": "小さい dibaca 「ちいさい」 yang berarti kecil. Kanji: 小 - kecil, kecil."
+    },
+    {
+      "id": 117,
+      "question": "「小さな」の読み方は？",
+      "options": [
+        "ちいさな",
+        "ちいっさな",
+        "ちいさあな",
+        "ちゃいさな"
+      ],
+      "answer": 0,
+      "meaning": "小さな（ちいさな）= kecil",
+      "explanation": "小さな dibaca 「ちいさな」 yang berarti kecil. Kanji: 小 - kecil, kecil."
+    },
+    {
+      "id": 118,
+      "question": "「少し」の読み方は？",
+      "options": [
+        "すこし",
+        "すこっし",
+        "すこうし",
+        "すこじ"
+      ],
+      "answer": 0,
+      "meaning": "少し（すこし）= jumlah kecil, kecil, sedikit",
+      "explanation": "少し dibaca 「すこし」 yang berarti jumlah kecil; kecil; sedikit; sesuatu, sebentar, jarak dekat. Kanji: 少 - sedikit, sedikit."
+    },
+    {
+      "id": 119,
+      "question": "「山」の読み方は？",
+      "options": [
+        "やまあ",
+        "まん",
+        "やま",
+        "へや"
+      ],
+      "answer": 2,
+      "meaning": "山（やま）= gunung",
+      "explanation": "山 dibaca 「やま」 yang berarti gunung. Kanji: 山 - gunung."
+    },
+    {
+      "id": 120,
+      "question": "「川」の読み方は？",
+      "options": [
+        "かわ",
+        "かわあ",
+        "がわ",
+        "がわあ"
+      ],
+      "answer": 0,
+      "meaning": "川（かわ）= Sungai",
+      "explanation": "川 dibaca 「かわ」 yang berarti Sungai. Kanji: 川 - sungai, sungai atau sungai tiga tak radikal (no. 47), aliran."
+    },
+    {
+      "id": 121,
+      "question": "「左」の読み方は？",
+      "options": [
+        "ひだり",
+        "ひだあり",
+        "びだり",
+        "ぴだり"
+      ],
+      "answer": 0,
+      "meaning": "左（ひだり）= sisi kiri",
+      "explanation": "左 dibaca 「ひだり」 yang berarti sisi kiri. Kanji: 左 - kiri."
+    },
+    {
+      "id": 122,
+      "question": "「帰る」の読み方は？",
+      "options": [
+        "がえる",
+        "かえる",
+        "みえる",
+        "きえる"
+      ],
+      "answer": 1,
+      "meaning": "帰る（かえる）= untuk kembali, untuk pulang, untuk pergi",
+      "explanation": "帰る dibaca 「かえる」 yang berarti untuk kembali; untuk pulang; untuk pulang; untuk kembali, untuk pergi, untuk pulang; untuk sampai ke home plate. Kanji: 帰 - tiba di, mudik, menuju ke."
+    },
+    {
+      "id": 123,
+      "question": "「年」の読み方は？",
+      "options": [
+        "とし・ねん",
+        "とし・ねいん",
+        "とっし・ねん",
+        "としゃ・ねん"
+      ],
+      "answer": 0,
+      "meaning": "年（とし・ねん）= tahun",
+      "explanation": "年 dibaca 「とし・ねん」 yang berarti tahun. Kanji: 年 - penghitung tahun, tahun."
+    },
+    {
+      "id": 124,
+      "question": "「店」の読み方は？",
+      "options": [
+        "みぜ",
+        "みっせ",
+        "みせ",
+        "みせい"
+      ],
+      "answer": 2,
+      "meaning": "店（みせ）= toko, pembentukan, restoran",
+      "explanation": "店 dibaca 「みせ」 yang berarti toko; toko; pembentukan; restoran. Kanji: 店 - toko, toko."
+    },
+    {
+      "id": 125,
+      "question": "「後」の読み方は？",
+      "options": [
+        "あと・ご・のうち",
+        "あと・ご・のち",
+        "あっと・ご・のち",
+        "あと・こ・のち"
+      ],
+      "answer": 1,
+      "meaning": "後（あと・ご・のち）= setelahnya",
+      "explanation": "後 dibaca 「あと・ご・のち」 yang berarti setelahnya. Kanji: 後 - kembali, di belakang, nanti."
+    },
+    {
+      "id": 126,
+      "question": "「後ろ」の読み方は？",
+      "options": [
+        "うじろ",
+        "うっしろ",
+        "うしろ",
+        "うしゃろ"
+      ],
+      "answer": 2,
+      "meaning": "後ろ（うしろ）= di belakang",
+      "explanation": "後ろ dibaca 「うしろ」 yang berarti di belakang. Kanji: 後 - kembali, di belakang, nanti."
+    },
+    {
+      "id": 127,
+      "question": "「忘れる」の読み方は？",
+      "options": [
+        "わっすれる",
+        "わずれる",
+        "わすれいる",
+        "わすれる"
+      ],
+      "answer": 3,
+      "meaning": "忘れる（わすれる）= untuk melupakan, untuk pergi sembarangan, untuk dilupakan",
+      "explanation": "忘れる dibaca 「わすれる」 yang berarti untuk melupakan; untuk pergi sembarangan; untuk dilupakan; untuk melupakan; untuk melupakan (sebuah artikel). Kanji: 忘 - lupa."
+    },
+    {
+      "id": 128,
+      "question": "「忙しい」の読み方は？",
+      "options": [
+        "いそがしい",
+        "いぞがしい",
+        "いそうがしい",
+        "いそがしゃい"
+      ],
+      "answer": 0,
+      "meaning": "忙しい（いそがしい）= sibuk, gelisah, keburu",
+      "explanation": "忙しい dibaca 「いそがしい」 yang berarti sibuk; sibuk; sibuk, gelisah; keburu; gelisah. Kanji: 忙 - sibuk, sibuk, gelisah."
+    },
+    {
+      "id": 129,
+      "question": "「手」の読み方は？",
+      "options": [
+        "てんき",
+        "はじめて",
+        "おてあらい",
+        "て"
+      ],
+      "answer": 3,
+      "meaning": "手（て）= tangan, lengan, kaki depan",
+      "explanation": "手 dibaca 「て」 yang berarti tangan; lengan, kaki depan; kaki depan, pegangan, tangan; pekerja; bantuan, masalah; peduli; usaha, sarana; jalan; menipu; bergerak; teknik; pengerjaan, tangan; tulisan tangan, baik hati; jenis; semacam, tangan seseorang. Kanji: 手 - tangan."
+    },
+    {
+      "id": 130,
+      "question": "「新しい」の読み方は？",
+      "options": [
+        "あったらしい",
+        "あたらじい",
+        "あたらしい",
+        "あたらしゃい"
+      ],
+      "answer": 2,
+      "meaning": "新しい（あたらしい）= baru",
+      "explanation": "新しい dibaca 「あたらしい」 yang berarti baru. Kanji: 新 - baru."
+    },
+    {
+      "id": 131,
+      "question": "「日曜日」の読み方は？",
+      "options": [
+        "にちゃようび",
+        "にちよび",
+        "にちようび",
+        "にちようぴ"
+      ],
+      "answer": 2,
+      "meaning": "日曜日（にちようび）= Minggu",
+      "explanation": "日曜日 dibaca 「にちようび」 yang berarti Minggu. Kanji: 日 - Jepang, penghitung hari, hari; 曜 - hari kerja; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 132,
+      "question": "「映画」の読み方は？",
+      "options": [
+        "えいか",
+        "えいが",
+        "えが",
+        "えいがあ"
+      ],
+      "answer": 1,
+      "meaning": "映画（えいが）= film",
+      "explanation": "映画 dibaca 「えいが」 yang berarti film; film. Kanji: 映 - proyeksi, refleksi, refleksi; 画 - sapuan kuas, gambar."
+    },
+    {
+      "id": 133,
+      "question": "「春」の読み方は？",
+      "options": [
+        "ぱる",
+        "ばる",
+        "はしる",
+        "はる"
+      ],
+      "answer": 3,
+      "meaning": "春（はる）= musim semi, Tahun Baru, masa puncak",
+      "explanation": "春 dibaca 「はる」 yang berarti musim semi; musim semi, Tahun Baru, masa puncak (dalam kehidupan seseorang, dll.), masa remaja; pubertas, seksualitas. Kanji: 春 - musim semi (musim), musim semi."
+    },
+    {
+      "id": 134,
+      "question": "「時」の読み方は？",
+      "options": [
+        "とっき",
+        "とき",
+        "どき",
+        "とぎ"
+      ],
+      "answer": 1,
+      "meaning": "時（とき）= waktu, jam, momen",
+      "explanation": "時 dibaca 「とき」 yang berarti waktu; jam; momen, kesempatan; kasus, kebetulan; peluang; musim, waktu; usia; hari, tegang. Kanji: 時 - jam, waktu."
+    },
+    {
+      "id": 135,
+      "question": "「時々」の読み方は？",
+      "options": [
+        "ときどうき",
+        "ときどぎ",
+        "ときどっき",
+        "ときどき"
+      ],
+      "answer": 3,
+      "meaning": "時々（ときどき）= terkadang",
+      "explanation": "時々 dibaca 「ときどき」 yang berarti terkadang. Kanji: 時 - jam, waktu."
+    },
+    {
+      "id": 136,
+      "question": "「時間」の読み方は？",
+      "options": [
+        "じっかん",
+        "じかあん",
+        "じかん",
+        "しかん"
+      ],
+      "answer": 2,
+      "meaning": "時間（じかん）= Waktu",
+      "explanation": "時間 dibaca 「じかん」 yang berarti Waktu. Kanji: 時 - jam, waktu; 間 - interval, ruang."
+    },
+    {
+      "id": 137,
+      "question": "「書く」の読み方は？",
+      "options": [
+        "かっく",
+        "がく",
+        "かく",
+        "かぐ"
+      ],
+      "answer": 2,
+      "meaning": "書く（かく）= menulis",
+      "explanation": "書く dibaca 「かく」 yang berarti menulis. Kanji: 書 - menulis."
+    },
+    {
+      "id": 138,
+      "question": "「月」の読み方は？",
+      "options": [
+        "つき・げつ",
+        "つき・げっつ",
+        "つぎ・げつ",
+        "つき・げいつ"
+      ],
+      "answer": 0,
+      "meaning": "月（つき・げつ）= bulan, digunakan setelah angka atau kata tanya, Senin",
+      "explanation": "月 dibaca 「つき・げつ」 yang berarti bulan, bulan, bulan (tahun ini); digunakan setelah angka atau kata tanya (misalnya nan atau nani), Senin. Kanji: 月 - bulan, bulan."
+    },
+    {
+      "id": 139,
+      "question": "「月曜日」の読み方は？",
+      "options": [
+        "けつようび",
+        "げつようび",
+        "げっつようび",
+        "げつよび"
+      ],
+      "answer": 1,
+      "meaning": "月曜日（げつようび）= Senin",
+      "explanation": "月曜日 dibaca 「げつようび」 yang berarti Senin. Kanji: 月 - bulan, bulan; 曜 - hari kerja; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 140,
+      "question": "「木」の読み方は？",
+      "options": [
+        "とき",
+        "すき",
+        "き",
+        "えき"
+      ],
+      "answer": 2,
+      "meaning": "木（き）= pohon, kayu",
+      "explanation": "木 dibaca 「き」 yang berarti pohon, kayu. Kanji: 木 - pohon, kayu."
+    },
+    {
+      "id": 141,
+      "question": "「木曜日」の読み方は？",
+      "options": [
+        "もくようひ",
+        "もくようび",
+        "もくよび",
+        "もっくようび"
+      ],
+      "answer": 1,
+      "meaning": "木曜日（もくようび）= Kamis",
+      "explanation": "木曜日 dibaca 「もくようび」 yang berarti Kamis. Kanji: 木 - pohon, kayu; 曜 - hari kerja; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 142,
+      "question": "「本」の読み方は？",
+      "options": [
+        "ほん",
+        "ぼん",
+        "ぽん",
+        "まん"
+      ],
+      "answer": 0,
+      "meaning": "本（ほん）= buku",
+      "explanation": "本 dibaca 「ほん」 yang berarti buku. Kanji: 本 - buku, counter untuk benda berbentuk silinder panjang, utama."
+    },
+    {
+      "id": 143,
+      "question": "「来る」の読み方は？",
+      "options": [
+        "くる・ぎたる",
+        "くる・きたある",
+        "くる・っきたる",
+        "くる・きたる"
+      ],
+      "answer": 3,
+      "meaning": "来る（くる・きたる）= datang",
+      "explanation": "来る dibaca 「くる・きたる」 yang berarti datang. Kanji: 来 - menjadi, menyebabkan, datang."
+    },
+    {
+      "id": 144,
+      "question": "「来年」の読み方は？",
+      "options": [
+        "らいねいん",
+        "いっぷん",
+        "らいげつ",
+        "らいねん"
+      ],
+      "answer": 3,
+      "meaning": "来年（らいねん）= tahun depan",
+      "explanation": "来年 dibaca 「らいねん」 yang berarti tahun depan. Kanji: 来 - menjadi, menyebabkan, datang; 年 - penghitung tahun, tahun."
+    },
+    {
+      "id": 145,
+      "question": "「来月」の読み方は？",
+      "options": [
+        "らいげっつ",
+        "らいげつ",
+        "らいげいつ",
+        "らいけつ"
+      ],
+      "answer": 1,
+      "meaning": "来月（らいげつ）= bulan depan",
+      "explanation": "来月 dibaca 「らいげつ」 yang berarti bulan depan. Kanji: 来 - menjadi, menyebabkan, datang; 月 - bulan, bulan."
+    },
+    {
+      "id": 146,
+      "question": "「東」の読み方は？",
+      "options": [
+        "ひがし・あずま",
+        "ひがっし・あずま",
+        "ひがしゃ・あずま",
+        "ひがあし・あずま"
+      ],
+      "answer": 0,
+      "meaning": "東（ひがし・あずま）= timur",
+      "explanation": "東 dibaca 「ひがし・あずま」 yang berarti timur. Kanji: 東 - timur."
+    },
+    {
+      "id": 147,
+      "question": "「歌」の読み方は？",
+      "options": [
+        "うった",
+        "うだ",
+        "うたあ",
+        "うた"
+      ],
+      "answer": 3,
+      "meaning": "歌（うた）= lagu, puisi klasik Jepang, puisi modern",
+      "explanation": "歌 dibaca 「うた」 yang berarti lagu, puisi klasik Jepang (khususnya tanka), puisi modern. Kanji: 歌 - bernyanyi, lagu."
+    },
+    {
+      "id": 148,
+      "question": "「歌う」の読み方は？",
+      "options": [
+        "うたあう",
+        "うったう",
+        "うたう",
+        "うだう"
+      ],
+      "answer": 2,
+      "meaning": "歌う（うたう）= menyanyi, untuk membuat puisi, membacakan puisi",
+      "explanation": "歌う dibaca 「うたう」 yang berarti menyanyi, menyanyi (pujian seseorang dalam puisi, dll.); untuk membuat puisi; membacakan puisi. Kanji: 歌 - bernyanyi, lagu."
+    },
+    {
+      "id": 149,
+      "question": "「止まる」の読み方は？",
+      "options": [
+        "とまある",
+        "どまる",
+        "とまる",
+        "どまある"
+      ],
+      "answer": 2,
+      "meaning": "止まる（とまる）= untuk berhenti, berhenti, untuk dihentikan",
+      "explanation": "止まる dibaca 「とまる」 yang berarti untuk berhenti (bergerak); berhenti, berhenti (melakukan, bekerja, disuplai); untuk berhenti; untuk berhenti; untuk dihentikan; untuk ditangguhkan, untuk turun; untuk bertengger, untuk tetap tinggal. Kanji: 止 - berhenti, berhenti."
+    },
+    {
+      "id": 150,
+      "question": "「歩く」の読み方は？",
+      "options": [
+        "あるっく",
+        "あるぐ",
+        "あるく",
+        "あるっぐ"
+      ],
+      "answer": 2,
+      "meaning": "歩く（あるく）= berjalan",
+      "explanation": "歩く dibaca 「あるく」 yang berarti berjalan. Kanji: 歩 - counter untuk langkah, berjalan."
+    },
+    {
+      "id": 151,
+      "question": "「母」の読み方は？",
+      "options": [
+        "ぱは",
+        "ははあ",
+        "ばは",
+        "はは"
+      ],
+      "answer": 3,
+      "meaning": "母（はは）= ibu",
+      "explanation": "母 dibaca 「はは」 yang berarti ibu. Kanji: 母 - ibu."
+    },
+    {
+      "id": 152,
+      "question": "「毎日」の読み方は？",
+      "options": [
+        "まいにっち",
+        "いち",
+        "いちにち・ついたち",
+        "まいにち"
+      ],
+      "answer": 3,
+      "meaning": "毎日（まいにち）= setiap hari",
+      "explanation": "毎日 dibaca 「まいにち」 yang berarti setiap hari. Kanji: 毎 - setiap; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 153,
+      "question": "「水」の読み方は？",
+      "options": [
+        "みす",
+        "みず",
+        "みっす",
+        "みぎ"
+      ],
+      "answer": 1,
+      "meaning": "水（みず）= air",
+      "explanation": "水 dibaca 「みず」 yang berarti air. Kanji: 水 - air."
+    },
+    {
+      "id": 154,
+      "question": "「水曜日」の読み方は？",
+      "options": [
+        "すいようび",
+        "すいようぴ",
+        "すいよび",
+        "ずいようび"
+      ],
+      "answer": 0,
+      "meaning": "水曜日（すいようび）= Rabu",
+      "explanation": "水曜日 dibaca 「すいようび」 yang berarti Rabu. Kanji: 水 - air; 曜 - hari kerja; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 155,
+      "question": "「洗う」の読み方は？",
+      "options": [
+        "あらあう",
+        "あう",
+        "あたらしい",
+        "あらう"
+      ],
+      "answer": 3,
+      "meaning": "洗う（あらう）= untuk mencuci, untuk membersihkan, untuk membilas",
+      "explanation": "洗う dibaca 「あらう」 yang berarti untuk mencuci; untuk membersihkan; untuk membilas, untuk menanyakan; menyelidiki, menyucikan (hati), mencuci (misalnya pantai); untuk mencuci (misalnya dek); menyapu. Kanji: 洗 - menyelidiki, menyelidiki, mencuci."
+    },
+    {
+      "id": 156,
+      "question": "「海」の読み方は？",
+      "options": [
+        "みぎ",
+        "うた",
+        "うみ",
+        "あう"
+      ],
+      "answer": 2,
+      "meaning": "海（うみ）= laut, perairan",
+      "explanation": "海 dibaca 「うみ」 yang berarti laut; laut; perairan. Kanji: 海 - samudra, laut."
+    },
+    {
+      "id": 157,
+      "question": "「消える」の読み方は？",
+      "options": [
+        "ぎえる",
+        "かえる",
+        "みえる",
+        "きえる"
+      ],
+      "answer": 3,
+      "meaning": "消える（きえる）= untuk keluar, untuk menghilang, menghilang",
+      "explanation": "消える dibaca 「きえる」 yang berarti untuk keluar; untuk menghilang; menghilang. Kanji: 消 - meledak, membatalkan, padam."
+    },
+    {
+      "id": 158,
+      "question": "「消す」の読み方は？",
+      "options": [
+        "けっす",
+        "けず",
+        "けす",
+        "げす"
+      ],
+      "answer": 2,
+      "meaning": "消す（けす）= untuk menghapus, mencoret, mematikan listrik",
+      "explanation": "消す dibaca 「けす」 yang berarti untuk menghapus; untuk menghapus; mencoret, mematikan listrik, memadamkan; untuk memadamkan, untuk menabrak. Kanji: 消 - meledak, membatalkan, memadamkan."
+    },
+    {
+      "id": 159,
+      "question": "「火曜日」の読み方は？",
+      "options": [
+        "かようひ",
+        "かようび",
+        "かよび",
+        "かようぴ"
+      ],
+      "answer": 1,
+      "meaning": "火曜日（かようび）= Selasa",
+      "explanation": "火曜日 dibaca 「かようび」 yang berarti Selasa. Kanji: 火 - api; 曜 - hari kerja; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 160,
+      "question": "「父」の読み方は？",
+      "options": [
+        "ちっち",
+        "ちゃち",
+        "ちち",
+        "ちゃっち"
+      ],
+      "answer": 2,
+      "meaning": "父（ちち）= ayah",
+      "explanation": "父 dibaca 「ちち」 yang berarti ayah. Kanji: 父 - ayah."
+    },
+    {
+      "id": 161,
+      "question": "「犬」の読み方は？",
+      "options": [
+        "いぬ",
+        "いま",
+        "いち",
+        "ふるい"
+      ],
+      "answer": 0,
+      "meaning": "犬（いぬ）= anjing familiaris), pengintai, pecundang",
+      "explanation": "犬 dibaca 「いぬ」 yang berarti anjing (Canis (lupus) familiaris), pengintai (yaitu detektif, mata-mata, dll.), pecundang; bajingan, palsu; lebih rendah; tidak berguna; boros. Kanji: 犬 - anjing."
+    },
+    {
+      "id": 162,
+      "question": "「猫」の読み方は？",
+      "options": [
+        "ねっこ",
+        "ねこ",
+        "ねこう",
+        "ねご"
+      ],
+      "answer": 1,
+      "meaning": "猫（ねこ）= kucing, shamisen, geisha",
+      "explanation": "猫 dibaca 「ねこ」 yang berarti kucing, shamisen, geisha, gerobak dorong, penghangat tempat tidur tanah liat, alas; pasangan yang patuh dalam hubungan homoseksual, kucing. Kanji: 猫 - kucing."
+    },
+    {
+      "id": 163,
+      "question": "「生きる」の読み方は？",
+      "options": [
+        "いきる",
+        "いぎる",
+        "いっきる",
+        "いっぎる"
+      ],
+      "answer": 0,
+      "meaning": "生きる（いきる）= untuk hidup, untuk mencari nafkah, untuk bertahan hidup",
+      "explanation": "生きる dibaca 「いきる」 yang berarti untuk hidup; untuk hidup, untuk mencari nafkah; untuk bertahan hidup, untuk berlaku; untuk digunakan; berfungsi, menjadi hidup; untuk diramaikan, agar aman (dalam baseball, go, dll.). Kanji: 生 - kelahiran, asli, kehidupan."
+    },
+    {
+      "id": 164,
+      "question": "「生まれる」の読み方は？",
+      "options": [
+        "うまれいる",
+        "うまあれる",
+        "うまれる",
+        "うまあれいる"
+      ],
+      "answer": 2,
+      "meaning": "生まれる（うまれる）= dilahirkan",
+      "explanation": "生まれる dibaca 「うまれる」 yang berarti dilahirkan. Kanji: 生 - kelahiran, asli, kehidupan."
+    },
+    {
+      "id": 165,
+      "question": "「生徒」の読み方は？",
+      "options": [
+        "せいと",
+        "ぜいと",
+        "せいとう",
+        "せいっと"
+      ],
+      "answer": 0,
+      "meaning": "生徒（せいと）= murid",
+      "explanation": "生徒 dibaca 「せいと」 yang berarti murid. Kanji: 生 - kelahiran, asli, kehidupan; 徒 - kekosongan, hal yang fana, kesia-siaan."
+    },
+    {
+      "id": 166,
+      "question": "「男」の読み方は？",
+      "options": [
+        "おとっこ",
+        "おとうこ",
+        "おどこ",
+        "おとこ"
+      ],
+      "answer": 3,
+      "meaning": "男（おとこ）= Laki-laki",
+      "explanation": "男 dibaca 「おとこ」 yang berarti Laki-laki. Kanji: 男 - laki-laki."
+    },
+    {
+      "id": 167,
+      "question": "「男の子」の読み方は？",
+      "options": [
+        "おとこうのこ",
+        "おっとこのこ",
+        "おどこのこ",
+        "おとこのこ"
+      ],
+      "answer": 3,
+      "meaning": "男の子（おとこのこ）= Laki-laki",
+      "explanation": "男の子 dibaca 「おとこのこ」 yang berarti Laki-laki. Kanji: 男 - laki-laki; 子 - 23.00-01.00, anak, tanda pertama zodiak Tiongkok."
+    },
+    {
+      "id": 168,
+      "question": "「白」の読み方は？",
+      "options": [
+        "しろう",
+        "しゃろ",
+        "しろ",
+        "じろ"
+      ],
+      "answer": 2,
+      "meaning": "白（しろ）= Putih",
+      "explanation": "白 dibaca 「しろ」 yang berarti Putih. Kanji: 白 - putih."
+    },
+    {
+      "id": 169,
+      "question": "「白い」の読み方は？",
+      "options": [
+        "しろい",
+        "しゃろい",
+        "じろい",
+        "しろうい"
+      ],
+      "answer": 0,
+      "meaning": "白い（しろい）= Putih",
+      "explanation": "白い dibaca 「しろい」 yang berarti Putih. Kanji: 白 - putih."
+    },
+    {
+      "id": 170,
+      "question": "「百」の読み方は？",
+      "options": [
+        "ひゃく",
+        "びゃく",
+        "ひゅく",
+        "ひゃっく"
+      ],
+      "answer": 0,
+      "meaning": "百（ひゃく）= ratus",
+      "explanation": "百 dibaca 「ひゃく」 yang berarti ratus. Kanji: 百 - seratus."
+    },
+    {
+      "id": 171,
+      "question": "「目」の読み方は？",
+      "options": [
+        "め・もく",
+        "め・もっく",
+        "め・もうく",
+        "め・もぐ"
+      ],
+      "answer": 0,
+      "meaning": "目（め・もく）= mata, bola mata, penglihatan",
+      "explanation": "目 dibaca 「め・もく」 yang berarti mata; bola mata, penglihatan; penglihatan; penglihatan, lihat; menatap; pandangan sekilas, pengalaman, sudut pandang, jahitan; tekstur; menenun, akhiran bilangan urut, agak; -ish, pesanan, barang (revisi anggaran, dll.), counter untuk barang-barang. Kanji: 目 - perawatan, kelas, pengalaman."
+    },
+    {
+      "id": 172,
+      "question": "「私」の読み方は？",
+      "options": [
+        "わたし・わたっくし",
+        "わたしゃ・わたくし",
+        "わたし・わたくし",
+        "わたし・わあたくし"
+      ],
+      "answer": 2,
+      "meaning": "私（わたし・わたくし）= SAYA, aku",
+      "explanation": "私 dibaca 「わたし・わたくし」 yang berarti SAYA; aku. Kanji: 私 - ​​Aku, aku, pribadi."
+    },
+    {
+      "id": 173,
+      "question": "「空」の読み方は？",
+      "options": [
+        "そらあ",
+        "ぞら",
+        "ぞらあ",
+        "そら"
+      ],
+      "answer": 3,
+      "meaning": "空（そら）= langit",
+      "explanation": "空 dibaca 「そら」 yang berarti langit. Kanji: 空 - kosong, langit, kosong."
+    },
+    {
+      "id": 174,
+      "question": "「窓」の読み方は？",
+      "options": [
+        "まどう",
+        "まと",
+        "まど",
+        "まとう"
+      ],
+      "answer": 2,
+      "meaning": "窓（まど）= jendela",
+      "explanation": "窓 dibaca 「まど」 yang berarti jendela. Kanji: 窓 - panel, jendela."
+    },
+    {
+      "id": 175,
+      "question": "「立つ」の読み方は？",
+      "options": [
+        "たっつ",
+        "だつ",
+        "だっつ",
+        "たつ"
+      ],
+      "answer": 3,
+      "meaning": "立つ（たつ）= berdiri",
+      "explanation": "立つ dibaca 「たつ」 yang berarti berdiri. Kanji: 立 - tegak, bangkit, tegak."
+    },
+    {
+      "id": 176,
+      "question": "「答える」の読み方は？",
+      "options": [
+        "こだえる",
+        "こったえる",
+        "こたえる",
+        "こたあえる"
+      ],
+      "answer": 2,
+      "meaning": "答える（こたえる）= untuk menjawab, untuk membalas",
+      "explanation": "答える dibaca 「こたえる」 yang berarti untuk menjawab; untuk membalas. Kanji: 答 - jawaban, solusi."
+    },
+    {
+      "id": 177,
+      "question": "「耳」の読み方は？",
+      "options": [
+        "みなみ",
+        "みみ",
+        "みぎ",
+        "みず"
+      ],
+      "answer": 1,
+      "meaning": "耳（みみ）= telinga, pendengaran, tepi",
+      "explanation": "耳 dibaca 「みみ」 yang berarti telinga, pendengaran, tepi; kerak, tepi tenunan yg dianyam (tepi kain yang tidak berjumbai); tepi tenunan yg dianyam. Kanji: 耳 - telinga."
+    },
+    {
+      "id": 178,
+      "question": "「聞く」の読み方は？",
+      "options": [
+        "きぐ",
+        "きっく",
+        "きく",
+        "ぎく"
+      ],
+      "answer": 2,
+      "meaning": "聞く（きく）= mendengar, mendengarkan, bertanya",
+      "explanation": "聞く dibaca 「きく」 yang berarti mendengar, mendengarkan, bertanya. Kanji: 聞 - bertanya, mendengar, mendengarkan."
+    },
+    {
+      "id": 179,
+      "question": "「肉」の読み方は？",
+      "options": [
+        "にく",
+        "にっく",
+        "にぐ",
+        "にっぐ"
+      ],
+      "answer": 0,
+      "meaning": "肉（にく）= daging, tubuh fisik, ketebalan",
+      "explanation": "肉 dibaca 「にく」 yang berarti daging, daging, tubuh fisik (sebagai lawan dari roh), ketebalan, bantalan tinta. Kanji: 肉 - daging."
+    },
+    {
+      "id": 180,
+      "question": "「花」の読み方は？",
+      "options": [
+        "ぱな",
+        "はな",
+        "はなあ",
+        "ばな"
+      ],
+      "answer": 1,
+      "meaning": "花（はな）= bunga",
+      "explanation": "花 dibaca 「はな」 yang berarti bunga. Kanji: 花 - bunga."
+    },
+    {
+      "id": 181,
+      "question": "「英語」の読み方は？",
+      "options": [
+        "えいこ",
+        "えいごう",
+        "えご",
+        "えいご"
+      ],
+      "answer": 3,
+      "meaning": "英語（えいご）= Inggris",
+      "explanation": "英語 dibaca 「えいご」 yang berarti Inggris (bahasa). Kanji: 英 - Inggris, Inggris, kelopak; 語 - bahasa, ucapan, kata."
+    },
+    {
+      "id": 182,
+      "question": "「行く」の読み方は？",
+      "options": [
+        "いぐ・ゆく",
+        "いく・ゆく",
+        "いっく・ゆく",
+        "いく・ゆぐ"
+      ],
+      "answer": 1,
+      "meaning": "行く（いく・ゆく）= pergi",
+      "explanation": "行く dibaca 「いく・ゆく」 yang berarti pergi. Kanji: 行 - bertindak, bank, melaksanakan."
+    },
+    {
+      "id": 183,
+      "question": "「西」の読み方は？",
+      "options": [
+        "にっし",
+        "にじ",
+        "にし",
+        "にっじ"
+      ],
+      "answer": 2,
+      "meaning": "西（にし）= barat",
+      "explanation": "西 dibaca 「にし」 yang berarti barat. Kanji: 西 - Spanyol, barat."
+    },
+    {
+      "id": 184,
+      "question": "「見える」の読み方は？",
+      "options": [
+        "みる",
+        "かえる",
+        "きえる",
+        "みえる"
+      ],
+      "answer": 3,
+      "meaning": "見える（みえる）= untuk dilihat, untuk terlihat, untuk melihat",
+      "explanation": "見える dibaca 「みえる」 yang berarti untuk dilihat; untuk terlihat, untuk melihat; tampak; untuk tampil, datang, mendapat audiensi; untuk bertemu; untuk melihat, menghadapi (musuh); menghadapi, melayani (khususnya sebagai istri). Kanji: 見 - peluang, harapan, gagasan."
+    },
+    {
+      "id": 185,
+      "question": "「見せる」の読み方は？",
+      "options": [
+        "みっせる",
+        "みせいる",
+        "みぜる",
+        "みせる"
+      ],
+      "answer": 3,
+      "meaning": "見せる（みせる）= untuk menunjukkan",
+      "explanation": "見せる dibaca 「みせる」 yang berarti untuk menunjukkan. Kanji: 見 - peluang, harapan, ide."
+    },
+    {
+      "id": 186,
+      "question": "「見る」の読み方は？",
+      "options": [
+        "みえる",
+        "みる",
+        "みせる",
+        "みぎ"
+      ],
+      "answer": 1,
+      "meaning": "見る（みる）= untuk melihat, untuk menonton",
+      "explanation": "見る dibaca 「みる」 yang berarti untuk melihat, untuk menonton. Kanji: 見 - peluang, harapan, ide."
+    },
+    {
+      "id": 187,
+      "question": "「覚える」の読み方は？",
+      "options": [
+        "おぽえる",
+        "おぼうえる",
+        "おほえる",
+        "おぼえる"
+      ],
+      "answer": 3,
+      "meaning": "覚える（おぼえる）= untuk menghafal, untuk berkomitmen pada memori, untuk belajar dengan hati",
+      "explanation": "覚える dibaca 「おぼえる」 yang berarti untuk menghafal; untuk menghafal; untuk berkomitmen pada memori; untuk belajar dengan hati; untuk diingat; untuk mengingat, untuk belajar; untuk mengambil; untuk memperoleh, merasakan, berpikir; untuk menghormati. Kanji: 覚 - bangun, belajar, menghafal."
+    },
+    {
+      "id": 188,
+      "question": "「言う」の読み方は？",
+      "options": [
+        "いえ・うち",
+        "いく・ゆく",
+        "うたう",
+        "いう・ゆう"
+      ],
+      "answer": 3,
+      "meaning": "言う（いう・ゆう）= untuk mengatakan, untuk mengucapkan, untuk menyatakan",
+      "explanation": "言う dibaca 「いう・ゆう」 yang berarti untuk mengatakan; untuk mengucapkan; untuk menyatakan, memberi nama; untuk menelepon, untuk pergi (misalnya \"alarm berbunyi\"); membuat keributan. Kanji: 言 - katakanlah, kata."
+    },
+    {
+      "id": 189,
+      "question": "「言葉」の読み方は？",
+      "options": [
+        "こっとば",
+        "ことば",
+        "ことばあ",
+        "ごとば"
+      ],
+      "answer": 1,
+      "meaning": "言葉（ことば）= bahasa, dialek, kata",
+      "explanation": "言葉 dibaca 「ことば」 yang berarti bahasa; dialek, kata; kata-kata; frasa; ketentuan; ekspresi; komentar, pidato; (cara) berbicara. Kanji: 言 - katakanlah, kata; 葉 - bilah, penghitung benda datar, pecahan."
+    },
+    {
+      "id": 190,
+      "question": "「話」の読み方は？",
+      "options": [
+        "はなあし",
+        "はなし",
+        "はなっし",
+        "ぱなし"
+      ],
+      "answer": 1,
+      "meaning": "話（はなし）= bicara, cerita",
+      "explanation": "話 dibaca 「はなし」 yang berarti bicara, cerita. Kanji: 話 - cerita, bicara."
+    },
+    {
+      "id": 191,
+      "question": "「話す」の読み方は？",
+      "options": [
+        "はなあす",
+        "はなす",
+        "はなっす",
+        "ばなす"
+      ],
+      "answer": 1,
+      "meaning": "話す（はなす）= berbicara",
+      "explanation": "話す dibaca 「はなす」 yang berarti berbicara. Kanji: 話 - dongeng, bicara."
+    },
+    {
+      "id": 192,
+      "question": "「読む」の読み方は？",
+      "options": [
+        "のむ",
+        "よむ",
+        "むいか",
+        "よっか"
+      ],
+      "answer": 1,
+      "meaning": "読む（よむ）= membaca",
+      "explanation": "読む dibaca 「よむ」 yang berarti membaca. Kanji: 読 - membaca."
+    },
+    {
+      "id": 193,
+      "question": "「買う」の読み方は？",
+      "options": [
+        "がう",
+        "かう",
+        "かようび",
+        "かぜ・ふう"
+      ],
+      "answer": 1,
+      "meaning": "買う（かう）= untuk membeli, menilai, untuk memiliki pendapat yang tinggi",
+      "explanation": "買う dibaca 「かう」 yang berarti untuk membeli; untuk membeli, menilai; untuk memiliki pendapat yang tinggi, untuk menggerakkan; untuk memprovokasi. Kanji: 買 - beli."
+    },
+    {
+      "id": 194,
+      "question": "「赤ちゃん」の読み方は？",
+      "options": [
+        "あかちん",
+        "あかちゃん",
+        "あがちゃん",
+        "あっかちゃん"
+      ],
+      "answer": 1,
+      "meaning": "赤ちゃん（あかちゃん）= Sayang, bayi",
+      "explanation": "赤ちゃん dibaca 「あかちゃん」 yang berarti Sayang; bayi. Kanji: 赤 - merah."
+    },
+    {
+      "id": 195,
+      "question": "「走る」の読み方は？",
+      "options": [
+        "はしゃる",
+        "はっしる",
+        "はじる",
+        "はしる"
+      ],
+      "answer": 3,
+      "meaning": "走る（はしる）= berlari, melakukan perjalanan, mengemudi",
+      "explanation": "走る dibaca 「はしる」 yang berarti berlari, melakukan perjalanan (pergerakan kendaraan); mengemudi, bergegas, mundur (dari pertempuran); terbang, lari dari rumah, kawin lari, cenderung ke arah, berkedip. Kanji: 走 - lari."
+    },
+    {
+      "id": 196,
+      "question": "「足」の読み方は？",
+      "options": [
+        "あじ",
+        "あっし",
+        "あし",
+        "あっじ"
+      ],
+      "answer": 2,
+      "meaning": "足（あし）= kaki",
+      "explanation": "足 dibaca 「あし」 yang berarti kaki, kaki. Kanji: 足 - secukupnya, counter untuk sepasang alas kaki, kaki."
+    },
+    {
+      "id": 197,
+      "question": "「車」の読み方は？",
+      "options": [
+        "ぐるま",
+        "くるまあ",
+        "くるま",
+        "ぐるまあ"
+      ],
+      "answer": 2,
+      "meaning": "車（くるま）= mobil, kendaraan",
+      "explanation": "車 dibaca 「くるま」 yang berarti mobil, kendaraan. Kanji: 車 - mobil."
+    },
+    {
+      "id": 198,
+      "question": "「遅い」の読み方は？",
+      "options": [
+        "おぞい",
+        "おっそい",
+        "おそうい",
+        "おそい"
+      ],
+      "answer": 3,
+      "meaning": "遅い（おそい）= lambat, larut malam, terlalu larut",
+      "explanation": "遅い dibaca 「おそい」 yang berarti lambat, larut malam (misalnya \"larut malam\"), terlalu larut, membosankan; bodoh. Kanji: 遅 - kembali, terlambat, nanti."
+    },
+    {
+      "id": 199,
+      "question": "「道」の読み方は？",
+      "options": [
+        "みっち",
+        "みち",
+        "みぎ",
+        "くち"
+      ],
+      "answer": 1,
+      "meaning": "道（みち）= jalan, jalur, kursus",
+      "explanation": "道 dibaca 「みち」 yang berarti jalan; jalan; jalan; jalur; kursus; rute; jalur, jarak; cara (misalnya \"jarak jauh\"), cara (berperilaku baik, dsb.); satu arah; moral, ajaran (khususnya Konfusianisme atau Buddha). Kanji: 道 - kursus, distrik, perjalanan."
+    },
+    {
+      "id": 200,
+      "question": "「遠い」の読み方は？",
+      "options": [
+        "どおい",
+        "おおい",
+        "おそい",
+        "とおい"
+      ],
+      "answer": 3,
+      "meaning": "遠い（とおい）= jauh",
+      "explanation": "遠い dibaca 「とおい」 yang berarti jauh; jauh. Kanji: 遠 - jauh, jauh."
+    },
+    {
+      "id": 201,
+      "question": "「部屋」の読み方は？",
+      "options": [
+        "へやあ",
+        "ぺや",
+        "へや",
+        "べや"
+      ],
+      "answer": 2,
+      "meaning": "部屋（へや）= ruang, kamar, apartemen",
+      "explanation": "部屋 dibaca 「へや」 yang berarti ruang; kamar, apartemen; datar; pad, kandang. Kanji: 部 - biro, kelas, salinan; 屋 - dealer, rumah, atap."
+    },
+    {
+      "id": 202,
+      "question": "「金曜日」の読み方は？",
+      "options": [
+        "きんよび",
+        "ぎんようび",
+        "きんようび",
+        "きんようひ"
+      ],
+      "answer": 2,
+      "meaning": "金曜日（きんようび）= Jumat",
+      "explanation": "金曜日 dibaca 「きんようび」 yang berarti Jumat. Kanji: 金 - emas; 曜 - hari kerja; 日 - Jepang, penghitung hari, hari."
+    },
+    {
+      "id": 203,
+      "question": "「長い」の読み方は？",
+      "options": [
+        "ながい",
+        "なかい",
+        "ながあい",
+        "なかあい"
+      ],
+      "answer": 0,
+      "meaning": "長い（ながい）= panjang",
+      "explanation": "長い dibaca 「ながい」 yang berarti panjang. Kanji: 長 - pemimpin, panjang, senior."
+    },
+    {
+      "id": 204,
+      "question": "「閉まる」の読み方は？",
+      "options": [
+        "しゃまる",
+        "しまある",
+        "じまる",
+        "しまる"
+      ],
+      "answer": 3,
+      "meaning": "閉まる（しまる）= untuk ditutup, untuk menutup, untuk dikunci",
+      "explanation": "閉まる dibaca 「しまる」 yang berarti untuk ditutup; untuk menutup; untuk ditutup, untuk dikunci, untuk mengencangkan; menjadi tegang, menjadi sadar; menjadi tegang. Kanji: 閉 - tertutup, tertutup."
+    },
+    {
+      "id": 205,
+      "question": "「難しい」の読み方は？",
+      "options": [
+        "むずかしゃい",
+        "むずかっしい",
+        "むずかあしい",
+        "むずかしい"
+      ],
+      "answer": 3,
+      "meaning": "難しい（むずかしい）= sulit, keras, rumit",
+      "explanation": "難しい dibaca 「むずかしい」 yang berarti sulit; keras; sulit; rumit; serius (penyakit, masalah, dll), rewel; tertentu; rewel; sulit untuk menyenangkan; tidak senang, murung; murung; cemberut; serius (lihat), kotor. Kanji: 難 - kecelakaan, cacat, sulit."
+    },
+    {
+      "id": 206,
+      "question": "「雨」の読み方は？",
+      "options": [
+        "あめい",
+        "あう",
+        "あに",
+        "あめ"
+      ],
+      "answer": 3,
+      "meaning": "雨（あめ）= hujan",
+      "explanation": "雨 dibaca 「あめ」 yang berarti hujan. Kanji: 雨 - hujan."
+    },
+    {
+      "id": 207,
+      "question": "「雪」の読み方は？",
+      "options": [
+        "ゆぎ",
+        "ゆっき",
+        "ゆき",
+        "ゆっぎ"
+      ],
+      "answer": 2,
+      "meaning": "雪（ゆき）= salju",
+      "explanation": "雪 dibaca 「ゆき」 yang berarti salju. Kanji: 雪 - salju."
+    },
+    {
+      "id": 208,
+      "question": "「電気」の読み方は？",
+      "options": [
+        "でんぎ",
+        "てんぎ",
+        "でんき",
+        "てんき"
+      ],
+      "answer": 2,
+      "meaning": "電気（でんき）= listrik, lampu listrik",
+      "explanation": "電気 dibaca 「でんき」 yang berarti listrik, lampu listrik. Kanji: 電 - listrik; 気 - udara, atmosfer, pikiran."
+    },
+    {
+      "id": 209,
+      "question": "「電話」の読み方は？",
+      "options": [
+        "てんわ",
+        "でんわあ",
+        "てんわあ",
+        "でんわ"
+      ],
+      "answer": 3,
+      "meaning": "電話（でんわ）= telepon",
+      "explanation": "電話 dibaca 「でんわ」 yang berarti telepon. Kanji: 電 - listrik; 話 - dongeng, pembicaraan."
+    },
+    {
+      "id": 210,
+      "question": "「電車」の読み方は？",
+      "options": [
+        "でんじゃ",
+        "でんし",
+        "てんしゃ",
+        "でんしゃ"
+      ],
+      "answer": 3,
+      "meaning": "電車（でんしゃ）= kereta listrik",
+      "explanation": "電車 dibaca 「でんしゃ」 yang berarti kereta listrik. Kanji: 電 - listrik; 車 - mobil."
+    },
+    {
+      "id": 211,
+      "question": "「風」の読み方は？",
+      "options": [
+        "かぜい・ふう",
+        "かぜ・ぷう",
+        "かぜ・ふう",
+        "がぜ・ふう"
+      ],
+      "answer": 2,
+      "meaning": "風（かぜ・ふう）= angin, angin semilir, draf",
+      "explanation": "風 dibaca 「かぜ・ふう」 yang berarti angin; angin semilir; draf; rancangan, cara; perilaku; perilaku, dingin; influenza, metode; tata krama; jalan; gaya, penampilan; udara, kecenderungan, lagu daerah (genre Shi Jing), angin (salah satu dari lima elemen). Kanji: 風 - udara, sikap, gaya."
+    },
+    {
+      "id": 212,
+      "question": "「食べる」の読み方は？",
+      "options": [
+        "たべいる",
+        "たべる",
+        "たぺる",
+        "たへる"
+      ],
+      "answer": 1,
+      "meaning": "食べる（たべる）= makan",
+      "explanation": "食べる dibaca 「たべる」 yang berarti makan. Kanji: 食 - makan, makanan."
+    },
+    {
+      "id": 213,
+      "question": "「食べ物」の読み方は？",
+      "options": [
+        "たぺもの",
+        "たべもの",
+        "たべものう",
+        "だべもの"
+      ],
+      "answer": 1,
+      "meaning": "食べ物（たべもの）= makanan",
+      "explanation": "食べ物 dibaca 「たべもの」 yang berarti makanan. Kanji: 食 - makan, makanan; 物 - materi, benda, benda."
+    },
+    {
+      "id": 214,
+      "question": "「飲み物」の読み方は？",
+      "options": [
+        "のみもの",
+        "のみもうの",
+        "のみものう",
+        "のみもうのう"
+      ],
+      "answer": 0,
+      "meaning": "飲み物（のみもの）= minum, minuman",
+      "explanation": "飲み物 dibaca 「のみもの」 yang berarti minum; minuman. Kanji: 飲 - minuman, asap, ambil; 物 - materi, benda, benda."
+    },
+    {
+      "id": 215,
+      "question": "「飲む」の読み方は？",
+      "options": [
+        "のる",
+        "のむ",
+        "よむ",
+        "むいか"
+      ],
+      "answer": 1,
+      "meaning": "飲む（のむ）= untuk minum, untuk menelan, meminum",
+      "explanation": "飲む dibaca 「のむ」 yang berarti untuk minum; untuk menelan; untuk menelan; meminum (obat), merokok (tembakau), menelan; untuk mengalahkan, untuk menahan; untuk menekan, untuk menerima (misalnya permintaan, kondisi), untuk meremehkan. Kanji: 飲 - minum, merokok, mengambil."
+    },
+    {
+      "id": 216,
+      "question": "「駅」の読み方は？",
+      "options": [
+        "えっき",
+        "えぎ",
+        "えき",
+        "えっぎ"
+      ],
+      "answer": 2,
+      "meaning": "駅（えき）= stasiun",
+      "explanation": "駅 dibaca 「えき」 yang berarti stasiun. Kanji: 駅 - stasiun."
+    },
+    {
+      "id": 217,
+      "question": "「高い」の読み方は？",
+      "options": [
+        "たっかい",
+        "たかい",
+        "だかい",
+        "たかあい"
+      ],
+      "answer": 1,
+      "meaning": "高い（たかい）= tinggi, mahal",
+      "explanation": "高い dibaca 「たかい」 yang berarti tinggi, mahal. Kanji: 高 - mahal, tinggi, tinggi."
+    },
+    {
+      "id": 218,
+      "question": "「魚」の読み方は？",
+      "options": [
+        "さかな",
+        "さかあな",
+        "さっかな",
+        "ざかな"
+      ],
+      "answer": 0,
+      "meaning": "魚（さかな）= ikan",
+      "explanation": "魚 dibaca 「さかな」 yang berarti ikan. Kanji: 魚 - ikan."
+    }
+  ]
+}

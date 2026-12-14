@@ -16,7 +16,7 @@
         "ひらきましょう"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Panas ya. Mari kita nyalakan AC.",
       "explanation": "Untuk menyalakan AC (エアコン) digunakan kata kerja つける (つけましょう)."
     },
     {
@@ -29,7 +29,7 @@
         "ぬれた"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Ah, tenggorokanku kering. Aku ingin minum air dingin.",
       "explanation": "のどがかわいた berarti haus (tenggorokan kering)."
     },
     {
@@ -42,7 +42,7 @@
         "かして"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Permisi, tolong pinjamkan toiletnya (bolehkah saya memakai toilet).",
       "explanation": "お手洗いをかしてください adalah ungkapan sopan untuk meminjam/menggunakan toilet."
     },
     {
@@ -55,7 +55,7 @@
         "つもらない"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Pelajaran guru itu membosankan.",
       "explanation": "つまらない berarti membosankan."
     },
     {
@@ -68,7 +68,7 @@
         "きらくて"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Ini rasanya tidak enak, jadi tidak bisa dimakan.",
       "explanation": "まずくて berarti rasanya tidak enak sehingga tidak bisa dimakan."
     },
     {
@@ -81,7 +81,7 @@
         "はたち"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Hari ini tanggal 2, dan besok tanggal 3.",
       "explanation": "Karena besok tanggal 3 (みっか), maka hari ini adalah tanggal 2 (ふつか)."
     },
     {
@@ -94,7 +94,7 @@
         "かえります"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "A: Berapa lama lagi sampai ke Tokyo? B: Sebentar lagi sampai.",
       "explanation": "つきます (着きます) berarti tiba atau sampai."
     },
     {
@@ -107,7 +107,7 @@
         "じゃあ"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Permisi, maaf, bukankah Anda Tanaka?",
       "explanation": "あのう digunakan untuk menyapa atau memulai pembicaraan dengan sopan."
     },
     {
@@ -120,7 +120,7 @@
         "コンピューター"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Aku mau mengganti saluran, tolong ambilkan remote TV-nya.",
       "explanation": "リモコン adalah remot kontrol TV."
     },
     {
@@ -133,7 +133,7 @@
         "おかえりなさい"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "A: Aku pulang. B: Selamat datang kembali.",
       "explanation": "Balasan untuk ただいま (saya pulang) adalah おかえりなさい (selamat datang kembali)."
     },
     {
@@ -146,7 +146,7 @@
         "きません"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Cuacanya bagus, bagaimana kalau kita pergi keluar ke suatu tempat?",
       "explanation": "でかけませんか berarti 'bagaimana kalau pergi keluar jalan-jalan?'."
     },
     {
@@ -159,7 +159,7 @@
         "おして"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Saya bangun pukul 7 pagi, lalu pergi bekerja pukul 8.",
       "explanation": "おきて (起きて) berarti bangun tidur."
     },
     {
@@ -172,7 +172,7 @@
         "すずしい"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Kertas ini tipis, tetapi sangat kuat.",
       "explanation": "うすい (薄い) berarti tipis, kontras dengan じょうぶ (kuat/awet)."
     },
     {
@@ -185,7 +185,7 @@
         "いそがしくて"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Suara tangisan bayi berisik sehingga aku tidak bisa tidur.",
       "explanation": "うるさくて berarti berisik/bising sehingga tidak bisa tidur."
     },
     {
@@ -198,7 +198,7 @@
         "とまる"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Katanya besok akan turun salju.",
       "explanation": "Untuk turun hujan atau salju digunakan kata kerja ふる (降る)."
     },
     {
@@ -211,7 +211,7 @@
         "すずしい"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Ruangan ini pemanasnya menyala, jadi hangat.",
       "explanation": "Karena pemanas ruangan (だんぼう) menyala, ruangan menjadi hangat (あたたかい)."
     },
     {
@@ -224,7 +224,7 @@
         "すぎます"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Berapa lama waktu yang dibutuhkan dari sini ke stasiun?",
       "explanation": "時間がかかります berarti memakan waktu."
     },
     {
@@ -237,7 +237,7 @@
         "そうじ"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Tidak ada deterjen, jadi tidak bisa dicuci.",
       "explanation": "せんざい (洗剤) berarti deterjen atau sabun cuci."
     },
     {
@@ -250,7 +250,7 @@
         "なくなって"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Ah, mobil ini bensinnya hampir tidak terisi.",
       "explanation": "ガソリンが入っていない berarti bensinnya hampir tidak terisi/kosong."
     },
     {
@@ -263,7 +263,7 @@
         "きらい"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Besok ada ujian, jadi aku enggan pergi ke sekolah.",
       "explanation": "いやです berarti enggan atau tidak mau."
     },
     {
@@ -276,7 +276,7 @@
         "かたくて"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Tempat tidur ini berat, jadi tidak bisa dipindahkan sendirian.",
       "explanation": "おもくて (重くて) berarti berat sehingga tidak bisa dipindahkan sendirian."
     },
     {
@@ -289,7 +289,7 @@
         "おもしろくないんです"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "A: Bagaimana pekerjaan barumu? B: Hmm, kurang menarik.",
       "explanation": "あんまり diikuti bentuk negatif: おもしろくないんです (tidak begitu menarik)."
     },
     {
@@ -302,7 +302,7 @@
         "はく"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Repot sekali membawa banyak barang sambil memakai payung.",
       "explanation": "Untuk memakai payung digunakan kata kerja さす (かさをさす)."
     },
     {
@@ -315,7 +315,7 @@
         "おち"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Apakah demamnya sudah turun?",
       "explanation": "ねつがさがります berarti demamnya turun."
     },
     {
@@ -328,7 +328,7 @@
         "かぞく"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Saya anak tengah dari tiga bersaudara.",
       "explanation": "3人きょうだい berarti tiga bersaudara."
     },
     {
@@ -341,7 +341,7 @@
         "ながい"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Gedung ini tinggi ya. Kira-kira sampai berapa lantai?",
       "explanation": "Gedung bertingkat dinyatakan tinggi dengan kata たかい (高い)."
     },
     {
@@ -354,7 +354,7 @@
         "かよう"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Kantor jauh, jadi repot harus pulang-pergi naik kereta setiap hari.",
       "explanation": "かよう (通う) berarti pulang-pergi rutin ke kantor atau sekolah."
     },
     {
@@ -367,7 +367,7 @@
         "ちょっと"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Rumahnya sempit, tetapi silakan datang bermain sekali-sekali.",
       "explanation": "せまい家 adalah ungkapan merendah untuk menyebut rumah sendiri yang sempit."
     },
     {
@@ -380,7 +380,7 @@
         "よわくて"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Rak ini sangat kokoh dan mudah dipakai.",
       "explanation": "じょうぶで (丈夫で) berarti kokoh/kuat."
     },
     {
@@ -393,7 +393,7 @@
         "よく"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Pasti jauh sampai ke sini. Terima kasih sudah datang.",
       "explanation": "よくいらっしゃいました adalah ungkapan selamat datang untuk tamu yang datang dari jauh."
     },
     {
@@ -406,7 +406,7 @@
         "おみやげ"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "A: Tanaka, mau makan siang bersama? B: Hari ini aku bawa bekal.",
       "explanation": "おべんとう berarti bekal makan siang."
     },
     {
@@ -419,7 +419,7 @@
         "ふるいおじいさん"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Dua orang lansia duduk di bangku taman.",
       "explanation": "おとしより (お年寄り) adalah sebutan sopan untuk orang lanjut usia."
     },
     {
@@ -432,7 +432,7 @@
         "わたる"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Hobi saya adalah mendaki gunung.",
       "explanation": "やまにのぼる (山に登る) berarti mendaki gunung."
     },
     {
@@ -445,7 +445,7 @@
         "住所"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Tolong beri tahu alamat emailmu. Nanti aku kirim email.",
       "explanation": "Karena akan mengirim email (メールします), yang ditanyakan adalah アドレス (alamat email)."
     },
     {
@@ -458,7 +458,7 @@
         "とんで"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Banyak burung terbang di langit.",
       "explanation": "空をとんでいます (飛んでいます) berarti terbang di langit."
     },
     {
@@ -471,7 +471,7 @@
         "けって"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Kalau salah, hapus dengan rapi memakai penghapus.",
       "explanation": "けして (消して) berarti hapuslah."
     },
     {
@@ -484,7 +484,7 @@
         "かけた"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Di luar panas lho. Sebaiknya pakai topi.",
       "explanation": "Untuk memakai topi digunakan kata kerja かぶる (ぼうしをかぶる)."
     },
     {
@@ -497,7 +497,7 @@
         "もちろん"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "A: Mau saya bukakan jendelanya? B: Ya, tolong.",
       "explanation": "おねがいします digunakan untuk menerima tawaran bantuan dengan sopan."
     },
     {
@@ -510,7 +510,7 @@
         "ひろく"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Supermarket ini buka sampai larut malam, jadi praktis.",
       "explanation": "夜おそくまで berarti hingga larut malam."
     },
     {
@@ -523,7 +523,7 @@
         "ついたち"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Minggu lalu, dalam seminggu saya sampai libur empat hari.",
       "explanation": "Dalam satu minggu (7 hari), jumlah hari yang masuk akal adalah よっか (4 hari)."
     },
     {
@@ -536,7 +536,7 @@
         "おきました"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Semalam saya terbangun berkali-kali.",
       "explanation": "目がさめる (目が覚める) berarti terbangun dari tidur."
     },
     {
@@ -549,7 +549,7 @@
         "りょうしん"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Apakah orang tua Anda sehat?",
       "explanation": "ごりょうしん (ご両親) adalah bentuk sopan untuk menanyakan kedua orang tua lawan bicara."
     },
     {
@@ -562,7 +562,7 @@
         "はく"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Belakangan ini jumlah orang yang merokok berkurang.",
       "explanation": "タバコをすう (吸う) berarti merokok."
     },
     {
@@ -575,7 +575,7 @@
         "きぶん"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Saya merasa tidak enak badan. Bolehkah saya pulang lebih awal?",
       "explanation": "きぶんが悪い (気分が悪い) berarti merasa tidak enak badan."
     },
     {
@@ -588,7 +588,7 @@
         "わっても"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Permisi, bolehkah saya duduk di sini?",
       "explanation": "ここにすわってもいいですか berarti 'bolehkah saya duduk di sini?'."
     },
     {
@@ -601,7 +601,7 @@
         "はきかえて"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Silakan lepas sepatu dan ganti dengan sandal rumah.",
       "explanation": "はきかえる (履き替える) berarti mengganti alas kaki."
     },
     {
@@ -614,7 +614,7 @@
         "かぜ"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Saya masuk angin, jadi tidak masuk sekolah.",
       "explanation": "かぜを引く (風邪を引く) berarti masuk angin atau terkena flu."
     },
     {
@@ -627,7 +627,7 @@
         "ふいたり"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Saat libur, di rumah saya mendengarkan musik, bermain gitar, dan sebagainya.",
       "explanation": "Untuk memainkan gitar digunakan kata kerja ひく (弾く)."
     },
     {
@@ -640,7 +640,7 @@
         "けしましょう"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Tamu akan datang, jadi mari kita bersihkan kaca jendela sampai mengilap.",
       "explanation": "みがく (磨く) berarti menggosok atau membersihkan hingga mengilap."
     },
     {
@@ -653,7 +653,7 @@
         "あんぜん"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Kolam renang ini paling dalam di bagian tengah, jadi hati-hati.",
       "explanation": "ふかい (深い) berarti dalam."
     },
     {
@@ -666,7 +666,7 @@
         "うたいましょう"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Nah, mari bernyanyi dengan suara keras mengikuti iringan piano.",
       "explanation": "うたいましょう (歌いましょう) berarti mari bernyanyi."
     },
     {
@@ -679,7 +679,7 @@
         "やさいや"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "A: Tomat ini beli di mana? B: Di toko sayur depan stasiun.",
       "explanation": "やおや (八百屋) adalah toko sayur dan buah."
     },
     {
@@ -692,7 +692,7 @@
         "かざりました"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Saya menata bunga dengan cantik di dalam vas.",
       "explanation": "かざる (飾る) berarti memajang atau menghias."
     },
     {
@@ -705,7 +705,7 @@
         "キロ"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Dari sini ke stasiun sekitar 300 meter.",
       "explanation": "Jarak dekat sekitar 300 ke stasiun dinyatakan dengan メートル (meter)."
     },
     {
@@ -718,7 +718,7 @@
         "おやすみなさい"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "A: Sampai besok ya. B: Selamat malam.",
       "explanation": "おやすみなさい digunakan saat berpisah di malam hari."
     },
     {
@@ -731,7 +731,7 @@
         "みせました"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Saya mengeluarkan sepatu dari koper.",
       "explanation": "だしました (出しました) berarti mengeluarkan dari koper."
     },
     {
@@ -744,7 +744,7 @@
         "おれて"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Pohon di halaman patah karena topan.",
       "explanation": "おれる (折れる) digunakan untuk batang pohon atau dahan yang patah."
     },
     {
@@ -757,7 +757,7 @@
         "しつもん"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Saya bertanya kepada guru tentang bagian yang tidak saya mengerti.",
       "explanation": "しつもんした (質問した) berarti bertanya."
     },
     {
@@ -770,7 +770,7 @@
         "したく"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Aku harus cepat pulang dan menyiapkan perjalanan besok.",
       "explanation": "したく (支度) berarti persiapan."
     },
     {
@@ -783,7 +783,7 @@
         "ならして"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Nah, keluarkan piringnya. Susun sumpitnya dengan benar juga ya.",
       "explanation": "ならべる (並べる) berarti menata atau menyusun."
     },
     {
@@ -796,7 +796,7 @@
         "ずいぶん"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "A: Mau tambah segelas lagi? B: Tidak, sudah cukup, terima kasih.",
       "explanation": "もうけっこうです berarti 'sudah cukup, terima kasih'."
     },
     {
@@ -809,7 +809,7 @@
         "ウイスキー"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "A: Mari bersulang. Bir tidak apa-apa? B: Maaf, saya tidak bisa minum minuman beralkohol.",
       "explanation": "おさけ (お酒) mencakup semua minuman beralkohol secara umum."
     },
     {
@@ -822,7 +822,7 @@
         "かんがえて"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Baik, ujian dimulai. Pikirkan baik-baik sebelum menulis jawaban.",
       "explanation": "よくかんがえて berarti berpikir dengan matang."
     },
     {
@@ -835,7 +835,7 @@
         "どなたへ"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Kami sudah menunggu Anda. Silakan lewat sini.",
       "explanation": "どうぞ、こちらへ adalah ungkapan sopan untuk mempersilakan tamu ke arah sini."
     },
     {
@@ -848,7 +848,7 @@
         "うまれる"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "A: Kali ini saya akan pindah rumah. B: Oh begitu. Ke arah mana?",
       "explanation": "Karena responsnya menanyakan arah/tempat (どちらのほうへ), kata yang tepat adalah ひっこす (pindah rumah)."
     },
     {
@@ -861,7 +861,7 @@
         "わかっちゃった"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Padahal kemarin sudah belajar, tapi sudah lupa.",
       "explanation": "わすれちゃった adalah bentuk kasual dari 忘れてしまった (sudah lupa)."
     },
     {
@@ -874,7 +874,7 @@
         "さびしかった"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Saya salah di depan semua orang dan sangat malu.",
       "explanation": "はずかしかった (恥ずかしかった) berarti merasa malu."
     },
     {
@@ -887,7 +887,7 @@
         "ひきましょう"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Kata yang tidak diketahui, carilah sendiri di kamus.",
       "explanation": "Untuk mencari kata di kamus digunakan ungkapan 辞書をひく."
     },
     {
@@ -900,7 +900,7 @@
         "そだてる"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Saya sering dibilang mirip dengan ayah.",
       "explanation": "にている (似ている) berarti mirip."
     },
     {
@@ -913,7 +913,7 @@
         "うれしい"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Saya ingin bekerja di bidang yang berguna bagi orang lain.",
       "explanation": "やくにたつ (役に立つ) berarti bermanfaat atau berguna."
     },
     {
@@ -926,7 +926,7 @@
         "たのしんで"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "A: Maaf, saya demam jadi hari ini libur. B: Baik. Silakan beristirahat dengan tenang.",
       "explanation": "ゆっくりやすんでください berarti 'silakan beristirahat dengan tenang'."
     },
     {
@@ -939,7 +939,7 @@
         "メモ"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Akhir-akhir ini sibuk sehingga saya belum memeriksa email.",
       "explanation": "メールをチェックする berarti memeriksa email."
     },
     {
@@ -952,7 +952,7 @@
         "つつんで"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Saya selalu makan roti dengan mengoleskan selai.",
       "explanation": "ぬる (塗る) berarti mengoleskan selai pada roti."
     },
     {
@@ -965,7 +965,7 @@
         "なって"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "A: Ada ponsel seseorang yang berdering. B: Ah, itu punyaku.",
       "explanation": "なる (鳴る) berarti berdering atau berbunyi."
     },
     {
@@ -978,7 +978,7 @@
         "やくそく"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Maaf, hari Sabtu saya berhalangan.",
       "explanation": "つごうが悪い (都合が悪い) berarti berhalangan atau tidak sempat."
     },
     {
@@ -991,7 +991,7 @@
         "やんで"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Karena tidak membawa payung, saya pulang kehujanan.",
       "explanation": "雨にぬれる (雨に濡れる) berarti kehujanan atau basah terkena hujan."
     },
     {
@@ -1004,7 +1004,7 @@
         "くらい"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "A: Kopi ini pahit lho. B: Begitu? Kalau begitu, bagaimana kalau tambah gula lagi?",
       "explanation": "にがい (苦い) berarti pahit sehingga disarankan menambah gula."
     },
     {
@@ -1017,7 +1017,7 @@
         "はる"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Kartu pos ini tidak perlu ditempeli prangko.",
       "explanation": "Untuk menempelkan prangko digunakan kata kerja はる (切手を貼る)."
     },
     {
@@ -1030,7 +1030,7 @@
         "もどった"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Airnya sudah mendidih.",
       "explanation": "おゆがわく (お湯が沸く) berarti air mendidih."
     },
     {
@@ -1043,7 +1043,7 @@
         "よかったですね"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "A: Anak laki-laki saya akan menikah. B: Wah, syukurlah ya.",
       "explanation": "それはよかったですね digunakan untuk ikut berbahagia atas kabar baik lawan bicara."
     },
     {
@@ -1056,7 +1056,7 @@
         "つかまった"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "A: Katanya pencuri yang kemarin sudah tertangkap. B: Syukurlah.",
       "explanation": "つかまった (捕まった) berarti pencurinya sudah tertangkap."
     },
     {
@@ -1069,7 +1069,7 @@
         "はいけんしました"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Kemarin saya berkunjung ke rumah guru.",
       "explanation": "うかがいました adalah bentuk merendah (kenjougo) dari 行く/訪問する (berkunjung)."
     },
     {
@@ -1082,7 +1082,7 @@
         "まげると"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Kantor pos? Kalau Anda belok kanan di perempatan itu, ada di sisi kiri.",
       "explanation": "右にまがる (右に曲がる) berarti belok ke kanan."
     },
     {
@@ -1095,7 +1095,7 @@
         "あけた"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Karena sudah menemukan apartemen yang bagus, kali ini saya akan pindah rumah.",
       "explanation": "みつかった (見つかった) berarti sudah ditemukan."
     },
     {
@@ -1108,7 +1108,7 @@
         "いろ"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "A: Susu ini baunya aneh. B: Benar. Bau busuk.",
       "explanation": "においがする berarti tercium bau."
     },
     {
@@ -1121,7 +1121,7 @@
         "こわしている"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Ada apa ya? Cerminnya pecah.",
       "explanation": "われている (割れている) digunakan untuk kaca atau cermin yang pecah/retak."
     },
     {
@@ -1134,7 +1134,7 @@
         "やせなくちゃ"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Belakangan ini berat badanku naik 3 kilo. Aku harus kurus.",
       "explanation": "やせなくちゃ berarti 'harus menurunkan berat badan / menjadi kurus'."
     },
     {
@@ -1147,7 +1147,7 @@
         "まちあわせて"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Setelah berpisah dengan teman di stasiun, saya pergi sendirian ke department store.",
       "explanation": "わかれる (別れる) berarti berpisah jalan."
     },
     {
@@ -1160,7 +1160,7 @@
         "きびしい"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Tanaka masih muda, jadi belum punya pengalaman itu.",
       "explanation": "わかい (若い) berarti masih muda."
     },
     {
@@ -1173,7 +1173,7 @@
         "つれていって"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Ibu, lain kali ajak aku ke laut.",
       "explanation": "つれていく (連れて行く) digunakan untuk mengajak orang lain pergi ke suatu tempat."
     },
     {
@@ -1186,7 +1186,7 @@
         "なにが"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Bagaimana pendapat Anda tentang rencana ini?",
       "explanation": "どう思いますか berarti 'bagaimana pendapat Anda?'."
     },
     {
@@ -1199,7 +1199,7 @@
         "まだ"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Ujiannya sulit, tapi kamu sudah berusaha dengan baik ya.",
       "explanation": "よくがんばりましたね berarti 'kamu sudah berusaha dengan sangat baik'."
     },
     {
@@ -1212,7 +1212,7 @@
         "わるいですが"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Permisi, maaf, bukankah Anda Saudara/i ...?",
       "explanation": "しつれいですが berarti 'permisi / maaf sebelumnya'."
     },
     {
@@ -1225,7 +1225,7 @@
         "うごかない"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Komputer tidak bisa berjalan kalau tidak ada perangkat lunaknya.",
       "explanation": "うごかない (動かない) berarti tidak dapat berjalan/berfungsi."
     },
     {
@@ -1238,7 +1238,7 @@
         "さっき"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Tanaka baru saja pulang.",
       "explanation": "さっき berarti baru saja (tadi)."
     },
     {
@@ -1251,7 +1251,7 @@
         "おいわい"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Saya pergi menjenguk paman yang sedang sakit.",
       "explanation": "おみまい (お見舞い) berarti menjenguk orang sakit."
     },
     {
@@ -1264,7 +1264,7 @@
         "やせなければ"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Karena terlalu gemuk, saya harus berhenti makan makanan manis.",
       "explanation": "やめなければなりません berarti harus berhenti mengonsumsi makanan manis."
     },
     {
@@ -1277,7 +1277,7 @@
         "たてて"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Di dekat rumah berdiri minimarket, jadi sangat praktis.",
       "explanation": "コンビニができて berarti minimarket baru selesai dibangun/buka."
     },
     {
@@ -1290,7 +1290,7 @@
         "ひろいます"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Ini sudah tidak diperlukan, jadi saya buang.",
       "explanation": "すてます (捨てます) berarti membuang."
     },
     {
@@ -1303,7 +1303,7 @@
         "ずっと"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Sekarang saya jauh lebih paham bahasa Jepang dibandingkan dulu.",
       "explanation": "前よりずっと berarti jauh lebih (dipahami) dibandingkan sebelumnya."
     },
     {
@@ -1316,7 +1316,7 @@
         "あまる"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "A: Rasanya bagaimana? B: Menurutku garamnya kurang sedikit.",
       "explanation": "たりない (足りない) berarti kurang (garamnya kurang)."
     },
     {
@@ -1329,7 +1329,7 @@
         "まいりますか"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Biasanya Anda makan malam sekitar jam berapa?",
       "explanation": "めしあがりますか (召し上がりますか) adalah bentuk hormat dari 食べますか."
     },
     {
@@ -1342,7 +1342,7 @@
         "すみません"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "A: Kondisi ibu saya kurang sehat. B: Wah, itu tidak baik ya. Semoga lekas sembuh.",
       "explanation": "それはいけませんね adalah ungkapan simpati saat mendengar kabar buruk/sakit."
     },
     {
@@ -1355,7 +1355,7 @@
         "よやく"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Hotel itu tidak bisa ditempati kalau tidak reservasi dulu.",
       "explanation": "よやく (予約) berarti reservasi atau pemesanan."
     },
     {
@@ -1368,7 +1368,7 @@
         "あぶないよ"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "A: Maaf, saya memecahkan cangkir Kepala Bagian. B: Oh, begitu... Mau bagaimana lagi.",
       "explanation": "しかたがないね berarti 'mau bagaimana lagi / sudahlah'."
     },
     {
@@ -1381,7 +1381,7 @@
         "おかげさま"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "A: Maukah Anda pergi bersama saya? B: Ya, dengan senang hati.",
       "explanation": "ええ、よろこんで berarti 'ya, dengan senang hati'."
     },
     {
@@ -1394,7 +1394,7 @@
         "このごろ"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Ini cerita dari zaman dahulu sekali.",
       "explanation": "ずいぶんむかしの話 berarti cerita yang sudah sangat lama (masa lampau)."
     },
     {
@@ -1407,7 +1407,7 @@
         "ていねい"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Silakan dimakan, jangan sungkan.",
       "explanation": "えんりょしないで (遠慮しないで) berarti jangan sungkan."
     },
     {
@@ -1420,7 +1420,7 @@
         "はじまって"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Pada awalnya saya tidak bisa berbicara bahasa Jepang.",
       "explanation": "はじめは berarti pada awalnya."
     },
     {
@@ -1433,7 +1433,7 @@
         "かならず"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Ternyata memang tidak berhasil ya. Sayang sekali.",
       "explanation": "やっぱり berarti ternyata memang (sesuai dugaan)."
     },
     {
@@ -1446,7 +1446,7 @@
         "あんしんして"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Jangan khawatir. Penyakit ini akan segera sembuh.",
       "explanation": "しんぱいしないでください berarti 'jangan khawatir'."
     },
     {
@@ -1459,7 +1459,7 @@
         "ちょうどいい"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Apakah jawaban ini sungguh benar?",
       "explanation": "ただしい (正しい) berarti benar."
     },
     {
@@ -1472,7 +1472,7 @@
         "まにあいます"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "Kalau tidak cepat, Anda akan terlambat ke rapat.",
       "explanation": "会議におくれる (遅れる) berarti terlambat rapat."
     },
     {
@@ -1485,7 +1485,7 @@
         "こんど"
       ],
       "answer": 0,
-      "meaning": "",
+      "meaning": "Tanaka, belakangan ini sering terlambat ya.",
       "explanation": "さいきん (最近) berarti akhir-akhir ini."
     },
     {
@@ -1498,7 +1498,7 @@
         "いらっしゃいます"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Kalau begitu, saya tunggu besok sekitar jam 4 di kantor.",
       "explanation": "おまちしています (お待ちしています) berarti 'saya tunggu di kantor'."
     },
     {
@@ -1511,7 +1511,7 @@
         "いじめては"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Tidak boleh menyiksa hewan.",
       "explanation": "いじめる berarti menyiksa atau mengganggu."
     },
     {
@@ -1524,7 +1524,7 @@
         "きっと"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "Sudah menjadi cukup dingin ya.",
       "explanation": "ずいぶん berarti cukup/sangat (cuaca sudah menjadi cukup dingin)."
     },
     {
@@ -1537,7 +1537,7 @@
         "じゅう"
       ],
       "answer": 3,
-      "meaning": "",
+      "meaning": "Hari ini hujan turun sepanjang hari.",
       "explanation": "一日じゅう (一日中) berarti sepanjang hari."
     },
     {
@@ -1550,7 +1550,7 @@
         "ごめんください"
       ],
       "answer": 1,
-      "meaning": "",
+      "meaning": "A: Terima kasih untuk bulan lalu. B: Saya yang seharusnya berterima kasih.",
       "explanation": "こちらこそ berarti 'sama-sama / saya juga berterima kasih'."
     },
     {
@@ -1563,7 +1563,7 @@
         "あがる"
       ],
       "answer": 2,
-      "meaning": "",
+      "meaning": "A: Nasinya belum? B: Sebentar lagi jadi.",
       "explanation": "あとちょっとでできるよ berarti 'sebentar lagi matang/siap'."
     }
   ]

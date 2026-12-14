@@ -41,7 +41,7 @@
 <footer>Nihonggo Online Portal</footer>
 <script>
 const params = new URLSearchParams(location.search);
-const dataFile = params.get('data') || 'kanji-n5';
+const dataFile = params.get('data') || 'moji-goi-n5';
 let questions = [], index = 0, answers = {}, correctCount = 0;
 const $ = id => document.getElementById(id);
 async function init(){

@@ -1,1 +1,177 @@
-
+{
+  "title": "Moji Goi N5 — Mondai 1",
+  "level": "N5",
+  "category": "Moji Goi",
+  "source": "Moji Goi N5.pdf, Mondai 1",
+  "totalQuestions": 12,
+  "questions": [
+    {
+      "id": 1,
+      "mondai": "Mondai 1",
+      "question": "あしたは 雨ですか。",
+      "options": [
+        "ゆき",
+        "はれ",
+        "くもり",
+        "あめ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "雨 の読み方は「あめ」です。"
+    },
+    {
+      "id": 2,
+      "mondai": "Mondai 1",
+      "question": "きょうしつで 書いてください。",
+      "options": [
+        "かいて",
+        "きいて",
+        "はいて",
+        "ひいて"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "書いて の読み方は「かいて」です。"
+    },
+    {
+      "id": 3,
+      "mondai": "Mondai 1",
+      "question": "しゃしんは はこの 中に あります。",
+      "options": [
+        "そば",
+        "そと",
+        "なか",
+        "よこ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "中 の読み方は「なか」です。"
+    },
+    {
+      "id": 4,
+      "mondai": "Mondai 1",
+      "question": "この いすは 小さいです。",
+      "options": [
+        "ちいさい",
+        "ちさい",
+        "しいさい",
+        "しさい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "小さい の読み方は「ちいさい」です。"
+    },
+    {
+      "id": 5,
+      "mondai": "Mondai 1",
+      "question": "あしたは 火よう日です。",
+      "options": [
+        "どようび",
+        "すいようび",
+        "かようび",
+        "にちようび"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "火よう日 の読み方は「かようび」です。"
+    },
+    {
+      "id": 6,
+      "mondai": "Mondai 1",
+      "question": "きれいな 空ですね。",
+      "options": [
+        "いえ",
+        "うみ",
+        "にわ",
+        "そら"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "空 の読み方は「そら」です。"
+    },
+    {
+      "id": 7,
+      "mondai": "Mondai 1",
+      "question": "せいとは 百人 います。",
+      "options": [
+        "ひゃくにん",
+        "びゃくにん",
+        "ひゃくじん",
+        "びゃくじん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "百人 の読み方は「ひゃくにん」です。選択肢は画像の判読に基づく表記です。"
+    },
+    {
+      "id": 8,
+      "mondai": "Mondai 1",
+      "question": "魚が たくさん いますよ。",
+      "options": [
+        "ねこ",
+        "とり",
+        "いぬ",
+        "さかな"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "魚 の読み方は「さかな」です。"
+    },
+    {
+      "id": 9,
+      "mondai": "Mondai 1",
+      "question": "パンを 半分 ともだちに あげました。",
+      "options": [
+        "はんふん",
+        "はんぶん",
+        "ほんぶん",
+        "ほんふん"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "半分 の読み方は「はんぶん」です。"
+    },
+    {
+      "id": 10,
+      "mondai": "Mondai 1",
+      "question": "ぎんこうと スーパーの 間に ほそい みちが あります。",
+      "options": [
+        "あいた",
+        "となり",
+        "あいだ",
+        "どなり"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "間 の読み方は「あいだ」です。"
+    },
+    {
+      "id": 11,
+      "mondai": "Mondai 1",
+      "question": "たまごを 三つ とって ください。",
+      "options": [
+        "いつつ",
+        "みっつ",
+        "さんつ",
+        "ごつ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "三つ の読み方は「みっつ」です。"
+    },
+    {
+      "id": 12,
+      "mondai": "Mondai 1",
+      "question": "きょうは 元気が いいですね。",
+      "options": [
+        "けんき",
+        "げんき",
+        "でんき",
+        "てんき"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "元気 の読み方は「げんき」です。"
+    }
+  ]
+}

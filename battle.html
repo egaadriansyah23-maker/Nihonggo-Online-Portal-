@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VS Battle · Nihonggo Online Portal</title>
+<style>
+:root{font-family:Inter,"Noto Sans JP",system-ui,-apple-system,"Segoe UI",sans-serif;color:#172033;background:#f4f7fb}
+*{box-sizing:border-box}body{margin:0}
+.top{background:#172554;color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.top strong{font-size:16px}.top a{color:#dbeafe;text-decoration:none;font-weight:700;font-size:14px}
+.wrap{max-width:720px;margin:22px auto;padding:0 14px}
+.panel{background:#fff;border:1px solid #e5eaf2;border-radius:18px;padding:22px;margin-bottom:16px}
+h1{font-size:24px;margin:0 0 6px}h2{font-size:19px;margin:0 0 10px}
+.muted{color:#64748b;font-size:14px;line-height:1.6}.hidden{display:none!important}
+button,.btn{border:0;border-radius:12px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;display:inline-block}
+button:disabled{opacity:.45;cursor:not-allowed}
+.primary{background:#2563eb;color:#fff}.secondary{background:#eaf0ff;color:#1d4ed8}.danger{background:#dc2626;color:#fff}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+input,select{padding:11px 13px;border:1px solid #dbe3f0;border-radius:10px;font:inherit;background:#fff}
+.code{font-size:40px;font-weight:800;letter-spacing:.12em;color:#172554;font-variant-numeric:tabular-nums;margin:8px 0}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:14px 0}
+.pl{text-align:center;border:1px solid #dbe3f0;border-radius:14px;padding:12px}
+.pl img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.ini{width:56px;height:56px;border-radius:50%;background:#eef2ff;color:#1d4ed8;display:grid;place-items:center;font-weight:800;font-size:22px;margin:0 auto}
+.big{font-size:44px;font-weight:800;color:#172554;font-variant-numeric:tabular-nums}
+.timer{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;color:#172554;text-align:center}
+.timer.low{color:#dc2626}
+.q{font-size:clamp(19px,5vw,24px);font-weight:700;line-height:1.7;white-space:pre-line;margin:10px 0 14px}
+.q u{text-decoration-thickness:2px;text-underline-offset:5px;color:#1d4ed8}
+.opt{width:100%;text-align:left;background:#fff;border:2px solid #dbe3f0;color:#172033;font-size:17px;padding:13px 15px;margin-bottom:9px;border-radius:12px}
+.opt:not(:disabled):hover{border-color:#93c5fd}
+.opt.sel{border-color:#2563eb;background:#eff6ff}
+.win{color:#166534}.lose{color:#991b1b}.draw{color:#374151}
+.err{color:#b42318}
+</style>
+</head>
+<body>
+<header class="top"><strong>VS Battle · Nihonggo Online Portal</strong><a href="index.html">← Menu</a></header>
+<main class="wrap">
+
+<section class="panel" id="loading"><div class="muted">Memuat…</div></section>
+
+<section class="panel hidden" id="login">
+  <h2>Masuk untuk battle</h2>
+  <p class="muted">Setiap pemain memakai akun Google sendiri agar hasil dan poin tercatat dengan benar.</p>
+  <div class="row"><button class="primary" id="loginBtn">Masuk dengan Google</button></div>
+  <div class="muted" id="loginMsg" style="margin-top:10px"></div>
+</section>
+
+<!-- menu: buat atau gabung -->
+<section class="panel hidden" id="menu">
+  <h1>VS Battle</h1>
+  <div class="muted" id="who"></div>
+  <h2 style="margin-top:18px">Buat battle</h2>
+  <div class="row">
+    <select id="cDeck"></select>
+    <label class="muted">Jumlah soal <input id="cCount" type="number" min="10" max="10" value="10" style="width:90px"></label>
+    <span class="muted" id="cMax"></span>
+    <button class="primary" id="createBtn">Buat room</button>
+  </div>
+  <h2 style="margin-top:24px">Gabung battle</h2>
+  <div class="row">
+    <input id="jCode" maxlength="6" placeholder="KODE 6 HURUF" style="text-transform:uppercase;width:200px;letter-spacing:.1em">
+    <button class="secondary" id="joinBtn">Gabung</button>
+  </div>
+  <div class="muted err" id="menuMsg" style="margin-top:10px"></div>
+  <div class="muted" style="margin-top:18px">Aturan: jumlah soal minimal 10 dan maksimal sesuai isi deck. Waktu 10 detik per soal. Benar terbanyak menang. Kalau benar sama, yang lebih cepat menjawab menang. Keluar di tengah battle dihitung kalah. Battle di bawah 20 soal memberi poin lebih kecil (jumlah soal dibagi 20). Maksimal 3 battle per hari yang memberi poin rank.</div>
+</section>
+
+<!-- lobi -->
+<section class="panel hidden" id="lobby">
+  <h2 id="lTitle"></h2>
+  <div class="muted" id="lInfo"></div>
+  <div class="code" id="lCode"></div>
+  <div class="muted">Bagikan kode ini ke lawanmu.</div>
+  <div class="vs">
+    <div class="pl" id="lHost"></div><div class="muted">VS</div><div class="pl" id="lGuest"><div class="muted">Menunggu lawan…</div></div>
+  </div>
+  <div class="row">
+    <button class="primary hidden" id="startBtn">Mulai battle</button>
+    <button class="danger" id="cancelBtn">Batalkan / keluar</button>
+  </div>
+  <div class="muted" id="lMsg" style="margin-top:10px"></div>
+</section>
+
+<!-- bermain -->
+<section class="panel hidden" id="play">
+  <div class="row" style="justify-content:space-between">
+    <div><b id="pInfo"></b><div class="muted" id="pProg"></div></div>
+    <div class="timer" id="pTimer">--</div>
+  </div>
+  <div class="q" id="pQ"></div>
+  <div id="pOpts"></div>
+  <div class="row"><button class="danger" id="forfeitBtn">Keluar (dihitung kalah)</button></div>
+  <div class="muted err" id="pMsg" style="margin-top:8px"></div>
+</section>
+
+<!-- hasil -->
+<section class="panel hidden" id="result">
+  <h2 id="rTitle"></h2>
+  <div class="big" id="rScore"></div>
+  <div class="vs">
+    <div class="pl" id="rMe"></div><div class="muted">VS</div><div class="pl" id="rOpp"></div>
+  </div>
+  <div id="rNote" class="muted"></div>
+  <div class="row"><button class="secondary" id="rBack">← Kembali ke menu</button></div>
+</section>
+
+</main>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
+import { getFirestore, collection, doc, getDoc, getDocs, setDoc, updateDoc, deleteDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDruw4KDXPsVOfgKycSNhgruRWD4DB-lew",
+  authDomain: "portal-ujian-nihonggo-online.firebaseapp.com",
+  projectId: "portal-ujian-nihonggo-online",
+  storageBucket: "portal-ujian-nihonggo-online.firebasestorage.app",
+  messagingSenderId: "600508555091",
+  appId: "1:600508555091:web:207090faef4d1e12538ba6"
+};
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+const provider = new GoogleAuthProvider();
+provider.setCustomParameters({ prompt: "select_account" });
+
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtQ = s => esc(s).replace(/\[([^\]]+)\]/g, "<u>$1</u>");
+const LETTERS = ["A","B","C","D"];
+const SEC = 10000;                      // 10 detik per soal
+const TIERS = ["Genin","Chunin","Jonin","ANBU","Kage"], TOP = TIERS.length - 1;
+const WIN_PTS = [30, 25, 20, 15, 10];   // menang: makin tinggi tingkat makin kecil
+const LOSS_PTS = [5, 10, 15, 20, 25];   // kalah: makin tinggi tingkat makin besar
+const DAILY_LIMIT = 3, TIER_POINTS = 100, DEMOTE_POINTS = 80;
+// Faktor poin: 20 soal ke atas = penuh (1). Di bawah 20 = jumlah soal dibagi 20.
+const pointFactor = n => Math.min(1, n / 20);
+const DECK_LIST = [
+  ["bab-1","Soal Kanji N5–N4 (bab 1)"],["bab-2","Latihan Penggunaan Kotoba (bab 2)"],
+  ["moji-goi-n5","Moji Goi N5"],["moji-goi-n4","Moji Goi N4"],
+  ["soal-kanji-n5","Soal Kanji N5 (ankideck)"],["soal-kanji-n4","Soal Kanji N4 (ankideck)"]
+];
+const DECK_W = { "moji-goi-n5":1,"soal-kanji-n5":1,"moji-goi-n4":1.5,"soal-kanji-n4":1.5,"bab-1":1,"bab-2":1 };
+
+let me = null, B = null, code = null, qs = [], myAns = {}, tick = null, role = null, startAt = 0;
+
+function show(id) {
+  ["loading","login","menu","lobby","play","result"].forEach(x => $(x).classList.toggle("hidden", x !== id));
+  window.scrollTo(0, 0);
+}
+function stop() { clearInterval(tick); tick = null; }
+const avatar = p => p.photo ? `<img src="${esc(p.photo)}" alt="" referrerpolicy="no-referrer">` : `<div class="ini">${esc((p.name || "?").charAt(0).toUpperCase())}</div>`;
+const randCode = () => { const c = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; let s = ""; for (let i = 0; i < 6; i++) s += c[Math.floor(Math.random() * c.length)]; return s; };
+const dayKey = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+const quarterOf = d => ({ year: d.getFullYear(), quarter: Math.floor(d.getMonth() / 3) + 1 });
+
+/* ---------- login & menu ---------- */
+$("loginBtn").addEventListener("click", async () => {
+  try { $("loginMsg").textContent = "Membuka pilihan akun Google…"; await signInWithPopup(auth, provider); }
+  catch (e) { $("loginMsg").textContent = "Login belum berhasil: " + (e.code || e.message || "error"); }
+});
+function fillDecks() {
+  $("cDeck").innerHTML = DECK_LIST.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("");
+  updateCountLimit();
+}
+const deckSizes = {};
+async function deckSize(deckId) {
+  if (!(deckId in deckSizes)) {
+    try { deckSizes[deckId] = ((await (await fetch("data/" + deckId + ".json", { cache: "no-cache" })).json()).questions || []).length; }
+    catch (e) { deckSizes[deckId] = 0; }
+  }
+  return deckSizes[deckId];
+}
+async function updateCountLimit() {
+  const n = await deckSize($("cDeck").value);
+  const inp = $("cCount");
+  inp.max = n;
+  if (Number(inp.value) > n) inp.value = n;
+  if (Number(inp.value) < 10) inp.value = Math.min(10, n);
+  $("cMax").textContent = "min 10, maks " + n + " soal";
+}
+$("cDeck").addEventListener("change", updateCountLimit);
+onAuthStateChanged(auth, async user => {
+  if (!user) { me = null; show("login"); return; }
+  me = { uid: user.uid, name: user.displayName || "", photo: user.photoURL || "", email: user.email || "" };
+  $("who").textContent = "Masuk sebagai " + (me.name || me.email);
+  fillDecks();
+  // lanjutkan battle yang masih berjalan
+  const last = localStorage.getItem("battle-code:" + me.uid);
+  if (last) { const s = await getDoc(doc(db, "battles", last)); if (s.exists() && ["waiting","playing"].includes(s.data().status)) return openBattle(last); }
+  show("menu");
+});
+
+$("createBtn").addEventListener("click", async () => {
+  const deckId = $("cDeck").value, count = Number($("cCount").value);
+  const maxN = await deckSize(deckId);
+  if (!(count >= 10 && count <= maxN)) return $("menuMsg").textContent = "Jumlah soal harus 10 sampai " + maxN + " (sesuai deck).";
+  $("menuMsg").textContent = "Menyiapkan soal…";
+  try {
+    const deck = (await (await fetch("data/" + deckId + ".json", { cache: "no-cache" })).json()).questions || [];
+    const ids = [...deck].sort(() => Math.random() - 0.5).slice(0, count).map(q => q.id);
+    let c = randCode(); for (let k = 0; k < 5 && (await getDoc(doc(db, "battles", c))).exists(); k++) c = randCode();
+    await setDoc(doc(db, "battles", c), {
+      code: c, hostUid: me.uid, hostName: me.name, hostPhoto: me.photo, guestUid: "", guestName: "", guestPhoto: "",
+      deckId, deckTitle: (DECK_LIST.find(d => d[0] === deckId) || [0, deckId])[1], count, questionIds: ids,
+      status: "waiting", startAtMs: 0, winnerUid: "", forfeitBy: "", createdAt: serverTimestamp()
+    });
+    localStorage.setItem("battle-code:" + me.uid, c);
+    openBattle(c);
+  } catch (e) { console.error(e); $("menuMsg").textContent = "Gagal membuat room (" + (e.code || e.message) + ")."; }
+});
+
+$("joinBtn").addEventListener("click", () => {
+  const c = $("jCode").value.trim().toUpperCase();
+  if (c.length !== 6) return $("menuMsg").textContent = "Kode harus 6 huruf.";
+  openBattle(c, true);
+});
+
+/* ---------- buka battle ---------- */
+async function openBattle(c, asGuest = false) {
+  stop();
+  code = c;
+  const snap = await getDoc(doc(db, "battles", c));
+  if (!snap.exists()) { $("menuMsg").textContent = "Kode tidak ditemukan."; return show("menu"); }
+  B = snap.data();
+  role = B.hostUid === me.uid ? "host" : null;
+  if (!role && B.guestUid === me.uid) role = "guest";
+  if (!role && asGuest && B.status === "waiting" && !B.guestUid) {
+    await updateDoc(doc(db, "battles", c), { guestUid: me.uid, guestName: me.name, guestPhoto: me.photo });
+    B = (await getDoc(doc(db, "battles", c))).data();
+    role = "guest";
+  }
+  if (!role) { $("menuMsg").textContent = "Room ini penuh atau sudah berjalan."; return show("menu"); }
+  localStorage.setItem("battle-code:" + me.uid, c);
+  if (B.status === "finished") return showResult();
+  if (B.status === "waiting") return showLobby();
+  if (B.status === "playing") return startPlay();
+  show("menu");
+}
+
+/* ---------- lobi ---------- */
+function showLobby() {
+  $("lTitle").textContent = B.deckTitle;
+  $("lInfo").textContent = B.count + " soal · 10 detik per soal · faktor poin " + pointFactor(B.count).toFixed(2).replace(/\.?0+$/, "");
+  $("lCode").textContent = code;
+  renderLobby();
+  show("lobby");
+  stop();
+  tick = setInterval(async () => {
+    const s = await getDoc(doc(db, "battles", code));
+    if (!s.exists()) { stop(); return show("menu"); }
+    B = s.data();
+    if (B.status === "playing") { stop(); return startPlay(); }
+    if (B.status === "finished") { stop(); return showResult(); }
+    renderLobby();
+  }, 1500);
+}
+function renderLobby() {
+  $("lHost").innerHTML = avatar({ name: B.hostName, photo: B.hostPhoto }) + `<div><b>${esc(B.hostName || "Host")}</b></div>`;
+  $("lGuest").innerHTML = B.guestUid
+    ? avatar({ name: B.guestName, photo: B.guestPhoto }) + `<div><b>${esc(B.guestName || "Lawan")}</b></div>`
+    : '<div class="muted">Menunggu lawan…</div>';
+  const isHost = role === "host";
+  $("startBtn").classList.toggle("hidden", !(isHost && B.guestUid));
+  $("lMsg").textContent = isHost ? (B.guestUid ? "Lawan sudah masuk. Tekan Mulai." : "Minta lawan memasukkan kode di menu.") : "Menunggu host memulai…";
+}
+$("startBtn").addEventListener("click", async () => {
+  try {
+    await updateDoc(doc(db, "battles", code), { status: "playing", startAtMs: Date.now() + 6000 });
+  } catch (e) { console.error(e); $("lMsg").textContent = "Gagal memulai (" + (e.code || e.message) + ")."; }
+});
+$("cancelBtn").addEventListener("click", async () => {
+  stop();
+  try {
+    if (role === "host" && B.status === "waiting") await deleteDoc(doc(db, "battles", code));
+    else if (B.status === "playing") { await forfeit(); return; }
+    else if (role === "guest" && B.status === "waiting") await updateDoc(doc(db, "battles", code), { guestUid: "", guestName: "", guestPhoto: "" });
+  } catch (e) { console.error(e); }
+  localStorage.removeItem("battle-code:" + me.uid);
+  loadMenu();
+});
+function loadMenu() { show("menu"); }
+
+/* ---------- bermain ---------- */
+async function startPlay() {
+  stop();
+  const deck = (await (await fetch("data/" + B.deckId + ".json", { cache: "no-cache" })).json()).questions || [];
+  const byId = new Map(deck.map(q => [String(q.id), q]));
+  qs = B.questionIds.map(id => byId.get(String(id)));
+  if (qs.some(q => !q)) { alert("Soal battle tidak lengkap. Buat ulang room."); return loadMenu(); }
+  startAt = B.startAtMs;
+  myAns = {};
+  const prev = await getDocs(collection(db, "battles", code, "answers"));
+  prev.docs.forEach(d => { const a = d.data(); if (a.uid === me.uid) myAns[a.qi] = a.choice; });
+  $("pInfo").textContent = B.deckTitle + " · " + (role === "host" ? B.hostName : B.guestName) + " vs " + (role === "host" ? B.guestName : B.hostName);
+  show("play");
+  tick = setInterval(loop, 200);
+  loop();
+}
+function loop() {
+  const now = Date.now();
+  if (now < startAt) { $("pTimer").textContent = Math.ceil((startAt - now) / 1000) + " s"; $("pQ").textContent = "Bersiap…"; $("pOpts").innerHTML = ""; return; }
+  const qi = Math.floor((now - startAt) / SEC);
+  if (qi >= qs.length) {
+    stop();
+    $("pTimer").textContent = "Selesai";
+    $("pMsg").textContent = "Menghitung hasil…";
+    return finalize();
+  }
+  const left = Math.max(0, Math.ceil((startAt + (qi + 1) * SEC - now) / 1000));
+  $("pTimer").textContent = left + " s";
+  $("pTimer").classList.toggle("low", left <= 3);
+  if (qi !== curQ) { curQ = qi; renderQ(qi); }
+}
+let curQ = -1;
+function renderQ(qi) {
+  const q = qs[qi];
+  $("pProg").textContent = "Soal " + (qi + 1) + " / " + qs.length;
+  $("pQ").innerHTML = fmtQ(q.question);
+  const locked = myAns[qi] !== undefined;
+  $("pOpts").innerHTML = q.options.map((o, i) =>
+    `<button class="opt ${myAns[qi] === i ? "sel" : ""}" data-i="${i}" ${locked ? "disabled" : ""}><b>${LETTERS[i]}.</b> ${esc(o)}</button>`).join("");
+  $("pMsg").textContent = locked ? "Jawabanmu terkirim. Tunggu waktu berikutnya." : "";
+}
+$("pOpts").addEventListener("click", async e => {
+  const b = e.target.closest(".opt"); if (!b || b.disabled) return;
+  const qi = curQ, choice = +b.dataset.i;
+  if (myAns[qi] !== undefined) return;
+  myAns[qi] = choice; renderQ(qi);
+  try {
+    await setDoc(doc(db, "battles", code, "answers", me.uid + "_" + qi), { uid: me.uid, qi, choice, at: serverTimestamp() });
+  } catch (err) {
+    console.error(err);
+    delete myAns[qi]; renderQ(qi);
+    $("pMsg").textContent = "Jawaban terlambat atau gagal dikirim.";
+  }
+});
+$("forfeitBtn").addEventListener("click", () => { if (confirm("Keluar sekarang akan dihitung kalah. Lanjut?")) forfeit(); });
+// Keluar: tandai pemain yang keluar, lalu hasil dihitung seperti biasa (lawan menang).
+async function forfeit() {
+  stop();
+  await updateDoc(doc(db, "battles", code), { forfeitBy: me.uid });
+  await finalize();
+}
+
+/* ---------- hasil ---------- */
+// Hasil dihitung dari jawaban tersimpan di server (waktu jawaban = waktu server).
+async function finalize() {
+  const s = await getDoc(doc(db, "battles", code));
+  B = s.data();
+  if (B.status === "finished") return showResult();
+  const ans = (await getDocs(collection(db, "battles", code, "answers"))).docs.map(d => d.data());
+  const score = uid => {
+    let correct = 0, time = 0;
+    ans.filter(a => a.uid === uid).forEach(a => {
+      if (a.choice === qs[a.qi]?.answer) {
+        correct++;
+        const t = a.at?.toMillis ? a.at.toMillis() : 0;
+        time += Math.max(0, t - (B.startAtMs + a.qi * SEC));
+      }
+    });
+    return { correct, time };
+  };
+  const h = score(B.hostUid), g = score(B.guestUid);
+  let winnerUid = "draw";
+  if (B.forfeitBy) winnerUid = B.forfeitBy === B.hostUid ? B.guestUid : B.hostUid;
+  else if (h.correct !== g.correct) winnerUid = h.correct > g.correct ? B.hostUid : B.guestUid;
+  else if (h.time !== g.time) winnerUid = h.time < g.time ? B.hostUid : B.guestUid;
+  try {
+    await updateDoc(doc(db, "battles", code), { status: "finished", winnerUid, hostCorrect: h.correct, guestCorrect: g.correct, finishedAt: serverTimestamp() });
+  } catch (e) { console.error(e); }
+  showResult();
+}
+async function showResult() {
+  stop();
+  const s = await getDoc(doc(db, "battles", code));
+  B = s.data();
+  const iAmHost = B.hostUid === me.uid;
+  const my = iAmHost ? B.hostCorrect : B.guestCorrect, opp = iAmHost ? B.guestCorrect : B.hostCorrect;
+  const outcome = B.winnerUid === "draw" ? "draw" : B.winnerUid === me.uid ? "win" : "lose";
+  const title = { win: "Kamu menang!", lose: "Kamu kalah", draw: "Seri" }[outcome];
+  $("rTitle").textContent = title;
+  $("rTitle").className = outcome === "win" ? "win" : outcome === "lose" ? "lose" : "draw";
+  $("rScore").textContent = my + " – " + opp;
+  const me_ = { name: iAmHost ? B.hostName : B.guestName, photo: iAmHost ? B.hostPhoto : B.guestPhoto };
+  const op = { name: iAmHost ? B.guestName : B.hostName, photo: iAmHost ? B.guestPhoto : B.hostPhoto };
+  $("rMe").innerHTML = avatar(me_) + `<div><b>${esc(me_.name)}</b></div><div class="muted">${my} benar</div>`;
+  $("rOpp").innerHTML = avatar(op) + `<div><b>${esc(op.name)}</b></div><div class="muted">${opp} benar</div>`;
+  $("rNote").textContent = B.forfeitBy ? (B.forfeitBy === me.uid ? "Kamu keluar di tengah battle, dihitung kalah." : "Lawan keluar di tengah battle, kamu dihitung menang.") : "";
+  // poin rank: diterapkan sekali per pemain
+  const settledRef = doc(db, "battles", code, "settled", me.uid);
+  if (!(await getDoc(settledRef)).exists()) {
+    try {
+      const r = await applyBattleRank(outcome, B.count);
+      await setDoc(settledRef, { uid: me.uid, outcome, delta: r.delta, at: serverTimestamp() });
+      $("rNote").textContent += (r.delta !== 0 ? " Poin rank: " + (r.delta > 0 ? "+" : "") + r.delta + "." : "") + (r.note ? " " + r.note : "");
+    } catch (e) { console.error(e); $("rNote").textContent += " Poin rank belum tercatat (" + (e.code || e.message) + ")."; }
+  }
+  show("result");
+}
+$("rBack").addEventListener("click", () => { localStorage.removeItem("battle-code:" + me.uid); loadMenu(); });
+
+/* ---------- rank: poin battle ---------- */
+function carry(s, year, quarter) {
+  if (s.year !== year) return { ...s, tier: 0, points: 0, shield: false, year, quarter };
+  if (s.quarter !== quarter) return { ...s, tier: Math.max(0, s.tier - (quarter - s.quarter)), points: 0, shield: false, year, quarter };
+  return { ...s, year, quarter };
+}
+async function applyBattleRank(outcome, questionCount) {
+  const f = pointFactor(questionCount);
+  const now = new Date(), q = quarterOf(now), ym = q.year + "-Q" + q.quarter;
+  const ref = doc(db, "rankState", me.uid);
+  const snap = await getDoc(ref);
+  let s = carry(snap.exists() ? snap.data() : { tier: 0, points: 0, shield: false, lastCounted: {} }, q.year, q.quarter);
+  const day = dayKey();
+  const count = s.battleDay === day ? (s.battleCount || 0) : 0;
+  if (count >= DAILY_LIMIT) {
+    await setDoc(ref, { ...s, battleDay: day, battleCount: count, uid: me.uid, name: me.name, photo: me.photo, ym, updatedAt: serverTimestamp() });
+    return { delta: 0, note: "Batas 3 battle per hari sudah tercapai, battle ini tidak memberi poin." };
+  }
+  let delta = 0;
+  if (outcome === "win") {
+    delta = Math.max(1, Math.round(WIN_PTS[s.tier] * f));
+    s.points += delta;
+    while (s.points >= TIER_POINTS && s.tier < TOP) { s.points -= TIER_POINTS; s.tier += 1; s.shield = true; }
+  } else if (outcome === "lose") {
+    delta = -Math.max(1, Math.round(LOSS_PTS[s.tier] * f));
+    if (s.points === 0) {
+      if (s.tier > 0) { if (s.shield) s.shield = false; else { s.tier -= 1; s.points = DEMOTE_POINTS; } }
+    } else s.points = Math.max(0, s.points + delta);
+  }
+  await setDoc(ref, { ...s, uid: me.uid, name: me.name, photo: me.photo, ym, battleDay: day, battleCount: count + 1, updatedAt: serverTimestamp() });
+  const mref = doc(db, "rankMonthly", ym + "_" + me.uid);
+  const ms = await getDoc(mref);
+  const pm = ms.exists() ? ms.data() : { exams: 0, passes: 0 };
+  await setDoc(mref, { uid: me.uid, ym, name: me.name, photo: me.photo, tier: s.tier, points: s.points, shield: !!s.shield,
+    year: s.year, quarter: s.quarter, lastCounted: s.lastCounted || {}, exams: pm.exams || 0, passes: pm.passes || 0, updatedAt: serverTimestamp() }, { merge: true });
+  return { delta };
+}
+</script>
+</body>
+</html>

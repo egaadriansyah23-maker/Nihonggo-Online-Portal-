@@ -30,6 +30,10 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:25px}
 .toolbar input{flex:1;min-width:220px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
 .toolbar button{white-space:nowrap}
 .toolbar select{padding:11px 13px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.tgrid label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:#4b5568;font-weight:700}
+.tgrid input,.tgrid select{padding:10px;border:1px solid var(--line);border-radius:10px;font:inherit;font-weight:400;background:#fff}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
 </style>
 </head>
 <body>
@@ -70,6 +74,37 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:25px}
       <div id="answerEmpty" class="empty hidden">Belum ada jawaban yang tersimpan.</div>
     </section>
     <section class="panel">
+      <h2>Room turnamen</h2>
+      <p class="muted">Buat room dengan deck campuran. Peserta gabung di lobi sebelum mulai. Minimal 30 soal. Setelah selesai, klik "Terapkan poin & bonus" untuk menambah poin ke rank.</p>
+      <div class="tgrid">
+        <label>Judul<input id="tTitle" placeholder="Room Kanji Campuran #1"></label>
+        <label>Waktu mulai<input id="tStart" type="datetime-local"></label>
+        <label>Durasi (menit)<input id="tMinutes" type="number" min="5" max="180" value="30"></label>
+      </div>
+      <h3 style="font-size:15px;margin:18px 0 8px">Komposisi soal</h3>
+      <div id="tSets"></div>
+      <div class="row"><button id="tAddSet" class="secondary">+ Tambah deck</button><span class="muted" id="tTotal"></span></div>
+      <div class="row"><button id="tCreate">Buat room</button><span id="tMsg" class="muted"></span></div>
+      <h3 style="font-size:15px;margin:22px 0 8px">Daftar room</h3>
+      <div class="table-wrap"><table style="min-width:820px"><thead><tr><th>Judul</th><th>Soal</th><th>Mulai</th><th>Status</th><th>Gabung</th><th>Selesai</th><th>Aksi</th></tr></thead><tbody id="tRows"></tbody></table></div>
+      <div id="tEmpty" class="empty hidden">Belum ada room.</div>
+      <div id="lbWrap" class="hidden" style="margin-top:18px"><h3 id="lbTitle" style="font-size:15px"></h3>
+        <div class="table-wrap"><table style="min-width:560px"><thead><tr><th>#</th><th>Peserta</th><th>Benar</th><th>Salah</th><th>Kosong</th><th>Nilai</th><th>Waktu</th></tr></thead><tbody id="lbRows"></tbody></table></div>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Rank per kuartal</h2>
+      <p class="muted">Urut dari tingkat tertinggi, lalu poin, lalu jumlah simulasi lulus. Periode 3 bulan. Hanya simulasi ujian yang dihitung.</p>
+      <div class="row"><label style="font-size:13px;font-weight:700;color:#4b5568">Kuartal <input id="rankMonth" placeholder="2026-Q4" style="padding:9px;border:1px solid var(--line);border-radius:10px"></label><button id="rankLoad" class="secondary">Tampilkan</button></div>
+      <div class="table-wrap" style="margin-top:12px"><table style="min-width:600px"><thead><tr><th>#</th><th>Peserta</th><th>Tingkat</th><th>Poin</th><th>Lulus</th><th>Pembaruan</th></tr></thead><tbody id="rankRows"></tbody></table></div>
+      <div id="rankEmpty" class="empty hidden">Belum ada peserta di kuartal ini.</div>
+    </section>
+    <section class="panel">
+      <h2>Statistik per soal</h2>
+      <p class="muted">Dihitung dari semua riwayat latihan dan ujian. Soal dengan jumlah jawaban kurang dari 5 belum cukup data untuk dibaca.</p>
+      <div id="statsBody"></div>
+    </section>
+    <section class="panel">
       <h2>Riwayat latihan dan ujian</h2>
       <p class="muted">Setiap baris adalah satu latihan atau ujian yang sudah selesai. Data lama yang belum punya kolom tertentu ditandai dengan "—".</p>
       <div class="table-wrap"><table style="min-width:1100px"><thead><tr><th>Nama peserta</th><th>Soal</th><th>Mode</th><th>Benar</th><th>Salah</th><th>Kosong</th><th>Nilai</th><th>Lulus</th><th>Pelanggaran</th><th>Durasi</th><th>Waktu selesai</th></tr></thead><tbody id="historyRows"></tbody></table></div>
@@ -82,7 +117,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:25px}
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
 import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
-import { getFirestore, collection, getDocs } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+import { getFirestore, doc, getDoc, setDoc, updateDoc, collection, getDocs, addDoc, query, where, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyDruw4KDXPsVOfgKycSNhgruRWD4DB-lew",
@@ -232,6 +267,214 @@ function exportCsv() {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
+/* ---------- room turnamen ---------- */
+const tournamentsCache = [];
+const DECK_LIST = [
+  ["bab-1","Soal Kanji N5–N4 (bab 1)"],["bab-2","Latihan Penggunaan Kotoba (bab 2)"],
+  ["moji-goi-n5","Moji Goi N5"],["moji-goi-n4","Moji Goi N4"],
+  ["soal-kanji-n5","Soal Kanji N5 (ankideck)"],["soal-kanji-n4","Soal Kanji N4 (ankideck)"]
+];
+const DECK_W = { "moji-goi-n5":1,"soal-kanji-n5":1,"moji-goi-n4":1.5,"soal-kanji-n4":1.5,"bab-1":1,"bab-2":1 };
+const TIERS_T = ["Genin","Chunin","Jonin","ANBU","Kage"];
+const BONUS = [50, 30, 20], MIN_PLAYERS = 5, MIN_SOAL = 30;
+const deckOptions = sel => DECK_LIST.map(([v,l]) => `<option value="${v}" ${v===sel?"selected":""}>${safe(l)}</option>`).join("");
+function addSetRow(deck, count) {
+  const row = document.createElement("div");
+  row.className = "tgrid set-row";
+  row.style.cssText = "margin-bottom:8px;align-items:end";
+  row.innerHTML = `<label>Deck<select class="set-deck">${deckOptions(deck)}</select></label>
+    <label>Jumlah soal<input class="set-count" type="number" min="1" max="200" value="${count || 10}"></label>
+    <div><button type="button" class="secondary set-del">Hapus</button></div>`;
+  $("tSets").appendChild(row);
+  updateTotal();
+}
+function setRows() { return [...document.querySelectorAll(".set-row")].map(r => ({
+  deckId: r.querySelector(".set-deck").value, count: Number(r.querySelector(".set-count").value) })); }
+function updateTotal() {
+  const t = setRows().reduce((a, r) => a + (r.count || 0), 0);
+  $("tTotal").textContent = "Total " + t + " soal" + (t < MIN_SOAL ? " (minimal " + MIN_SOAL + ")" : "");
+}
+$("tAddSet").addEventListener("click", () => addSetRow("bab-1", 10));
+$("tSets").addEventListener("input", updateTotal);
+$("tSets").addEventListener("click", e => { if (e.target.classList.contains("set-del") && document.querySelectorAll(".set-row").length > 1) { e.target.closest(".set-row").remove(); updateTotal(); } });
+
+async function createTournament() {
+  const title = $("tTitle").value.trim();
+  const minutes = Number($("tMinutes").value);
+  const startMs = new Date($("tStart").value).getTime();
+  const rows = setRows();
+  if (!title) return $("tMsg").textContent = "Isi judul room dulu.";
+  if (Number.isNaN(startMs)) return $("tMsg").textContent = "Pilih waktu mulai.";
+  if (!(minutes >= 5 && minutes <= 180)) return $("tMsg").textContent = "Durasi harus 5 sampai 180 menit.";
+  if (rows.some(r => !(r.count >= 1))) return $("tMsg").textContent = "Jumlah soal tiap deck minimal 1.";
+  const total = rows.reduce((a, r) => a + r.count, 0);
+  if (total < MIN_SOAL) return $("tMsg").textContent = "Total soal minimal " + MIN_SOAL + ".";
+  $("tCreate").disabled = true; $("tMsg").textContent = "Menyiapkan soal…";
+  try {
+    const sets = [];
+    for (const r of rows) {
+      const deck = await loadDeck(r.deckId);
+      if (!deck || !deck.length) throw new Error("file soal " + r.deckId + " tidak ditemukan");
+      const picked = [...deck].sort(() => Math.random() - 0.5).slice(0, Math.min(r.count, deck.length));
+      const label = (DECK_LIST.find(d => d[0] === r.deckId) || [r.deckId, r.deckId])[1];
+      sets.push({ deckId: r.deckId, deckTitle: label, weight: DECK_W[r.deckId] ?? 1, ids: picked.map(q => q.id) });
+    }
+    await addDoc(collection(db, "tournaments"), {
+      title, sets, totalQuestions: total, startAtMs: startMs, endAtMs: startMs + minutes * 60000,
+      durationSec: minutes * 60, settled: false, createdAt: serverTimestamp(), createdBy: auth.currentUser.uid
+    });
+    $("tMsg").textContent = "Room dibuat.";
+    $("tTitle").value = "";
+    await renderTournaments();
+  } catch (e) {
+    console.error(e);
+    $("tMsg").textContent = "Gagal membuat room: " + (e.code || e.message);
+  } finally { $("tCreate").disabled = false; }
+}
+async function renderTournaments() {
+  const snap = await getDocs(collection(db, "tournaments"));
+  tournamentsCache.length = 0;
+  snap.docs.forEach(d => tournamentsCache.push({ id: d.id, ...d.data() }));
+  tournamentsCache.sort((a, b) => a.startAtMs - b.startAtMs);
+  const now = Date.now(), info = {};
+  await Promise.all(tournamentsCache.map(async t => {
+    const [j, e] = await Promise.all([
+      getDocs(query(collection(db, "tournamentJoins"), where("tid", "==", t.id))),
+      getDocs(query(collection(db, "tournamentEntries"), where("tid", "==", t.id)))
+    ]);
+    info[t.id] = { joins: j.size, entries: e.size };
+  }));
+  $("tRows").innerHTML = tournamentsCache.map(t => {
+    const st = now < t.startAtMs ? "Lobi" : now <= t.endAtMs ? "Berlangsung" : "Selesai";
+    const sets = (t.sets || []).map(x => x.deckTitle + " " + x.ids.length).join(" · ");
+    const canApply = now > t.endAtMs && !t.settled;
+    return `<tr><td><strong>${safe(t.title)}</strong><div class="muted">${safe(sets)}</div></td>
+      <td>${t.totalQuestions}</td><td>${safe(new Date(t.startAtMs).toLocaleString("id-ID"))}</td>
+      <td><span class="pill ${st === "Selesai" ? "green" : "orange"}">${st}</span></td>
+      <td>${info[t.id]?.joins ?? 0}</td><td>${info[t.id]?.entries ?? 0}</td>
+      <td><button class="secondary" data-lb="${safe(t.id)}">Leaderboard</button>
+        ${t.settled ? ' <span class="pill green">Sudah diterapkan</span>' : canApply ? ` <button data-apply="${safe(t.id)}">Terapkan poin & bonus</button>` : ""}</td></tr>`;
+  }).join("");
+  $("tEmpty").classList.toggle("hidden", tournamentsCache.length !== 0);
+}
+async function leaderboardRows(tid) {
+  const snap = await getDocs(query(collection(db, "tournamentEntries"), where("tid", "==", tid)));
+  return snap.docs.map(d => d.data()).sort((a, b) => (b.percentage - a.percentage) || (a.durationSec - b.durationSec));
+}
+async function showLeaderboard(tid) {
+  const t = tournamentsCache.find(x => x.id === tid);
+  const rows = await leaderboardRows(tid);
+  $("lbTitle").textContent = "Leaderboard · " + (t ? t.title : tid) + " (" + rows.length + " peserta)";
+  $("lbRows").innerHTML = rows.length ? rows.map((r, i) => `<tr>
+      <td>${i + 1}</td><td>${safe(r.displayName || "Tanpa nama")}<div class="muted">${safe(r.email || "")}</div></td>
+      <td>${r.correct ?? "—"}</td><td>${r.wrong ?? "—"}</td><td>${r.empty ?? "—"}</td>
+      <td><strong>${r.percentage ?? "—"}%</strong></td><td>${durText(r.durationSec)}</td></tr>`).join("")
+    : '<tr><td colspan="7" class="muted">Belum ada peserta yang mengumpulkan.</td></tr>';
+  $("lbWrap").classList.remove("hidden");
+}
+
+/* ---- rank: tambah poin ke periode yang benar (tanpa batas harian, mengikuti aturan room) ---- */
+function quarterOf(ms) { const d = new Date(ms); return { year: d.getFullYear(), quarter: Math.floor(d.getMonth() / 3) + 1 }; }
+function carryState(s, year, quarter) {
+  if (s.year !== year) return { ...s, tier: 0, points: 0, shield: false, year, quarter };
+  if (s.quarter !== quarter) return { ...s, tier: Math.max(0, s.tier - (quarter - s.quarter)), points: 0, shield: false, year, quarter };
+  return { ...s, year, quarter };
+}
+function addPoints(s, n) {
+  s.points += n;
+  while (s.points >= 100 && s.tier < TIERS_T.length - 1) { s.points -= 100; s.tier += 1; s.shield = true; }
+  return s;
+}
+async function applyRoom(tid) {
+  const t = tournamentsCache.find(x => x.id === tid);
+  if (!t || t.settled) return;
+  const rows = await leaderboardRows(tid);
+  const winners = rows.length >= MIN_PLAYERS ? rows.slice(0, 3) : [];
+  const roomQ = quarterOf(t.endAtMs);
+  const nowQ = quarterOf(Date.now());
+  const sameQuarter = roomQ.year === nowQ.year && roomQ.quarter === nowQ.quarter;
+  let applied = 0;
+  for (const r of rows) {
+    // poin = jumlah benar per deck x bobot deck
+    const perDeck = r.perDeck || {};
+    let pts = 0;
+    for (const set of t.sets || []) pts += Math.round((perDeck[set.deckId] || 0) * set.weight);
+    const idx = winners.findIndex(w => w.uid === r.uid);
+    if (idx >= 0) pts += BONUS[idx];
+    if (pts === 0 || !sameQuarter) continue;
+    const rref = doc(db, "rankState", r.uid);
+    const rs = await getDoc(rref);
+    let s = carryState(rs.exists() ? rs.data() : { tier: 0, points: 0, shield: false, lastCounted: {} }, roomQ.year, roomQ.quarter);
+    s = addPoints(s, pts);
+    await setDoc(rref, { ...s, uid: r.uid, name: r.displayName || "", photo: r.photoURL || "", ym: roomQ.year + "-Q" + roomQ.quarter, updatedAt: serverTimestamp() }, { merge: true });
+    const mref = doc(db, "rankMonthly", roomQ.year + "-Q" + roomQ.quarter + "_" + r.uid);
+    const ms = await getDoc(mref);
+    const pm = ms.exists() ? ms.data() : { exams: 0, passes: 0 };
+    await setDoc(mref, { uid: r.uid, ym: roomQ.year + "-Q" + roomQ.quarter, name: r.displayName || "", photo: r.photoURL || "",
+      tier: s.tier, points: s.points, shield: !!s.shield, year: s.year, quarter: s.quarter, lastCounted: s.lastCounted || {},
+      exams: pm.exams || 0, passes: pm.passes || 0, updatedAt: serverTimestamp() }, { merge: true });
+    applied++;
+  }
+  await updateDoc(doc(db, "tournaments", tid), { settled: true, settledAt: serverTimestamp(), bonusGiven: winners.length > 0 });
+  $("tMsg").textContent = (sameQuarter ? "Poin diterapkan untuk " + applied + " peserta." : "Room dari kuartal lain: poin tidak ditambahkan ke rank sekarang.")
+    + (winners.length ? "" : " Bonus juara tidak diberikan (kurang dari " + MIN_PLAYERS + " peserta).");
+  await renderTournaments();
+}
+$("tCreate").addEventListener("click", createTournament);
+$("tRows").addEventListener("click", e => {
+  const lb = e.target.closest("button[data-lb]"); if (lb) return showLeaderboard(lb.dataset.lb);
+  const ap = e.target.closest("button[data-apply]"); if (ap && confirm("Terapkan poin dan bonus juara untuk room ini? Tindakan ini hanya bisa dilakukan sekali.")) applyRoom(ap.dataset.apply);
+});
+addSetRow("bab-1", 15); addSetRow("moji-goi-n5", 15);
+
+async function renderStats() {
+  const box = $("statsBody");
+  const history = historyCache;
+  if (!history.length) { box.innerHTML = '<div class="empty">Belum ada riwayat.</div>'; return; }
+
+  // 1. Ringkasan per soal
+  const byDeck = new Map();
+  history.forEach(d => {
+    const k = deckFile(d) || "-";
+    if (!byDeck.has(k)) byDeck.set(k, { label: deckLabel(d), n: 0, sum: 0 });
+    const g = byDeck.get(k); g.n++; g.sum += Number(d.percentage) || 0;
+  });
+  const deckRows = [...byDeck.entries()].sort((a, b) => b[1].n - a[1].n).map(([k, g]) =>
+    `<tr><td>${safe(g.label)}</td><td>${g.n}</td><td><strong>${Math.round(g.sum / g.n)}%</strong></td></tr>`).join("");
+
+  // 2. Soal yang paling sering salah (dibaca dari jawaban tersimpan + file soal)
+  const stat = new Map();   // "deck|nomor" -> { deck, id, dijawab, salah }
+  for (const d of history) {
+    const deck = deckFile(d);
+    const qs = await loadDeck(deck);
+    if (!qs) continue;
+    const byId = new Map(qs.map(q => [String(q.id), q]));
+    for (const [number, value] of getAnswers(d)) {
+      const q = byId.get(String(number));
+      if (!q || value == null) continue;
+      const key = deck + "|" + number;
+      if (!stat.has(key)) stat.set(key, { deck, q, dijawab: 0, salah: 0 });
+      const st = stat.get(key); st.dijawab++; if (Number(value) !== q.answer) st.salah++;
+    }
+  }
+  const hard = [...stat.values()].filter(x => x.dijawab >= 5)
+    .map(x => ({ ...x, rate: x.salah / x.dijawab }))
+    .sort((a, b) => b.rate - a.rate || b.dijawab - a.dijawab).slice(0, 15);
+  const hardRows = hard.map(x => `<tr>
+      <td>${safe(x.deck)}</td>
+      <td>${safe(x.q.id)}</td>
+      <td style="min-width:240px">${safe(String(x.q.question).replace(/\s+/g, " ").slice(0, 90))}</td>
+      <td>${x.dijawab}</td>
+      <td><strong>${Math.round(x.rate * 100)}%</strong></td></tr>`).join("");
+
+  box.innerHTML = `
+    <div class="table-wrap"><table style="min-width:360px"><thead><tr><th>Soal</th><th>Pengerjaan</th><th>Rata-rata nilai</th></tr></thead>
+      <tbody>${deckRows}</tbody></table></div>
+    <h3 style="font-size:15px;margin:20px 0 8px">Soal yang paling sering salah</h3>
+    ${hard.length ? `<div class="table-wrap"><table style="min-width:620px"><thead><tr><th>Soal</th><th>Nomor</th><th>Teks soal</th><th>Dijawab</th><th>Salah</th></tr></thead>
+      <tbody>${hardRows}</tbody></table></div>` : '<div class="empty">Belum ada soal dengan minimal 5 jawaban.</div>'}`;
+}
+
 async function loadData() {
   $("status").textContent = "Mengambil data dari Firestore…";
   $("refreshBtn").disabled = true;
@@ -258,6 +501,7 @@ async function loadData() {
     renderAttempts();
     historyCache = history;
     renderHistory();
+    renderStats();
     $("status").textContent = `Data berhasil dimuat · diperbarui ${new Date().toLocaleTimeString("id-ID")}`;
   } catch (err) {
     console.error(err);
@@ -277,6 +521,8 @@ onAuthStateChanged(auth, user => {
   $("dashboard").classList.remove("hidden");
   $("adminIdentity").textContent = user.displayName || "Administrator";
   loadData();
+  renderTournaments();
+  showRank();
 });
 $("refreshBtn").addEventListener("click", loadData);
 $("search").addEventListener("input", () => { renderAttempts(); renderHistory(); });

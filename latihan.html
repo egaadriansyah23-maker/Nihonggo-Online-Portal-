@@ -538,6 +538,7 @@ function finishExam(reason) {
   const pct = Math.round(c / n * 100);
   finalSave(examPayload(ex, { status: "completed", completed: true,
     result: { correct: c, wrong: w, empty: b, percentage: pct, passed: pct >= PASS_PCT, durationSec: used, autoSubmitReason: reason || "" } }));
+  if (cloud() && cloud().rank) cloud().rank(c, n, name).catch(err => console.error("Rank gagal diperbarui:", err));
   ex = null;
 }
 
@@ -600,7 +601,7 @@ boot();
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
 import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
-import { getFirestore, doc, collection, setDoc, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+import { getFirestore, doc, getDoc, collection, setDoc, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
 const firebaseConfig = {
   apiKey: "AIzaSyDruw4KDXPsVOfgKycSNhgruRWD4DB-lew",
   authDomain: "portal-ujian-nihonggo-online.firebaseapp.com",
@@ -618,7 +619,63 @@ provider.setCustomParameters({ prompt: "select_account" });
 // Skema sama dengan bab-1.html / bab-2.html agar terbaca dashboard admin:
 //   attempts/{uid}_{bab}_current  -> progres terakhir peserta (ditimpa tiap pengerjaan)
 //   attemptHistory/{auto}         -> satu baris setiap latihan/ujian selesai
+
+// ---- Sistem rank bulanan berbasis poin (hanya simulasi ujian) ----
+const TIERS = ["Genin","Chunin","Jonin","ANBU","Kage"];
+const TOP = TIERS.length - 1;
+const DECK_WEIGHT = { "moji-goi-n5": 1, "soal-kanji-n5": 1, "moji-goi-n4": 1.5, "soal-kanji-n4": 1.5, "bab-1": 1, "bab-2": 1 };
+const MIN_QUESTIONS = 20, LOSS_PENALTY = 10, TIER_POINTS = 100, DEMOTE_POINTS = 80, PASS_PCT_RANK = 60;
+// Periode rank = kuartal (3 bulan): Q1 Jan–Mar, Q2 Apr–Jun, Q3 Jul–Sep, Q4 Okt–Des.
+function periodNow() {
+  const d = new Date(), m = d.getMonth() + 1, pad = n => String(n).padStart(2, "0");
+  const q = Math.floor((m - 1) / 3) + 1;
+  return { year: d.getFullYear(), quarter: q, ym: d.getFullYear() + "-Q" + q, day: d.getFullYear() + "-" + pad(m) + "-" + pad(d.getDate()) };
+}
+// Aturan poin sebagai fungsi murni (tanpa Firebase) agar mudah diuji.
+function applyRankRule(state, p, correct, total, deckId) {
+  let s = { tier: 0, points: 0, shield: false, lastCounted: {}, ...state };
+  if (s.quarter === undefined && s.month !== undefined) s.quarter = Math.floor((s.month - 1) / 3) + 1;  // data lama (bulanan)
+  s.lastCounted = { ...(s.lastCounted || {}) };
+  if (total < MIN_QUESTIONS) return { state: s, counted: false, reason: "Minimal " + MIN_QUESTIONS + " soal untuk dihitung poin." };
+  if (s.lastCounted[deckId] === p.day) return { state: s, counted: false, reason: "Deck ini sudah dihitung hari ini." };
+  if (s.year !== p.year) s = { ...s, tier: 0, points: 0, shield: false };                                  // tahun baru: Genin
+  else if (s.quarter !== p.quarter) s = { ...s, tier: Math.max(0, s.tier - (p.quarter - s.quarter)), points: 0, shield: false }; // kuartal baru: satu tingkat di bawah
+  s.year = p.year; s.quarter = p.quarter; s.ym = p.ym; delete s.month;
+  s.lastCounted = { ...s.lastCounted, [deckId]: p.day };
+  const passed = Math.round(correct / total * 100) >= PASS_PCT_RANK;
+  let delta;
+  if (passed) {
+    delta = Math.round(correct * (DECK_WEIGHT[deckId] ?? 1));
+    s.points += delta;
+    while (s.points >= TIER_POINTS && s.tier < TOP) { s.points -= TIER_POINTS; s.tier += 1; s.shield = true; }
+  } else {
+    delta = -LOSS_PENALTY;
+    if (s.points === 0) {
+      if (s.tier > 0) { if (s.shield) s.shield = false; else { s.tier -= 1; s.points = DEMOTE_POINTS; } }
+    } else s.points = Math.max(0, s.points - LOSS_PENALTY);
+  }
+  return { state: s, counted: true, passed, delta };
+}
+async function updateRank(correct, total, deckId) {
+  const u = auth.currentUser; if (!u) return null;
+  const p = periodNow();
+  const ref = doc(db, "rankState", u.uid);
+  const snap = await getDoc(ref);
+  const prev = snap.exists() ? snap.data() : {};
+  const r = applyRankRule(prev, p, correct, total, deckId);
+  if (!r.counted) return r;
+  const s = r.state;
+  const base = { uid: u.uid, name: u.displayName || "", photo: u.photoURL || "", tier: s.tier, points: s.points,
+                 shield: !!s.shield, year: s.year, quarter: s.quarter, ym: s.ym, lastCounted: s.lastCounted, updatedAt: serverTimestamp() };
+  await setDoc(ref, base);
+  const mref = doc(db, "rankMonthly", p.ym + "_" + u.uid);
+  const msnap = await getDoc(mref);
+  const pm = msnap.exists() ? msnap.data() : { exams: 0, passes: 0 };
+  await setDoc(mref, { ...base, exams: (pm.exams || 0) + 1, passes: (pm.passes || 0) + (r.passed ? 1 : 0) });
+  return { counted: true, tier: TIERS[s.tier], points: s.points, delta: r.delta, passed: r.passed };
+}
 window.cloud = {
+  rank: (c, n, deck) => updateRank(c, n, deck),
   onUser: cb => onAuthStateChanged(auth, cb),
   login: () => signInWithPopup(auth, provider),
   async save(p) {

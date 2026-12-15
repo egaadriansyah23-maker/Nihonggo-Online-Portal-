@@ -197,6 +197,7 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px}
   <div class="muted" id="scoreText"></div>
   <div id="examStats"></div>
   <div class="muted" id="saveNote" style="margin-top:10px"></div>
+  <div class="muted" id="rankNote" style="margin-top:6px;font-weight:700"></div>
   <div class="row">
     <button class="primary" id="againBtn">Kembali ke Pilihan Mode</button>
     <button class="secondary hidden" id="wrongBtn">Latihan Soal yang Salah</button>
@@ -248,6 +249,7 @@ const fsExit = () => { const f = document.exitFullscreen || document.webkitExitF
 
 function show(id) {
   ["loading","error","login","start","quiz","exam","result","review"].forEach(x => $(x).classList.toggle("hidden", x !== id));
+  window.musikView && window.musikView(id);
   window.scrollTo(0, 0);
 }
 function fail(msg) { $("errorText").textContent = msg; show("error"); }
@@ -538,7 +540,19 @@ function finishExam(reason) {
   const pct = Math.round(c / n * 100);
   finalSave(examPayload(ex, { status: "completed", completed: true,
     result: { correct: c, wrong: w, empty: b, percentage: pct, passed: pct >= PASS_PCT, durationSec: used, autoSubmitReason: reason || "" } }));
-  if (cloud() && cloud().rank) cloud().rank(c, n, name).catch(err => console.error("Rank gagal diperbarui:", err));
+  if (cloud() && cloud().rank) {
+    $("rankNote").textContent = "Menghitung poin rank…";
+    cloud().rank(c, n, name).then(r => {
+      $("rankNote").textContent = !r ? "Poin rank belum bisa dihitung (belum masuk akun)."
+        : r.counted ? "Poin rank: " + (r.delta >= 0 ? "+" : "") + r.delta + " → " + r.tier + " · " + r.points + " poin"
+        : "Poin rank tidak bertambah: " + r.reason;
+    }).catch(err => {
+      console.error("Rank gagal diperbarui:", err);
+      $("rankNote").textContent = "Poin rank gagal disimpan (" + (err.code || err.message) + "). Periksa koneksi atau aturan Firestore.";
+    });
+  } else {
+    $("rankNote").textContent = "Poin rank belum aktif di halaman ini.";
+  }
   ex = null;
 }
 
@@ -699,6 +713,25 @@ window.cloud = {
   }
 };
 window.dispatchEvent(new Event("cloud-ready"));
+</script>
+<button id="musikBtn" type="button" class="musik-btn">🔊 Musik</button>
+<style>.musik-btn{position:fixed;right:14px;bottom:14px;z-index:50;border:0;border-radius:99px;padding:10px 16px;background:#172554;color:#fff;font-weight:700;box-shadow:0 6px 18px #0003;cursor:pointer;font:inherit}</style>
+<script>
+(function(){
+  const bgm = new Audio("audio/beranda.mp3"); bgm.loop = true; bgm.volume = 0.35;
+  const btn = document.getElementById("musikBtn");
+  let on = localStorage.getItem("musik-on") !== "0";
+  const label = () => btn.textContent = on ? "🔊 Musik on" : "🔇 Musik off";
+  label();
+  const tryPlay = () => { if (on && window.musikActive !== false) bgm.play().catch(() => {}); };
+  btn.addEventListener("click", () => {
+    on = !on; localStorage.setItem("musik-on", on ? "1" : "0");
+    if (on) tryPlay(); else bgm.pause();
+    label();
+  });
+  document.addEventListener("click", tryPlay, { once: true });
+  window.musikView = id => { window.musikActive = id !== "result"; if (window.musikActive) tryPlay(); else bgm.pause(); };
+})();
 </script>
 </body>
 </html>

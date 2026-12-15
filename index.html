@@ -51,6 +51,14 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:25px}
 .menu-card:focus-visible{outline:3px solid #93c5fd;outline-offset:3px}
 .menu-card .start{border:0;font:inherit;font-size:14px}
 
+.profile{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.pphoto{width:72px;height:72px;border-radius:50%;object-fit:cover;border:1px solid #dbe3f0}
+.pinfo{flex:1;min-width:160px}.pname{font-size:20px;font-weight:800}
+.prank{margin-top:16px;border-top:1px solid #e5eaf2;padding-top:14px}
+.prank-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.prank-tier{font-size:24px;font-weight:800}
+.pbar{height:10px;background:#e5eaf2;border-radius:99px;overflow:hidden;margin:10px 0 6px}
+.pbar i{display:block;height:100%;background:#2563eb}
 </style>
 </head>
 <body>
@@ -71,9 +79,25 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:25px}
 <button class="google" id="loginBtn"><span style="font-size:20px;font-weight:800">G</span> Masuk dengan Google</button>
 <div id="status" role="status">Menghubungkan ke layanan login…</div>
 </section>
-<section class="panel hidden" id="userBox">
-<div class="row"><div><span class="pill">Berhasil masuk</span><h2 id="welcome" style="margin:10px 0 4px">Selamat datang</h2><div class="muted" id="email"></div></div>
-<button class="secondary" id="logoutBtn">Keluar</button></div>
+<section class="panel hidden home-only" id="userBox">
+  <div class="profile">
+    <img id="pPhoto" class="pphoto" alt="Foto profil" referrerpolicy="no-referrer">
+    <div class="pinfo"><div class="pname" id="pName">Peserta</div><div class="muted" id="pEmail"></div></div>
+    <button class="secondary" id="logoutBtn">Keluar</button>
+  </div>
+  <div id="pRank" class="prank"><div class="muted">Memuat rank…</div></div>
+</section>
+<section class="panel hidden home-only" id="myHistoryPanel">
+  <h2>Riwayat Saya</h2>
+  <div class="muted">Latihan, ujian, turnamen, dan battle yang sudah selesai.</div>
+  <div id="myHistory" style="margin-top:12px"></div>
+</section>
+<section class="panel hidden home-only" id="modePanel">
+  <h2>Mode Permainan</h2>
+  <div class="menu-grid">
+    <a class="menu-card" href="turnamen.html" style="--accent:#db2777"><div class="jp">大会</div><h3>TURNAMEN</h3><p>Kerjakan soal bersama peserta lain dan lihat leaderboard</p><span class="start">Buka Turnamen</span></a>
+    <a class="menu-card" href="battle.html" style="--accent:#dc2626"><div class="jp">対戦</div><h3>VS BATTLE</h3><p>Lawan teman 1 lawan 1 dengan kode room, soal sama dan waktu sama</p><span class="start">Buka Battle</span></a>
+  </div>
 </section>
 <section class="panel hidden" id="coursePanel">
   <div class="row"><div><h2>Pilih Level Pembelajaran</h2><div class="muted">Pilih level yang ingin kamu pelajari.</div></div></div>
@@ -89,19 +113,7 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:25px}
   <div class="menu-grid">
     <button class="menu-card menu-choice" data-view="materials" style="--accent:#059669"><div class="jp">教材</div><h3>MATERI</h3><p>Belajar dari buku dan sumber pembelajaran</p><span class="start">Buka Materi</span></button>
     <button class="menu-card menu-choice" data-view="questions" style="--accent:#4f46e5"><div class="jp">問題</div><h3>SOAL</h3><p>Latihan dan simulasi ujian</p><span class="start">Buka Soal</span></button>
-    <button class="menu-card menu-choice" data-view="history" style="--accent:#0d9488"><div class="jp">記録</div><h3>RIWAYAT SAYA</h3><p>Lihat nilai latihan dan ujian yang sudah kamu kerjakan</p><span class="start">Buka Riwayat</span></button>
-    <button class="menu-card menu-choice" data-view="rank" style="--accent:#f59e0b"><div class="jp">段位</div><h3>RANK</h3><p>Peringkat bulanan dari simulasi ujian</p><span class="start">Buka Rank</span></button>
-    <a class="menu-card" href="battle.html" style="--accent:#dc2626"><div class="jp">対戦</div><h3>VS BATTLE</h3><p>Lawan teman langsung dengan kode room, soal sama dan waktu sama</p><span class="start">Buka Battle</span></a>
-    <a class="menu-card" href="turnamen.html" style="--accent:#db2777"><div class="jp">大会</div><h3>TURNAMEN</h3><p>Kerjakan soal bersama peserta lain dan lihat leaderboard</p><span class="start">Buka Turnamen</span></a>
   </div>
-</section>
-<section class="panel hidden" id="rankPanel">
-  <div class="row"><div><h2>Rank Kuartal Ini</h2><div class="muted">Naik tingkat lewat simulasi ujian. Rank direset setiap 3 bulan (kuartal) dan setiap tahun baru mulai dari Genin.</div></div><button class="secondary back-level">← Kembali</button></div>
-  <div id="rankBox" style="margin-top:14px"></div>
-</section>
-<section class="panel hidden" id="historyPanel">
-  <div class="row"><div><h2>Riwayat Saya</h2><div class="muted">Semua latihan dan simulasi ujian yang sudah selesai.</div></div><button class="secondary back-level">← Kembali</button></div>
-  <div id="myHistory" style="margin-top:14px"></div>
 </section>
 <section class="panel hidden" id="materialsPanel">
   <div class="row"><div><h2>Materi N5–N4</h2><div class="muted">Pilih sumber belajar bahasa Jepang.</div></div><button class="secondary back-level">← Kembali</button></div>
@@ -187,8 +199,11 @@ onAuthStateChanged(auth, async user => {
   $("userBox").classList.remove("hidden");
   restoreView();
   $("adminPanel").classList.toggle("hidden", user.uid !== ADMIN_UID);
-  $("welcome").textContent = "Halo, " + (user.displayName || "peserta") + "!";
-  $("email").textContent = user.email || "";
+  $("pName").textContent = user.displayName || "Peserta";
+  $("pEmail").textContent = user.email || "";
+  $("pPhoto").classList.toggle("hidden", !user.photoURL);
+  if (user.photoURL) $("pPhoto").src = user.photoURL;
+  loadProfile();
   // Setiap UID Google menyimpan profilnya sendiri pada users/{uid}.
   try {
     await setDoc(doc(db, "users", user.uid), {
@@ -205,19 +220,20 @@ onAuthStateChanged(auth, async user => {
   }
 });
 
-const viewIds = ["coursePanel", "levelPanel", "materialsPanel", "questionsPanel", "historyPanel", "rankPanel", "kanjiPanel", "kotobaPanel"];
+const viewIds = ["coursePanel", "levelPanel", "materialsPanel", "questionsPanel", "kanjiPanel", "kotobaPanel"];
 // Panel induk, dipakai tombol "Kembali" pada menu bertingkat.
 const parentOf = {
   levelPanel: "coursePanel",
   materialsPanel: "levelPanel",
   questionsPanel: "levelPanel",
-  historyPanel: "levelPanel",
-  rankPanel: "levelPanel",
   kanjiPanel: "questionsPanel",
   kotobaPanel: "questionsPanel"
 };
 function showPortalView(id) {
   viewIds.forEach(viewId => $(viewId).classList.toggle("hidden", viewId !== id));
+  // Profil dan riwayat hanya tampil di beranda dan saat sudah masuk.
+  const home = id === "coursePanel" && !!auth.currentUser;
+  document.querySelectorAll(".home-only").forEach(el => el.classList.toggle("hidden", !home));
   // Simpan posisi menu agar tombol back browser dari latihan.html kembali ke menu yang sama.
   try { history.replaceState(null, "", id === "coursePanel" ? location.pathname + location.search : "#" + id); } catch (e) {}
 }
@@ -227,17 +243,13 @@ function currentView() {
 function restoreView() {
   const id = location.hash.replace("#", "");
   showPortalView(viewIds.includes(id) ? id : "coursePanel");
-  if (id === "historyPanel") loadMyHistory();
-  if (id === "rankPanel") loadRank();
 }
 document.querySelector('[data-level="n5n4"]').addEventListener("click", () => showPortalView("levelPanel"));
-const viewByChoice = { materials: "materialsPanel", questions: "questionsPanel", history: "historyPanel", rank: "rankPanel", kanjiPanel: "kanjiPanel", kotobaPanel: "kotobaPanel" };
+const viewByChoice = { materials: "materialsPanel", questions: "questionsPanel", kanjiPanel: "kanjiPanel", kotobaPanel: "kotobaPanel" };
 document.querySelectorAll(".menu-choice").forEach(button => {
   button.addEventListener("click", () => {
     const target = viewByChoice[button.dataset.view];
     showPortalView(target);
-    if (target === "historyPanel") loadMyHistory();
-    if (target === "rankPanel") loadRank();
   });
 });
 document.querySelectorAll(".back-level").forEach(button => button.addEventListener("click", () => {
@@ -245,84 +257,122 @@ document.querySelectorAll(".back-level").forEach(button => button.addEventListen
 }));
 
 
-// ---- Riwayat Saya: hanya dokumen milik akun yang sedang login ----
+// ---- Profil, rank, dan riwayat di beranda ----
+const TIERS_RANK = ["Genin","Chunin","Jonin","ANBU","Kage"];
 const escHtml = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtDur = sec => sec == null ? "—" : Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
-async function loadMyHistory() {
-  const box = $("myHistory");
+const tsMs = t => t?.toMillis ? t.toMillis() : 0;
+const tsText = t => t?.toDate ? t.toDate().toLocaleString("id-ID") : "-";
+
+async function loadProfile() {
   const u = auth.currentUser;
-  if (!u) { box.innerHTML = '<div class="muted">Silakan masuk terlebih dahulu.</div>'; return; }
+  if (!u) return;
+  const now = new Date();
+  const qk = now.getFullYear() + "-Q" + (Math.floor(now.getMonth() / 3) + 1);
+  try {
+    const [mine, board] = await Promise.all([
+      getDoc(doc(db, "rankMonthly", qk + "_" + u.uid)),
+      getDocs(query(collection(db, "rankMonthly"), where("ym", "==", qk)))
+    ]);
+    const me = mine.exists() ? mine.data() : null;
+    const all = board.docs.map(d => d.data()).sort((a, b) =>
+      (b.tier - a.tier) || ((b.points || 0) - (a.points || 0)) || (b.passes - a.passes));
+    const pos = all.findIndex(r => r.uid === u.uid);
+    const top = all.slice(0, 10).map((r, i) => `<tr style="${r.uid === u.uid ? "background:#f0f9ff" : ""}">
+        <td style="padding:8px"><b>${i + 1}</b></td><td>${escHtml(r.name || "Peserta")}</td>
+        <td>${escHtml(TIERS_RANK[r.tier] || "-")}</td><td>${r.points ?? 0}</td></tr>`).join("");
+    $("pRank").innerHTML = `
+      <div class="prank-head"><div><div class="muted">Rank kuartal ini</div>
+        <div class="prank-tier">${me ? escHtml(TIERS_RANK[me.tier] || "-") + " · " + (me.points ?? 0) + " poin" : "Belum ada rank"}</div></div>
+        <div class="muted">${pos >= 0 ? "Peringkat " + (pos + 1) + " dari " + all.length : "Belum ikut peringkat kuartal ini"}</div></div>
+      <div class="pbar"><i style="width:${Math.min(100, me?.points ?? 0)}%"></i></div>
+      <div class="muted" style="font-size:13px">Naik tingkat setiap 100 poin. Rank direset setiap 3 bulan, dan tahun baru kembali ke Genin.</div>
+      ${all.length ? `<details style="margin-top:12px"><summary style="cursor:pointer;font-weight:700">Lihat 10 besar kuartal ini</summary>
+        <div style="overflow-x:auto;margin-top:8px"><table style="width:100%;border-collapse:collapse;font-size:14px;min-width:420px">
+        <thead><tr style="text-align:left;color:#64748b;font-size:12px;text-transform:uppercase"><th style="padding:8px">#</th><th>Peserta</th><th>Tingkat</th><th>Poin</th></tr></thead>
+        <tbody>${top}</tbody></table></div></details>` : ""}`;
+  } catch (e) {
+    console.error(e);
+    $("pRank").innerHTML = '<div class="muted" style="color:#b42318">Rank belum bisa dimuat (' + escHtml(e.code || e.message || "error") + ').</div>';
+  }
+  loadMyHistory();
+}
+
+async function loadMyHistory() {
+  const u = auth.currentUser, box = $("myHistory");
+  if (!u) return;
   box.innerHTML = '<div class="muted">Memuat riwayat…</div>';
   try {
-    const snap = await getDocs(query(collection(db, "attemptHistory"), where("uid", "==", u.uid)));
-    const rows = snap.docs.map(d => d.data()).sort((a, b) =>
-      (b.completedAt?.toMillis?.() ?? 0) - (a.completedAt?.toMillis?.() ?? 0));
-    if (!rows.length) { box.innerHTML = '<div class="muted">Belum ada latihan atau ujian yang selesai. Mulai dari menu Soal.</div>'; return; }
-    const avg = Math.round(rows.reduce((s, r) => s + (Number(r.percentage) || 0), 0) / rows.length);
-    box.innerHTML = `<div class="muted" style="margin-bottom:10px">${rows.length} pengerjaan · rata-rata nilai ${avg}%</div>
-      <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px;min-width:620px">
+    const [att, ent, tours, hostB, guestB] = await Promise.all([
+      getDocs(query(collection(db, "attemptHistory"), where("uid", "==", u.uid))),
+      getDocs(query(collection(db, "tournamentEntries"), where("uid", "==", u.uid))),
+      getDocs(collection(db, "tournaments")),
+      getDocs(query(collection(db, "battles"), where("hostUid", "==", u.uid))),
+      getDocs(query(collection(db, "battles"), where("guestUid", "==", u.uid)))
+    ]);
+    const titles = {};
+    tours.docs.forEach(d => { titles[d.id] = d.data().title; });
+    const rows = [];
+    att.docs.map(d => d.data()).forEach(r => rows.push({
+      at: tsMs(r.completedAt), when: tsText(r.completedAt),
+      type: r.mode === "exam" ? "Ujian" : "Latihan",
+      name: r.deckTitle || r.chapter || "-",
+      result: r.percentage == null ? "—" : r.percentage + "%",
+      note: r.mode === "exam" && r.passed != null ? (r.passed ? "Lulus" : "Belum lulus") : `Benar ${r.correct ?? "—"} · Salah ${r.wrong ?? "—"}`
+    }));
+    ent.docs.map(d => d.data()).forEach(r => rows.push({
+      at: tsMs(r.submittedAt), when: tsText(r.submittedAt),
+      type: "Turnamen", name: titles[r.tid] || "Room turnamen",
+      result: r.percentage + "%", note: `Benar ${r.correct} / ${r.totalQuestions}`
+    }));
+    const seen = new Set();
+    [...hostB.docs, ...guestB.docs].forEach(d => {
+      if (seen.has(d.id)) return; seen.add(d.id);
+      const b = d.data();
+      if (b.status !== "finished") return;
+      const iAmHost = b.hostUid === u.uid;
+      const opp = iAmHost ? b.guestName : b.hostName;
+      const mine = iAmHost ? b.hostCorrect : b.guestCorrect, theirs = iAmHost ? b.guestCorrect : b.hostCorrect;
+      const res = b.winnerUid === "draw" ? "Seri" : b.winnerUid === u.uid ? "Menang" : "Kalah";
+      rows.push({ at: tsMs(b.finishedAt), when: tsText(b.finishedAt), type: "Battle",
+        name: "vs " + (opp || "lawan") + " · " + (b.deckTitle || ""), result: res,
+        note: `${mine ?? "—"} – ${theirs ?? "—"} benar${b.forfeitBy ? " · ada yang keluar" : ""}` });
+    });
+    rows.sort((a, b) => b.at - a.at);
+    if (!rows.length) { box.innerHTML = '<div class="muted">Belum ada latihan, ujian, turnamen, atau battle yang selesai.</div>'; return; }
+    box.innerHTML = `<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px;min-width:560px">
       <thead><tr style="text-align:left;color:#64748b;font-size:12px;text-transform:uppercase">
-        <th style="padding:8px">Soal</th><th>Mode</th><th>Benar</th><th>Salah</th><th>Kosong</th><th>Nilai</th><th>Lulus</th><th>Waktu</th><th>Tanggal</th></tr></thead>
+        <th style="padding:8px">Tanggal</th><th>Jenis</th><th>Soal / Lawan</th><th>Hasil</th><th>Keterangan</th></tr></thead>
       <tbody>${rows.map(r => `<tr style="border-top:1px solid #e5eaf2">
-        <td style="padding:10px 8px">${escHtml(r.deckTitle || r.chapter || "-")}</td>
-        <td>${r.mode === "exam" ? "Simulasi ujian" : "Latihan"}</td>
-        <td>${r.correct ?? "—"}</td><td>${r.wrong ?? "—"}</td><td>${r.empty ?? "—"}</td>
-        <td><b>${r.percentage == null ? "—" : r.percentage + "%"}</b></td>
-        <td>${r.mode !== "exam" || r.passed == null ? "—" : (r.passed ? "Lulus" : "Belum")}</td>
-        <td>${fmtDur(r.durationSec)}</td>
-        <td>${escHtml(r.completedAt?.toDate ? r.completedAt.toDate().toLocaleString("id-ID") : "-")}</td></tr>`).join("")}</tbody>
+        <td style="padding:9px 8px">${escHtml(r.when)}</td><td>${escHtml(r.type)}</td>
+        <td>${escHtml(r.name)}</td><td><b>${escHtml(r.result)}</b></td><td>${escHtml(r.note)}</td></tr>`).join("")}</tbody>
       </table></div>`;
   } catch (e) {
     console.error(e);
     box.innerHTML = '<div class="muted" style="color:#b42318">Riwayat belum bisa dimuat (' + escHtml(e.code || e.message || "error") + ').</div>';
   }
 }
-
-// ---- Rank bulanan ----
-const TIERS_RANK = ["Genin","Chunin","Jonin","ANBU","Kage"];
-// true = peserta juga melihat 50 besar. false = peserta hanya melihat rank dan poin sendiri.
-const SHOW_PUBLIC_LEADERBOARD = true;
-async function loadRank() {
-  const box = $("rankBox");
-  const u = auth.currentUser;
-  if (!u) { box.innerHTML = '<div class="muted">Silakan masuk terlebih dahulu.</div>'; return; }
-  box.innerHTML = '<div class="muted">Memuat rank…</div>';
-  try {
-    const now = new Date();
-    const ym = now.getFullYear() + "-Q" + (Math.floor(now.getMonth() / 3) + 1);
-    const mine = await getDoc(doc(db, "rankMonthly", ym + "_" + u.uid));
-    let all = [];
-    if (SHOW_PUBLIC_LEADERBOARD) {
-      const snap = await getDocs(query(collection(db, "rankMonthly"), where("ym", "==", ym)));
-      all = snap.docs.map(d => d.data()).sort((a, b) => (b.tier - a.tier) || ((b.points || 0) - (a.points || 0)) || (b.passes - a.passes));
-    }
-    const pos = all.findIndex(r => r.uid === u.uid);
-    const me = mine.exists() ? mine.data() : null;
-    const myLine = me
-      ? `<div class="card" style="border:1px solid #dbe3f0;border-radius:14px;padding:16px;margin-bottom:14px">
-           <div style="font-size:13px;color:#64748b">Rank kamu kuartal ini</div>
-           <div style="font-size:26px;font-weight:800">${escHtml(TIERS_RANK[me.tier] || "-")} · ${me.points ?? 0} poin</div>
-           <div style="height:10px;background:#e5eaf2;border-radius:99px;overflow:hidden;margin:8px 0"><i style="display:block;height:100%;width:${Math.min(100, me.points ?? 0)}%;background:#2563eb"></i></div>
-           <div class="muted">Naik tingkat setiap 100 poin. Rank direset setiap 3 bulan.</div>
-           <div class="muted">${SHOW_PUBLIC_LEADERBOARD && pos >= 0 ? "Peringkat " + (pos + 1) + " dari " + all.length + " peserta · " : ""}simulasi lulus ${me.passes} dari ${me.exams}</div></div>`
-      : `<div class="muted" style="margin-bottom:14px">Kamu belum mengerjakan simulasi ujian kuartal ini. Mulai dari menu Soal → Simulasi Ujian.</div>`;
-    const top = all.slice(0, 50).map((r, i) => `<tr style="${r.uid === u.uid ? "background:#f0f9ff" : ""}">
-        <td style="padding:8px"><b>${i + 1}</b></td><td>${escHtml(r.name || "Peserta")}</td>
-        <td>${escHtml(TIERS_RANK[r.tier] || "-")}</td><td>${r.points ?? 0}</td><td>${r.passes}/${r.exams}</td></tr>`).join("");
-    let listHtml = "";
-    if (SHOW_PUBLIC_LEADERBOARD) {
-      listHtml = all.length
-        ? `<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px;min-width:460px">
-           <thead><tr style="text-align:left;color:#64748b;font-size:12px;text-transform:uppercase"><th style="padding:8px">#</th><th>Peserta</th><th>Tingkat</th><th>Poin</th><th>Lulus</th></tr></thead>
-           <tbody>${top}</tbody></table></div>`
-        : '<div class="muted">Belum ada peserta kuartal ini.</div>';
-    }
-    box.innerHTML = myLine + listHtml;
-  } catch (e) {
-    console.error(e);
-    box.innerHTML = '<div class="muted" style="color:#b42318">Rank belum bisa dimuat (' + escHtml(e.code || e.message || "error") + ').</div>';
-  }
-}
+</script>
+<button id="musikBtn" type="button" class="musik-btn">🔊 Musik</button>
+<style>.musik-btn{position:fixed;right:14px;bottom:14px;z-index:50;border:0;border-radius:99px;padding:10px 16px;background:#172554;color:#fff;font-weight:700;box-shadow:0 6px 18px #0003;cursor:pointer;font:inherit}</style>
+<script>
+(function(){
+  const bgm = new Audio("audio/beranda.mp3"); bgm.loop = true; bgm.volume = 0.35;
+  const btn = document.getElementById("musikBtn");
+  let on = localStorage.getItem("musik-on") !== "0";
+  const label = () => btn.textContent = on ? "🔊 Musik on" : "🔇 Musik off";
+  label();
+  const tryPlay = () => { if (on && window.musikActive !== false) bgm.play().catch(() => {}); };
+  btn.addEventListener("click", () => {
+    on = !on; localStorage.setItem("musik-on", on ? "1" : "0");
+    if (on) tryPlay(); else bgm.pause();
+    label();
+  });
+  // Browser baru mengizinkan musik setelah ada klik pertama dari pengguna
+  document.addEventListener("click", tryPlay, { once: true });
+  window.musikView = id => { window.musikActive = id !== "result"; if (window.musikActive) tryPlay(); else bgm.pause(); };
+  window.sfx = name => { if (!on) return; const a = new Audio("audio/" + name + ".mp3"); a.volume = 0.6; a.play().catch(() => {}); };
+})();
 </script>
 </body>
 </html>

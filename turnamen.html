@@ -125,6 +125,7 @@ let me = null, rooms = {}, joined = new Set(), cur = null, qs = [], ans = [], id
 
 function show(id) {
   ["loading","login","list","lobby","play","result"].forEach(x => $(x).classList.toggle("hidden", x !== id));
+  window.musikView && window.musikView(id);
   window.scrollTo(0, 0);
 }
 function fmt(sec) {
@@ -352,6 +353,27 @@ onAuthStateChanged(auth, user => {
   me = { uid: user.uid, displayName: user.displayName, email: user.email, photoURL: user.photoURL };
   loadList();
 });
+</script>
+<button id="musikBtn" type="button" class="musik-btn">🔊 Musik</button>
+<style>.musik-btn{position:fixed;right:14px;bottom:14px;z-index:50;border:0;border-radius:99px;padding:10px 16px;background:#172554;color:#fff;font-weight:700;box-shadow:0 6px 18px #0003;cursor:pointer;font:inherit}</style>
+<script>
+(function(){
+  const bgm = new Audio("audio/turnamen.mp3"); bgm.loop = true; bgm.volume = 0.35;
+  const btn = document.getElementById("musikBtn");
+  let on = localStorage.getItem("musik-on") !== "0";
+  const label = () => btn.textContent = on ? "🔊 Musik on" : "🔇 Musik off";
+  label();
+  const tryPlay = () => { if (on && window.musikActive !== false) bgm.play().catch(() => {}); };
+  btn.addEventListener("click", () => {
+    on = !on; localStorage.setItem("musik-on", on ? "1" : "0");
+    if (on) tryPlay(); else bgm.pause();
+    label();
+  });
+  // Browser baru mengizinkan musik setelah ada klik pertama dari pengguna
+  document.addEventListener("click", tryPlay, { once: true });
+  window.musikView = id => { window.musikActive = id !== "result"; if (window.musikActive) tryPlay(); else bgm.pause(); };
+  window.sfx = name => { if (!on) return; const a = new Audio("audio/" + name + ".mp3"); a.volume = 0.6; a.play().catch(() => {}); };
+})();
 </script>
 </body>
 </html>

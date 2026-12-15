@@ -259,6 +259,26 @@ document.querySelectorAll(".back-level").forEach(button => button.addEventListen
 
 // ---- Profil, rank, dan riwayat di beranda ----
 const TIERS_RANK = ["Genin","Chunin","Jonin","ANBU","Kage"];
+
+// Lambang tiap tingkat (gaya sendiri, tulisan kanji tingkatnya)
+const TIER_STYLE = [
+  { kanji: "下忍", c1: "#a3e635", c2: "#3f6212" },   // Genin
+  { kanji: "中忍", c1: "#e2e8f0", c2: "#475569" },   // Chunin
+  { kanji: "上忍", c1: "#fde68a", c2: "#b45309" },   // Jonin
+  { kanji: "暗部", c1: "#9ca3af", c2: "#111827" },   // ANBU
+  { kanji: "影",   c1: "#fca5a5", c2: "#991b1b" }    // Kage
+];
+function rankBadge(tier, size = 56) {
+  const t = TIER_STYLE[tier] || TIER_STYLE[0];
+  const id = "rb" + tier + size + Math.random().toString(36).slice(2, 7);
+  return `<svg width="${size}" height="${size}" viewBox="0 0 64 64" role="img" aria-label="Lambang ${escHtml(TIERS_RANK[tier] || "")}" style="flex:none;vertical-align:middle">
+    <defs><radialGradient id="${id}" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="${t.c1}"/><stop offset="1" stop-color="${t.c2}"/></radialGradient></defs>
+    <circle cx="32" cy="32" r="30" fill="url(#${id})" stroke="#0f172a" stroke-width="2"/>
+    <circle cx="32" cy="32" r="23" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.5"/>
+    <text x="32" y="41" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Noto Sans JP, sans-serif">${t.kanji}</text>
+  </svg>`;
+}
+
 const escHtml = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtDur = sec => sec == null ? "—" : Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
 const tsMs = t => t?.toMillis ? t.toMillis() : 0;
@@ -280,10 +300,10 @@ async function loadProfile() {
     const pos = all.findIndex(r => r.uid === u.uid);
     const top = all.slice(0, 10).map((r, i) => `<tr style="${r.uid === u.uid ? "background:#f0f9ff" : ""}">
         <td style="padding:8px"><b>${i + 1}</b></td><td>${escHtml(r.name || "Peserta")}</td>
-        <td>${escHtml(TIERS_RANK[r.tier] || "-")}</td><td>${r.points ?? 0}</td></tr>`).join("");
+        <td><span style="display:inline-flex;align-items:center;gap:6px">${rankBadge(r.tier, 26)}${escHtml(TIERS_RANK[r.tier] || "-")}</span></td><td>${r.points ?? 0}</td></tr>`).join("");
     $("pRank").innerHTML = `
       <div class="prank-head"><div><div class="muted">Rank kuartal ini</div>
-        <div class="prank-tier">${me ? escHtml(TIERS_RANK[me.tier] || "-") + " · " + (me.points ?? 0) + " poin" : "Belum ada rank"}</div></div>
+        <div class="prank-tier" style="display:flex;align-items:center;gap:10px">${me ? rankBadge(me.tier, 52) + "<span>" + escHtml(TIERS_RANK[me.tier] || "-") + " · " + (me.points ?? 0) + " poin</span>" : "Belum ada rank"}</div></div>
         <div class="muted">${pos >= 0 ? "Peringkat " + (pos + 1) + " dari " + all.length : "Belum ikut peringkat kuartal ini"}</div></div>
       <div class="pbar"><i style="width:${Math.min(100, me?.points ?? 0)}%"></i></div>
       <div class="muted" style="font-size:13px">Naik tingkat setiap 100 poin. Rank direset setiap 3 bulan, dan tahun baru kembali ke Genin.</div>

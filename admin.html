@@ -427,6 +427,41 @@ $("tRows").addEventListener("click", e => {
 });
 addSetRow("bab-1", 15); addSetRow("moji-goi-n5", 15);
 
+
+/* ---------- rank per kuartal (dipulihkan) ---------- */
+const TIERS_ADM = ["Genin","Chunin","Jonin","ANBU","Kage"];
+const TIER_STYLE = [
+  { kanji: "下忍", c1: "#a3e635", c2: "#3f6212" },
+  { kanji: "中忍", c1: "#e2e8f0", c2: "#475569" },
+  { kanji: "上忍", c1: "#fde68a", c2: "#b45309" },
+  { kanji: "暗部", c1: "#9ca3af", c2: "#111827" },
+  { kanji: "影",   c1: "#fca5a5", c2: "#991b1b" }
+];
+function rankBadge(tier, size = 26) {
+  const t = TIER_STYLE[tier] || TIER_STYLE[0];
+  const id = "rb" + tier + size + Math.random().toString(36).slice(2, 7);
+  return `<svg width="${size}" height="${size}" viewBox="0 0 64 64" role="img" aria-label="Lambang ${safe(TIERS_ADM[tier] || "")}" style="flex:none">
+    <defs><radialGradient id="${id}" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="${t.c1}"/><stop offset="1" stop-color="${t.c2}"/></radialGradient></defs>
+    <circle cx="32" cy="32" r="30" fill="url(#${id})" stroke="#0f172a" stroke-width="2"/>
+    <circle cx="32" cy="32" r="23" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.5"/>
+    <text x="32" y="41" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Noto Sans JP, sans-serif">${t.kanji}</text>
+  </svg>`;
+}
+async function showRank() {
+  const d = new Date();
+  const v = ($("rankMonth").value || "").trim().toUpperCase() || (d.getFullYear() + "-Q" + (Math.floor(d.getMonth() / 3) + 1));
+  $("rankMonth").value = v;
+  const snap = await getDocs(query(collection(db, "rankMonthly"), where("ym", "==", v)));
+  const rows = snap.docs.map(x => x.data()).sort((a, b) => (b.tier - a.tier) || ((b.points || 0) - (a.points || 0)) || (b.passes - a.passes));
+  $("rankRows").innerHTML = rows.map((r, i) => `<tr>
+    <td>${i + 1}</td><td><strong>${safe(r.name || "Tanpa nama")}</strong><div class="muted">${safe(r.uid)}</div></td>
+    <td><span style="display:inline-flex;align-items:center;gap:6px">${rankBadge(r.tier, 26)}${safe(TIERS_ADM[r.tier] || "-")}</span></td>
+    <td>${r.points ?? "—"}</td><td>${r.passes ?? 0} / ${r.exams ?? 0}</td>
+    <td>${safe(dateText(r.updatedAt))}</td></tr>`).join("");
+  $("rankEmpty").classList.toggle("hidden", rows.length !== 0);
+}
+$("rankLoad").addEventListener("click", showRank);
+
 async function renderStats() {
   const box = $("statsBody");
   const history = historyCache;
@@ -522,6 +557,7 @@ onAuthStateChanged(auth, user => {
   $("adminIdentity").textContent = user.displayName || "Administrator";
   loadData();
   renderTournaments();
+  showRank();
   showRank();
 });
 $("refreshBtn").addEventListener("click", loadData);

@@ -147,7 +147,7 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px}
   </div>
   <h2 class="sec">2. Jumlah Soal</h2>
   <div class="chips" id="chips"></div>
-  <label class="chk" id="shuffleWrap"><input type="checkbox" id="shuffle"> Acak urutan soal</label>
+  <label class="chk" id="shuffleWrap"><input type="checkbox" id="shuffle" checked> Acak urutan soal</label>
   <div class="rules" id="rules"></div>
   <div class="row"><button class="primary" id="startBtn">Mulai</button><a class="btn secondary" id="backStart" href="index.html">Kembali</a></div>
 </section>
@@ -226,7 +226,7 @@ const MAX_VIOL  = 3;    // batas pelanggaran sebelum ujian otomatis dikumpulkan
 const PASS_PCT  = 60;   // batas lulus simulasi (%)
 
 const name = (new URLSearchParams(location.search).get("data") || "").trim().toLowerCase();
-const backHref = "index.html#" + (name === "bab-2" ? "kotobaPanel" : "kanjiPanel");
+const backHref = "index.html#" + ((name === "bab-2" || name.startsWith("mn-bab") || name.startsWith("kosakata")) ? "kotobaPanel" : "kanjiPanel");
 ["backTop","backStart","backEnd"].forEach(id => $(id).href = backHref);
 const SAVE_KEY = "ujian:" + name;
 
@@ -256,7 +256,11 @@ function fail(msg) { $("errorText").textContent = msg; show("error"); }
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function fmtTime(s) { const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), d = s % 60;
   return (h ? h + ":" + String(m).padStart(2, "0") : String(m).padStart(2, "0")) + ":" + String(d).padStart(2, "0"); }
-function pick(n, keepOrder) { if (n >= all.length) return keepOrder ? all.slice() : shuffle(all); return shuffle(all).slice(0, n); }
+// Soal selalu dipilih acak. keepOrder = true: hasil pilihan diurutkan lagi sesuai urutan di file.
+function pick(n, keepOrder) {
+  const sub = shuffle(all).slice(0, Math.min(n, all.length));
+  return keepOrder ? sub.sort((a, b) => all.indexOf(a) - all.indexOf(b)) : sub;
+}
 
 /* ---------- simpan ke Firestore (skema sama dengan halaman bab & dashboard admin) ---------- */
 const cloud = () => window.cloud || null;
@@ -460,7 +464,7 @@ $("resumeBtn").addEventListener("click", () => {
 });
 
 function startExam() {
-  const picked = pick(count, true), n = picked.length, now = Date.now();
+  const picked = pick(count, false), n = picked.length, now = Date.now();
   ex = { list: picked, ans: Array(n).fill(null), flag: Array(n).fill(false), cur: 0, start: now, end: now + n * SEC_PER_Q * 1000, viol: 0 };
   enterExam();
 }

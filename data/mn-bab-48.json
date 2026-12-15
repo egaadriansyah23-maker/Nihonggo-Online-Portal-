@@ -1,0 +1,530 @@
+{
+  "title": "Bab 48 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 48 (PDF)",
+  "totalQuestions": 40,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Menurunkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "心（こころ）",
+        "下ろします（おろします）",
+        "楽しみます（たのしみます）",
+        "スピード"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "下ろします（おろします） berarti menurunkan."
+    },
+    {
+      "id": 2,
+      "question": "「Mengantarkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "届けます（とどけます）",
+        "経験をする（けいけんをする）",
+        "鍛える（きたえる）",
+        "厳しい（きびしい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "届けます（とどけます） berarti mengantarkan."
+    },
+    {
+      "id": 3,
+      "question": "「Mengurus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "競走します（きょうそうします）",
+        "責任を持つ（せきにんをもつ）",
+        "者（もの）",
+        "世話をします（せわをします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "世話をします（せわをします） berarti mengurus."
+    },
+    {
+      "id": 4,
+      "question": "「Tak suka, tak diingini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "嫌な（いやな）",
+        "者（もの）",
+        "参加する（さんかする）",
+        "スケジュール"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "嫌な（いやな） berarti tak suka, tak diingini."
+    },
+    {
+      "id": 5,
+      "question": "「Disiplin,galak,keras」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～間（～かん）",
+        "芸（げい）",
+        "厳しい（きびしい）",
+        "姿（すがた）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "厳しい（きびしい） berarti disiplin,galak,keras."
+    },
+    {
+      "id": 6,
+      "question": "「Les, kursus, bimbel」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スピード",
+        "塾（じゅく）",
+        "自由に（じゆうに）",
+        "それまでに"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "塾（じゅく） berarti les, kursus, bimbel."
+    },
+    {
+      "id": 7,
+      "question": "「Jadwal,rencana,daftar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "厳しい（きびしい）",
+        "届けます（とどけます）",
+        "スケジュール",
+        "久しぶり（ひさしぶり）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "スケジュール berarti jadwal,rencana,daftar."
+    },
+    {
+      "id": 8,
+      "question": "「Murid」dalam bahasa Jepang adalah…?",
+      "options": [
+        "厳しい（きびしい）",
+        "いいことですね",
+        "生徒（せいと）",
+        "自然（しぜん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "生徒（せいと） berarti murid."
+    },
+    {
+      "id": 9,
+      "question": "「Orang (berhubungan dengan sanak,famili,bawahan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いいことですね",
+        "美しい（うつくしい）",
+        "世話をします（せわをします）",
+        "者（もの）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "者（もの） berarti orang (berhubungan dengan sanak,famili,bawahan)."
+    },
+    {
+      "id": 10,
+      "question": "「Kantor imigrasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "芸（げい）",
+        "入管（にゅうかん）",
+        "世話をします（せわをします）",
+        "嫌な（いやな）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "入管（にゅうかん） berarti kantor imigrasi."
+    },
+    {
+      "id": 11,
+      "question": "「Visa masuk kembali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入管（にゅうかん）",
+        "自由に（じゆうに）",
+        "とらえます",
+        "再入国ビザ（さいにゅうこくビザ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "再入国ビザ（さいにゅうこくビザ） berarti visa masuk kembali."
+    },
+    {
+      "id": 12,
+      "question": "「Dengan bebas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "自由に（じゆうに）",
+        "久しぶり（ひさしぶり）",
+        "～間（～かん）",
+        "代わりをします（かわりをします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "自由に（じゆうに） berarti dengan bebas."
+    },
+    {
+      "id": 13,
+      "question": "「Selama---」dalam bahasa Jepang adalah…?",
+      "options": [
+        "美しい（うつくしい）",
+        "責任を持つ（せきにんをもつ）",
+        "～間（～かん）",
+        "塾（じゅく）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～間（～かん） berarti selama---."
+    },
+    {
+      "id": 14,
+      "question": "「Itu hal yang baik ya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ボランティア",
+        "参加する（さんかする）",
+        "かまいません",
+        "いいことですね"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "いいことですね berarti itu hal yang baik ya."
+    },
+    {
+      "id": 15,
+      "question": "「Sudah lama tidak bertemu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～間（～かん）",
+        "入管（にゅうかん）",
+        "スピード",
+        "久しぶり（ひさしぶり）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "久しぶり（ひさしぶり） berarti sudah lama tidak bertemu."
+    },
+    {
+      "id": 16,
+      "question": "「Bisnis, pemasaran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "営業（えいぎょう）",
+        "サーカス",
+        "～にとって",
+        "スピード"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "営業（えいぎょう） berarti bisnis, pemasaran."
+    },
+    {
+      "id": 17,
+      "question": "「Sampai pada waktu itu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "それまでに",
+        "者（もの）",
+        "いいことですね",
+        "責任を持つ（せきにんをもつ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "それまでに berarti sampai pada waktu itu."
+    },
+    {
+      "id": 18,
+      "question": "「Tidk apa-apa/boleh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "楽しみます（たのしみます）",
+        "かまいません",
+        "心（こころ）",
+        "姿（すがた）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "かまいません berarti tidk apa-apa/boleh."
+    },
+    {
+      "id": 19,
+      "question": "「Menikmati, bersenang-senang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "楽しみます（たのしみます）",
+        "営業（えいぎょう）",
+        "それまでに",
+        "美しい（うつくしい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "楽しみます（たのしみます） berarti menikmati, bersenang-senang."
+    },
+    {
+      "id": 20,
+      "question": "「Dasarnya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "世話をします（せわをします）",
+        "もともと",
+        "とらえます",
+        "～にとって"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "もともと berarti dasarnya."
+    },
+    {
+      "id": 21,
+      "question": "「Menggantikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "厳しい（きびしい）",
+        "世話をします（せわをします）",
+        "代わりをします（かわりをします）",
+        "姿（すがた）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "代わりをします（かわりをします） berarti menggantikan."
+    },
+    {
+      "id": 22,
+      "question": "「kecepatan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スピード",
+        "ボランティア",
+        "下ろします（おろします）",
+        "生徒（せいと）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "スピード berarti kecepatan."
+    },
+    {
+      "id": 23,
+      "question": "「Berlomba lari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入管（にゅうかん）",
+        "競走します（きょうそうします）",
+        "鍛える（きたえる）",
+        "心（こころ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "競走します（きょうそうします） berarti berlomba lari."
+    },
+    {
+      "id": 24,
+      "question": "「Sirkus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ボランティア",
+        "姿（すがた）",
+        "サーカス",
+        "営業（えいぎょう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "サーカス berarti sirkus."
+    },
+    {
+      "id": 25,
+      "question": "「Keahlian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～にとって",
+        "芸（げい）",
+        "営業（えいぎょう）",
+        "ボランティア"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "芸（げい） berarti keahlian."
+    },
+    {
+      "id": 26,
+      "question": "「Indah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "者（もの）",
+        "お年寄り（おとしより）",
+        "参加する（さんかする）",
+        "美しい（うつくしい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "美しい（うつくしい） berarti indah."
+    },
+    {
+      "id": 27,
+      "question": "「Penampilan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "とらえます",
+        "姿（すがた）",
+        "世話をします（せわをします）",
+        "経験をする（けいけんをする）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "姿（すがた） berarti penampilan."
+    },
+    {
+      "id": 28,
+      "question": "「Hati」dalam bahasa Jepang adalah…?",
+      "options": [
+        "者（もの）",
+        "心（こころ）",
+        "～間（～かん）",
+        "生徒（せいと）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "心（こころ） berarti hati."
+    },
+    {
+      "id": 29,
+      "question": "「Berkesan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "とらえます",
+        "もともと",
+        "いいことですね",
+        "入管（にゅうかん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "とらえます berarti berkesan."
+    },
+    {
+      "id": 30,
+      "question": "「Bagi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "経験をする（けいけんをする）",
+        "参加する（さんかする）",
+        "～にとって",
+        "サーカス"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～にとって berarti bagi."
+    },
+    {
+      "id": 31,
+      "question": "「Mendidik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "とらえます",
+        "嫌な（いやな）",
+        "しつける",
+        "者（もの）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "しつける berarti mendidik."
+    },
+    {
+      "id": 32,
+      "question": "「Melatih kedisiplinan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "代わりをします（かわりをします）",
+        "もともと",
+        "鍛える（きたえる）",
+        "塾（じゅく）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "鍛える（きたえる） berarti melatih kedisiplinan."
+    },
+    {
+      "id": 33,
+      "question": "「Alam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "もともと",
+        "自然（しぜん）",
+        "心（こころ）",
+        "厳しい（きびしい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "自然（しぜん） berarti alam."
+    },
+    {
+      "id": 34,
+      "question": "「Berpengalaman」dalam bahasa Jepang adalah…?",
+      "options": [
+        "それまでに",
+        "者（もの）",
+        "ボランティア",
+        "経験をする（けいけんをする）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "経験をする（けいけんをする） berarti berpengalaman."
+    },
+    {
+      "id": 35,
+      "question": "「Orang tua」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お年寄り（おとしより）",
+        "自由に（じゆうに）",
+        "届けます（とどけます）",
+        "鍛える（きたえる）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お年寄り（おとしより） berarti orang tua."
+    },
+    {
+      "id": 36,
+      "question": "「Sukarelawan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～にとって",
+        "ボランティア",
+        "楽しみます（たのしみます）",
+        "美しい（うつくしい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ボランティア berarti sukarelawan."
+    },
+    {
+      "id": 37,
+      "question": "「Mengikuti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スピード",
+        "者（もの）",
+        "参加する（さんかする）",
+        "嫌な（いやな）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "参加する（さんかする） berarti mengikuti."
+    },
+    {
+      "id": 38,
+      "question": "「Percaya diri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "姿（すがた）",
+        "～間（～かん）",
+        "自由に（じゆうに）",
+        "自身（じしん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "自身（じしん） berarti percaya diri."
+    },
+    {
+      "id": 39,
+      "question": "「Memiliki rasa tanggung jawab」dalam bahasa Jepang adalah…?",
+      "options": [
+        "経験をする（けいけんをする）",
+        "責任を持つ（せきにんをもつ）",
+        "姿（すがた）",
+        "～にとって"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "責任を持つ（せきにんをもつ） berarti memiliki rasa tanggung jawab."
+    },
+    {
+      "id": 40,
+      "question": "「Bersabar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～にとって",
+        "いいことですね",
+        "もともと",
+        "我慢する（がまんする）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "我慢する（がまんする） berarti bersabar."
+    }
+  ]
+}

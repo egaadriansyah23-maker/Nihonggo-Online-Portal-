@@ -1,0 +1,374 @@
+{
+  "title": "Bab 24 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 24 (PDF)",
+  "totalQuestions": 28,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Diberikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "くれます",
+        "母の日（ははのひ）",
+        "おじいさん",
+        "紹介します（しょうかいします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "くれます berarti diberikan."
+    },
+    {
+      "id": 2,
+      "question": "「Mengoreksi, memperbaiki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "引っ越し（ひっこし）",
+        "結婚祝い（けっこんいわい）",
+        "直します（なおします）",
+        "くれます"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "直します（なおします） berarti mengoreksi, memperbaiki."
+    },
+    {
+      "id": 3,
+      "question": "「Mengajak pergi, membawa, mengantarkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "連れて行きます（つれていきます）",
+        "母の日（ははのひ）",
+        "贈答の習慣（ぞうとうのしゅうかん）",
+        "説明します（せつめいします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "連れて行きます（つれていきます） berarti mengajak pergi, membawa, mengantarkan."
+    },
+    {
+      "id": 4,
+      "question": "「Membawa datang, membawa datang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ホームステイ",
+        "引っ越し（ひっこし）",
+        "連れて来ます（つれてきます）",
+        "全部（ぜんぶ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "連れて来ます（つれてきます） berarti membawa datang, membawa datang."
+    },
+    {
+      "id": 5,
+      "question": "「Mengantar (orang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "自分で（じぶんで）",
+        "送ります（おくります）",
+        "おじいさん",
+        "熨斗袋（のしぶくろ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "送ります（おくります） berarti mengantar (orang)."
+    },
+    {
+      "id": 6,
+      "question": "「Memperkenalkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "くれます",
+        "連れて来ます（つれてきます）",
+        "送ります（おくります）",
+        "紹介します（しょうかいします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "紹介します（しょうかいします） berarti memperkenalkan."
+    },
+    {
+      "id": 7,
+      "question": "「Memandu, mengantarkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "案内します（あんないします）",
+        "お菓子（おかし）",
+        "贈答の習慣（ぞうとうのしゅうかん）",
+        "出産祝い（しゅっさんいわい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "案内します（あんないします） berarti memandu, mengantarkan."
+    },
+    {
+      "id": 8,
+      "question": "「Menjelaskan, menerangkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お香典（おこうでん）",
+        "ホームステイ",
+        "説明します（せつめいします）",
+        "紹介します（しょうかいします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "説明します（せつめいします） berarti menjelaskan, menerangkan."
+    },
+    {
+      "id": 9,
+      "question": "「Kakek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ほかに",
+        "おじいさん",
+        "くれます",
+        "直します（なおします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "おじいさん berarti kakek."
+    },
+    {
+      "id": 10,
+      "question": "「Nenek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入学祝い（にゅうがくいわい）",
+        "引っ越し（ひっこし）",
+        "案内します（あんないします）",
+        "おばあさん"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "おばあさん berarti nenek."
+    },
+    {
+      "id": 11,
+      "question": "「Persiapan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "連れて行きます（つれていきます）",
+        "案内します（あんないします）",
+        "くれます",
+        "準備（じゅんび）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "準備（じゅんび） berarti persiapan."
+    },
+    {
+      "id": 12,
+      "question": "「Pindah rumah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "引っ越し（ひっこし）",
+        "自分で（じぶんで）",
+        "くれます",
+        "ホームステイ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "引っ越し（ひっこし） berarti pindah rumah."
+    },
+    {
+      "id": 13,
+      "question": "「Kue, snack, makanan ringan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お菓子（おかし）",
+        "入学祝い（にゅうがくいわい）",
+        "案内します（あんないします）",
+        "お中元（おちゅうげん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お菓子（おかし） berarti kue, snack, makanan ringan."
+    },
+    {
+      "id": 14,
+      "question": "「Homestay」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ホームステイ",
+        "お菓子（おかし）",
+        "結婚祝い（けっこんいわい）",
+        "案内します（あんないします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ホームステイ berarti homestay."
+    },
+    {
+      "id": 15,
+      "question": "「Semua」dalam bahasa Jepang adalah…?",
+      "options": [
+        "引っ越し（ひっこし）",
+        "全部（ぜんぶ）",
+        "送ります（おくります）",
+        "連れて来ます（つれてきます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "全部（ぜんぶ） berarti semua."
+    },
+    {
+      "id": 16,
+      "question": "「Dengan sendiri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おばあさん",
+        "くれます",
+        "直します（なおします）",
+        "自分で（じぶんで）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "自分で（じぶんで） berarti dengan sendiri."
+    },
+    {
+      "id": 17,
+      "question": "「Selain, yang lain」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ほかに",
+        "準備（じゅんび）",
+        "おばあさん",
+        "ホームステイ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ほかに berarti selain, yang lain."
+    },
+    {
+      "id": 18,
+      "question": "「Hari ibu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入学祝い（にゅうがくいわい）",
+        "お香典（おこうでん）",
+        "母の日（ははのひ）",
+        "自分で（じぶんで）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "母の日（ははのひ） berarti hari ibu."
+    },
+    {
+      "id": 19,
+      "question": "「Tukar menukar hadiah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "引っ越し（ひっこし）",
+        "連れて行きます（つれていきます）",
+        "おばあさん",
+        "贈答の習慣（ぞうとうのしゅうかん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "贈答の習慣（ぞうとうのしゅうかん） berarti tukar menukar hadiah."
+    },
+    {
+      "id": 20,
+      "question": "「Hadiah kecil yang diberikan orang tua dan keluarga kepada anak-anak pada tahun baru」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お年玉（おとしだま）",
+        "お菓子（おかし）",
+        "送ります（おくります）",
+        "熨斗袋（のしぶくろ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お年玉（おとしだま） berarti hadiah kecil yang diberikan orang tua dan keluarga kepada anak-anak pada tahun baru."
+    },
+    {
+      "id": 21,
+      "question": "「Hadiah yang diberikan kepada anak yang masuk sekolah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入学祝い（にゅうがくいわい）",
+        "紹介します（しょうかいします）",
+        "母の日（ははのひ）",
+        "直します（なおします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "入学祝い（にゅうがくいわい） berarti hadiah yang diberikan kepada anak yang masuk sekolah."
+    },
+    {
+      "id": 22,
+      "question": "「Hadiah yang diberikan kepada anak yang tamat sekolah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お年玉（おとしだま）",
+        "お菓子（おかし）",
+        "お見舞い（おみまい）",
+        "卒業祝い（そつぎょういわい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "卒業祝い（そつぎょういわい） berarti hadiah yang diberikan kepada anak yang tamat sekolah."
+    },
+    {
+      "id": 23,
+      "question": "「Hadiah perkawinan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入学祝い（にゅうがくいわい）",
+        "お菓子（おかし）",
+        "連れて来ます（つれてきます）",
+        "結婚祝い（けっこんいわい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "結婚祝い（けっこんいわい） berarti hadiah perkawinan."
+    },
+    {
+      "id": 24,
+      "question": "「Hadiah yang diberikan kepada orang yang melahirkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "くれます",
+        "出産祝い（しゅっさんいわい）",
+        "引っ越し（ひっこし）",
+        "お中元（おちゅうげん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "出産祝い（しゅっさんいわい） berarti hadiah yang diberikan kepada orang yang melahirkan."
+    },
+    {
+      "id": 25,
+      "question": "「Hadiah yang diberikan kepada orang yang telah memberi bantuan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "結婚祝い（けっこんいわい）",
+        "お香典（おこうでん）",
+        "お中元（おちゅうげん）",
+        "全部（ぜんぶ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "お中元（おちゅうげん） berarti hadiah yang diberikan kepada orang yang telah memberi bantuan."
+    },
+    {
+      "id": 26,
+      "question": "「Uang yang diberikan kepada keluarga yang berduka/ uang duka」dalam bahasa Jepang adalah…?",
+      "options": [
+        "熨斗袋（のしぶくろ）",
+        "連れて来ます（つれてきます）",
+        "お香典（おこうでん）",
+        "直します（なおします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "お香典（おこうでん） berarti uang yang diberikan kepada keluarga yang berduka/ uang duka."
+    },
+    {
+      "id": 27,
+      "question": "「Hadiah yang diberikan kepada orang yang sedang sakit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お見舞い（おみまい）",
+        "入学祝い（にゅうがくいわい）",
+        "案内します（あんないします）",
+        "直します（なおします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お見舞い（おみまい） berarti hadiah yang diberikan kepada orang yang sedang sakit."
+    },
+    {
+      "id": 28,
+      "question": "「Amplop khusus untuk hadiah uang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "連れて行きます（つれていきます）",
+        "自分で（じぶんで）",
+        "熨斗袋（のしぶくろ）",
+        "連れて来ます（つれてきます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "熨斗袋（のしぶくろ） berarti amplop khusus untuk hadiah uang."
+    }
+  ]
+}

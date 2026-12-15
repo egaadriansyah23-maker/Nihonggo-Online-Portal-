@@ -1,0 +1,608 @@
+{
+  "title": "Bab 15 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 15 (PDF)",
+  "totalQuestions": 46,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Meletakkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "駅員（えきいん）",
+        "置きます（おきます）",
+        "郵便局員（ゆうびんきょくいん）",
+        "歌手（かしゅ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "置きます（おきます） berarti meletakkan."
+    },
+    {
+      "id": 2,
+      "question": "「Membuat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "作ります（つくります）",
+        "研究します（けんきゅうします）",
+        "電子辞書（でんしじしょ）",
+        "作家（さっか）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "作ります（つくります） berarti membuat."
+    },
+    {
+      "id": 3,
+      "question": "「Menjual」dalam bahasa Jepang adalah…?",
+      "options": [
+        "売ります（うります）",
+        "スポーツ選手（スポーツせんしゅ）",
+        "理容師（りようし）",
+        "住みます（すみます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "売ります（うります） berarti menjual."
+    },
+    {
+      "id": 4,
+      "question": "「Mengenal, mengetahui」dalam bahasa Jepang adalah…?",
+      "options": [
+        "研究者（けんきゅうしゃ）",
+        "医者（いしゃ）",
+        "知ります（しります）",
+        "ジャーナリスト"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "知ります（しります） berarti mengenal, mengetahui."
+    },
+    {
+      "id": 5,
+      "question": "「Tinggal」dalam bahasa Jepang adalah…?",
+      "options": [
+        "住みます（すみます）",
+        "俳優（はいゆう）",
+        "美容師（びようし）",
+        "電子辞書（でんしじしょ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "住みます（すみます） berarti tinggal."
+    },
+    {
+      "id": 6,
+      "question": "「Meneliti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スポーツ選手（スポーツせんしゅ）",
+        "置きます（おきます）",
+        "研究します（けんきゅうします）",
+        "歯医者（はいしゃ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "研究します（けんきゅうします） berarti meneliti."
+    },
+    {
+      "id": 7,
+      "question": "「Data, bahan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "置きます（おきます）",
+        "歌手（かしゅ）",
+        "資料（しりょう）",
+        "郵便局員（ゆうびんきょくいん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "資料（しりょう） berarti data, bahan."
+    },
+    {
+      "id": 8,
+      "question": "「Katalog」dalam bahasa Jepang adalah…?",
+      "options": [
+        "カタログ",
+        "いらっしゃいます",
+        "服（ふく）",
+        "建築家（けんちくか）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "カタログ berarti katalog."
+    },
+    {
+      "id": 9,
+      "question": "「Pakaian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "調理師（ちょうりし）",
+        "服（ふく）",
+        "ソフト",
+        "医者（いしゃ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "服（ふく） berarti pakaian."
+    },
+    {
+      "id": 10,
+      "question": "「Produk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会社員（かいしゃいん）",
+        "製品（せいひん）",
+        "駅員（えきいん）",
+        "カタログ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "製品（せいひん） berarti produk."
+    },
+    {
+      "id": 11,
+      "question": "「Perangkat lunak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ソフト",
+        "歯医者（はいしゃ）",
+        "カタログ",
+        "駅員（えきいん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ソフト berarti perangkat lunak."
+    },
+    {
+      "id": 12,
+      "question": "「Kamus elektronik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "研究者（けんきゅうしゃ）",
+        "政治家（せいじか）",
+        "警察官（けいさつかん）",
+        "電子辞書（でんしじしょ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "電子辞書（でんしじしょ） berarti kamus elektronik."
+    },
+    {
+      "id": 13,
+      "question": "「Ekonomi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "作ります（つくります）",
+        "公務員（こうむいん）",
+        "経済（けいざい）",
+        "研究します（けんきゅうします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "経済（けいざい） berarti ekonomi."
+    },
+    {
+      "id": 14,
+      "question": "「Dokter gigi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "研究します（けんきゅうします）",
+        "運転手（うんてんしゅ）",
+        "歯医者（はいしゃ）",
+        "知ります（しります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "歯医者（はいしゃ） berarti dokter gigi."
+    },
+    {
+      "id": 15,
+      "question": "「Bujangan, jomblo」dalam bahasa Jepang adalah…?",
+      "options": [
+        "政治家（せいじか）",
+        "独身（どくしん）",
+        "看護師（かんごし）",
+        "店員（てんいん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "独身（どくしん） berarti bujangan, jomblo."
+    },
+    {
+      "id": 16,
+      "question": "「Teringat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "画家（がか）",
+        "警察官（けいさつかん）",
+        "駅員（えきいん）",
+        "思い出します（おもいだします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "思い出します（おもいだします） berarti teringat."
+    },
+    {
+      "id": 17,
+      "question": "「Ada (hidup)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "職業（しょくぎょう）",
+        "美容師（びようし）",
+        "経済（けいざい）",
+        "いらっしゃいます"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "いらっしゃいます berarti ada (hidup)."
+    },
+    {
+      "id": 18,
+      "question": "「Pekerjaan, profesi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "カタログ",
+        "職業（しょくぎょう）",
+        "画家（がか）",
+        "理容師（りようし）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "職業（しょくぎょう） berarti pekerjaan, profesi."
+    },
+    {
+      "id": 19,
+      "question": "「Pegawai perusahaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会社員（かいしゃいん）",
+        "独身（どくしん）",
+        "電子辞書（でんしじしょ）",
+        "店員（てんいん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "会社員（かいしゃいん） berarti pegawai perusahaan."
+    },
+    {
+      "id": 20,
+      "question": "「Pegawai negeri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "駅員（えきいん）",
+        "スポーツ選手（スポーツせんしゅ）",
+        "カタログ",
+        "公務員（こうむいん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "公務員（こうむいん） berarti pegawai negeri."
+    },
+    {
+      "id": 21,
+      "question": "「Pegawai stasiun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "駅員（えきいん）",
+        "製品（せいひん）",
+        "運転手（うんてんしゅ）",
+        "デザイナー"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "駅員（えきいん） berarti pegawai stasiun."
+    },
+    {
+      "id": 22,
+      "question": "「Pegawai bank」dalam bahasa Jepang adalah…?",
+      "options": [
+        "理容師（りようし）",
+        "銀行員（ぎんこういん）",
+        "資料（しりょう）",
+        "経済（けいざい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "銀行員（ぎんこういん） berarti pegawai bank."
+    },
+    {
+      "id": 23,
+      "question": "「Pegawai kantor pos」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歯医者（はいしゃ）",
+        "郵便局員（ゆうびんきょくいん）",
+        "教師（きょうし）",
+        "歌手（かしゅ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "郵便局員（ゆうびんきょくいん） berarti pegawai kantor pos."
+    },
+    {
+      "id": 24,
+      "question": "「Pegawai toko」dalam bahasa Jepang adalah…?",
+      "options": [
+        "店員（てんいん）",
+        "いらっしゃいます",
+        "住みます（すみます）",
+        "ソフト"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "店員（てんいん） berarti pegawai toko."
+    },
+    {
+      "id": 25,
+      "question": "「Tukang masak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "経済（けいざい）",
+        "外交官（がいこうかん）",
+        "銀行員（ぎんこういん）",
+        "調理師（ちょうりし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "調理師（ちょうりし） berarti tukang masak."
+    },
+    {
+      "id": 26,
+      "question": "「Tukang potong rambut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "公務員（こうむいん）",
+        "思い出します（おもいだします）",
+        "店員（てんいん）",
+        "理容師（りようし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "理容師（りようし） berarti tukang potong rambut."
+    },
+    {
+      "id": 27,
+      "question": "「Ahli kecantikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "美容師（びようし）",
+        "歯医者（はいしゃ）",
+        "作ります（つくります）",
+        "住みます（すみます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "美容師（びようし） berarti ahli kecantikan."
+    },
+    {
+      "id": 28,
+      "question": "「Guru」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会社員（かいしゃいん）",
+        "教師（きょうし）",
+        "美容師（びようし）",
+        "駅員（えきいん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "教師（きょうし） berarti guru."
+    },
+    {
+      "id": 29,
+      "question": "「Pengacara」dalam bahasa Jepang adalah…?",
+      "options": [
+        "経済（けいざい）",
+        "会社員（かいしゃいん）",
+        "音楽家（おんがくか）",
+        "弁護士（べんごし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "弁護士（べんごし） berarti pengacara."
+    },
+    {
+      "id": 30,
+      "question": "「Peneliti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "置きます（おきます）",
+        "警察官（けいさつかん）",
+        "スポーツ選手（スポーツせんしゅ）",
+        "研究者（けんきゅうしゃ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "研究者（けんきゅうしゃ） berarti peneliti."
+    },
+    {
+      "id": 31,
+      "question": "「Dokter」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歯医者（はいしゃ）",
+        "医者（いしゃ）",
+        "資料（しりょう）",
+        "会社員（かいしゃいん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "医者（いしゃ） berarti dokter."
+    },
+    {
+      "id": 32,
+      "question": "「Perawat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "知ります（しります）",
+        "ソフト",
+        "看護師（かんごし）",
+        "教師（きょうし）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "看護師（かんごし） berarti perawat."
+    },
+    {
+      "id": 33,
+      "question": "「Sopir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "資料（しりょう）",
+        "美容師（びようし）",
+        "作ります（つくります）",
+        "運転手（うんてんしゅ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "運転手（うんてんしゅ） berarti sopir."
+    },
+    {
+      "id": 34,
+      "question": "「Polisi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "警察官（けいさつかん）",
+        "知ります（しります）",
+        "いらっしゃいます",
+        "画家（がか）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "警察官（けいさつかん） berarti polisi."
+    },
+    {
+      "id": 35,
+      "question": "「Diplomat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "外交官（がいこうかん）",
+        "置きます（おきます）",
+        "会社員（かいしゃいん）",
+        "看護師（かんごし）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "外交官（がいこうかん） berarti diplomat."
+    },
+    {
+      "id": 36,
+      "question": "「Politikus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "店員（てんいん）",
+        "政治家（せいじか）",
+        "歯医者（はいしゃ）",
+        "教師（きょうし）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "政治家（せいじか） berarti politikus."
+    },
+    {
+      "id": 37,
+      "question": "「Pelukis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "駅員（えきいん）",
+        "音楽家（おんがくか）",
+        "ソフト",
+        "画家（がか）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "画家（がか） berarti pelukis."
+    },
+    {
+      "id": 38,
+      "question": "「Pengarang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "作家（さっか）",
+        "知ります（しります）",
+        "歌手（かしゅ）",
+        "運転手（うんてんしゅ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "作家（さっか） berarti pengarang."
+    },
+    {
+      "id": 39,
+      "question": "「Musisi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "知ります（しります）",
+        "売ります（うります）",
+        "経済（けいざい）",
+        "音楽家（おんがくか）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "音楽家（おんがくか） berarti musisi."
+    },
+    {
+      "id": 40,
+      "question": "「Arsitek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スポーツ選手（スポーツせんしゅ）",
+        "俳優（はいゆう）",
+        "知ります（しります）",
+        "建築家（けんちくか）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "建築家（けんちくか） berarti arsitek."
+    },
+    {
+      "id": 41,
+      "question": "「Insinyur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "理容師（りようし）",
+        "作家（さっか）",
+        "住みます（すみます）",
+        "エンジニア"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "エンジニア berarti insinyur."
+    },
+    {
+      "id": 42,
+      "question": "「Perancang busana」dalam bahasa Jepang adalah…?",
+      "options": [
+        "デザイナー",
+        "会社員（かいしゃいん）",
+        "歯医者（はいしゃ）",
+        "音楽家（おんがくか）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "デザイナー berarti perancang busana."
+    },
+    {
+      "id": 43,
+      "question": "「Wartawan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "服（ふく）",
+        "ジャーナリスト",
+        "理容師（りようし）",
+        "建築家（けんちくか）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ジャーナリスト berarti wartawan."
+    },
+    {
+      "id": 44,
+      "question": "「Penyanyi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "運転手（うんてんしゅ）",
+        "店員（てんいん）",
+        "住みます（すみます）",
+        "歌手（かしゅ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "歌手（かしゅ） berarti penyanyi."
+    },
+    {
+      "id": 45,
+      "question": "「Aktor / artis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "俳優（はいゆう）",
+        "郵便局員（ゆうびんきょくいん）",
+        "歌手（かしゅ）",
+        "外交官（がいこうかん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "俳優（はいゆう） berarti aktor / artis."
+    },
+    {
+      "id": 46,
+      "question": "「Olahragawan / atlit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "医者（いしゃ）",
+        "教師（きょうし）",
+        "公務員（こうむいん）",
+        "スポーツ選手（スポーツせんしゅ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "スポーツ選手（スポーツせんしゅ） berarti olahragawan / atlit."
+    }
+  ]
+}

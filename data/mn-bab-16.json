@@ -1,0 +1,751 @@
+{
+  "title": "Bab 16 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 16 (PDF)",
+  "totalQuestions": 57,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Naik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "目（め）",
+        "電話します（でんわします）",
+        "出します（だします）",
+        "乗ります（のります）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "乗ります（のります） berarti naik."
+    },
+    {
+      "id": 2,
+      "question": "「Turun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出ます（でます）",
+        "見学します（けんがくします）",
+        "すごいですね",
+        "降ります（おります）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "降ります（おります） berarti turun."
+    },
+    {
+      "id": 3,
+      "question": "「Ganti, pindah kendaraan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歯（は）",
+        "乗り換えます（のりかえます）",
+        "長い（ながい）",
+        "体（からだ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "乗り換えます（のりかえます） berarti ganti, pindah kendaraan."
+    },
+    {
+      "id": 4,
+      "question": "「Mandi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "短い（みじかい）",
+        "歯（は）",
+        "ボタン",
+        "浴びます（あびます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "浴びます（あびます） berarti mandi."
+    },
+    {
+      "id": 5,
+      "question": "「Memasukkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入れます（いれます）",
+        "まず",
+        "シャワー",
+        "ボタン"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "入れます（いれます） berarti memasukkan."
+    },
+    {
+      "id": 6,
+      "question": "「Mengeluarkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出します（だします）",
+        "暗証番号（あんしょうばんごう）",
+        "まず",
+        "入れます（いれます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "出します（だします） berarti mengeluarkan."
+    },
+    {
+      "id": 7,
+      "question": "「Mengeluarkan/mengambil uang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "キャッシュカード",
+        "下ろします（おろします）",
+        "暗い（くらい）",
+        "入れます（いれます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "下ろします（おろします） berarti mengeluarkan/mengambil uang."
+    },
+    {
+      "id": 8,
+      "question": "「Masuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "飲みます（のみます）",
+        "入ります（はいります）",
+        "暗証番号（あんしょうばんごう）",
+        "乗ります（のります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "入ります（はいります） berarti masuk."
+    },
+    {
+      "id": 9,
+      "question": "「Keluar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "神社（じんじゃ）",
+        "髪（かみ）",
+        "目（め）",
+        "出ます（でます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "出ます（でます） berarti keluar."
+    },
+    {
+      "id": 10,
+      "question": "「Menekan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "耳（みみ）",
+        "下ろします（おろします）",
+        "押します（おします）",
+        "雪祭り（ゆきまつり）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "押します（おします） berarti menekan."
+    },
+    {
+      "id": 11,
+      "question": "「Minum」dalam bahasa Jepang adalah…?",
+      "options": [
+        "髪（かみ）",
+        "お振り替え（おふりかえ）",
+        "飲みます（のみます）",
+        "浴びます（あびます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "飲みます（のみます） berarti minum."
+    },
+    {
+      "id": 12,
+      "question": "「Mulai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お預入れ（おあずけいれ）",
+        "始めます（はじめます）",
+        "浴びます（あびます）",
+        "長い（ながい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "始めます（はじめます） berarti mulai."
+    },
+    {
+      "id": 13,
+      "question": "「Mengunjungi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "降ります（おります）",
+        "顔（かお）",
+        "見学します（けんがくします）",
+        "ボタン"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "見学します（けんがくします） berarti mengunjungi."
+    },
+    {
+      "id": 14,
+      "question": "「Menelepon」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お預入れ（おあずけいれ）",
+        "体（からだ）",
+        "押します（おします）",
+        "電話します（でんわします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "電話します（でんわします） berarti menelepon."
+    },
+    {
+      "id": 15,
+      "question": "「Muda」dalam bahasa Jepang adalah…?",
+      "options": [
+        "下ろします（おろします）",
+        "飲みます（のみます）",
+        "若い（わかい）",
+        "ジョギング"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "若い（わかい） berarti muda."
+    },
+    {
+      "id": 16,
+      "question": "「Panjang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "長い（ながい）",
+        "ジョギング",
+        "口（くち）",
+        "目（め）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "長い（ながい） berarti panjang."
+    },
+    {
+      "id": 17,
+      "question": "「Pendek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "暗証番号（あんしょうばんごう）",
+        "短い（みじかい）",
+        "いいえ",
+        "乗り換えます（のりかえます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "短い（みじかい） berarti pendek."
+    },
+    {
+      "id": 18,
+      "question": "「Terang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "シャワー",
+        "鼻（はな）",
+        "明るい（あかるい）",
+        "歯（は）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "明るい（あかるい） berarti terang."
+    },
+    {
+      "id": 19,
+      "question": "「Gelap」dalam bahasa Jepang adalah…?",
+      "options": [
+        "キャッシュカード",
+        "髪（かみ）",
+        "すごいですね",
+        "暗い（くらい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "暗い（くらい） berarti gelap."
+    },
+    {
+      "id": 20,
+      "question": "「Badan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どの",
+        "体（からだ）",
+        "耳（みみ）",
+        "短い（みじかい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "体（からだ） berarti badan."
+    },
+    {
+      "id": 21,
+      "question": "「Kepala」dalam bahasa Jepang adalah…?",
+      "options": [
+        "頭（あたま）",
+        "体（からだ）",
+        "足（あし）",
+        "ボタン"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "頭（あたま） berarti kepala."
+    },
+    {
+      "id": 22,
+      "question": "「Rambut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "暗い（くらい）",
+        "お寺（おてら）",
+        "通帳記入（つうちょうきにゅう）",
+        "髪（かみ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "髪（かみ） berarti rambut."
+    },
+    {
+      "id": 23,
+      "question": "「Wajah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "始めます（はじめます）",
+        "耳（みみ）",
+        "お振込み（おふりこみ）",
+        "顔（かお）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "顔（かお） berarti wajah."
+    },
+    {
+      "id": 24,
+      "question": "「Mata」dalam bahasa Jepang adalah…?",
+      "options": [
+        "目（め）",
+        "ボタン",
+        "お振込み（おふりこみ）",
+        "どの"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "目（め） berarti mata."
+    },
+    {
+      "id": 25,
+      "question": "「Telinga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "足（あし）",
+        "いいえ",
+        "頭（あたま）",
+        "耳（みみ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "耳（みみ） berarti telinga."
+    },
+    {
+      "id": 26,
+      "question": "「Hidung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "鼻（はな）",
+        "暗証番号（あんしょうばんごう）",
+        "お預入れ（おあずけいれ）",
+        "背（せ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "鼻（はな） berarti hidung."
+    },
+    {
+      "id": 27,
+      "question": "「Mulut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "足（あし）",
+        "押します（おします）",
+        "口（くち）",
+        "入ります（はいります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "口（くち） berarti mulut."
+    },
+    {
+      "id": 28,
+      "question": "「Gigi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "押します（おします）",
+        "歯（は）",
+        "長い（ながい）",
+        "見学します（けんがくします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "歯（は） berarti gigi."
+    },
+    {
+      "id": 29,
+      "question": "「Perut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おなか",
+        "口（くち）",
+        "下ろします（おろします）",
+        "どの"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "おなか berarti perut."
+    },
+    {
+      "id": 30,
+      "question": "「Kaki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "足（あし）",
+        "背（せ）",
+        "お引き出し（おひきだし）",
+        "通帳記入（つうちょうきにゅう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "足（あし） berarti kaki."
+    },
+    {
+      "id": 31,
+      "question": "「Punggung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "浴びます（あびます）",
+        "背（せ）",
+        "暗い（くらい）",
+        "確認（かくにん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "背（せ） berarti punggung."
+    },
+    {
+      "id": 32,
+      "question": "「Pelayanan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "サービス",
+        "口（くち）",
+        "目（め）",
+        "どうやって"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "サービス berarti pelayanan."
+    },
+    {
+      "id": 33,
+      "question": "「Joging」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ジョギング",
+        "いいえ",
+        "緑（みどり）",
+        "顔（かお）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ジョギング berarti joging."
+    },
+    {
+      "id": 34,
+      "question": "「Shower」dalam bahasa Jepang adalah…?",
+      "options": [
+        "シャワー",
+        "足（あし）",
+        "おなか",
+        "入ります（はいります）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "シャワー berarti shower."
+    },
+    {
+      "id": 35,
+      "question": "「Hijau」dalam bahasa Jepang adalah…?",
+      "options": [
+        "緑（みどり）",
+        "キャッシュカード",
+        "おなか",
+        "入ります（はいります）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "緑（みどり） berarti hijau."
+    },
+    {
+      "id": 36,
+      "question": "「Kuil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "明るい（あかるい）",
+        "足（あし）",
+        "おなか",
+        "お寺（おてら）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お寺（おてら） berarti kuil."
+    },
+    {
+      "id": 37,
+      "question": "「Wihara」dalam bahasa Jepang adalah…?",
+      "options": [
+        "シャワー",
+        "確認（かくにん）",
+        "お引き出し（おひきだし）",
+        "神社（じんじゃ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "神社（じんじゃ） berarti wihara."
+    },
+    {
+      "id": 38,
+      "question": "「Nomer」dalam bahasa Jepang adalah…?",
+      "options": [
+        "確認（かくにん）",
+        "いいえ",
+        "長い（ながい）",
+        "～番（～ばん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "～番（～ばん） berarti nomer."
+    },
+    {
+      "id": 39,
+      "question": "「Dengan cara bagaimana, bagaimana caranya ?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歯（は）",
+        "緑（みどり）",
+        "いいえ",
+        "どうやって"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "どうやって berarti dengan cara bagaimana, bagaimana caranya ?."
+    },
+    {
+      "id": 40,
+      "question": "「Yang mana?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "サービス",
+        "浴びます（あびます）",
+        "どの",
+        "背（せ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "どの berarti yang mana?."
+    },
+    {
+      "id": 41,
+      "question": "「Mana ?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お寺（おてら）",
+        "どうやって",
+        "どれ",
+        "次に（つぎに）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "どれ berarti mana ?."
+    },
+    {
+      "id": 42,
+      "question": "「Hebat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どの",
+        "若い（わかい）",
+        "すごいですね",
+        "お振込み（おふりこみ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "すごいですね berarti hebat."
+    },
+    {
+      "id": 43,
+      "question": "「Tidak, belum memuaskan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入れます（いれます）",
+        "耳（みみ）",
+        "神社（じんじゃ）",
+        "いいえ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "いいえ berarti tidak, belum memuaskan."
+    },
+    {
+      "id": 44,
+      "question": "「Penarikan uang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "乗ります（のります）",
+        "入ります（はいります）",
+        "お引き出し（おひきだし）",
+        "明るい（あかるい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "お引き出し（おひきだし） berarti penarikan uang."
+    },
+    {
+      "id": 45,
+      "question": "「Pertama-tama, terlebih dahulu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "まず",
+        "どれ",
+        "～番（～ばん）",
+        "金額（きんがく）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "まず berarti pertama-tama, terlebih dahulu."
+    },
+    {
+      "id": 46,
+      "question": "「Kemudian, berikutnya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "サービス",
+        "次に（つぎに）",
+        "短い（みじかい）",
+        "体（からだ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "次に（つぎに） berarti kemudian, berikutnya."
+    },
+    {
+      "id": 47,
+      "question": "「Kartu ATM」dalam bahasa Jepang adalah…?",
+      "options": [
+        "キャッシュカード",
+        "長い（ながい）",
+        "乗ります（のります）",
+        "まず"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "キャッシュカード berarti kartu atm."
+    },
+    {
+      "id": 48,
+      "question": "「PIN」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歯（は）",
+        "シャワー",
+        "始めます（はじめます）",
+        "暗証番号（あんしょうばんごう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "暗証番号（あんしょうばんごう） berarti pin."
+    },
+    {
+      "id": 49,
+      "question": "「Jumlah uang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "金額（きんがく）",
+        "目（め）",
+        "どれ",
+        "電話します（でんわします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "金額（きんがく） berarti jumlah uang."
+    },
+    {
+      "id": 50,
+      "question": "「Memastikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "乗ります（のります）",
+        "金額（きんがく）",
+        "緑（みどり）",
+        "確認（かくにん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "確認（かくにん） berarti memastikan."
+    },
+    {
+      "id": 51,
+      "question": "「Tombol」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ボタン",
+        "鼻（はな）",
+        "口（くち）",
+        "飲みます（のみます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ボタン berarti tombol."
+    },
+    {
+      "id": 52,
+      "question": "「Pesta salju」dalam bahasa Jepang adalah…?",
+      "options": [
+        "次に（つぎに）",
+        "雪祭り（ゆきまつり）",
+        "乗ります（のります）",
+        "出します（だします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "雪祭り（ゆきまつり） berarti pesta salju."
+    },
+    {
+      "id": 53,
+      "question": "「Menambahkan saldo」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お預入れ（おあずけいれ）",
+        "シャワー",
+        "どうやって",
+        "降ります（おります）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お預入れ（おあずけいれ） berarti menambahkan saldo."
+    },
+    {
+      "id": 54,
+      "question": "「Pembayaran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "始めます（はじめます）",
+        "暗い（くらい）",
+        "お振込み（おふりこみ）",
+        "金額（きんがく）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "お振込み（おふりこみ） berarti pembayaran."
+    },
+    {
+      "id": 55,
+      "question": "「Pengiriman」dalam bahasa Jepang adalah…?",
+      "options": [
+        "明るい（あかるい）",
+        "お振り替え（おふりかえ）",
+        "電話します（でんわします）",
+        "出ます（でます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "お振り替え（おふりかえ） berarti pengiriman."
+    },
+    {
+      "id": 56,
+      "question": "「Pembaharuan buku catatan bank」dalam bahasa Jepang adalah…?",
+      "options": [
+        "短い（みじかい）",
+        "通帳記入（つうちょうきにゅう）",
+        "顔（かお）",
+        "降ります（おります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "通帳記入（つうちょうきにゅう） berarti pembaharuan buku catatan bank."
+    },
+    {
+      "id": 57,
+      "question": "「Cek saldo」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どの",
+        "お振込み（おふりこみ）",
+        "どれ",
+        "残高照会（ざんだかしょうかい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "残高照会（ざんだかしょうかい） berarti cek saldo."
+    }
+  ]
+}

@@ -1,0 +1,803 @@
+{
+  "title": "Bab 4 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 4 (PDF)",
+  "totalQuestions": 61,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Bangun tidur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "水曜日（すいようび）",
+        "起きます（おきます）",
+        "夜（よる）",
+        "警察署（けいさつしょ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "起きます（おきます） berarti bangun tidur."
+    },
+    {
+      "id": 2,
+      "question": "「Tidur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "午後（ごご）",
+        "日曜日（にちようび）",
+        "寝ます（ねます）",
+        "大変ですね（たいへんですね）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "寝ます（ねます） berarti tidur."
+    },
+    {
+      "id": 3,
+      "question": "「Bekerja」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ロンドン",
+        "働きます（はたらきます）",
+        "ニューヨーク",
+        "昼（ひる）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "働きます（はたらきます） berarti bekerja."
+    },
+    {
+      "id": 4,
+      "question": "「Beristirahat, libur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "火曜日（かようび）",
+        "寝ます（ねます）",
+        "休みます（やすみます）",
+        "勉強します（べんきょうします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "休みます（やすみます） berarti beristirahat, libur."
+    },
+    {
+      "id": 5,
+      "question": "「Belajar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "土曜日（どようび）",
+        "休みます（やすみます）",
+        "勉強します（べんきょうします）",
+        "水曜日（すいようび）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "勉強します（べんきょうします） berarti belajar."
+    },
+    {
+      "id": 6,
+      "question": "「Selesai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "月曜日（げつようび）",
+        "終わります（おわります）",
+        "デパート",
+        "明後日（あさって）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "終わります（おわります） berarti selesai."
+    },
+    {
+      "id": 7,
+      "question": "「Departemen store」dalam bahasa Jepang adalah…?",
+      "options": [
+        "勉強します（べんきょうします）",
+        "毎朝（まいあさ）",
+        "デパート",
+        "半（はん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "デパート berarti departemen store."
+    },
+    {
+      "id": 8,
+      "question": "「Bank」dalam bahasa Jepang adalah…?",
+      "options": [
+        "電話番号案内（でんわばんごうあんない）",
+        "銀行（ぎんこう）",
+        "毎晩（まいばん）",
+        "今（いま）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "銀行（ぎんこう） berarti bank."
+    },
+    {
+      "id": 9,
+      "question": "「Kantor pos」dalam bahasa Jepang adalah…?",
+      "options": [
+        "寝ます（ねます）",
+        "郵便局（ゆうびんきょく）",
+        "映画（えいが）",
+        "日曜日（にちようび）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "郵便局（ゆうびんきょく） berarti kantor pos."
+    },
+    {
+      "id": 10,
+      "question": "「Perpustakaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "昨日（きのう）",
+        "図書館（としょかん）",
+        "昼（ひる）",
+        "ロンドン"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "図書館（としょかん） berarti perpustakaan."
+    },
+    {
+      "id": 11,
+      "question": "「Gedung kesenian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "美術館（びじゅつかん）",
+        "デパート",
+        "昨日（きのう）",
+        "一昨日（おととい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "美術館（びじゅつかん） berarti gedung kesenian."
+    },
+    {
+      "id": 12,
+      "question": "「Sekarang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "昼休み（ひるやすみ）",
+        "今（いま）",
+        "朝（あさ）",
+        "ロサンゼルス"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "今（いま） berarti sekarang."
+    },
+    {
+      "id": 13,
+      "question": "「Jam, pukul」dalam bahasa Jepang adalah…?",
+      "options": [
+        "終わります（おわります）",
+        "～時（～じ）",
+        "明日（あした）",
+        "半（はん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～時（～じ） berarti jam, pukul."
+    },
+    {
+      "id": 14,
+      "question": "「Menit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～時（～じ）",
+        "起きます（おきます）",
+        "～分（～ふん）",
+        "天気予報（てんきよほう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～分（～ふん） berarti menit."
+    },
+    {
+      "id": 15,
+      "question": "「Setengah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "明日（あした）",
+        "明後日（あさって）",
+        "今（いま）",
+        "半（はん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "半（はん） berarti setengah."
+    },
+    {
+      "id": 16,
+      "question": "「Jam berapa?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "午後（ごご）",
+        "何時（なんんじ）",
+        "今朝（けさ）",
+        "明日（あした）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "何時（なんんじ） berarti jam berapa?."
+    },
+    {
+      "id": 17,
+      "question": "「Berapa menit ?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "試験（しけん）",
+        "終わります（おわります）",
+        "何分（なんぷん）",
+        "今（いま）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "何分（なんぷん） berarti berapa menit ?."
+    },
+    {
+      "id": 18,
+      "question": "「AM (waktu sebelum jam 12 siang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "朝（あさ）",
+        "明後日（あさって）",
+        "～時（～じ）",
+        "午前（ごぜん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "午前（ごぜん） berarti am (waktu sebelum jam 12 siang)."
+    },
+    {
+      "id": 19,
+      "question": "「PM (waktu setelah jam 12 siang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何曜日（なんようび）",
+        "金曜日（きんようび）",
+        "番号（ばんごう）",
+        "午後（ごご）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "午後（ごご） berarti pm (waktu setelah jam 12 siang)."
+    },
+    {
+      "id": 20,
+      "question": "「Pagi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "金曜日（きんようび）",
+        "昼休み（ひるやすみ）",
+        "夜（よる）",
+        "朝（あさ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "朝（あさ） berarti pagi."
+    },
+    {
+      "id": 21,
+      "question": "「Siang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "今（いま）",
+        "大変ですね（たいへんですね）",
+        "昼（ひる）",
+        "水曜日（すいようび）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "昼（ひる） berarti siang."
+    },
+    {
+      "id": 22,
+      "question": "「Malam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "寝ます（ねます）",
+        "明日（あした）",
+        "起きます（おきます）",
+        "晩（ばん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "晩（ばん） berarti malam."
+    },
+    {
+      "id": 23,
+      "question": "「Malam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "今（いま）",
+        "午後（ごご）",
+        "ニューヨーク",
+        "夜（よる）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "夜（よる） berarti malam."
+    },
+    {
+      "id": 24,
+      "question": "「2 hari yang lalu, kemarin lusa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "明後日（あさって）",
+        "一昨日（おととい）",
+        "午前（ごぜん）",
+        "今晩（こんばん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "一昨日（おととい） berarti 2 hari yang lalu, kemarin lusa."
+    },
+    {
+      "id": 25,
+      "question": "「Kemarin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会議（かいぎ）",
+        "昨日（きのう）",
+        "勉強します（べんきょうします）",
+        "何番（なんばん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "昨日（きのう） berarti kemarin."
+    },
+    {
+      "id": 26,
+      "question": "「Hari ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～まで",
+        "働きます（はたらきます）",
+        "今日（きょう）",
+        "火曜日（かようび）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "今日（きょう） berarti hari ini."
+    },
+    {
+      "id": 27,
+      "question": "「Besok」dalam bahasa Jepang adalah…?",
+      "options": [
+        "火曜日（かようび）",
+        "試験（しけん）",
+        "水曜日（すいようび）",
+        "明日（あした）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "明日（あした） berarti besok."
+    },
+    {
+      "id": 28,
+      "question": "「Besok lusa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "明後日（あさって）",
+        "会議（かいぎ）",
+        "警察署（けいさつしょ）",
+        "～と"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "明後日（あさって） berarti besok lusa."
+    },
+    {
+      "id": 29,
+      "question": "「Tadi pagi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "一昨日（おととい）",
+        "今朝（けさ）",
+        "水曜日（すいようび）",
+        "警察署（けいさつしょ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "今朝（けさ） berarti tadi pagi."
+    },
+    {
+      "id": 30,
+      "question": "「Malam ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "明日（あした）",
+        "今晩（こんばん）",
+        "晩（ばん）",
+        "試験（しけん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "今晩（こんばん） berarti malam ini."
+    },
+    {
+      "id": 31,
+      "question": "「Istirahat, cuti, libur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "休み（やすみ）",
+        "何時（なんんじ）",
+        "火曜日（かようび）",
+        "番号（ばんごう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "休み（やすみ） berarti istirahat, cuti, libur."
+    },
+    {
+      "id": 32,
+      "question": "「Istirahat siang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "天気予報（てんきよほう）",
+        "夜（よる）",
+        "日曜日（にちようび）",
+        "昼休み（ひるやすみ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "昼休み（ひるやすみ） berarti istirahat siang."
+    },
+    {
+      "id": 33,
+      "question": "「Ujian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "半（はん）",
+        "晩（ばん）",
+        "火曜日（かようび）",
+        "試験（しけん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "試験（しけん） berarti ujian."
+    },
+    {
+      "id": 34,
+      "question": "「Rapat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何時（なんんじ）",
+        "今（いま）",
+        "ニューヨーク",
+        "会議（かいぎ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "会議（かいぎ） berarti rapat."
+    },
+    {
+      "id": 35,
+      "question": "「Film」dalam bahasa Jepang adalah…?",
+      "options": [
+        "毎晩（まいばん）",
+        "～分（～ふん）",
+        "ロサンゼルス",
+        "映画（えいが）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "映画（えいが） berarti film."
+    },
+    {
+      "id": 36,
+      "question": "「Setiap pagi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何番（なんばん）",
+        "天気予報（てんきよほう）",
+        "番号（ばんごう）",
+        "毎朝（まいあさ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "毎朝（まいあさ） berarti setiap pagi."
+    },
+    {
+      "id": 37,
+      "question": "「Setiap malam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "美術館（びじゅつかん）",
+        "毎晩（まいばん）",
+        "終わります（おわります）",
+        "何分（なんぷん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "毎晩（まいばん） berarti setiap malam."
+    },
+    {
+      "id": 38,
+      "question": "「Setiap hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～分（～ふん）",
+        "毎日（まいにち）",
+        "電話番号案内（でんわばんごうあんない）",
+        "美術館（びじゅつかん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "毎日（まいにち） berarti setiap hari."
+    },
+    {
+      "id": 39,
+      "question": "「Hari senin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "大変ですね（たいへんですね）",
+        "明後日（あさって）",
+        "月曜日（げつようび）",
+        "～時（～じ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "月曜日（げつようび） berarti hari senin."
+    },
+    {
+      "id": 40,
+      "question": "「Hari selasa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "火曜日（かようび）",
+        "美術館（びじゅつかん）",
+        "月曜日（げつようび）",
+        "今晩（こんばん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "火曜日（かようび） berarti hari selasa."
+    },
+    {
+      "id": 41,
+      "question": "「Hari rabo」dalam bahasa Jepang adalah…?",
+      "options": [
+        "水曜日（すいようび）",
+        "時報（じほう）",
+        "土曜日（どようび）",
+        "晩（ばん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "水曜日（すいようび） berarti hari rabo."
+    },
+    {
+      "id": 42,
+      "question": "「Hari kamis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "金曜日（きんようび）",
+        "木曜日（もくようび）",
+        "毎日（まいにち）",
+        "ペキン"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "木曜日（もくようび） berarti hari kamis."
+    },
+    {
+      "id": 43,
+      "question": "「Hari jumat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ロンドン",
+        "何分（なんぷん）",
+        "金曜日（きんようび）",
+        "水曜日（すいようび）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "金曜日（きんようび） berarti hari jumat."
+    },
+    {
+      "id": 44,
+      "question": "「Hari sabtu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "大変ですね（たいへんですね）",
+        "番号（ばんごう）",
+        "土曜日（どようび）",
+        "警察署（けいさつしょ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "土曜日（どようび） berarti hari sabtu."
+    },
+    {
+      "id": 45,
+      "question": "「Hari minggu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "日曜日（にちようび）",
+        "何番（なんばん）",
+        "昼（ひる）",
+        "夜（よる）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "日曜日（にちようび） berarti hari minggu."
+    },
+    {
+      "id": 46,
+      "question": "「Hari apa?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "働きます（はたらきます）",
+        "起きます（おきます）",
+        "何曜日（なんようび）",
+        "毎晩（まいばん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "何曜日（なんようび） berarti hari apa?."
+    },
+    {
+      "id": 47,
+      "question": "「Dari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "木曜日（もくようび）",
+        "～から",
+        "明後日（あさって）",
+        "～分（～ふん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～から berarti dari."
+    },
+    {
+      "id": 48,
+      "question": "「Sampai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "木曜日（もくようび）",
+        "デパート",
+        "～まで",
+        "ニューヨーク"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～まで berarti sampai."
+    },
+    {
+      "id": 49,
+      "question": "「Dan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～と",
+        "何曜日（なんようび）",
+        "勉強します（べんきょうします）",
+        "～分（～ふん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "～と berarti dan."
+    },
+    {
+      "id": 50,
+      "question": "「Berat ya,」dalam bahasa Jepang adalah…?",
+      "options": [
+        "郵便局（ゆうびんきょく）",
+        "番号（ばんごう）",
+        "時報（じほう）",
+        "大変ですね（たいへんですね）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "大変ですね（たいへんですね） berarti berat ya,."
+    },
+    {
+      "id": 51,
+      "question": "「Nomer」dalam bahasa Jepang adalah…?",
+      "options": [
+        "一昨日（おととい）",
+        "番号（ばんごう）",
+        "毎日（まいにち）",
+        "ニューヨーク"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "番号（ばんごう） berarti nomer."
+    },
+    {
+      "id": 52,
+      "question": "「Nomer berapa?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ロンドン",
+        "電話番号案内（でんわばんごうあんない）",
+        "何番（なんばん）",
+        "晩（ばん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "何番（なんばん） berarti nomer berapa?."
+    },
+    {
+      "id": 53,
+      "question": "「New york」dalam bahasa Jepang adalah…?",
+      "options": [
+        "夜（よる）",
+        "半（はん）",
+        "ニューヨーク",
+        "試験（しけん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ニューヨーク berarti new york."
+    },
+    {
+      "id": 54,
+      "question": "「Beijing」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ペキン",
+        "水曜日（すいようび）",
+        "昨日（きのう）",
+        "美術館（びじゅつかん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ペキン berarti beijing."
+    },
+    {
+      "id": 55,
+      "question": "「Los angels」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ロサンゼルス",
+        "晩（ばん）",
+        "休みます（やすみます）",
+        "今日（きょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ロサンゼルス berarti los angels."
+    },
+    {
+      "id": 56,
+      "question": "「London」dalam bahasa Jepang adalah…?",
+      "options": [
+        "休みます（やすみます）",
+        "ロンドン",
+        "明日（あした）",
+        "何番（なんばん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ロンドン berarti london."
+    },
+    {
+      "id": 57,
+      "question": "「Kantor polisi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何時（なんんじ）",
+        "～時（～じ）",
+        "美術館（びじゅつかん）",
+        "警察署（けいさつしょ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "警察署（けいさつしょ） berarti kantor polisi."
+    },
+    {
+      "id": 58,
+      "question": "「Pemadam kebakaran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "郵便局（ゆうびんきょく）",
+        "昼休み（ひるやすみ）",
+        "消防署（しょうぼうしょ）",
+        "毎晩（まいばん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "消防署（しょうぼうしょ） berarti pemadam kebakaran."
+    },
+    {
+      "id": 59,
+      "question": "「Pemberitahuan waktu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "起きます（おきます）",
+        "時報（じほう）",
+        "銀行（ぎんこう）",
+        "終わります（おわります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "時報（じほう） berarti pemberitahuan waktu."
+    },
+    {
+      "id": 60,
+      "question": "「Ramalan cuaca」dalam bahasa Jepang adalah…?",
+      "options": [
+        "午前（ごぜん）",
+        "月曜日（げつようび）",
+        "起きます（おきます）",
+        "天気予報（てんきよほう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "天気予報（てんきよほう） berarti ramalan cuaca."
+    },
+    {
+      "id": 61,
+      "question": "「Petunjuk nomor telepon」dalam bahasa Jepang adalah…?",
+      "options": [
+        "夜（よる）",
+        "午前（ごぜん）",
+        "晩（ばん）",
+        "電話番号案内（でんわばんごうあんない）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "電話番号案内（でんわばんごうあんない） berarti petunjuk nomor telepon."
+    }
+  ]
+}

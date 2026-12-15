@@ -1,0 +1,595 @@
+{
+  "title": "Bab 2 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 2 (PDF)",
+  "totalQuestions": 45,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "机（つくえ）",
+        "あ",
+        "これ",
+        "カメラ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "これ berarti ini."
+    },
+    {
+      "id": 2,
+      "question": "「Itu (dekat)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "日本語（にほんご）",
+        "鉛筆（えんぴつ）",
+        "チョコレート",
+        "それ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "それ berarti itu (dekat)."
+    },
+    {
+      "id": 3,
+      "question": "「Itu (jauh)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あれ",
+        "～語（～ご）",
+        "日本語（にほんご）",
+        "チョコレート"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "あれ berarti itu (jauh)."
+    },
+    {
+      "id": 4,
+      "question": "「～ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～語（～ご）",
+        "お土産（おみやげ）",
+        "この",
+        "あのう"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "この berarti ～ini."
+    },
+    {
+      "id": 5,
+      "question": "「～itu (dekat)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "辞書（じしょ）",
+        "傘（かさ）",
+        "どうもありがとうございます",
+        "その"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "その berarti ～itu (dekat)."
+    },
+    {
+      "id": 6,
+      "question": "「～itu (jauh)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "これ",
+        "あの",
+        "テレビ",
+        "カメラ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "あの berarti ～itu (jauh)."
+    },
+    {
+      "id": 7,
+      "question": "「Buku」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コンピューター",
+        "新聞（しんぶん）",
+        "カメラ",
+        "本（ほん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "本（ほん） berarti buku."
+    },
+    {
+      "id": 8,
+      "question": "「Kamus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "辞書（じしょ）",
+        "何（なん）",
+        "名刺（めいし）",
+        "これ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "辞書（じしょ） berarti kamus."
+    },
+    {
+      "id": 9,
+      "question": "「Majalah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "雑誌（ざっし）",
+        "コンピューター",
+        "えっ",
+        "こちらこそよろしくおねがいします"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "雑誌（ざっし） berarti majalah."
+    },
+    {
+      "id": 10,
+      "question": "「Koran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "雑誌（ざっし）",
+        "辞書（じしょ）",
+        "本（ほん）",
+        "新聞（しんぶん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "新聞（しんぶん） berarti koran."
+    },
+    {
+      "id": 11,
+      "question": "「Buku catatan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "鞄（かばん）",
+        "これからお世話になります（これからおせわになります）",
+        "ノート",
+        "新聞（しんぶん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ノート berarti buku catatan."
+    },
+    {
+      "id": 12,
+      "question": "「Buku agenda」dalam bahasa Jepang adalah…?",
+      "options": [
+        "日本語（にほんご）",
+        "辞書（じしょ）",
+        "手帳（てちょう）",
+        "椅子（いす）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "手帳（てちょう） berarti buku agenda."
+    },
+    {
+      "id": 13,
+      "question": "「Kartu nama」dalam bahasa Jepang adalah…?",
+      "options": [
+        "それ",
+        "その",
+        "名刺（めいし）",
+        "シャープペンシル"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "名刺（めいし） berarti kartu nama."
+    },
+    {
+      "id": 14,
+      "question": "「Kartu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "椅子（いす）",
+        "傘（かさ）",
+        "カード",
+        "コンピューター"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "カード berarti kartu."
+    },
+    {
+      "id": 15,
+      "question": "「Pensil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お土産（おみやげ）",
+        "ラジオ",
+        "鉛筆（えんぴつ）",
+        "こちらこそよろしくおねがいします"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "鉛筆（えんぴつ） berarti pensil."
+    },
+    {
+      "id": 16,
+      "question": "「Bolpoin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ボールペン",
+        "えっ",
+        "あれ",
+        "どうぞ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ボールペン berarti bolpoin."
+    },
+    {
+      "id": 17,
+      "question": "「Pensil mekanik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "シャープペンシル",
+        "鞄（かばん）",
+        "机（つくえ）",
+        "えっ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "シャープペンシル berarti pensil mekanik."
+    },
+    {
+      "id": 18,
+      "question": "「Kunci」dalam bahasa Jepang adalah…?",
+      "options": [
+        "鉛筆（えんぴつ）",
+        "鍵（かぎ）",
+        "椅子（いす）",
+        "コーヒー"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "鍵（かぎ） berarti kunci."
+    },
+    {
+      "id": 19,
+      "question": "「Jam, arloji」dalam bahasa Jepang adalah…?",
+      "options": [
+        "時計（とけい）",
+        "そう",
+        "ボールペン",
+        "手帳（てちょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "時計（とけい） berarti jam, arloji."
+    },
+    {
+      "id": 20,
+      "question": "「Payung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "傘（かさ）",
+        "あの",
+        "どうもありがとうございます",
+        "何（なん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "傘（かさ） berarti payung."
+    },
+    {
+      "id": 21,
+      "question": "「Tas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～語（～ご）",
+        "どうぞ",
+        "鞄（かばん）",
+        "どうもありがとうございます"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "鞄（かばん） berarti tas."
+    },
+    {
+      "id": 22,
+      "question": "「Televisi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "そうですか",
+        "時計（とけい）",
+        "テレビ",
+        "お土産（おみやげ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "テレビ berarti televisi."
+    },
+    {
+      "id": 23,
+      "question": "「Radio」dalam bahasa Jepang adalah…?",
+      "options": [
+        "テレビ",
+        "こちらこそよろしくおねがいします",
+        "ラジオ",
+        "どうぞ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ラジオ berarti radio."
+    },
+    {
+      "id": 24,
+      "question": "「Kamera」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コンピューター",
+        "そう",
+        "カメラ",
+        "あ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "カメラ berarti kamera."
+    },
+    {
+      "id": 25,
+      "question": "「Komputer」dalam bahasa Jepang adalah…?",
+      "options": [
+        "これからお世話になります（これからおせわになります）",
+        "コンピューター",
+        "この",
+        "～語（～ご）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "コンピューター berarti komputer."
+    },
+    {
+      "id": 26,
+      "question": "「Mobil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "それ",
+        "車（くるま）",
+        "英語（えいご）",
+        "チョコレート"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "車（くるま） berarti mobil."
+    },
+    {
+      "id": 27,
+      "question": "「Meja」dalam bahasa Jepang adalah…?",
+      "options": [
+        "机（つくえ）",
+        "コーヒー",
+        "これからお世話になります（これからおせわになります）",
+        "新聞（しんぶん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "机（つくえ） berarti meja."
+    },
+    {
+      "id": 28,
+      "question": "「Kursi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何（なん）",
+        "これ",
+        "傘（かさ）",
+        "椅子（いす）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "椅子（いす） berarti kursi."
+    },
+    {
+      "id": 29,
+      "question": "「Coklat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "チョコレート",
+        "鞄（かばん）",
+        "机（つくえ）",
+        "こちらこそよろしくおねがいします"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "チョコレート berarti coklat."
+    },
+    {
+      "id": 30,
+      "question": "「Kopi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "鉛筆（えんぴつ）",
+        "椅子（いす）",
+        "コーヒー",
+        "それ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "コーヒー berarti kopi."
+    },
+    {
+      "id": 31,
+      "question": "「Oleh-oleh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "これからお世話になります（これからおせわになります）",
+        "ボールペン",
+        "本（ほん）",
+        "お土産（おみやげ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お土産（おみやげ） berarti oleh-oleh."
+    },
+    {
+      "id": 32,
+      "question": "「Bahasa inggris」dalam bahasa Jepang adalah…?",
+      "options": [
+        "この",
+        "英語（えいご）",
+        "カメラ",
+        "そう"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "英語（えいご） berarti bahasa inggris."
+    },
+    {
+      "id": 33,
+      "question": "「Bahasa jepang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "日本語（にほんご）",
+        "手帳（てちょう）",
+        "そうですか",
+        "名刺（めいし）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "日本語（にほんご） berarti bahasa jepang."
+    },
+    {
+      "id": 34,
+      "question": "「Bahasa ～」dalam bahasa Jepang adalah…?",
+      "options": [
+        "鍵（かぎ）",
+        "～語（～ご）",
+        "英語（えいご）",
+        "名刺（めいし）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～語（～ご） berarti bahasa ～."
+    },
+    {
+      "id": 35,
+      "question": "「Apa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "時計（とけい）",
+        "それ",
+        "鞄（かばん）",
+        "何（なん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "何（なん） berarti apa."
+    },
+    {
+      "id": 36,
+      "question": "「Begitu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "新聞（しんぶん）",
+        "チョコレート",
+        "そう",
+        "こちらこそよろしくおねがいします"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "そう berarti begitu."
+    },
+    {
+      "id": 37,
+      "question": "「Eee...(ungkapan ketika ragu)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "その",
+        "あれ",
+        "雑誌（ざっし）",
+        "あのう"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "あのう berarti eee...(ungkapan ketika ragu)."
+    },
+    {
+      "id": 38,
+      "question": "「Eh (diucapkan ketika mendengar sesuatu diluar dugaan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "シャープペンシル",
+        "これ",
+        "えっ",
+        "傘（かさ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "えっ berarti eh (diucapkan ketika mendengar sesuatu diluar dugaan)."
+    },
+    {
+      "id": 39,
+      "question": "「Silakan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ラジオ",
+        "ボールペン",
+        "どうぞ",
+        "あれ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "どうぞ berarti silakan."
+    },
+    {
+      "id": 40,
+      "question": "「Terima kasih」dalam bahasa Jepang adalah…?",
+      "options": [
+        "時計（とけい）",
+        "ラジオ",
+        "どうもありがとうございます",
+        "それ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "どうもありがとうございます berarti terima kasih."
+    },
+    {
+      "id": 41,
+      "question": "「O,begitu, benarkah?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "辞書（じしょ）",
+        "それ",
+        "そうですか",
+        "これからお世話になります（これからおせわになります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "そうですか berarti o,begitu, benarkah?."
+    },
+    {
+      "id": 42,
+      "question": "「Bukan, Tidak, Salah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～語（～ご）",
+        "カード",
+        "違います（ちがいます）",
+        "テレビ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "違います（ちがいます） berarti bukan, tidak, salah."
+    },
+    {
+      "id": 43,
+      "question": "「O,eh (dipakai ketika sadar)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～語（～ご）",
+        "あ",
+        "こちらこそよろしくおねがいします",
+        "シャープペンシル"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "あ berarti o,eh (dipakai ketika sadar)."
+    },
+    {
+      "id": 44,
+      "question": "「Mulai sekarang saya akan meminta bantuannya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "えっ",
+        "何（なん）",
+        "これからお世話になります（これからおせわになります）",
+        "～語（～ご）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "これからお世話になります（これからおせわになります） berarti mulai sekarang saya akan meminta bantuannya."
+    },
+    {
+      "id": 45,
+      "question": "「Ya sama-sama」dalam bahasa Jepang adalah…?",
+      "options": [
+        "新聞（しんぶん）",
+        "日本語（にほんご）",
+        "鞄（かばん）",
+        "こちらこそよろしくおねがいします"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "こちらこそよろしくおねがいします berarti ya sama-sama."
+    }
+  ]
+}

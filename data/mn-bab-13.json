@@ -1,0 +1,673 @@
+{
+  "title": "Bab 13 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 13 (PDF)",
+  "totalQuestions": 51,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Bermain」dalam bahasa Jepang adalah…?",
+      "options": [
+        "散歩します（さんぽします）",
+        "高校（こうこう）",
+        "美術（びじゅつ）",
+        "遊びます（あそびます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "遊びます（あそびます） berarti bermain."
+    },
+    {
+      "id": 2,
+      "question": "「Berenang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入国管理局（にゅうこくかんりきょく）",
+        "散歩します（さんぽします）",
+        "博物館（はくぶつかん）",
+        "泳ぎます（およぎます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "泳ぎます（およぎます） berarti berenang."
+    },
+    {
+      "id": 3,
+      "question": "「Menjemput」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入国管理局（にゅうこくかんりきょく）",
+        "プール",
+        "迎えます（むかえます）",
+        "買い物します（かいものします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "迎えます（むかえます） berarti menjemput."
+    },
+    {
+      "id": 4,
+      "question": "「Lelah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "結婚します（けっこんします）",
+        "疲れます（つかれます）",
+        "買い物します（かいものします）",
+        "肉屋（にくや）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "疲れます（つかれます） berarti lelah."
+    },
+    {
+      "id": 5,
+      "question": "「Menikah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "小学校（しょうがっこう）",
+        "おなかがすきます",
+        "結婚します（けっこんします）",
+        "どこか"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "結婚します（けっこんします） berarti menikah."
+    },
+    {
+      "id": 6,
+      "question": "「Berbelanja」dalam bahasa Jepang adalah…?",
+      "options": [
+        "買い物します（かいものします）",
+        "別々に（べつべつに）",
+        "週末（しゅうまつ）",
+        "お寺（おてら）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "買い物します（かいものします） berarti berbelanja."
+    },
+    {
+      "id": 7,
+      "question": "「Makan bersama」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どこか",
+        "食事します（しょくじします）",
+        "お諸王月（おしょうがつ）",
+        "大学（だいがく）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "食事します（しょくじします） berarti makan bersama."
+    },
+    {
+      "id": 8,
+      "question": "「Jalan-jalan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何か（なにか）",
+        "散歩します（さんぽします）",
+        "図書館（としょかん）",
+        "欲しい（ほしい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "散歩します（さんぽします） berarti jalan-jalan."
+    },
+    {
+      "id": 9,
+      "question": "「Susah, berat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "映画館（えいがかん）",
+        "大変な（たいへん）",
+        "入国管理局（にゅうこくかんりきょく）",
+        "何か（なにか）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "大変な（たいへん） berarti susah, berat."
+    },
+    {
+      "id": 10,
+      "question": "「Ingin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "協会（きょうかい）",
+        "欲しい（ほしい）",
+        "大変な（たいへん）",
+        "～ごろ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "欲しい（ほしい） berarti ingin."
+    },
+    {
+      "id": 11,
+      "question": "「Luas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お待ちください（おまちください）",
+        "お諸王月（おしょうがつ）",
+        "博物館（はくぶつかん）",
+        "広い（ひろい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "広い（ひろい） berarti luas."
+    },
+    {
+      "id": 12,
+      "question": "「Sempit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "狭い（せまい）",
+        "迎えます（むかえます）",
+        "どこか",
+        "お諸王月（おしょうがつ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "狭い（せまい） berarti sempit."
+    },
+    {
+      "id": 13,
+      "question": "「Kolam renang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "プール",
+        "何か（なにか）",
+        "交番（こうばん）",
+        "のどがかわきます"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "プール berarti kolam renang."
+    },
+    {
+      "id": 14,
+      "question": "「Sungai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "結婚します（けっこんします）",
+        "川（かわ）",
+        "図書館（としょかん）",
+        "幼稚園（ようちえん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "川（かわ） berarti sungai."
+    },
+    {
+      "id": 15,
+      "question": "「Seni」dalam bahasa Jepang adalah…?",
+      "options": [
+        "美術（びじゅつ）",
+        "～ごろ",
+        "ご注文は（ごちゅうもんは）",
+        "プール"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "美術（びじゅつ） berarti seni."
+    },
+    {
+      "id": 16,
+      "question": "「Pancing, memancing」dalam bahasa Jepang adalah…?",
+      "options": [
+        "協会（きょうかい）",
+        "釣り（つり）",
+        "美術館（びじゅつかん）",
+        "プール"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "釣り（つり） berarti pancing, memancing."
+    },
+    {
+      "id": 17,
+      "question": "「Ski」dalam bahasa Jepang adalah…?",
+      "options": [
+        "そうしましょう",
+        "高校（こうこう）",
+        "映画館（えいがかん）",
+        "スキー"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "スキー berarti ski."
+    },
+    {
+      "id": 18,
+      "question": "「Akhir pekan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "図書館（としょかん）",
+        "高校（こうこう）",
+        "週末（しゅうまつ）",
+        "協会（きょうかい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "週末（しゅうまつ） berarti akhir pekan."
+    },
+    {
+      "id": 19,
+      "question": "「Tahun baru」dalam bahasa Jepang adalah…?",
+      "options": [
+        "交番（こうばん）",
+        "お諸王月（おしょうがつ）",
+        "大変な（たいへん）",
+        "駐車場（ちゅうしゃじょう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "お諸王月（おしょうがつ） berarti tahun baru."
+    },
+    {
+      "id": 20,
+      "question": "「Kira-kira, sekitar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "幼稚園（ようちえん）",
+        "図書館（としょかん）",
+        "小学校（しょうがっこう）",
+        "～ごろ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "～ごろ berarti kira-kira, sekitar."
+    },
+    {
+      "id": 21,
+      "question": "「Sesuatu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お諸王月（おしょうがつ）",
+        "迎えます（むかえます）",
+        "何か（なにか）",
+        "川（かわ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "何か（なにか） berarti sesuatu."
+    },
+    {
+      "id": 22,
+      "question": "「Suatu tempat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "魚屋（さかなや）",
+        "美術（びじゅつ）",
+        "疲れます（つかれます）",
+        "どこか"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "どこか berarti suatu tempat."
+    },
+    {
+      "id": 23,
+      "question": "「Haus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中学校（ちゅうがっこう）",
+        "映画館（えいがかん）",
+        "食事します（しょくじします）",
+        "のどがかわきます"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "のどがかわきます berarti haus."
+    },
+    {
+      "id": 24,
+      "question": "「Lapar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "交番（こうばん）",
+        "体育館（たいしかん）",
+        "協会（きょうかい）",
+        "おなかがすきます"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "おなかがすきます berarti lapar."
+    },
+    {
+      "id": 25,
+      "question": "「Ya ayo」dalam bahasa Jepang adalah…?",
+      "options": [
+        "川（かわ）",
+        "中学校（ちゅうがっこう）",
+        "美術館（びじゅつかん）",
+        "そうしましょう"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "そうしましょう berarti ya ayo."
+    },
+    {
+      "id": 26,
+      "question": "「Mau pesan apa?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "遊びます（あそびます）",
+        "入国管理局（にゅうこくかんりきょく）",
+        "別々に（べつべつに）",
+        "ご注文は（ごちゅうもんは）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ご注文は（ごちゅうもんは） berarti mau pesan apa?."
+    },
+    {
+      "id": 27,
+      "question": "「Tunggu sebentar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お待ちください（おまちください）",
+        "釣り（つり）",
+        "遊びます（あそびます）",
+        "映画館（えいがかん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お待ちください（おまちください） berarti tunggu sebentar."
+    },
+    {
+      "id": 28,
+      "question": "「Sendiri-sendiri / masing-masing」dalam bahasa Jepang adalah…?",
+      "options": [
+        "そうしましょう",
+        "別々に（べつべつに）",
+        "入国管理局（にゅうこくかんりきょく）",
+        "八百屋（やおや）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "別々に（べつべつに） berarti sendiri-sendiri / masing-masing."
+    },
+    {
+      "id": 29,
+      "question": "「Museum」dalam bahasa Jepang adalah…?",
+      "options": [
+        "疲れます（つかれます）",
+        "映画館（えいがかん）",
+        "お寺（おてら）",
+        "博物館（はくぶつかん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "博物館（はくぶつかん） berarti museum."
+    },
+    {
+      "id": 30,
+      "question": "「Gedung kesenian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "美術館（びじゅつかん）",
+        "大変な（たいへん）",
+        "おなかがすきます",
+        "小学校（しょうがっこう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "美術館（びじゅつかん） berarti gedung kesenian."
+    },
+    {
+      "id": 31,
+      "question": "「Perpustakaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "図書館（としょかん）",
+        "お寺（おてら）",
+        "釣り（つり）",
+        "大学（だいがく）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "図書館（としょかん） berarti perpustakaan."
+    },
+    {
+      "id": 32,
+      "question": "「Bioskop」dalam bahasa Jepang adalah…?",
+      "options": [
+        "映画館（えいがかん）",
+        "狭い（せまい）",
+        "交番（こうばん）",
+        "泳ぎます（およぎます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "映画館（えいがかん） berarti bioskop."
+    },
+    {
+      "id": 33,
+      "question": "「Kebun binatang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お寺（おてら）",
+        "美術（びじゅつ）",
+        "週末（しゅうまつ）",
+        "動物園（どうぶつえん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "動物園（どうぶつえん） berarti kebun binatang."
+    },
+    {
+      "id": 34,
+      "question": "「Kebun raya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "植物園（しょくぶつえん）",
+        "遊びます（あそびます）",
+        "協会（きょうかい）",
+        "美術館（びじゅつかん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "植物園（しょくぶつえん） berarti kebun raya."
+    },
+    {
+      "id": 35,
+      "question": "「Kuil budha」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お寺（おてら）",
+        "狭い（せまい）",
+        "高校（こうこう）",
+        "体育館（たいしかん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お寺（おてら） berarti kuil budha."
+    },
+    {
+      "id": 36,
+      "question": "「Kuil sinto」dalam bahasa Jepang adalah…?",
+      "options": [
+        "映画館（えいがかん）",
+        "神社（じんじゃ）",
+        "そうしましょう",
+        "図書館（としょかん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "神社（じんじゃ） berarti kuil sinto."
+    },
+    {
+      "id": 37,
+      "question": "「Gereja」dalam bahasa Jepang adalah…?",
+      "options": [
+        "そうしましょう",
+        "映画館（えいがかん）",
+        "協会（きょうかい）",
+        "肉屋（にくや）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "協会（きょうかい） berarti gereja."
+    },
+    {
+      "id": 38,
+      "question": "「Kedutaan besar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ご注文は（ごちゅうもんは）",
+        "体育館（たいしかん）",
+        "散歩します（さんぽします）",
+        "お諸王月（おしょうがつ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "体育館（たいしかん） berarti kedutaan besar."
+    },
+    {
+      "id": 39,
+      "question": "「Kantor imigrasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "博物館（はくぶつかん）",
+        "買い物します（かいものします）",
+        "美術（びじゅつ）",
+        "入国管理局（にゅうこくかんりきょく）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "入国管理局（にゅうこくかんりきょく） berarti kantor imigrasi."
+    },
+    {
+      "id": 40,
+      "question": "「Kantor balaikota」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パンや",
+        "広い（ひろい）",
+        "市役所（しやくしょ）",
+        "図書館（としょかん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "市役所（しやくしょ） berarti kantor balaikota."
+    },
+    {
+      "id": 41,
+      "question": "「Pos polisi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お待ちください（おまちください）",
+        "交番（こうばん）",
+        "幼稚園（ようちえん）",
+        "スキー"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "交番（こうばん） berarti pos polisi."
+    },
+    {
+      "id": 42,
+      "question": "「Tempat parkir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "駐車場（ちゅうしゃじょう）",
+        "お待ちください（おまちください）",
+        "食事します（しょくじします）",
+        "八百屋（やおや）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "駐車場（ちゅうしゃじょう） berarti tempat parkir."
+    },
+    {
+      "id": 43,
+      "question": "「Universitas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "植物園（しょくぶつえん）",
+        "大学（だいがく）",
+        "中学校（ちゅうがっこう）",
+        "幼稚園（ようちえん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "大学（だいがく） berarti universitas."
+    },
+    {
+      "id": 44,
+      "question": "「Sma」dalam bahasa Jepang adalah…?",
+      "options": [
+        "迎えます（むかえます）",
+        "結婚します（けっこんします）",
+        "図書館（としょかん）",
+        "高校（こうこう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "高校（こうこう） berarti sma."
+    },
+    {
+      "id": 45,
+      "question": "「Smp」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中学校（ちゅうがっこう）",
+        "広い（ひろい）",
+        "お寺（おてら）",
+        "動物園（どうぶつえん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "中学校（ちゅうがっこう） berarti smp."
+    },
+    {
+      "id": 46,
+      "question": "「Sd」dalam bahasa Jepang adalah…?",
+      "options": [
+        "協会（きょうかい）",
+        "週末（しゅうまつ）",
+        "プール",
+        "小学校（しょうがっこう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "小学校（しょうがっこう） berarti sd."
+    },
+    {
+      "id": 47,
+      "question": "「Tk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "高校（こうこう）",
+        "八百屋（やおや）",
+        "幼稚園（ようちえん）",
+        "図書館（としょかん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "幼稚園（ようちえん） berarti tk."
+    },
+    {
+      "id": 48,
+      "question": "「Toko daging」dalam bahasa Jepang adalah…?",
+      "options": [
+        "肉屋（にくや）",
+        "美術（びじゅつ）",
+        "川（かわ）",
+        "広い（ひろい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "肉屋（にくや） berarti toko daging."
+    },
+    {
+      "id": 49,
+      "question": "「Toko roti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "狭い（せまい）",
+        "大変な（たいへん）",
+        "動物園（どうぶつえん）",
+        "パンや"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "パンや berarti toko roti."
+    },
+    {
+      "id": 50,
+      "question": "「Toko ikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "泳ぎます（およぎます）",
+        "図書館（としょかん）",
+        "魚屋（さかなや）",
+        "神社（じんじゃ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "魚屋（さかなや） berarti toko ikan."
+    },
+    {
+      "id": 51,
+      "question": "「Toko sayuran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "のどがかわきます",
+        "幼稚園（ようちえん）",
+        "八百屋（やおや）",
+        "そうしましょう"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "八百屋（やおや） berarti toko sayuran."
+    }
+  ]
+}

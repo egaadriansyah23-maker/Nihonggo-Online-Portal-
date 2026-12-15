@@ -1,0 +1,751 @@
+{
+  "title": "Bab 45 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 45 (PDF)",
+  "totalQuestions": 57,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Meminta maaf」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中止（ちゅうし）",
+        "謝ります（あやまります）",
+        "用意します（よういします）",
+        "目覚まし時計（めざましとけい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "謝ります（あやまります） berarti meminta maaf."
+    },
+    {
+      "id": 2,
+      "question": "「Mendapat (kecelakaan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "非情の場合（ひじょうのばあい）",
+        "係員（かかりいん）",
+        "係（かかり）",
+        "あいます"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "あいます berarti mendapat (kecelakaan)."
+    },
+    {
+      "id": 3,
+      "question": "「Percaya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "緊急（きんきゅう）",
+        "信じます（しんじます）",
+        "家具（かぐ）",
+        "以上です（いじょうです）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "信じます（しんじます） berarti percaya."
+    },
+    {
+      "id": 4,
+      "question": "「Mempersiapkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "袋（ふくろ）",
+        "信じます（しんじます）",
+        "コース",
+        "用意します（よういします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "用意します（よういします） berarti mempersiapkan."
+    },
+    {
+      "id": 5,
+      "question": "「Membatalkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "キャンセルします",
+        "鳴ります（なります）",
+        "すばやくひのしまつ",
+        "間違い電話（まちがいでんわ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "キャンセルします berarti membatalkan."
+    },
+    {
+      "id": 6,
+      "question": "「Berhasil dengan baik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うまくいきます",
+        "地域（ちいき）",
+        "あいます",
+        "用意します（よういします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "うまくいきます berarti berhasil dengan baik."
+    },
+    {
+      "id": 7,
+      "question": "「Garansi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中止（ちゅうし）",
+        "貯える（たくわえる）",
+        "連絡先（れんらくさき）",
+        "保証書（ほしょうしょ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "保証書（ほしょうしょ） berarti garansi."
+    },
+    {
+      "id": 8,
+      "question": "「Kwitansi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "信じます（しんじます）",
+        "領収書（りょうしゅうしょ）",
+        "決めます（きめます）",
+        "袋（ふくろ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "領収書（りょうしゅうしょ） berarti kwitansi."
+    },
+    {
+      "id": 9,
+      "question": "「Hadiah, memberikan hadiah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "領収書（りょうしゅうしょ）",
+        "贈り物（おくりもの します）",
+        "山崩れ（やまくずれ）",
+        "用意します（よういします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "贈り物（おくりもの します） berarti hadiah, memberikan hadiah."
+    },
+    {
+      "id": 10,
+      "question": "「Salah sambung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "領収書（りょうしゅうしょ）",
+        "地域（ちいき）",
+        "間違い電話（まちがいでんわ）",
+        "～位（～い）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "間違い電話（まちがいでんわ） berarti salah sambung."
+    },
+    {
+      "id": 11,
+      "question": "「Camping, berkemah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "回答（かいとう）",
+        "友人（ゆうじん）",
+        "緊急（きんきゅう）",
+        "キャンプ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "キャンプ berarti camping, berkemah."
+    },
+    {
+      "id": 12,
+      "question": "「Tugas, petugas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "キャンセルします",
+        "非常用（ひじょうよう）",
+        "すばやくひのしまつ",
+        "係（かかり）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "係（かかり） berarti tugas, petugas."
+    },
+    {
+      "id": 13,
+      "question": "「Membatalkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "慌てて（あわてて）",
+        "保証書（ほしょうしょ）",
+        "セットします",
+        "中止（ちゅうし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "中止（ちゅうし） berarti membatalkan."
+    },
+    {
+      "id": 14,
+      "question": "「Angka,skor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "目が覚めます（めがさめます）",
+        "悩み（なやみ）",
+        "備える（そなえる）",
+        "点（てん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "点（てん） berarti angka,skor."
+    },
+    {
+      "id": 15,
+      "question": "「Pengungkit, tuas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～札（～さつ）",
+        "レバー",
+        "袋（ふくろ）",
+        "家具（かぐ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "レバー berarti pengungkit, tuas."
+    },
+    {
+      "id": 16,
+      "question": "「Lembaran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スタート",
+        "係員（かかりいん）",
+        "地域（ちいき）",
+        "～札（～さつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "～札（～さつ） berarti lembaran."
+    },
+    {
+      "id": 17,
+      "question": "「Secara teratur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "キャンプ",
+        "地域（ちいき）",
+        "ちゃんと",
+        "決めます（きめます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ちゃんと berarti secara teratur."
+    },
+    {
+      "id": 18,
+      "question": "「Akan senang sekali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "確認します（かくにんします）",
+        "地域（ちいき）",
+        "間違い電話（まちがいでんわ）",
+        "たのしみにしています"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "たのしみにしています berarti akan senang sekali."
+    },
+    {
+      "id": 19,
+      "question": "「Sekian, selesai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "以上です（いじょうです）",
+        "慌てて（あわてて）",
+        "連絡先（れんらくさき）",
+        "点検する（てんけんする）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "以上です（いじょうです） berarti sekian, selesai."
+    },
+    {
+      "id": 20,
+      "question": "「Petugas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "係員（かかりいん）",
+        "たのしみにしています",
+        "間違い電話（まちがいでんわ）",
+        "回答（かいとう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "係員（かかりいん） berarti petugas."
+    },
+    {
+      "id": 21,
+      "question": "「Lintasan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "備える（そなえる）",
+        "ちゃんと",
+        "家具（かぐ）",
+        "コース"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "コース berarti lintasan."
+    },
+    {
+      "id": 22,
+      "question": "「Start」dalam bahasa Jepang adalah…?",
+      "options": [
+        "非常用（ひじょうよう）",
+        "スタート",
+        "キャンセルします",
+        "レバー"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "スタート berarti start."
+    },
+    {
+      "id": 23,
+      "question": "「Ke— (urutan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "崖崩れ（がけくずれ）",
+        "～位（～い）",
+        "袋（ふくろ）",
+        "慌てて（あわてて）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～位（～い） berarti ke— (urutan)."
+    },
+    {
+      "id": 24,
+      "question": "「Menjadi juara」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うまくいきます",
+        "優勝します（ゆうしょうします）",
+        "ちゃんと",
+        "保証書（ほしょうしょ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "優勝します（ゆうしょうします） berarti menjadi juara."
+    },
+    {
+      "id": 25,
+      "question": "「Kesusahan, kesulitan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "たのしみにしています",
+        "袋（ふくろ）",
+        "間違い電話（まちがいでんわ）",
+        "悩み（なやみ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "悩み（なやみ） berarti kesusahan, kesulitan."
+    },
+    {
+      "id": 26,
+      "question": "「Jam beker」dalam bahasa Jepang adalah…?",
+      "options": [
+        "目覚まし時計（めざましとけい）",
+        "悩み（なやみ）",
+        "以上です（いじょうです）",
+        "点検する（てんけんする）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "目覚まし時計（めざましとけい） berarti jam beker."
+    },
+    {
+      "id": 27,
+      "question": "「Tidur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "間違い電話（まちがいでんわ）",
+        "非常用（ひじょうよう）",
+        "コース",
+        "眠ります（ねむります）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "眠ります（ねむります） berarti tidur."
+    },
+    {
+      "id": 28,
+      "question": "「Terbangun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "崖崩れ（がけくずれ）",
+        "信じます（しんじます）",
+        "係員（かかりいん）",
+        "目が覚めます（めがさめます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "目が覚めます（めがさめます） berarti terbangun."
+    },
+    {
+      "id": 29,
+      "question": "「Jawaban」dalam bahasa Jepang adalah…?",
+      "options": [
+        "地域（ちいき）",
+        "備え（そなえ）",
+        "～位（～い）",
+        "回答（かいとう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "回答（かいとう） berarti jawaban."
+    },
+    {
+      "id": 30,
+      "question": "「Berbunyi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コース",
+        "備える（そなえる）",
+        "あいます",
+        "鳴ります（なります）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "鳴ります（なります） berarti berbunyi."
+    },
+    {
+      "id": 31,
+      "question": "「Menyetel」dalam bahasa Jepang adalah…?",
+      "options": [
+        "鳴ります（なります）",
+        "備え（そなえ）",
+        "セットします",
+        "崖崩れ（がけくずれ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "セットします berarti menyetel."
+    },
+    {
+      "id": 32,
+      "question": "「Meskipun demikian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "それでも",
+        "備える（そなえる）",
+        "袋（ふくろ）",
+        "非情の場合（ひじょうのばあい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "それでも berarti meskipun demikian."
+    },
+    {
+      "id": 33,
+      "question": "「Keadaan gempa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "レバー",
+        "連絡先（れんらくさき）",
+        "非情の場合（ひじょうのばあい）",
+        "点（てん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "非情の場合（ひじょうのばあい） berarti keadaan gempa."
+    },
+    {
+      "id": 34,
+      "question": "「Persiapan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "慌てて（あわてて）",
+        "備え（そなえ）",
+        "それでも",
+        "消火器（しょうかき）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "備え（そなえ） berarti persiapan."
+    },
+    {
+      "id": 35,
+      "question": "「Menyediakan/menyiapkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "以上です（いじょうです）",
+        "知人（ちじん）",
+        "キャンセルします",
+        "備える（そなえる）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "備える（そなえる） berarti menyediakan/menyiapkan."
+    },
+    {
+      "id": 36,
+      "question": "「Perabotan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "家具（かぐ）",
+        "点検する（てんけんする）",
+        "非常用（ひじょうよう）",
+        "～位（～い）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "家具（かぐ） berarti perabotan."
+    },
+    {
+      "id": 37,
+      "question": "「Alat pemadam kebakaran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "すばやくひのしまつ",
+        "それでも",
+        "あいます",
+        "消火器（しょうかき）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "消火器（しょうかき） berarti alat pemadam kebakaran."
+    },
+    {
+      "id": 38,
+      "question": "「Menyiapkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "回答（かいとう）",
+        "貯える（たくわえる）",
+        "地震が収まる（じしんがおさまる）",
+        "間違い電話（まちがいでんわ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "貯える（たくわえる） berarti menyiapkan."
+    },
+    {
+      "id": 39,
+      "question": "「Keperluan darurat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "キャンセルします",
+        "目が覚めます（めがさめます）",
+        "非常用（ひじょうよう）",
+        "領収書（りょうしゅうしょ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "非常用（ひじょうよう） berarti keperluan darurat."
+    },
+    {
+      "id": 40,
+      "question": "「Tas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "係員（かかりいん）",
+        "レバー",
+        "袋（ふくろ）",
+        "消火器（しょうかき）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "袋（ふくろ） berarti tas."
+    },
+    {
+      "id": 41,
+      "question": "「Tempat,lokasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "謝ります（あやまります）",
+        "地域（ちいき）",
+        "係（かかり）",
+        "備える（そなえる）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "地域（ちいき） berarti tempat,lokasi."
+    },
+    {
+      "id": 42,
+      "question": "「Tempat mengungsi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "もぐる",
+        "～札（～さつ）",
+        "たのしみにしています",
+        "避難場所（ひなんばしょ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "避難場所（ひなんばしょ） berarti tempat mengungsi."
+    },
+    {
+      "id": 43,
+      "question": "「Mengungsi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コース",
+        "悩み（なやみ）",
+        "避難する（ひなんする）",
+        "目覚まし時計（めざましとけい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "避難する（ひなんする） berarti mengungsi."
+    },
+    {
+      "id": 44,
+      "question": "「Memastikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "消火器（しょうかき）",
+        "確認します（かくにんします）",
+        "知人（ちじん）",
+        "謝ります（あやまります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "確認します（かくにんします） berarti memastikan."
+    },
+    {
+      "id": 45,
+      "question": "「Kenalan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "優勝します（ゆうしょうします）",
+        "知人（ちじん）",
+        "家具（かぐ）",
+        "うまくいきます"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "知人（ちじん） berarti kenalan."
+    },
+    {
+      "id": 46,
+      "question": "「Teman」dalam bahasa Jepang adalah…?",
+      "options": [
+        "備える（そなえる）",
+        "友人（ゆうじん）",
+        "眠ります（ねむります）",
+        "係員（かかりいん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "友人（ゆうじん） berarti teman."
+    },
+    {
+      "id": 47,
+      "question": "「alamat yang bisa dihubungi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "眠ります（ねむります）",
+        "すばやくひのしまつ",
+        "連絡先（れんらくさき）",
+        "回答（かいとう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "連絡先（れんらくさき） berarti alamat yang bisa dihubungi."
+    },
+    {
+      "id": 48,
+      "question": "「Menentukan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "キャンセルします",
+        "贈り物（おくりもの します）",
+        "決めます（きめます）",
+        "保証書（ほしょうしょ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "決めます（きめます） berarti menentukan."
+    },
+    {
+      "id": 49,
+      "question": "「Cepat-cepat matikan api」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うまくいきます",
+        "備え（そなえ）",
+        "友人（ゆうじん）",
+        "すばやくひのしまつ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "すばやくひのしまつ berarti cepat-cepat matikan api."
+    },
+    {
+      "id": 50,
+      "question": "「Pintu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "贈り物（おくりもの します）",
+        "戸（と）",
+        "優勝します（ゆうしょうします）",
+        "中止（ちゅうし）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "戸（と） berarti pintu."
+    },
+    {
+      "id": 51,
+      "question": "「Berebut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "慌てて（あわてて）",
+        "ちゃんと",
+        "係（かかり）",
+        "領収書（りょうしゅうしょ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "慌てて（あわてて） berarti berebut."
+    },
+    {
+      "id": 52,
+      "question": "「Berlindung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コース",
+        "もぐる",
+        "鳴ります（なります）",
+        "悩み（なやみ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "もぐる berarti berlindung."
+    },
+    {
+      "id": 53,
+      "question": "「Gempanya berhenti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "地震が収まる（じしんがおさまる）",
+        "あいます",
+        "確認します（かくにんします）",
+        "回答（かいとう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "地震が収まる（じしんがおさまる） berarti gempanya berhenti."
+    },
+    {
+      "id": 54,
+      "question": "「Tanah longsor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "回答（かいとう）",
+        "崖崩れ（がけくずれ）",
+        "戸（と）",
+        "点検する（てんけんする）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "崖崩れ（がけくずれ） berarti tanah longsor."
+    },
+    {
+      "id": 55,
+      "question": "「Gunung longsor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "慌てて（あわてて）",
+        "点（てん）",
+        "崖崩れ（がけくずれ）",
+        "山崩れ（やまくずれ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "山崩れ（やまくずれ） berarti gunung longsor."
+    },
+    {
+      "id": 56,
+      "question": "「Memeriksa, mengecek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "もぐる",
+        "鳴ります（なります）",
+        "点検する（てんけんする）",
+        "慌てて（あわてて）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "点検する（てんけんする） berarti memeriksa, mengecek."
+    },
+    {
+      "id": 57,
+      "question": "「Keadaan darurat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "緊急（きんきゅう）",
+        "家具（かぐ）",
+        "～札（～さつ）",
+        "ちゃんと"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "緊急（きんきゅう） berarti keadaan darurat."
+    }
+  ]
+}

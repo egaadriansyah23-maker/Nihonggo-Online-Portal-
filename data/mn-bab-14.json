@@ -1,0 +1,933 @@
+{
+  "title": "Bab 14 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 14 (PDF)",
+  "totalQuestions": 71,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Menyalakan, memasang, menghidupkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "エアコン",
+        "つけます",
+        "もう少し（もうすこし）",
+        "話します（はなします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "つけます berarti menyalakan, memasang, menghidupkan."
+    },
+    {
+      "id": 2,
+      "question": "「Mematikan, memadamkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "北口（きたぐち）",
+        "消します（けします）",
+        "つけます",
+        "答え（こたえ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "消します（けします） berarti mematikan, memadamkan."
+    },
+    {
+      "id": 3,
+      "question": "「Membuka」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バス停（バスてい）",
+        "時刻表（じこくひょう）",
+        "開けます（あけます）",
+        "消します（けします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "開けます（あけます） berarti membuka."
+    },
+    {
+      "id": 4,
+      "question": "「Menutup」dalam bahasa Jepang adalah…?",
+      "options": [
+        "開けます（あけます）",
+        "閉めます（しめます）",
+        "南口（みなみぐち）",
+        "読み方（よみかた）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "閉めます（しめます） berarti menutup."
+    },
+    {
+      "id": 5,
+      "question": "「Buru-buru」dalam bahasa Jepang adalah…?",
+      "options": [
+        "座ります（すわります）",
+        "名前（なまえ）",
+        "急ぎます（いそぎます）",
+        "あとで"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "急ぎます（いそぎます） berarti buru-buru."
+    },
+    {
+      "id": 6,
+      "question": "「Menunggu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "待ちます（まちまｓう）",
+        "パスポート",
+        "東口（ひがしぐち）",
+        "出口（でぐち）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "待ちます（まちまｓう） berarti menunggu."
+    },
+    {
+      "id": 7,
+      "question": "「Membawa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "座ります（すわります）",
+        "問題（もんだい）",
+        "片道（かたみち）",
+        "持ちます（もちます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "持ちます（もちます） berarti membawa."
+    },
+    {
+      "id": 8,
+      "question": "「Mengambil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "見せます（みせます）",
+        "取ります（とります）",
+        "もう少し（もうすこし）",
+        "佐藤（さとう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "取ります（とります） berarti mengambil."
+    },
+    {
+      "id": 9,
+      "question": "「Membantu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "準急（じゅんきゅう）",
+        "回数券（かいすうけん）",
+        "手伝います（てつだいます）",
+        "待ちます（まちまｓう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "手伝います（てつだいます） berarti membantu."
+    },
+    {
+      "id": 10,
+      "question": "「Memanggil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "読み方（よみかた）",
+        "切符売り場（きっぷうりば）",
+        "準急（じゅんきゅう）",
+        "呼びます（よびます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "呼びます（よびます） berarti memanggil."
+    },
+    {
+      "id": 11,
+      "question": "「Berbicara」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あとで",
+        "まっすぐ",
+        "立ちます（たちます）",
+        "話します（はなします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "話します（はなします） berarti berbicara."
+    },
+    {
+      "id": 12,
+      "question": "「Memakai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "待ちます（まちまｓう）",
+        "使います（つかいます）",
+        "パスポート",
+        "話します（はなします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "使います（つかいます） berarti memakai."
+    },
+    {
+      "id": 13,
+      "question": "「Menghentikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "売店（ばいてん）",
+        "止めます（とめます）",
+        "準急（じゅんきゅう）",
+        "教えます（おしえます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "止めます（とめます） berarti menghentikan."
+    },
+    {
+      "id": 14,
+      "question": "「Memperlihatkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "見せます（みせます）",
+        "東京行き（とうきょういき）",
+        "快速（かいそく）",
+        "自動券売機（じどうけんばいき）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "見せます（みせます） berarti memperlihatkan."
+    },
+    {
+      "id": 15,
+      "question": "「Memberitahu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "地図（ちず）",
+        "精算機（せいさんき）",
+        "教えます（おしえます）",
+        "まっすぐ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "教えます（おしえます） berarti memberitahu."
+    },
+    {
+      "id": 16,
+      "question": "「Duduk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "座ります（すわります）",
+        "見せます（みせます）",
+        "あれ？",
+        "改札口（かいさつぐち）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "座ります（すわります） berarti duduk."
+    },
+    {
+      "id": 17,
+      "question": "「Berdiri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出ます（でます）",
+        "つけます",
+        "立ちます（たちます）",
+        "回数券（かいすうけん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "立ちます（たちます） berarti berdiri."
+    },
+    {
+      "id": 18,
+      "question": "「Masuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "まっすぐ",
+        "入ります（はいります）",
+        "読み方（よみかた）",
+        "売店（ばいてん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "入ります（はいります） berarti masuk."
+    },
+    {
+      "id": 19,
+      "question": "「Keluar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出ます（でます）",
+        "売店（ばいてん）",
+        "取ります（とります）",
+        "快速（かいそく）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "出ます（でます） berarti keluar."
+    },
+    {
+      "id": 20,
+      "question": "「Turun hujan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～発（～はつ）",
+        "読み方（よみかた）",
+        "降ります（ふります）",
+        "使います（つかいます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "降ります（ふります） berarti turun hujan."
+    },
+    {
+      "id": 21,
+      "question": "「Memfotocopy」dalam bahasa Jepang adalah…?",
+      "options": [
+        "使います（つかいます）",
+        "北口（きたぐち）",
+        "取ります（とります）",
+        "コピーします"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "コピーします berarti memfotocopy."
+    },
+    {
+      "id": 22,
+      "question": "「Listrik, lampu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "降ります（ふります）",
+        "コインロッカー",
+        "電気（でんき）",
+        "～発（～はつ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "電気（でんき） berarti listrik, lampu."
+    },
+    {
+      "id": 23,
+      "question": "「AC」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～発（～はつ）",
+        "タクシーのりば",
+        "佐藤（さとう）",
+        "エアコン"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "エアコン berarti ac."
+    },
+    {
+      "id": 24,
+      "question": "「Paspor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パスポート",
+        "呼びます（よびます）",
+        "降ります（ふります）",
+        "答え（こたえ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "パスポート berarti paspor."
+    },
+    {
+      "id": 25,
+      "question": "「Nama」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出口（でぐち）",
+        "名前（なまえ）",
+        "快速（かいそく）",
+        "止めます（とめます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "名前（なまえ） berarti nama."
+    },
+    {
+      "id": 26,
+      "question": "「Alamat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出口（でぐち）",
+        "改札口（かいさつぐち）",
+        "住所（じゅうしょ）",
+        "塩（しお）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "住所（じゅうしょ） berarti alamat."
+    },
+    {
+      "id": 27,
+      "question": "「Peta」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あれ？",
+        "まっすぐ",
+        "地図（ちず）",
+        "開けます（あけます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "地図（ちず） berarti peta."
+    },
+    {
+      "id": 28,
+      "question": "「Garam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "塩（しお）",
+        "地図（ちず）",
+        "コインロッカー",
+        "持ちます（もちます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "塩（しお） berarti garam."
+    },
+    {
+      "id": 29,
+      "question": "「Gula」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バスターミナル",
+        "売店（ばいてん）",
+        "佐藤（さとう）",
+        "準急（じゅんきゅう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "佐藤（さとう） berarti gula."
+    },
+    {
+      "id": 30,
+      "question": "「Masalah, soal」dalam bahasa Jepang adalah…?",
+      "options": [
+        "西口（にしぐち）",
+        "問題（もんだい）",
+        "切符売り場（きっぷうりば）",
+        "待ちます（まちまｓう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "問題（もんだい） berarti masalah, soal."
+    },
+    {
+      "id": 31,
+      "question": "「Jawaban」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中央口（ちゅうおうぐち）",
+        "話します（はなします）",
+        "答え（こたえ）",
+        "止めます（とめます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "答え（こたえ） berarti jawaban."
+    },
+    {
+      "id": 32,
+      "question": "「Cara membaca」dalam bahasa Jepang adalah…?",
+      "options": [
+        "これでお願いします（これでおねがいします）",
+        "話します（はなします）",
+        "問題（もんだい）",
+        "読み方（よみかた）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "読み方（よみかた） berarti cara membaca."
+    },
+    {
+      "id": 33,
+      "question": "「Cara~」dalam bahasa Jepang adalah…?",
+      "options": [
+        "持ちます（もちます）",
+        "手伝います（てつだいます）",
+        "～方（～かた）",
+        "つけます"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～方（～かた） berarti cara~."
+    },
+    {
+      "id": 34,
+      "question": "「Lurus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お釣り（おつり）",
+        "地図（ちず）",
+        "まっすぐ",
+        "準急（じゅんきゅう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "まっすぐ berarti lurus."
+    },
+    {
+      "id": 35,
+      "question": "「Pelan-pelan, istirahat dengan baik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "精算機（せいさんき）",
+        "さあ",
+        "佐藤（さとう）",
+        "ゆっくり"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ゆっくり berarti pelan-pelan, istirahat dengan baik."
+    },
+    {
+      "id": 36,
+      "question": "「Segera, langsung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "開けます（あけます）",
+        "改札口（かいさつぐち）",
+        "西口（にしぐち）",
+        "すぐ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "すぐ berarti segera, langsung."
+    },
+    {
+      "id": 37,
+      "question": "「Lagi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "北口（きたぐち）",
+        "また",
+        "お釣り（おつり）",
+        "東京行き（とうきょういき）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "また berarti lagi."
+    },
+    {
+      "id": 38,
+      "question": "「Nanti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "塩（しお）",
+        "入口（いりぐち）",
+        "パスポート",
+        "あとで"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "あとで berarti nanti."
+    },
+    {
+      "id": 39,
+      "question": "「Sedikit lagi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "座ります（すわります）",
+        "もう少し（もうすこし）",
+        "降ります（ふります）",
+        "往復（おうふく）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "もう少し（もうすこし） berarti sedikit lagi."
+    },
+    {
+      "id": 40,
+      "question": "「~lagi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "もう",
+        "これでお願いします（これでおねがいします）",
+        "改札口（かいさつぐち）",
+        "準急（じゅんきゅう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "もう berarti ~lagi."
+    },
+    {
+      "id": 41,
+      "question": "「Mari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "さあ",
+        "準急（じゅんきゅう）",
+        "読み方（よみかた）",
+        "止めます（とめます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "さあ berarti mari."
+    },
+    {
+      "id": 42,
+      "question": "「Ah (saat heran atau kaget)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "プラットホーム",
+        "佐藤（さとう）",
+        "あれ？",
+        "～方（～かた）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "あれ？ berarti ah (saat heran atau kaget)."
+    },
+    {
+      "id": 43,
+      "question": "「Minta dengan ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "これでお願いします（これでおねがいします）",
+        "佐藤（さとう）",
+        "名前（なまえ）",
+        "定期券（ていきけん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "これでお願いします（これでおねがいします） berarti minta dengan ini."
+    },
+    {
+      "id": 44,
+      "question": "「Kembalian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "さあ",
+        "あれ？",
+        "バス停（バスてい）",
+        "お釣り（おつり）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お釣り（おつり） berarti kembalian."
+    },
+    {
+      "id": 45,
+      "question": "「Loket penjualan karcis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中央口（ちゅうおうぐち）",
+        "佐藤（さとう）",
+        "切符売り場（きっぷうりば）",
+        "降ります（ふります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "切符売り場（きっぷうりば） berarti loket penjualan karcis."
+    },
+    {
+      "id": 46,
+      "question": "「Mesin karcis otomatis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "自動券売機（じどうけんばいき）",
+        "呼びます（よびます）",
+        "見せます（みせます）",
+        "定期券（ていきけん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "自動券売機（じどうけんばいき） berarti mesin karcis otomatis."
+    },
+    {
+      "id": 47,
+      "question": "「Alat penghitung otomatis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "北口（きたぐち）",
+        "精算機（せいさんき）",
+        "あとで",
+        "準急（じゅんきゅう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "精算機（せいさんき） berarti alat penghitung otomatis."
+    },
+    {
+      "id": 48,
+      "question": "「Pintu pemeriksaan karcis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "改札口（かいさつぐち）",
+        "南口（みなみぐち）",
+        "出口（でぐち）",
+        "パスポート"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "改札口（かいさつぐち） berarti pintu pemeriksaan karcis."
+    },
+    {
+      "id": 49,
+      "question": "「Pintu keluar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出口（でぐち）",
+        "定期券（ていきけん）",
+        "使います（つかいます）",
+        "南口（みなみぐち）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "出口（でぐち） berarti pintu keluar."
+    },
+    {
+      "id": 50,
+      "question": "「Pintu masuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バスターミナル",
+        "コピーします",
+        "入口（いりぐち）",
+        "答え（こたえ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "入口（いりぐち） berarti pintu masuk."
+    },
+    {
+      "id": 51,
+      "question": "「Pintu timur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "教えます（おしえます）",
+        "自動券売機（じどうけんばいき）",
+        "往復（おうふく）",
+        "東口（ひがしぐち）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "東口（ひがしぐち） berarti pintu timur."
+    },
+    {
+      "id": 52,
+      "question": "「Pintu barat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "また",
+        "西口（にしぐち）",
+        "定期券（ていきけん）",
+        "開けます（あけます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "西口（にしぐち） berarti pintu barat."
+    },
+    {
+      "id": 53,
+      "question": "「Pintu selatan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "読み方（よみかた）",
+        "消します（けします）",
+        "南口（みなみぐち）",
+        "切符売り場（きっぷうりば）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "南口（みなみぐち） berarti pintu selatan."
+    },
+    {
+      "id": 54,
+      "question": "「Pintu utara」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あとで",
+        "北口（きたぐち）",
+        "消します（けします）",
+        "時刻表（じこくひょう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "北口（きたぐち） berarti pintu utara."
+    },
+    {
+      "id": 55,
+      "question": "「Pintu tengah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "東口（ひがしぐち）",
+        "あとで",
+        "まっすぐ",
+        "中央口（ちゅうおうぐち）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "中央口（ちゅうおうぐち） berarti pintu tengah."
+    },
+    {
+      "id": 56,
+      "question": "「Peron」dalam bahasa Jepang adalah…?",
+      "options": [
+        "もう少し（もうすこし）",
+        "降ります（ふります）",
+        "消します（けします）",
+        "プラットホーム"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "プラットホーム berarti peron."
+    },
+    {
+      "id": 57,
+      "question": "「Kios, kedai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コインロッカー",
+        "売店（ばいてん）",
+        "塩（しお）",
+        "地図（ちず）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "売店（ばいてん） berarti kios, kedai."
+    },
+    {
+      "id": 58,
+      "question": "「Loker」dalam bahasa Jepang adalah…?",
+      "options": [
+        "立ちます（たちます）",
+        "答え（こたえ）",
+        "コインロッカー",
+        "売店（ばいてん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "コインロッカー berarti loker."
+    },
+    {
+      "id": 59,
+      "question": "「Tempat naik taksi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "タクシーのりば",
+        "入口（いりぐち）",
+        "見せます（みせます）",
+        "お釣り（おつり）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "タクシーのりば berarti tempat naik taksi."
+    },
+    {
+      "id": 60,
+      "question": "「Terminal bis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バスターミナル",
+        "あれ？",
+        "プラットホーム",
+        "話します（はなします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "バスターミナル berarti terminal bis."
+    },
+    {
+      "id": 61,
+      "question": "「Halte bis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コピーします",
+        "バス停（バスてい）",
+        "自動券売機（じどうけんばいき）",
+        "住所（じゅうしょ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "バス停（バスてい） berarti halte bis."
+    },
+    {
+      "id": 62,
+      "question": "「Kereta cepat yang lewat pinggir kota」dalam bahasa Jepang adalah…?",
+      "options": [
+        "快速（かいそく）",
+        "降ります（ふります）",
+        "止めます（とめます）",
+        "バスターミナル"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "快速（かいそく） berarti kereta cepat yang lewat pinggir kota."
+    },
+    {
+      "id": 63,
+      "question": "「Kereta semi cepat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "準急（じゅんきゅう）",
+        "～発（～はつ）",
+        "自動券売機（じどうけんばいき）",
+        "これでお願いします（これでおねがいします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "準急（じゅんきゅう） berarti kereta semi cepat."
+    },
+    {
+      "id": 64,
+      "question": "「Jadwal keberangkatan bis,kereta dll」dalam bahasa Jepang adalah…?",
+      "options": [
+        "また",
+        "止めます（とめます）",
+        "時刻表（じこくひょう）",
+        "南口（みなみぐち）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "時刻表（じこくひょう） berarti jadwal keberangkatan bis,kereta dll."
+    },
+    {
+      "id": 65,
+      "question": "「Berangkat dari / berangkat pukul」dalam bahasa Jepang adalah…?",
+      "options": [
+        "電気（でんき）",
+        "～発（～はつ）",
+        "入口（いりぐち）",
+        "～方（～かた）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～発（～はつ） berarti berangkat dari / berangkat pukul."
+    },
+    {
+      "id": 66,
+      "question": "「Berangkat ke / tiba pukul」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コインロッカー",
+        "閉めます（しめます）",
+        "バス停（バスてい）",
+        "～着（～ちゃく）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "～着（～ちゃく） berarti berangkat ke / tiba pukul."
+    },
+    {
+      "id": 67,
+      "question": "「Tujuan tokyo」dalam bahasa Jepang adalah…?",
+      "options": [
+        "東京行き（とうきょういき）",
+        "中央口（ちゅうおうぐち）",
+        "急ぎます（いそぎます）",
+        "立ちます（たちます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "東京行き（とうきょういき） berarti tujuan tokyo."
+    },
+    {
+      "id": 68,
+      "question": "「Kartu langganan berjangka」dalam bahasa Jepang adalah…?",
+      "options": [
+        "南口（みなみぐち）",
+        "定期券（ていきけん）",
+        "出ます（でます）",
+        "プラットホーム"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "定期券（ていきけん） berarti kartu langganan berjangka."
+    },
+    {
+      "id": 69,
+      "question": "「Karcis kupon」dalam bahasa Jepang adalah…?",
+      "options": [
+        "名前（なまえ）",
+        "回数券（かいすうけん）",
+        "西口（にしぐち）",
+        "また"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "回数券（かいすうけん） berarti karcis kupon."
+    },
+    {
+      "id": 70,
+      "question": "「Sekali jalan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "片道（かたみち）",
+        "地図（ちず）",
+        "お釣り（おつり）",
+        "あとで"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "片道（かたみち） berarti sekali jalan."
+    },
+    {
+      "id": 71,
+      "question": "「Pulang pergi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "問題（もんだい）",
+        "タクシーのりば",
+        "住所（じゅうしょ）",
+        "往復（おうふく）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "往復（おうふく） berarti pulang pergi."
+    }
+  ]
+}

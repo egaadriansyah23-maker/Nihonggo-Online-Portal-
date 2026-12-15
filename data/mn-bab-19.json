@@ -1,0 +1,517 @@
+{
+  "title": "Bab 19 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 19 (PDF)",
+  "totalQuestions": 39,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Naik, mendaki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "能（のう）",
+        "華道（かどう）",
+        "登ります（のぼります）",
+        "盆踊り（ぼんおどり）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "登ります（のぼります） berarti naik, mendaki."
+    },
+    {
+      "id": 2,
+      "question": "「Menginap」dalam bahasa Jepang adalah…?",
+      "options": [
+        "練習（れんしゅう）",
+        "泊まります（とまります）",
+        "日（ひ）",
+        "書道（しょどう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "泊まります（とまります） berarti menginap."
+    },
+    {
+      "id": 3,
+      "question": "「Membersihkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お茶（おちゃ）",
+        "盆踊り（ぼんおどり）",
+        "強い（つよい）",
+        "掃除します（そうじします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "掃除します（そうじします） berarti membersihkan."
+    },
+    {
+      "id": 4,
+      "question": "「Mencuci pakaian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お茶（おちゃ）",
+        "洗濯します（せんたくします）",
+        "日（ひ）",
+        "ダイエット"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "洗濯します（せんたくします） berarti mencuci pakaian."
+    },
+    {
+      "id": 5,
+      "question": "「Menjadi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "泊まります（とまります）",
+        "掃除します（そうじします）",
+        "文楽（ぶんらく）",
+        "なります"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "なります berarti menjadi."
+    },
+    {
+      "id": 6,
+      "question": "「Mengantuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "眠い（ねむい）",
+        "カラオケ",
+        "ゴルフ",
+        "強い（つよい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "眠い（ねむい） berarti mengantuk."
+    },
+    {
+      "id": 7,
+      "question": "「Kuat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "強い（つよい）",
+        "無理な（むりな）",
+        "なります",
+        "もうすぐ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "強い（つよい） berarti kuat."
+    },
+    {
+      "id": 8,
+      "question": "「Lemah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "柔道（じゅうどう）",
+        "弱い（よわい）",
+        "ゴルフ",
+        "茶道（さどう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "弱い（よわい） berarti lemah."
+    },
+    {
+      "id": 9,
+      "question": "「Latihan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "能（のう）",
+        "乾杯（かんぱい）",
+        "なります",
+        "練習（れんしゅう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "練習（れんしゅう） berarti latihan."
+    },
+    {
+      "id": 10,
+      "question": "「Golf」dalam bahasa Jepang adalah…?",
+      "options": [
+        "無理な（むりな）",
+        "ゴルフ",
+        "能（のう）",
+        "弱い（よわい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ゴルフ berarti golf."
+    },
+    {
+      "id": 11,
+      "question": "「Sumo」dalam bahasa Jepang adalah…?",
+      "options": [
+        "相撲（すもう）",
+        "乾杯（かんぱい）",
+        "囲碁（いご）",
+        "ゴルフ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "相撲（すもう） berarti sumo."
+    },
+    {
+      "id": 12,
+      "question": "「Teh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お茶（おちゃ）",
+        "カラオケ",
+        "ゴルフ",
+        "乾杯（かんぱい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お茶（おちゃ） berarti teh."
+    },
+    {
+      "id": 13,
+      "question": "「Hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "日（ひ）",
+        "練習（れんしゅう）",
+        "でも",
+        "おかげさまで"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "日（ひ） berarti hari."
+    },
+    {
+      "id": 14,
+      "question": "「Kondisi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "一度も（いちども）",
+        "カラオケ",
+        "華道（かどう）",
+        "調子（ちょうし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "調子（ちょうし） berarti kondisi."
+    },
+    {
+      "id": 15,
+      "question": "「Sekali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "登ります（のぼります）",
+        "泊まります（とまります）",
+        "とうきょうスカイツリー",
+        "一度（いちど）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "一度（いちど） berarti sekali."
+    },
+    {
+      "id": 16,
+      "question": "「Sekalipun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パチンコ",
+        "乾杯（かんぱい）",
+        "文楽（ぶんらく）",
+        "一度も（いちども）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "一度も（いちども） berarti sekalipun."
+    },
+    {
+      "id": 17,
+      "question": "「Sedikit demi sedikit, berangsur-angsur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "無理な（むりな）",
+        "でも",
+        "洗濯します（せんたくします）",
+        "だんだん"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "だんだん berarti sedikit demi sedikit, berangsur-angsur."
+    },
+    {
+      "id": 18,
+      "question": "「Tidak lama lagi, sebentar lagi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "乾杯（かんぱい）",
+        "とうきょうスカイツリー",
+        "茶道（さどう）",
+        "もうすぐ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "もうすぐ berarti tidak lama lagi, sebentar lagi."
+    },
+    {
+      "id": 19,
+      "question": "「Atas berkat ( doa ) anda」dalam bahasa Jepang adalah…?",
+      "options": [
+        "囲碁（いご）",
+        "書道（しょどう）",
+        "おかげさまで",
+        "一度も（いちども）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おかげさまで berarti atas berkat ( doa ) anda."
+    },
+    {
+      "id": 20,
+      "question": "「Tetapi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "でも",
+        "能（のう）",
+        "文楽（ぶんらく）",
+        "盆踊り（ぼんおどり）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "でも berarti tetapi."
+    },
+    {
+      "id": 21,
+      "question": "「Toast」dalam bahasa Jepang adalah…?",
+      "options": [
+        "空手（からて）",
+        "乾杯（かんぱい）",
+        "ゴルフ",
+        "とうきょうスカイツリー"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "乾杯（かんぱい） berarti toast."
+    },
+    {
+      "id": 22,
+      "question": "「Diet」dalam bahasa Jepang adalah…?",
+      "options": [
+        "でも",
+        "泊まります（とまります）",
+        "調子（ちょうし）",
+        "ダイエット"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ダイエット berarti diet."
+    },
+    {
+      "id": 23,
+      "question": "「Paksa, berlebihan, tidak mungkin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "洗濯します（せんたくします）",
+        "漫才（まんざい）",
+        "体にいい（からだにいい）",
+        "無理な（むりな）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "無理な（むりな） berarti paksa, berlebihan, tidak mungkin."
+    },
+    {
+      "id": 24,
+      "question": "「Baik untuk tubuh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おかげさまで",
+        "調子（ちょうし）",
+        "パチンコ",
+        "体にいい（からだにいい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "体にいい（からだにいい） berarti baik untuk tubuh."
+    },
+    {
+      "id": 25,
+      "question": "「Tokyo sky tree」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ゴルフ",
+        "泊まります（とまります）",
+        "とうきょうスカイツリー",
+        "一度（いちど）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "とうきょうスカイツリー berarti tokyo sky tree."
+    },
+    {
+      "id": 26,
+      "question": "「Upacara minum teh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "一度も（いちども）",
+        "茶道（さどう）",
+        "練習（れんしゅう）",
+        "洗濯します（せんたくします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "茶道（さどう） berarti upacara minum teh."
+    },
+    {
+      "id": 27,
+      "question": "「Seni merangkai bunga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "剣道（けんどう）",
+        "華道（かどう）",
+        "だんだん",
+        "一度も（いちども）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "華道（かどう） berarti seni merangkai bunga."
+    },
+    {
+      "id": 28,
+      "question": "「Seni menulis huruf jepang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "書道（しょどう）",
+        "盆踊り（ぼんおどり）",
+        "調子（ちょうし）",
+        "なります"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "書道（しょどう） berarti seni menulis huruf jepang."
+    },
+    {
+      "id": 29,
+      "question": "「Kabuki (Drama tradisional jepang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歌舞伎（かぶき）",
+        "囲碁（いご）",
+        "お茶（おちゃ）",
+        "無理な（むりな）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "歌舞伎（かぶき） berarti kabuki (drama tradisional jepang)."
+    },
+    {
+      "id": 30,
+      "question": "「Noh (Drama topeng tradisional)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "調子（ちょうし）",
+        "もうすぐ",
+        "能（のう）",
+        "でも"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "能（のう） berarti noh (drama topeng tradisional)."
+    },
+    {
+      "id": 31,
+      "question": "「Bunraku (Wayang golek tradisional jepang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "文楽（ぶんらく）",
+        "パチンコ",
+        "お茶（おちゃ）",
+        "とうきょうスカイツリー"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "文楽（ぶんらく） berarti bunraku (wayang golek tradisional jepang)."
+    },
+    {
+      "id": 32,
+      "question": "「Judo (Olahraga tradisional jepang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "柔道（じゅうどう）",
+        "華道（かどう）",
+        "泊まります（とまります）",
+        "茶道（さどう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "柔道（じゅうどう） berarti judo (olahraga tradisional jepang)."
+    },
+    {
+      "id": 33,
+      "question": "「Kendo (Olahraga tradisional jepang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "剣道（けんどう）",
+        "掃除します（そうじします）",
+        "でも",
+        "登ります（のぼります）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "剣道（けんどう） berarti kendo (olahraga tradisional jepang)."
+    },
+    {
+      "id": 34,
+      "question": "「Karate (olahraga beladiri jepang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "剣道（けんどう）",
+        "掃除します（そうじします）",
+        "柔道（じゅうどう）",
+        "空手（からて）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "空手（からて） berarti karate (olahraga beladiri jepang)."
+    },
+    {
+      "id": 35,
+      "question": "「Lelucon, komedi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "漫才（まんざい）",
+        "相撲（すもう）",
+        "剣道（けんどう）",
+        "練習（れんしゅう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "漫才（まんざい） berarti lelucon, komedi."
+    },
+    {
+      "id": 36,
+      "question": "「Catur jepang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "剣道（けんどう）",
+        "囲碁（いご）",
+        "だんだん",
+        "書道（しょどう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "囲碁（いご） berarti catur jepang."
+    },
+    {
+      "id": 37,
+      "question": "「Pacinko」dalam bahasa Jepang adalah…?",
+      "options": [
+        "盆踊り（ぼんおどり）",
+        "茶道（さどう）",
+        "パチンコ",
+        "剣道（けんどう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "パチンコ berarti pacinko."
+    },
+    {
+      "id": 38,
+      "question": "「Karaoke」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お茶（おちゃ）",
+        "カラオケ",
+        "乾杯（かんぱい）",
+        "なります"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "カラオケ berarti karaoke."
+    },
+    {
+      "id": 39,
+      "question": "「Tarian bon」dalam bahasa Jepang adalah…?",
+      "options": [
+        "洗濯します（せんたくします）",
+        "盆踊り（ぼんおどり）",
+        "おかげさまで",
+        "体にいい（からだにいい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "盆踊り（ぼんおどり） berarti tarian bon."
+    }
+  ]
+}

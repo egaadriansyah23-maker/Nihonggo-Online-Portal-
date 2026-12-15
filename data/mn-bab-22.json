@@ -1,0 +1,582 @@
+{
+  "title": "Bab 22 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 22 (PDF)",
+  "totalQuestions": 44,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Memakai (pakaian)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "セーター",
+        "着ます（きます）",
+        "ワイシャツ",
+        "家賃（やちん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "着ます（きます） berarti memakai (pakaian)."
+    },
+    {
+      "id": 2,
+      "question": "「Memakai (sepatu,celana)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パリ",
+        "はきます",
+        "帽子（ぼうし）",
+        "コート"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "はきます berarti memakai (sepatu,celana)."
+    },
+    {
+      "id": 3,
+      "question": "「Memakai (topi)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ブラウス",
+        "おめでとうございます",
+        "ダイニングキッチン",
+        "かぶります"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "かぶります berarti memakai (topi)."
+    },
+    {
+      "id": 4,
+      "question": "「Memakai (kacamata)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "かけます",
+        "ロボット",
+        "ワイシャツ",
+        "お弁当（おべんとう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "かけます berarti memakai (kacamata)."
+    },
+    {
+      "id": 5,
+      "question": "「Memakai (dasi)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "します",
+        "ジーンズ",
+        "では",
+        "上着（うわぎ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "します berarti memakai (dasi)."
+    },
+    {
+      "id": 6,
+      "question": "「Lahir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "生まれます（うまれます）",
+        "万里の長城（ばんりのちょうじょう）",
+        "コート",
+        "和室（わしつ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "生まれます（うまれます） berarti lahir."
+    },
+    {
+      "id": 7,
+      "question": "「Kami,kita」dalam bahasa Jepang adalah…?",
+      "options": [
+        "わたしたち",
+        "押し入れ（おしいれ）",
+        "スーツ",
+        "靴下（くつした）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "わたしたち berarti kami,kita."
+    },
+    {
+      "id": 8,
+      "question": "「Mantel」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スカート",
+        "ブラウス",
+        "コート",
+        "靴下（くつした）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "コート berarti mantel."
+    },
+    {
+      "id": 9,
+      "question": "「Sweter / baju hangat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "セーター",
+        "パリ",
+        "眼鏡（めがね）",
+        "押し入れ（おしいれ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "セーター berarti sweter / baju hangat."
+    },
+    {
+      "id": 10,
+      "question": "「Pakaian setelan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "かぶります",
+        "ハイヒール",
+        "スーツ",
+        "では"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "スーツ berarti pakaian setelan."
+    },
+    {
+      "id": 11,
+      "question": "「Topi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "たび",
+        "ジーンズ",
+        "帯（おび）",
+        "帽子（ぼうし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "帽子（ぼうし） berarti topi."
+    },
+    {
+      "id": 12,
+      "question": "「Kacamata」dalam bahasa Jepang adalah…?",
+      "options": [
+        "万里の長城（ばんりのちょうじょう）",
+        "家賃（やちん）",
+        "眼鏡（めがね）",
+        "よく"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "眼鏡（めがね） berarti kacamata."
+    },
+    {
+      "id": 13,
+      "question": "「Kue」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ユーモア",
+        "都合（つごう）",
+        "ケーキ",
+        "ぞうり"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ケーキ berarti kue."
+    },
+    {
+      "id": 14,
+      "question": "「Bekal」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ブラウス",
+        "ストッキング",
+        "お弁当（おべんとう）",
+        "都合（つごう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "お弁当（おべんとう） berarti bekal."
+    },
+    {
+      "id": 15,
+      "question": "「Robot」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スカート",
+        "ダイニングキッチン",
+        "レインコート",
+        "ロボット"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ロボット berarti robot."
+    },
+    {
+      "id": 16,
+      "question": "「Humor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "靴下（くつした）",
+        "家賃（やちん）",
+        "ユーモア",
+        "帽子（ぼうし）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ユーモア berarti humor."
+    },
+    {
+      "id": 17,
+      "question": "「Kondisi, keadaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "家賃（やちん）",
+        "レインコート",
+        "着ます（きます）",
+        "都合（つごう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "都合（つごう） berarti kondisi, keadaan."
+    },
+    {
+      "id": 18,
+      "question": "「Sering, dengan baik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ブーツ",
+        "ワンピース",
+        "よく",
+        "布団（ふとん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "よく berarti sering, dengan baik."
+    },
+    {
+      "id": 19,
+      "question": "「Selamat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "レインコート",
+        "都合（つごう）",
+        "おめでとうございます",
+        "かぶります"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おめでとうございます berarti selamat."
+    },
+    {
+      "id": 20,
+      "question": "「Kalau begitu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スカート",
+        "ワイシャツ",
+        "かけます",
+        "では"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "では berarti kalau begitu."
+    },
+    {
+      "id": 21,
+      "question": "「Biaya sewa rumah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "家賃（やちん）",
+        "都合（つごう）",
+        "ブラウス",
+        "たび"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "家賃（やちん） berarti biaya sewa rumah."
+    },
+    {
+      "id": 22,
+      "question": "「Ruang makan dengan dapur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お弁当（おべんとう）",
+        "します",
+        "ベルト",
+        "ダイニングキッチン"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ダイニングキッチン berarti ruang makan dengan dapur."
+    },
+    {
+      "id": 23,
+      "question": "「Kamar ala jepang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "都合（つごう）",
+        "上着（うわぎ）",
+        "スカート",
+        "和室（わしつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "和室（わしつ） berarti kamar ala jepang."
+    },
+    {
+      "id": 24,
+      "question": "「Lemari dinding ala jepang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "都合（つごう）",
+        "します",
+        "和室（わしつ）",
+        "押し入れ（おしいれ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "押し入れ（おしいれ） berarti lemari dinding ala jepang."
+    },
+    {
+      "id": 25,
+      "question": "「Selimut dan kasur berisi kapas ala jepang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "たび",
+        "パンツ",
+        "和室（わしつ）",
+        "布団（ふとん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "布団（ふとん） berarti selimut dan kasur berisi kapas ala jepang."
+    },
+    {
+      "id": 26,
+      "question": "「Paris」dalam bahasa Jepang adalah…?",
+      "options": [
+        "帯（おび）",
+        "布団（ふとん）",
+        "かけます",
+        "パリ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "パリ berarti paris."
+    },
+    {
+      "id": 27,
+      "question": "「Tembok besar cina」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スーツ",
+        "帯（おび）",
+        "万里の長城（ばんりのちょうじょう）",
+        "押し入れ（おしいれ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "万里の長城（ばんりのちょうじょう） berarti tembok besar cina."
+    },
+    {
+      "id": 28,
+      "question": "「Pakaian terusan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "帯（おび）",
+        "ワンピース",
+        "スーツ",
+        "布団（ふとん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ワンピース berarti pakaian terusan."
+    },
+    {
+      "id": 29,
+      "question": "「Jas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "では",
+        "押し入れ（おしいれ）",
+        "上着（うわぎ）",
+        "ロボット"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "上着（うわぎ） berarti jas."
+    },
+    {
+      "id": 30,
+      "question": "「Celana panjang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "布団（ふとん）",
+        "お弁当（おべんとう）",
+        "パンツ",
+        "スカート"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "パンツ berarti celana panjang."
+    },
+    {
+      "id": 31,
+      "question": "「Celana jeans」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ジーンズ",
+        "眼鏡（めがね）",
+        "お弁当（おべんとう）",
+        "都合（つごう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ジーンズ berarti celana jeans."
+    },
+    {
+      "id": 32,
+      "question": "「Rok」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ハイヒール",
+        "スカート",
+        "マフラー",
+        "着ます（きます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "スカート berarti rok."
+    },
+    {
+      "id": 33,
+      "question": "「Blus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "わたしたち",
+        "ジーンズ",
+        "眼鏡（めがね）",
+        "ブラウス"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ブラウス berarti blus."
+    },
+    {
+      "id": 34,
+      "question": "「Kemeja」dalam bahasa Jepang adalah…?",
+      "options": [
+        "和室（わしつ）",
+        "ブーツ",
+        "ワイシャツ",
+        "帯（おび）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ワイシャツ berarti kemeja."
+    },
+    {
+      "id": 35,
+      "question": "「Shal, selendang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "では",
+        "パンツ",
+        "ワイシャツ",
+        "マフラー"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "マフラー berarti shal, selendang."
+    },
+    {
+      "id": 36,
+      "question": "「Kaos kaki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "布団（ふとん）",
+        "靴下（くつした）",
+        "します",
+        "ブーツ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "靴下（くつした） berarti kaos kaki."
+    },
+    {
+      "id": 37,
+      "question": "「Stoking」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ストッキング",
+        "ユーモア",
+        "たび",
+        "お弁当（おべんとう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ストッキング berarti stoking."
+    },
+    {
+      "id": 38,
+      "question": "「Jas hujan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "レインコート",
+        "万里の長城（ばんりのちょうじょう）",
+        "眼鏡（めがね）",
+        "ロボット"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "レインコート berarti jas hujan."
+    },
+    {
+      "id": 39,
+      "question": "「Sabuk, ikat pinggang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ケーキ",
+        "スーツ",
+        "ベルト",
+        "万里の長城（ばんりのちょうじょう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ベルト berarti sabuk, ikat pinggang."
+    },
+    {
+      "id": 40,
+      "question": "「Sepatu berhak tinggi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ハイヒール",
+        "たび",
+        "帯（おび）",
+        "上着（うわぎ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ハイヒール berarti sepatu berhak tinggi."
+    },
+    {
+      "id": 41,
+      "question": "「Sepatu bot」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ストッキング",
+        "ジーンズ",
+        "眼鏡（めがね）",
+        "ブーツ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ブーツ berarti sepatu bot."
+    },
+    {
+      "id": 42,
+      "question": "「Sandal tradisional jepang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ユーモア",
+        "ブーツ",
+        "よく",
+        "ぞうり"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ぞうり berarti sandal tradisional jepang."
+    },
+    {
+      "id": 43,
+      "question": "「Kaos kaki tradisional jepang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "たび",
+        "パンツ",
+        "着ます（きます）",
+        "マフラー"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "たび berarti kaos kaki tradisional jepang."
+    },
+    {
+      "id": 44,
+      "question": "「Ikat pinggang tradisional jepang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "帯（おび）",
+        "ブラウス",
+        "かぶります",
+        "たび"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "帯（おび） berarti ikat pinggang tradisional jepang."
+    }
+  ]
+}

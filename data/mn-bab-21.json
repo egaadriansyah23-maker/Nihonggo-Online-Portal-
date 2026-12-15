@@ -1,0 +1,790 @@
+{
+  "title": "Bab 21 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 21 (PDF)",
+  "totalQuestions": 60,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Mengira, berfikir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "やめます",
+        "署長（しょちょう）",
+        "思います（おもいます）",
+        "月（つき）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "思います（おもいます） berarti mengira, berfikir."
+    },
+    {
+      "id": 2,
+      "question": "「Berkata, mengatakan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "言います（いいます）",
+        "留学します（りゅうがくします）",
+        "ほんとうに",
+        "看護師長（かんごしちょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "言います（いいます） berarti berkata, mengatakan."
+    },
+    {
+      "id": 3,
+      "question": "「Menang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "最近（さいきん）",
+        "地球（ちきゅう）",
+        "校長（こうちょう）",
+        "勝ちます（かちます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "勝ちます（かちます） berarti menang."
+    },
+    {
+      "id": 4,
+      "question": "「Kalah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "交通（こうつう）",
+        "負けます（まけます）",
+        "きっと",
+        "留学します（りゅうがくします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "負けます（まけます） berarti kalah."
+    },
+    {
+      "id": 5,
+      "question": "「Bermanfaat, berguna」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会長（かいちょう）",
+        "やめます",
+        "役に立ちます（やくにたちます）",
+        "院長（いんちょう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "役に立ちます（やくにたちます） berarti bermanfaat, berguna."
+    },
+    {
+      "id": 6,
+      "question": "「Pindah, bergerak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "知事（ちじ）",
+        "校長（こうちょう）",
+        "動きます（うごきます）",
+        "気を付けます（きをつけます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "動きます（うごきます） berarti pindah, bergerak."
+    },
+    {
+      "id": 7,
+      "question": "「Berhenti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "意見（いけん）",
+        "やめます",
+        "警察（けいさつ）",
+        "町（まち）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "やめます berarti berhenti."
+    },
+    {
+      "id": 8,
+      "question": "「Berhati-hati, berwaspada」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気を付けます（きをつけます）",
+        "不便な（ふべんな）",
+        "月（つき）",
+        "校長（こうちょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "気を付けます（きをつけます） berarti berhati-hati, berwaspada."
+    },
+    {
+      "id": 9,
+      "question": "「Studi di luar negeri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "留学します（りゅうがくします）",
+        "月（つき）",
+        "知事（ちじ）",
+        "会長（かいちょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "留学します（りゅうがくします） berarti studi di luar negeri."
+    },
+    {
+      "id": 10,
+      "question": "「Sia-sia, tidak berguna」dalam bahasa Jepang adalah…?",
+      "options": [
+        "町長（ちょうちょう）",
+        "不便な（ふべんな）",
+        "学長（がくちょう）",
+        "むだな"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "むだな berarti sia-sia, tidak berguna."
+    },
+    {
+      "id": 11,
+      "question": "「Tidak praktis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "部長（ぶちょう）",
+        "不便な（ふべんな）",
+        "課長（かちょう）",
+        "久しぶりですね（ひさしぶりですね）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "不便な（ふべんな） berarti tidak praktis."
+    },
+    {
+      "id": 12,
+      "question": "「Hebat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "地球（ちきゅう）",
+        "そんなに",
+        "すごい",
+        "物価（ぶっか）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "すごい berarti hebat."
+    },
+    {
+      "id": 13,
+      "question": "「Betul,benar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気を付けます（きをつけます）",
+        "天才（てんさい）",
+        "ほんとう",
+        "重役（じゅうやく）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ほんとう berarti betul,benar."
+    },
+    {
+      "id": 14,
+      "question": "「Bohong」dalam bahasa Jepang adalah…?",
+      "options": [
+        "勝ちます（かちます）",
+        "久しぶりですね（ひさしぶりですね）",
+        "うそ",
+        "そんなに"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "うそ berarti bohong."
+    },
+    {
+      "id": 15,
+      "question": "「Mobil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "夢（ゆめ）",
+        "自動車（じどうしゃ）",
+        "試合（しあい）",
+        "町長（ちょうちょう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "自動車（じどうしゃ） berarti mobil."
+    },
+    {
+      "id": 16,
+      "question": "「Lalu lintas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "久しぶりですね（ひさしぶりですね）",
+        "署長（しょちょう）",
+        "交通（こうつう）",
+        "院長（いんちょう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "交通（こうつう） berarti lalu lintas."
+    },
+    {
+      "id": 17,
+      "question": "「Harga barang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "首相（しゅしょう）",
+        "試合（しあい）",
+        "知事（ちじ）",
+        "物価（ぶっか）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "物価（ぶっか） berarti harga barang."
+    },
+    {
+      "id": 18,
+      "question": "「Siaran, pengumuman」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ニュース",
+        "勝ちます（かちます）",
+        "たぶん",
+        "駅長（えきちょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ニュース berarti siaran, pengumuman."
+    },
+    {
+      "id": 19,
+      "question": "「Animasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "アニメ",
+        "会長（かいちょう）",
+        "支店長（してんちょう）",
+        "ニュース"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "アニメ berarti animasi."
+    },
+    {
+      "id": 20,
+      "question": "「Komik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "天才（てんさい）",
+        "久しぶりですね（ひさしぶりですね）",
+        "思います（おもいます）",
+        "マンガ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "マンガ berarti komik."
+    },
+    {
+      "id": 21,
+      "question": "「Desain, model」dalam bahasa Jepang adalah…?",
+      "options": [
+        "デザイン",
+        "支店長（してんちょう）",
+        "署長（しょちょう）",
+        "月（つき）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "デザイン berarti desain, model."
+    },
+    {
+      "id": 22,
+      "question": "「Mimpi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "頭取（とうどり）",
+        "夢（ゆめ）",
+        "勝ちます（かちます）",
+        "話（はなし）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "夢（ゆめ） berarti mimpi."
+    },
+    {
+      "id": 23,
+      "question": "「Genius」dalam bahasa Jepang adalah…?",
+      "options": [
+        "学長（がくちょう）",
+        "天才（てんさい）",
+        "思います（おもいます）",
+        "町（まち）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "天才（てんさい） berarti genius."
+    },
+    {
+      "id": 24,
+      "question": "「Pertandingan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "頭取（とうどり）",
+        "試合（しあい）",
+        "地球（ちきゅう）",
+        "園長（えんちょう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "試合（しあい） berarti pertandingan."
+    },
+    {
+      "id": 25,
+      "question": "「Pendapat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "自動車（じどうしゃ）",
+        "意見（いけん）",
+        "久しぶりですね（ひさしぶりですね）",
+        "気を付けます（きをつけます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "意見（いけん） berarti pendapat."
+    },
+    {
+      "id": 26,
+      "question": "「Cerita」dalam bahasa Jepang adalah…?",
+      "options": [
+        "たぶん",
+        "話（はなし）",
+        "久しぶりですね（ひさしぶりですね）",
+        "勝ちます（かちます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "話（はなし） berarti cerita."
+    },
+    {
+      "id": 27,
+      "question": "「Bumi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "地球（ちきゅう）",
+        "役に立ちます（やくにたちます）",
+        "最近（さいきん）",
+        "負けます（まけます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "地球（ちきゅう） berarti bumi."
+    },
+    {
+      "id": 28,
+      "question": "「Bulan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "月（つき）",
+        "地球（ちきゅう）",
+        "最近（さいきん）",
+        "会長（かいちょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "月（つき） berarti bulan."
+    },
+    {
+      "id": 29,
+      "question": "「Akhir-akhir ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "町（まち）",
+        "警察（けいさつ）",
+        "役職名（やくしょくめい）",
+        "最近（さいきん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "最近（さいきん） berarti akhir-akhir ini."
+    },
+    {
+      "id": 30,
+      "question": "「Mungkin, barangkali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "すごい",
+        "役に立ちます（やくにたちます）",
+        "うそ",
+        "たぶん"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "たぶん berarti mungkin, barangkali."
+    },
+    {
+      "id": 31,
+      "question": "「Pasti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "校長（こうちょう）",
+        "きっと",
+        "町長（ちょうちょう）",
+        "自動車（じどうしゃ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "きっと berarti pasti."
+    },
+    {
+      "id": 32,
+      "question": "「Betul-betul」dalam bahasa Jepang adalah…?",
+      "options": [
+        "勝ちます（かちます）",
+        "役に立ちます（やくにたちます）",
+        "ほんとうに",
+        "不便な（ふべんな）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ほんとうに berarti betul-betul."
+    },
+    {
+      "id": 33,
+      "question": "「Tidak begitu (diikuti kata negatif)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "校長（こうちょう）",
+        "学長（がくちょう）",
+        "そんなに",
+        "月（つき）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "そんなに berarti tidak begitu (diikuti kata negatif)."
+    },
+    {
+      "id": 34,
+      "question": "「Tentang ~」dalam bahasa Jepang adalah…?",
+      "options": [
+        "やめます",
+        "～について",
+        "もちろん",
+        "地球（ちきゅう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～について berarti tentang ~."
+    },
+    {
+      "id": 35,
+      "question": "「Sudah lama tidak bertemu ya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "自動車（じどうしゃ）",
+        "マンガ",
+        "久しぶりですね（ひさしぶりですね）",
+        "思います（おもいます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "久しぶりですね（ひさしぶりですね） berarti sudah lama tidak bertemu ya."
+    },
+    {
+      "id": 36,
+      "question": "「Tentu saja」dalam bahasa Jepang adalah…?",
+      "options": [
+        "院長（いんちょう）",
+        "やめます",
+        "久しぶりですね（ひさしぶりですね）",
+        "もちろん"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "もちろん berarti tentu saja."
+    },
+    {
+      "id": 37,
+      "question": "「Nama-nama jabatan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "最近（さいきん）",
+        "駅長（えきちょう）",
+        "役職名（やくしょくめい）",
+        "不便な（ふべんな）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "役職名（やくしょくめい） berarti nama-nama jabatan."
+    },
+    {
+      "id": 38,
+      "question": "「Prefektur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "思います（おもいます）",
+        "すごい",
+        "首相（しゅしょう）",
+        "都道府県（とどうふけん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "都道府県（とどうふけん） berarti prefektur."
+    },
+    {
+      "id": 39,
+      "question": "「Kota」dalam bahasa Jepang adalah…?",
+      "options": [
+        "知事（ちじ）",
+        "駅長（えきちょう）",
+        "市（し）",
+        "やめます"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "市（し） berarti kota."
+    },
+    {
+      "id": 40,
+      "question": "「Distrik,daerah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～について",
+        "町（まち）",
+        "試合（しあい）",
+        "役職名（やくしょくめい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "町（まち） berarti distrik,daerah."
+    },
+    {
+      "id": 41,
+      "question": "「Desa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "動きます（うごきます）",
+        "学長（がくちょう）",
+        "村（むら）",
+        "市（し）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "村（むら） berarti desa."
+    },
+    {
+      "id": 42,
+      "question": "「Perdana menteri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "首相（しゅしょう）",
+        "意見（いけん）",
+        "重役（じゅうやく）",
+        "村（むら）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "首相（しゅしょう） berarti perdana menteri."
+    },
+    {
+      "id": 43,
+      "question": "「Gubernur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "知事（ちじ）",
+        "もちろん",
+        "試合（しあい）",
+        "駅長（えきちょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "知事（ちじ） berarti gubernur."
+    },
+    {
+      "id": 44,
+      "question": "「Wali kota」dalam bahasa Jepang adalah…?",
+      "options": [
+        "院長（いんちょう）",
+        "市長（しちょう）",
+        "村長（そんちょう）",
+        "不便な（ふべんな）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "市長（しちょう） berarti wali kota."
+    },
+    {
+      "id": 45,
+      "question": "「Kepala daerah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "町長（ちょうちょう）",
+        "村（むら）",
+        "話（はなし）",
+        "役に立ちます（やくにたちます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "町長（ちょうちょう） berarti kepala daerah."
+    },
+    {
+      "id": 46,
+      "question": "「Kepala desa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "試合（しあい）",
+        "やめます",
+        "村長（そんちょう）",
+        "ほんとうに"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "村長（そんちょう） berarti kepala desa."
+    },
+    {
+      "id": 47,
+      "question": "「Rektor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "学長（がくちょう）",
+        "村長（そんちょう）",
+        "勝ちます（かちます）",
+        "むだな"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "学長（がくちょう） berarti rektor."
+    },
+    {
+      "id": 48,
+      "question": "「Kepala sekolah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "課長（かちょう）",
+        "校長（こうちょう）",
+        "天才（てんさい）",
+        "役に立ちます（やくにたちます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "校長（こうちょう） berarti kepala sekolah."
+    },
+    {
+      "id": 49,
+      "question": "「Kepala TK」dalam bahasa Jepang adalah…?",
+      "options": [
+        "学長（がくちょう）",
+        "園長（えんちょう）",
+        "村長（そんちょう）",
+        "地球（ちきゅう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "園長（えんちょう） berarti kepala tk."
+    },
+    {
+      "id": 50,
+      "question": "「Ketua」dalam bahasa Jepang adalah…?",
+      "options": [
+        "警察（けいさつ）",
+        "意見（いけん）",
+        "会長（かいちょう）",
+        "看護師長（かんごしちょう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "会長（かいちょう） berarti ketua."
+    },
+    {
+      "id": 51,
+      "question": "「Direktur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "重役（じゅうやく）",
+        "試合（しあい）",
+        "地球（ちきゅう）",
+        "むだな"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "重役（じゅうやく） berarti direktur."
+    },
+    {
+      "id": 52,
+      "question": "「Kepala bagian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "話（はなし）",
+        "言います（いいます）",
+        "部長（ぶちょう）",
+        "交通（こうつう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "部長（ぶちょう） berarti kepala bagian."
+    },
+    {
+      "id": 53,
+      "question": "「Kepala seksi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "看護師長（かんごしちょう）",
+        "言います（いいます）",
+        "課長（かちょう）",
+        "月（つき）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "課長（かちょう） berarti kepala seksi."
+    },
+    {
+      "id": 54,
+      "question": "「Direktur bank」dalam bahasa Jepang adalah…?",
+      "options": [
+        "校長（こうちょう）",
+        "気を付けます（きをつけます）",
+        "駅長（えきちょう）",
+        "頭取（とうどり）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "頭取（とうどり） berarti direktur bank."
+    },
+    {
+      "id": 55,
+      "question": "「Kepala kantor cabang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "月（つき）",
+        "交通（こうつう）",
+        "市（し）",
+        "支店長（してんちょう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "支店長（してんちょう） berarti kepala kantor cabang."
+    },
+    {
+      "id": 56,
+      "question": "「Kepala stasiun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "都道府県（とどうふけん）",
+        "町（まち）",
+        "町長（ちょうちょう）",
+        "駅長（えきちょう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "駅長（えきちょう） berarti kepala stasiun."
+    },
+    {
+      "id": 57,
+      "question": "「Direktur rumah sakit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "天才（てんさい）",
+        "交通（こうつう）",
+        "院長（いんちょう）",
+        "負けます（まけます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "院長（いんちょう） berarti direktur rumah sakit."
+    },
+    {
+      "id": 58,
+      "question": "「Kepala perawat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "天才（てんさい）",
+        "やめます",
+        "役に立ちます（やくにたちます）",
+        "看護師長（かんごしちょう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "看護師長（かんごしちょう） berarti kepala perawat."
+    },
+    {
+      "id": 59,
+      "question": "「Kantor polisi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "話（はなし）",
+        "気を付けます（きをつけます）",
+        "警察（けいさつ）",
+        "留学します（りゅうがくします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "警察（けいさつ） berarti kantor polisi."
+    },
+    {
+      "id": 60,
+      "question": "「Kepala kantor polisi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "役職名（やくしょくめい）",
+        "警察（けいさつ）",
+        "署長（しょちょう）",
+        "夢（ゆめ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "署長（しょちょう） berarti kepala kantor polisi."
+    }
+  ]
+}

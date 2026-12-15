@@ -1,0 +1,725 @@
+{
+  "title": "Bab 10 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 10 (PDF)",
+  "totalQuestions": 55,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Ada (benda mati)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コンビニ",
+        "スイッチ",
+        "ドア",
+        "あります"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "あります berarti ada (benda mati)."
+    },
+    {
+      "id": 2,
+      "question": "「Ada (benda hidup)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "います",
+        "像（ぞう）",
+        "外（そと）",
+        "犬（いぬ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "います berarti ada (benda hidup)."
+    },
+    {
+      "id": 3,
+      "question": "「Berbagai / macam-macam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "犬（いぬ）",
+        "いろいろ",
+        "コンビニ",
+        "ポスト"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "いろいろ berarti berbagai / macam-macam."
+    },
+    {
+      "id": 4,
+      "question": "「Orang laki-laki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コーナー",
+        "ナンプラー",
+        "像（ぞう）",
+        "男の人（おとこのひと）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "男の人（おとこのひと） berarti orang laki-laki."
+    },
+    {
+      "id": 5,
+      "question": "「Orang perempuan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "台所（だいどころ）",
+        "女の人（おんなのひと）",
+        "食堂（しょくどう）",
+        "上（うえ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "女の人（おんなのひと） berarti orang perempuan."
+    },
+    {
+      "id": 6,
+      "question": "「Anak laki-laki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "男の子（おとこのこ）",
+        "女の子（おんなのこ）",
+        "玄関（げんかん）",
+        "公園（こうえん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "男の子（おとこのこ） berarti anak laki-laki."
+    },
+    {
+      "id": 7,
+      "question": "「Anak perempuan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "寝室（しんしつ）",
+        "コーナー",
+        "女の子（おんなのこ）",
+        "います"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "女の子（おんなのこ） berarti anak perempuan."
+    },
+    {
+      "id": 8,
+      "question": "「Anjing」dalam bahasa Jepang adalah…?",
+      "options": [
+        "寝室（しんしつ）",
+        "犬（いぬ）",
+        "玄関（げんかん）",
+        "～屋（～や）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "犬（いぬ） berarti anjing."
+    },
+    {
+      "id": 9,
+      "question": "「Kucing」dalam bahasa Jepang adalah…?",
+      "options": [
+        "県（けん）",
+        "乗り場（のりば）",
+        "食堂（しょくどう）",
+        "猫（ねこ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "猫（ねこ） berarti kucing."
+    },
+    {
+      "id": 10,
+      "question": "「Panda」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どうもすみません",
+        "パンダ",
+        "箱（はこ）",
+        "コーナー"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "パンダ berarti panda."
+    },
+    {
+      "id": 11,
+      "question": "「Gajah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "洗面所（せんめんじょ）",
+        "ドア",
+        "像（ぞう）",
+        "間（あいだ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "像（ぞう） berarti gajah."
+    },
+    {
+      "id": 12,
+      "question": "「Pohon」dalam bahasa Jepang adalah…?",
+      "options": [
+        "隣（となり）",
+        "木（き）",
+        "あります",
+        "ベランダ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "木（き） berarti pohon."
+    },
+    {
+      "id": 13,
+      "question": "「Barang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "間（あいだ）",
+        "あります",
+        "物（もの）",
+        "木（き）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "物（もの） berarti barang."
+    },
+    {
+      "id": 14,
+      "question": "「Baterai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "上（うえ）",
+        "ベッド",
+        "電池（でんち）",
+        "木（き）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "電池（でんち） berarti baterai."
+    },
+    {
+      "id": 15,
+      "question": "「Kotak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "箱（はこ）",
+        "木（き）",
+        "下（した）",
+        "食堂（しょくどう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "箱（はこ） berarti kotak."
+    },
+    {
+      "id": 16,
+      "question": "「Saklar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "棚（たな）",
+        "犬（いぬ）",
+        "スイッチ",
+        "女の子（おんなのこ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "スイッチ berarti saklar."
+    },
+    {
+      "id": 17,
+      "question": "「Kulkas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パンダ",
+        "冷蔵庫（れいぞうこ）",
+        "ポスト",
+        "前（まえ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "冷蔵庫（れいぞうこ） berarti kulkas."
+    },
+    {
+      "id": 18,
+      "question": "「Meja makan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "喫茶店（きっさてん）",
+        "中（なか）",
+        "テーブル",
+        "居間（いま）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "テーブル berarti meja makan."
+    },
+    {
+      "id": 19,
+      "question": "「Tempat tidur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "外（そと）",
+        "ベッド",
+        "寝室（しんしつ）",
+        "どうもすみません"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ベッド berarti tempat tidur."
+    },
+    {
+      "id": 20,
+      "question": "「Lemari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "居間（いま）",
+        "棚（たな）",
+        "寝室（しんしつ）",
+        "窓（まど）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "棚（たな） berarti lemari."
+    },
+    {
+      "id": 21,
+      "question": "「Pintu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あります",
+        "ドア",
+        "ベッド",
+        "洗面所（せんめんじょ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ドア berarti pintu."
+    },
+    {
+      "id": 22,
+      "question": "「Jendela」dalam bahasa Jepang adalah…?",
+      "options": [
+        "物（もの）",
+        "～屋（～や）",
+        "乗り場（のりば）",
+        "窓（まど）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "窓（まど） berarti jendela."
+    },
+    {
+      "id": 23,
+      "question": "「Kotak surat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "洗面所（せんめんじょ）",
+        "あります",
+        "コーナー",
+        "ポスト"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ポスト berarti kotak surat."
+    },
+    {
+      "id": 24,
+      "question": "「Gedung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "男の子（おとこのこ）",
+        "ビル",
+        "コンビニ",
+        "木（き）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ビル berarti gedung."
+    },
+    {
+      "id": 25,
+      "question": "「Atm」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ビル",
+        "ＡＴＭ",
+        "犬（いぬ）",
+        "前（まえ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ＡＴＭ berarti atm."
+    },
+    {
+      "id": 26,
+      "question": "「Toko 24 jam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パンダ",
+        "食堂（しょくどう）",
+        "一番下（いちばんした）",
+        "コンビニ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "コンビニ berarti toko 24 jam."
+    },
+    {
+      "id": 27,
+      "question": "「Taman」dalam bahasa Jepang adalah…?",
+      "options": [
+        "猫（ねこ）",
+        "中（なか）",
+        "公園（こうえん）",
+        "スイッチ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "公園（こうえん） berarti taman."
+    },
+    {
+      "id": 28,
+      "question": "「Coffe shop / cafe」dalam bahasa Jepang adalah…?",
+      "options": [
+        "喫茶店（きっさてん）",
+        "猫（ねこ）",
+        "どうもすみません",
+        "隣（となり）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "喫茶店（きっさてん） berarti coffe shop / cafe."
+    },
+    {
+      "id": 29,
+      "question": "「Toko ~」dalam bahasa Jepang adalah…?",
+      "options": [
+        "間（あいだ）",
+        "ナンプラー",
+        "～屋（～や）",
+        "木（き）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～屋（～や） berarti toko ~."
+    },
+    {
+      "id": 30,
+      "question": "「Tempat naik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "います",
+        "テーブル",
+        "ドア",
+        "乗り場（のりば）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "乗り場（のりば） berarti tempat naik."
+    },
+    {
+      "id": 31,
+      "question": "「Prefektur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "電池（でんち）",
+        "台所（だいどころ）",
+        "県（けん）",
+        "女の子（おんなのこ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "県（けん） berarti prefektur."
+    },
+    {
+      "id": 32,
+      "question": "「Atas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ベランダ",
+        "コンビニ",
+        "上（うえ）",
+        "公園（こうえん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "上（うえ） berarti atas."
+    },
+    {
+      "id": 33,
+      "question": "「Bawah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "窓（まど）",
+        "物（もの）",
+        "風呂場（ふろば）",
+        "下（した）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "下（した） berarti bawah."
+    },
+    {
+      "id": 34,
+      "question": "「Depan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "木（き）",
+        "犬（いぬ）",
+        "前（まえ）",
+        "県（けん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "前（まえ） berarti depan."
+    },
+    {
+      "id": 35,
+      "question": "「Belakang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "後ろ（うしろ）",
+        "木（き）",
+        "女の子（おんなのこ）",
+        "物（もの）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "後ろ（うしろ） berarti belakang."
+    },
+    {
+      "id": 36,
+      "question": "「Kanan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "右（みぎ）",
+        "ＡＴＭ",
+        "います",
+        "木（き）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "右（みぎ） berarti kanan."
+    },
+    {
+      "id": 37,
+      "question": "「Kiri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "左（ひだり）",
+        "ナンプラー",
+        "前（まえ）",
+        "外（そと）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "左（ひだり） berarti kiri."
+    },
+    {
+      "id": 38,
+      "question": "「Dalam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "洗面所（せんめんじょ）",
+        "いろいろ",
+        "下（した）",
+        "中（なか）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "中（なか） berarti dalam."
+    },
+    {
+      "id": 39,
+      "question": "「Luar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ナンプラー",
+        "前（まえ）",
+        "～屋（～や）",
+        "外（そと）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "外（そと） berarti luar."
+    },
+    {
+      "id": 40,
+      "question": "「Samping / sebelah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中（なか）",
+        "隣（となり）",
+        "～屋（～や）",
+        "男の子（おとこのこ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "隣（となり） berarti samping / sebelah."
+    },
+    {
+      "id": 41,
+      "question": "「Dekat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ＡＴＭ",
+        "近く（ちかく）",
+        "像（ぞう）",
+        "犬（いぬ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "近く（ちかく） berarti dekat."
+    },
+    {
+      "id": 42,
+      "question": "「Antara」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あります",
+        "隣（となり）",
+        "ドア",
+        "間（あいだ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "間（あいだ） berarti antara."
+    },
+    {
+      "id": 43,
+      "question": "「Maaf / terima kasih banyak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "左（ひだり）",
+        "外（そと）",
+        "どうもすみません",
+        "ナンプラー"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "どうもすみません berarti maaf / terima kasih banyak."
+    },
+    {
+      "id": 44,
+      "question": "「Kecap ikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "木（き）",
+        "近く（ちかく）",
+        "隣（となり）",
+        "ナンプラー"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ナンプラー berarti kecap ikan."
+    },
+    {
+      "id": 45,
+      "question": "「Tempat / bagian penjualan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ＡＴＭ",
+        "パンダ",
+        "近く（ちかく）",
+        "コーナー"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "コーナー berarti tempat / bagian penjualan."
+    },
+    {
+      "id": 46,
+      "question": "「Paling bawah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "女の子（おんなのこ）",
+        "居間（いま）",
+        "一番下（いちばんした）",
+        "います"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "一番下（いちばんした） berarti paling bawah."
+    },
+    {
+      "id": 47,
+      "question": "「Pintu masuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "箱（はこ）",
+        "あります",
+        "下（した）",
+        "玄関（げんかん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "玄関（げんかん） berarti pintu masuk."
+    },
+    {
+      "id": 48,
+      "question": "「Kamar mandi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スイッチ",
+        "廊下（ろうか）",
+        "公園（こうえん）",
+        "風呂場（ふろば）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "風呂場（ふろば） berarti kamar mandi."
+    },
+    {
+      "id": 49,
+      "question": "「Tempat cuci tangan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "洗面所（せんめんじょ）",
+        "県（けん）",
+        "後ろ（うしろ）",
+        "どうもすみません"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "洗面所（せんめんじょ） berarti tempat cuci tangan."
+    },
+    {
+      "id": 50,
+      "question": "「Dapur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "一番下（いちばんした）",
+        "台所（だいどころ）",
+        "ドア",
+        "猫（ねこ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "台所（だいどころ） berarti dapur."
+    },
+    {
+      "id": 51,
+      "question": "「Kantin / ruang makan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "食堂（しょくどう）",
+        "喫茶店（きっさてん）",
+        "冷蔵庫（れいぞうこ）",
+        "ポスト"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "食堂（しょくどう） berarti kantin / ruang makan."
+    },
+    {
+      "id": 52,
+      "question": "「Ruang tamu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "居間（いま）",
+        "どうもすみません",
+        "女の人（おんなのひと）",
+        "犬（いぬ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "居間（いま） berarti ruang tamu."
+    },
+    {
+      "id": 53,
+      "question": "「Kamar tidur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "後ろ（うしろ）",
+        "前（まえ）",
+        "食堂（しょくどう）",
+        "寝室（しんしつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "寝室（しんしつ） berarti kamar tidur."
+    },
+    {
+      "id": 54,
+      "question": "「Koridor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ベランダ",
+        "廊下（ろうか）",
+        "窓（まど）",
+        "女の子（おんなのこ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "廊下（ろうか） berarti koridor."
+    },
+    {
+      "id": 55,
+      "question": "「teras」dalam bahasa Jepang adalah…?",
+      "options": [
+        "寝室（しんしつ）",
+        "前（まえ）",
+        "ベランダ",
+        "乗り場（のりば）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ベランダ berarti teras."
+    }
+  ]
+}

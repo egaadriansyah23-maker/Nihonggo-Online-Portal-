@@ -1,0 +1,933 @@
+{
+  "title": "Bab 32 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 32 (PDF)",
+  "totalQuestions": 71,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Berolahraga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "運動します（うんどうします）",
+        "最低気温（さいていきおん）",
+        "さわやかな",
+        "お金持ち（おかねもち）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "運動します（うんどうします） berarti berolahraga."
+    },
+    {
+      "id": 2,
+      "question": "「Berhasil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "牡牛座（おうしざ）",
+        "天気予報（てんきよほう）",
+        "当たります（あたります）",
+        "成功します（せいこうします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "成功します（せいこうします） berarti berhasil."
+    },
+    {
+      "id": 3,
+      "question": "「Mengalami kegagalan /gagal」dalam bahasa Jepang adalah…?",
+      "options": [
+        "失敗します（しっぱいします）",
+        "成功します（せいこうします）",
+        "うるさい",
+        "インフルエンザ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "失敗します（しっぱいします） berarti mengalami kegagalan /gagal."
+    },
+    {
+      "id": 4,
+      "question": "「Lulus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "もしかしたら",
+        "遅く（おそく）",
+        "合格します（ごうかくします）",
+        "最高気温（さいこうきおん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "合格します（ごうかくします） berarti lulus."
+    },
+    {
+      "id": 5,
+      "question": "「Kembali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "さわやかな",
+        "戻ります（もどります）",
+        "水道（すいどう）",
+        "月（つき）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "戻ります（もどります） berarti kembali."
+    },
+    {
+      "id": 6,
+      "question": "「Berhenti (hujan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "やみます",
+        "さわやかな",
+        "けが します",
+        "合格します（ごうかくします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "やみます berarti berhenti (hujan)."
+    },
+    {
+      "id": 7,
+      "question": "「Menjadi cerah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "合格します（ごうかくします）",
+        "月（つき）",
+        "うるさい",
+        "晴れます（はれます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "晴れます（はれます） berarti menjadi cerah."
+    },
+    {
+      "id": 8,
+      "question": "「Menjadi mendung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "曇ります（くもります）",
+        "さわやかな",
+        "もしかしたら",
+        "東（ひがし）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "曇ります（くもります） berarti menjadi mendung."
+    },
+    {
+      "id": 9,
+      "question": "「Bertiup(angin)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "吹きます（ふきます）",
+        "まえ",
+        "地方（ちほう）",
+        "そんな"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "吹きます（ふきます） berarti bertiup(angin)."
+    },
+    {
+      "id": 10,
+      "question": "「Sembuh (dari penyakit)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "夕方（ゆうがた）",
+        "さわやかな",
+        "治ります（なおります）",
+        "困ります（こまります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "治ります（なおります） berarti sembuh (dari penyakit)."
+    },
+    {
+      "id": 11,
+      "question": "「Diperbaiki (mesin)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "無理をします（むりをします）",
+        "台風（たいふう）",
+        "直ります（なおります）",
+        "胃（い）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "直ります（なおります） berarti diperbaiki (mesin)."
+    },
+    {
+      "id": 12,
+      "question": "「Berlanjut (demam)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "曇り所によって雨（くもりところによってあめ）",
+        "健康（けんこう）",
+        "続きます（つづきます）",
+        "湿度（しつど）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "続きます（つづきます） berarti berlanjut (demam)."
+    },
+    {
+      "id": 13,
+      "question": "「Masuk angin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ストレス",
+        "直ります（なおります）",
+        "うるさい",
+        "ひきます"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ひきます berarti masuk angin."
+    },
+    {
+      "id": 14,
+      "question": "「Mendinginkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "風（かぜ）",
+        "冷やします（ひやします）",
+        "吹きます（ふきます）",
+        "治ります（なおります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "冷やします（ひやします） berarti mendinginkan."
+    },
+    {
+      "id": 15,
+      "question": "「Khawatir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "宝くじ（たからくじ）",
+        "心配な（しんぱいな）",
+        "夕方（ゆうがた）",
+        "十分な（じゅうぶんな）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "心配な（しんぱいな） berarti khawatir."
+    },
+    {
+      "id": 16,
+      "question": "「Cukup」dalam bahasa Jepang adalah…?",
+      "options": [
+        "雷（かみなり）",
+        "十分な（じゅうぶんな）",
+        "もしかしたら",
+        "夕方（ゆうがた）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "十分な（じゅうぶんな） berarti cukup."
+    },
+    {
+      "id": 17,
+      "question": "「Lucu, aneh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "やみます",
+        "胃（い）",
+        "エンジン",
+        "おかしい"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "おかしい berarti lucu, aneh."
+    },
+    {
+      "id": 18,
+      "question": "「Berisik, cerewet」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うるさい",
+        "困ります（こまります）",
+        "働きすぎ（はたらきすぎ）",
+        "胃（い）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "うるさい berarti berisik, cerewet."
+    },
+    {
+      "id": 19,
+      "question": "「Luka bakar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "吹きます（ふきます）",
+        "やけど します",
+        "あんな",
+        "夕方（ゆうがた）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "やけど します berarti luka bakar."
+    },
+    {
+      "id": 20,
+      "question": "「Luka,cedera」dalam bahasa Jepang adalah…?",
+      "options": [
+        "治ります（なおります）",
+        "けが します",
+        "空（そら）",
+        "健康（けんこう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "けが します berarti luka,cedera."
+    },
+    {
+      "id": 21,
+      "question": "「Batuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "冷やします（ひやします）",
+        "運動します（うんどうします）",
+        "星（ほし）",
+        "せき でます"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "せき でます berarti batuk."
+    },
+    {
+      "id": 22,
+      "question": "「Influenza」dalam bahasa Jepang adalah…?",
+      "options": [
+        "蒸し暑い（むしあつい）",
+        "インフルエンザ",
+        "降水確率（こうすいかくりつ）",
+        "台風（たいふう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "インフルエンザ berarti influenza."
+    },
+    {
+      "id": 23,
+      "question": "「Langit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "無理をします（むりをします）",
+        "空（そら）",
+        "蒸し暑い（むしあつい）",
+        "戻ります（もどります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "空（そら） berarti langit."
+    },
+    {
+      "id": 24,
+      "question": "「Matahari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "太陽（たいよう）",
+        "直ります（なおります）",
+        "おかしい",
+        "天気予報（てんきよほう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "太陽（たいよう） berarti matahari."
+    },
+    {
+      "id": 25,
+      "question": "「Bintang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おかしい",
+        "南（みなみ）",
+        "湿度（しつど）",
+        "星（ほし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "星（ほし） berarti bintang."
+    },
+    {
+      "id": 26,
+      "question": "「Bulan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "星占い（ほしうらない）",
+        "月（つき）",
+        "北（きた）",
+        "蒸し暑い（むしあつい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "月（つき） berarti bulan."
+    },
+    {
+      "id": 27,
+      "question": "「Angin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "地方（ちほう）",
+        "冷やします（ひやします）",
+        "そんな",
+        "風（かぜ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "風（かぜ） berarti angin."
+    },
+    {
+      "id": 28,
+      "question": "「Utara」dalam bahasa Jepang adalah…?",
+      "options": [
+        "降水確率（こうすいかくりつ）",
+        "夕方（ゆうがた）",
+        "エンジン",
+        "北（きた）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "北（きた） berarti utara."
+    },
+    {
+      "id": 29,
+      "question": "「Selatan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "東（ひがし）",
+        "もしかしたら",
+        "運動します（うんどうします）",
+        "南（みなみ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "南（みなみ） berarti selatan."
+    },
+    {
+      "id": 30,
+      "question": "「Barat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "西（にし）",
+        "北（きた）",
+        "おかしい",
+        "元気（げんき）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "西（にし） berarti barat."
+    },
+    {
+      "id": 31,
+      "question": "「Timur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "湿度（しつど）",
+        "健康（けんこう）",
+        "胃（い）",
+        "東（ひがし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "東（ひがし） berarti timur."
+    },
+    {
+      "id": 32,
+      "question": "「Air ledeng」dalam bahasa Jepang adalah…?",
+      "options": [
+        "胃（い）",
+        "水道（すいどう）",
+        "そんな",
+        "曇ります（くもります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "水道（すいどう） berarti air ledeng."
+    },
+    {
+      "id": 33,
+      "question": "「Mesin,motor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "蒸し暑い（むしあつい）",
+        "エンジン",
+        "東（ひがし）",
+        "うるさい"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "エンジン berarti mesin,motor."
+    },
+    {
+      "id": 34,
+      "question": "「Tim」dalam bahasa Jepang adalah…?",
+      "options": [
+        "遅く（おそく）",
+        "インフルエンザ",
+        "チーム",
+        "そんな"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "チーム berarti tim."
+    },
+    {
+      "id": 35,
+      "question": "「Malam ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "冷やします（ひやします）",
+        "続きます（つづきます）",
+        "今夜（こんや）",
+        "西（にし）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "今夜（こんや） berarti malam ini."
+    },
+    {
+      "id": 36,
+      "question": "「Sore」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ストレス",
+        "無理をします（むりをします）",
+        "夕方（ゆうがた）",
+        "月（つき）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "夕方（ゆうがた） berarti sore."
+    },
+    {
+      "id": 37,
+      "question": "「Sebelumnya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "まえ",
+        "東（ひがし）",
+        "降水確率（こうすいかくりつ）",
+        "お金持ち（おかねもち）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "まえ berarti sebelumnya."
+    },
+    {
+      "id": 38,
+      "question": "「Malam sekali/telat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "遅く（おそく）",
+        "風（かぜ）",
+        "吹きます（ふきます）",
+        "心配な（しんぱいな）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "遅く（おそく） berarti malam sekali/telat."
+    },
+    {
+      "id": 39,
+      "question": "「Seperti ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ストレス",
+        "やみます",
+        "そんな",
+        "こんな"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "こんな berarti seperti ini."
+    },
+    {
+      "id": 40,
+      "question": "「Seperti itu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "曇ります（くもります）",
+        "心配な（しんぱいな）",
+        "そんな",
+        "晴れます（はれます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "そんな berarti seperti itu."
+    },
+    {
+      "id": 41,
+      "question": "「Seperti itu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "それはいけませんね",
+        "あんな",
+        "ゆっくりします",
+        "最高気温（さいこうきおん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "あんな berarti seperti itu."
+    },
+    {
+      "id": 42,
+      "question": "「Kemungkinannya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "直ります（なおります）",
+        "水道（すいどう）",
+        "もしかしたら",
+        "働きすぎ（はたらきすぎ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "もしかしたら berarti kemungkinannya."
+    },
+    {
+      "id": 43,
+      "question": "「Kasihan ya.」dalam bahasa Jepang adalah…?",
+      "options": [
+        "空（そら）",
+        "合格します（ごうかくします）",
+        "それはいけませんね",
+        "戻ります（もどります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "それはいけませんね berarti kasihan ya.."
+    },
+    {
+      "id": 44,
+      "question": "「Sehat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "南（みなみ）",
+        "元気（げんき）",
+        "成功します（せいこうします）",
+        "エンジン"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "元気（げんき） berarti sehat."
+    },
+    {
+      "id": 45,
+      "question": "「Lambung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "遅く（おそく）",
+        "十分な（じゅうぶんな）",
+        "元気（げんき）",
+        "胃（い）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "胃（い） berarti lambung."
+    },
+    {
+      "id": 46,
+      "question": "「Terlalu banyak bekerja」dalam bahasa Jepang adalah…?",
+      "options": [
+        "直ります（なおります）",
+        "西（にし）",
+        "心配な（しんぱいな）",
+        "働きすぎ（はたらきすぎ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "働きすぎ（はたらきすぎ） berarti terlalu banyak bekerja."
+    },
+    {
+      "id": 47,
+      "question": "「Stress」dalam bahasa Jepang adalah…?",
+      "options": [
+        "曇り所によって雨（くもりところによってあめ）",
+        "けが します",
+        "無理をします（むりをします）",
+        "ストレス"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ストレス berarti stress."
+    },
+    {
+      "id": 48,
+      "question": "「Dipaksakan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "降水確率（こうすいかくりつ）",
+        "働きすぎ（はたらきすぎ）",
+        "無理をします（むりをします）",
+        "エンジン"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "無理をします（むりをします） berarti dipaksakan."
+    },
+    {
+      "id": 49,
+      "question": "「Beristirahat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "もしかしたら",
+        "そんな",
+        "冷やします（ひやします）",
+        "ゆっくりします"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ゆっくりします berarti beristirahat."
+    },
+    {
+      "id": 50,
+      "question": "「Primbon, ramalan zodiak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "合格します（ごうかくします）",
+        "星占い（ほしうらない）",
+        "遅く（おそく）",
+        "牡牛座（おうしざ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "星占い（ほしうらない） berarti primbon, ramalan zodiak."
+    },
+    {
+      "id": 51,
+      "question": "「Bintang taurus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "降水確率（こうすいかくりつ）",
+        "困ります（こまります）",
+        "曇り所によって雨（くもりところによってあめ）",
+        "牡牛座（おうしざ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "牡牛座（おうしざ） berarti bintang taurus."
+    },
+    {
+      "id": 52,
+      "question": "「Mengalami kesulitan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "健康（けんこう）",
+        "曇り所によって雨（くもりところによってあめ）",
+        "こんな",
+        "困ります（こまります）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "困ります（こまります） berarti mengalami kesulitan."
+    },
+    {
+      "id": 53,
+      "question": "「Lotre」dalam bahasa Jepang adalah…?",
+      "options": [
+        "宝くじ（たからくじ）",
+        "健康（けんこう）",
+        "風（かぜ）",
+        "無理をします（むりをします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "宝くじ（たからくじ） berarti lotre."
+    },
+    {
+      "id": 54,
+      "question": "「Menang (lotre), nembus (lotre)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "直ります（なおります）",
+        "降水確率（こうすいかくりつ）",
+        "吹きます（ふきます）",
+        "当たります（あたります）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "当たります（あたります） berarti menang (lotre), nembus (lotre)."
+    },
+    {
+      "id": 55,
+      "question": "「Kesehatan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うるさい",
+        "健康（けんこう）",
+        "水道（すいどう）",
+        "心配な（しんぱいな）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "健康（けんこう） berarti kesehatan."
+    },
+    {
+      "id": 56,
+      "question": "「Percintaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "恋愛（れんあい）",
+        "さわやかな",
+        "月（つき）",
+        "吹きます（ふきます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "恋愛（れんあい） berarti percintaan."
+    },
+    {
+      "id": 57,
+      "question": "「Orang kaya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お金持ち（おかねもち）",
+        "あんな",
+        "牡牛座（おうしざ）",
+        "今夜（こんや）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お金持ち（おかねもち） berarti orang kaya."
+    },
+    {
+      "id": 58,
+      "question": "「Prakiraan cuaca」dalam bahasa Jepang adalah…?",
+      "options": [
+        "降水確率（こうすいかくりつ）",
+        "虹（にじ）",
+        "天気予報（てんきよほう）",
+        "今夜（こんや）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "天気予報（てんきよほう） berarti prakiraan cuaca."
+    },
+    {
+      "id": 59,
+      "question": "「Kemungkinan hujan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "エンジン",
+        "失敗します（しっぱいします）",
+        "無理をします（むりをします）",
+        "降水確率（こうすいかくりつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "降水確率（こうすいかくりつ） berarti kemungkinan hujan."
+    },
+    {
+      "id": 60,
+      "question": "「Suhu tertinggi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "晴れのち曇り（はれのちくもり）",
+        "ストレス",
+        "最高気温（さいこうきおん）",
+        "さわやかな"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "最高気温（さいこうきおん） berarti suhu tertinggi."
+    },
+    {
+      "id": 61,
+      "question": "「Suhu terendah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "恋愛（れんあい）",
+        "最低気温（さいていきおん）",
+        "胃（い）",
+        "ひきます"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "最低気温（さいていきおん） berarti suhu terendah."
+    },
+    {
+      "id": 62,
+      "question": "「Cerah kemudian berawan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "晴れます（はれます）",
+        "お金持ち（おかねもち）",
+        "晴れのち曇り（はれのちくもり）",
+        "風（かぜ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "晴れのち曇り（はれのちくもり） berarti cerah kemudian berawan."
+    },
+    {
+      "id": 63,
+      "question": "「Berawan dan hujan di beberapa tempat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "曇り所によって雨（くもりところによってあめ）",
+        "そんな",
+        "にわか雨（にわかあめ）",
+        "成功します（せいこうします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "曇り所によって雨（くもりところによってあめ） berarti berawan dan hujan di beberapa tempat."
+    },
+    {
+      "id": 64,
+      "question": "「Wilayah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "地方（ちほう）",
+        "牡牛座（おうしざ）",
+        "エンジン",
+        "雷（かみなり）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "地方（ちほう） berarti wilayah."
+    },
+    {
+      "id": 65,
+      "question": "「Hujan mendadak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ひきます",
+        "にわか雨（にわかあめ）",
+        "冷やします（ひやします）",
+        "晴れます（はれます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "にわか雨（にわかあめ） berarti hujan mendadak."
+    },
+    {
+      "id": 66,
+      "question": "「Topan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "太陽（たいよう）",
+        "当たります（あたります）",
+        "失敗します（しっぱいします）",
+        "台風（たいふう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "台風（たいふう） berarti topan."
+    },
+    {
+      "id": 67,
+      "question": "「Pelangi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ストレス",
+        "虹（にじ）",
+        "宝くじ（たからくじ）",
+        "元気（げんき）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "虹（にじ） berarti pelangi."
+    },
+    {
+      "id": 68,
+      "question": "「Kelembaban」dalam bahasa Jepang adalah…?",
+      "options": [
+        "星占い（ほしうらない）",
+        "湿度（しつど）",
+        "西（にし）",
+        "そんな"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "湿度（しつど） berarti kelembaban."
+    },
+    {
+      "id": 69,
+      "question": "「Panas lembab」dalam bahasa Jepang adalah…?",
+      "options": [
+        "恋愛（れんあい）",
+        "水道（すいどう）",
+        "蒸し暑い（むしあつい）",
+        "成功します（せいこうします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "蒸し暑い（むしあつい） berarti panas lembab."
+    },
+    {
+      "id": 70,
+      "question": "「Segar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "けが します",
+        "それはいけませんね",
+        "湿度（しつど）",
+        "さわやかな"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "さわやかな berarti segar."
+    },
+    {
+      "id": 71,
+      "question": "「Petir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "インフルエンザ",
+        "エンジン",
+        "ゆっくりします",
+        "雷（かみなり）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "雷（かみなり） berarti petir."
+    }
+  ]
+}

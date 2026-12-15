@@ -1,0 +1,985 @@
+{
+  "title": "Bab 5 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 5 (PDF)",
+  "totalQuestions": 75,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Pergi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "誕生日（たんじょうび）",
+        "行きます（いきます）",
+        "来週（らいしゅう）",
+        "歩いて（あるいて）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "行きます（いきます） berarti pergi."
+    },
+    {
+      "id": 2,
+      "question": "「Datang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "自転車（じてんしゃ）",
+        "新幹線（しんかんせん）",
+        "来ます（きます）",
+        "六日（むいか）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "来ます（きます） berarti datang."
+    },
+    {
+      "id": 3,
+      "question": "「Pulang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スーパー",
+        "次の（つぎの）",
+        "～月（～がつ）",
+        "帰ります（かえります）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "帰ります（かえります） berarti pulang."
+    },
+    {
+      "id": 4,
+      "question": "「Sekolahan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "学校（がっこう）",
+        "体育の日（たいいくのひ）",
+        "元日（がんじつ）",
+        "帰ります（かえります）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "学校（がっこう） berarti sekolahan."
+    },
+    {
+      "id": 5,
+      "question": "「Supermarket」dalam bahasa Jepang adalah…?",
+      "options": [
+        "彼（かれ）",
+        "九日（ここのか）",
+        "スーパー",
+        "七日（なのか）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "スーパー berarti supermarket."
+    },
+    {
+      "id": 6,
+      "question": "「Stasiun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "そうですね",
+        "駅（えき）",
+        "何年（なんねん）",
+        "急行（きゅうこう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "駅（えき） berarti stasiun."
+    },
+    {
+      "id": 7,
+      "question": "「Pesawat terbang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "急行（きゅうこう）",
+        "飛行機（ひこうき）",
+        "来週（らいしゅう）",
+        "海の日（うみのひ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "飛行機（ひこうき） berarti pesawat terbang."
+    },
+    {
+      "id": 8,
+      "question": "「Kapal laut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "二十四日（にじゅうよっか）",
+        "去年（きょねん）",
+        "先週（せんしゅう）",
+        "船（ふね）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "船（ふね） berarti kapal laut."
+    },
+    {
+      "id": 9,
+      "question": "「Kereta listrik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "学校（がっこう）",
+        "電車（でんしゃ）",
+        "～番線（～ばんせん）",
+        "特急（とっきゅう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "電車（でんしゃ） berarti kereta listrik."
+    },
+    {
+      "id": 10,
+      "question": "「Kereta bawah tanah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "成人の日（せいじんのひ）",
+        "地下鉄（ちかてつ）",
+        "いつ",
+        "飛行機（ひこうき）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "地下鉄（ちかてつ） berarti kereta bawah tanah."
+    },
+    {
+      "id": 11,
+      "question": "「Shinkansen」dalam bahasa Jepang adalah…?",
+      "options": [
+        "学校（がっこう）",
+        "新幹線（しんかんせん）",
+        "春分の日（しゅんぶんのひ）",
+        "どういたしまして"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "新幹線（しんかんせん） berarti shinkansen."
+    },
+    {
+      "id": 12,
+      "question": "「Bus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バス",
+        "今月（こんげつ）",
+        "体育の日（たいいくのひ）",
+        "八日（ようか）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "バス berarti bus."
+    },
+    {
+      "id": 13,
+      "question": "「Taksi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どういたしまして",
+        "歩いて（あるいて）",
+        "タクシー",
+        "九日（ここのか）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "タクシー berarti taksi."
+    },
+    {
+      "id": 14,
+      "question": "「Sepeda」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～番線（～ばんせん）",
+        "自転車（じてんしゃ）",
+        "元日（がんじつ）",
+        "～月（～がつ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "自転車（じてんしゃ） berarti sepeda."
+    },
+    {
+      "id": 15,
+      "question": "「Jalan kaki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "四日（よっか）",
+        "一日（ついたち）",
+        "秋分の日（しゅうぶんのひ）",
+        "歩いて（あるいて）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "歩いて（あるいて） berarti jalan kaki."
+    },
+    {
+      "id": 16,
+      "question": "「Orang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "山の日（やまのひ）",
+        "祝祭日（しゅくさいじつ）",
+        "急行（きゅうこう）",
+        "人（ひと）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "人（ひと） berarti orang."
+    },
+    {
+      "id": 17,
+      "question": "「Teman」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～年（～ねん）",
+        "友達（ともだち）",
+        "～日（～にち）",
+        "船（ふね）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "友達（ともだち） berarti teman."
+    },
+    {
+      "id": 18,
+      "question": "「Dia (laki-laki)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "電車（でんしゃ）",
+        "来月（らいげつ）",
+        "彼（かれ）",
+        "どういたしまして"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "彼（かれ） berarti dia (laki-laki)."
+    },
+    {
+      "id": 19,
+      "question": "「Dia (perempuan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何年（なんねん）",
+        "そうですね",
+        "彼女（かのじょ）",
+        "駅（えき）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "彼女（かのじょ） berarti dia (perempuan)."
+    },
+    {
+      "id": 20,
+      "question": "「Keluarga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "家族（かぞく）",
+        "自転車（じてんしゃ）",
+        "～月（～がつ）",
+        "帰ります（かえります）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "家族（かぞく） berarti keluarga."
+    },
+    {
+      "id": 21,
+      "question": "「Sendirian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "四日（よっか）",
+        "二十日（はつか）",
+        "来年（らいねん）",
+        "一人で（ひとりで）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "一人で（ひとりで） berarti sendirian."
+    },
+    {
+      "id": 22,
+      "question": "「Minggu lalu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何年（なんねん）",
+        "憲法記念日（けんぽうきねんび）",
+        "そうですね",
+        "先週（せんしゅう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "先週（せんしゅう） berarti minggu lalu."
+    },
+    {
+      "id": 23,
+      "question": "「Minggu ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "二日（ふつか）",
+        "祝祭日（しゅくさいじつ）",
+        "今週（こんしゅう）",
+        "去年（きょねん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "今週（こんしゅう） berarti minggu ini."
+    },
+    {
+      "id": 24,
+      "question": "「Minggu depan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "元日（がんじつ）",
+        "二日（ふつか）",
+        "そうですね",
+        "来週（らいしゅう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "来週（らいしゅう） berarti minggu depan."
+    },
+    {
+      "id": 25,
+      "question": "「Bulan lalu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "先月（せんげつ）",
+        "十日（とおか）",
+        "来ます（きます）",
+        "何月（なんがつ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "先月（せんげつ） berarti bulan lalu."
+    },
+    {
+      "id": 26,
+      "question": "「Bulan ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "来ます（きます）",
+        "三日（みっか）",
+        "みどりのひ",
+        "今月（こんげつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "今月（こんげつ） berarti bulan ini."
+    },
+    {
+      "id": 27,
+      "question": "「Bulan depan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "彼（かれ）",
+        "建国記念の日（けんこくきねんのひ）",
+        "帰ります（かえります）",
+        "来月（らいげつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "来月（らいげつ） berarti bulan depan."
+    },
+    {
+      "id": 28,
+      "question": "「Tahun lalu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "七日（なのか）",
+        "今週（こんしゅう）",
+        "去年（きょねん）",
+        "次の（つぎの）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "去年（きょねん） berarti tahun lalu."
+    },
+    {
+      "id": 29,
+      "question": "「Tahun ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "地下鉄（ちかてつ）",
+        "バス",
+        "今年（ことし）",
+        "来年（らいねん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "今年（ことし） berarti tahun ini."
+    },
+    {
+      "id": 30,
+      "question": "「Tahun depan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何年（なんねん）",
+        "普通（ふつう）",
+        "春分の日（しゅんぶんのひ）",
+        "来年（らいねん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "来年（らいねん） berarti tahun depan."
+    },
+    {
+      "id": 31,
+      "question": "「Tahun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "憲法記念日（けんぽうきねんび）",
+        "～年（～ねん）",
+        "駅（えき）",
+        "二十四日（にじゅうよっか）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～年（～ねん） berarti tahun."
+    },
+    {
+      "id": 32,
+      "question": "「Tahun berapa?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "元日（がんじつ）",
+        "何年（なんねん）",
+        "一日（ついたち）",
+        "天皇誕生日（てんのうたんじょうび）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "何年（なんねん） berarti tahun berapa?."
+    },
+    {
+      "id": 33,
+      "question": "「Bulan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～月（～がつ）",
+        "五日（いつか）",
+        "今週（こんしゅう）",
+        "一人で（ひとりで）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "～月（～がつ） berarti bulan."
+    },
+    {
+      "id": 34,
+      "question": "「Bulan apa?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～日（～にち）",
+        "何月（なんがつ）",
+        "誕生日（たんじょうび）",
+        "どういたしまして"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "何月（なんがつ） berarti bulan apa?."
+    },
+    {
+      "id": 35,
+      "question": "「Tanggal 1」dalam bahasa Jepang adalah…?",
+      "options": [
+        "敬老の日（けいろうのひ）",
+        "友達（ともだち）",
+        "来週（らいしゅう）",
+        "一日（ついたち）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "一日（ついたち） berarti tanggal 1."
+    },
+    {
+      "id": 36,
+      "question": "「Tanggal 2, 2 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "七日（なのか）",
+        "二日（ふつか）",
+        "急行（きゅうこう）",
+        "誕生日（たんじょうび）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "二日（ふつか） berarti tanggal 2, 2 hari."
+    },
+    {
+      "id": 37,
+      "question": "「Tanggal 3, 3 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "今年（ことし）",
+        "タクシー",
+        "去年（きょねん）",
+        "三日（みっか）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "三日（みっか） berarti tanggal 3, 3 hari."
+    },
+    {
+      "id": 38,
+      "question": "「Tanggal 4, 4 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何日（なんにち）",
+        "来月（らいげつ）",
+        "四日（よっか）",
+        "地下鉄（ちかてつ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "四日（よっか） berarti tanggal 4, 4 hari."
+    },
+    {
+      "id": 39,
+      "question": "「Tanggal 5, 5 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "二十日（はつか）",
+        "五日（いつか）",
+        "バス",
+        "歩いて（あるいて）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "五日（いつか） berarti tanggal 5, 5 hari."
+    },
+    {
+      "id": 40,
+      "question": "「Tanggal 6, 6 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "六日（むいか）",
+        "電車（でんしゃ）",
+        "どういたしまして",
+        "そうですね"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "六日（むいか） berarti tanggal 6, 6 hari."
+    },
+    {
+      "id": 41,
+      "question": "「Tanggal 7, 7 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "次の（つぎの）",
+        "七日（なのか）",
+        "今年（ことし）",
+        "先週（せんしゅう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "七日（なのか） berarti tanggal 7, 7 hari."
+    },
+    {
+      "id": 42,
+      "question": "「Tanggal 8, 8 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "来ます（きます）",
+        "船（ふね）",
+        "海の日（うみのひ）",
+        "八日（ようか）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "八日（ようか） berarti tanggal 8, 8 hari."
+    },
+    {
+      "id": 43,
+      "question": "「Tanggal 9, 9 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "春分の日（しゅんぶんのひ）",
+        "九日（ここのか）",
+        "秋分の日（しゅうぶんのひ）",
+        "八日（ようか）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "九日（ここのか） berarti tanggal 9, 9 hari."
+    },
+    {
+      "id": 44,
+      "question": "「Tanggal 10, 10 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "六日（むいか）",
+        "スーパー",
+        "十四日（じゅうよっか）",
+        "十日（とおか）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "十日（とおか） berarti tanggal 10, 10 hari."
+    },
+    {
+      "id": 45,
+      "question": "「Tanggal 14, 14 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "元日（がんじつ）",
+        "今月（こんげつ）",
+        "十四日（じゅうよっか）",
+        "彼女（かのじょ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "十四日（じゅうよっか） berarti tanggal 14, 14 hari."
+    },
+    {
+      "id": 46,
+      "question": "「Tanggal 20, 20 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "成人の日（せいじんのひ）",
+        "今年（ことし）",
+        "二十日（はつか）",
+        "海の日（うみのひ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "二十日（はつか） berarti tanggal 20, 20 hari."
+    },
+    {
+      "id": 47,
+      "question": "「Tanggal 24, 24 hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "十日（とおか）",
+        "五日（いつか）",
+        "二十四日（にじゅうよっか）",
+        "帰ります（かえります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "二十四日（にじゅうよっか） berarti tanggal 24, 24 hari."
+    },
+    {
+      "id": 48,
+      "question": "「Tanggal, hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "十四日（じゅうよっか）",
+        "～日（～にち）",
+        "秋分の日（しゅうぶんのひ）",
+        "何年（なんねん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～日（～にち） berarti tanggal, hari."
+    },
+    {
+      "id": 49,
+      "question": "「Tanggal berapa, berapa hari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何日（なんにち）",
+        "～番線（～ばんせん）",
+        "急行（きゅうこう）",
+        "成人の日（せいじんのひ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "何日（なんにち） berarti tanggal berapa, berapa hari."
+    },
+    {
+      "id": 50,
+      "question": "「Kapan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "誕生日（たんじょうび）",
+        "昭和の日（しょうわのひ）",
+        "いつ",
+        "どういたしまして"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "いつ berarti kapan."
+    },
+    {
+      "id": 51,
+      "question": "「Hari ulang tahun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "二十日（はつか）",
+        "誕生日（たんじょうび）",
+        "二日（ふつか）",
+        "いつ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "誕生日（たんじょうび） berarti hari ulang tahun."
+    },
+    {
+      "id": 52,
+      "question": "「Ya begitulah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "体育の日（たいいくのひ）",
+        "何日（なんにち）",
+        "～日（～にち）",
+        "そうですね"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "そうですね berarti ya begitulah."
+    },
+    {
+      "id": 53,
+      "question": "「Sama-sama」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どういたしまして",
+        "いつ",
+        "海の日（うみのひ）",
+        "憲法記念日（けんぽうきねんび）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "どういたしまして berarti sama-sama."
+    },
+    {
+      "id": 54,
+      "question": "「Peron nomor, jalur nomor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "十四日（じゅうよっか）",
+        "七日（なのか）",
+        "～番線（～ばんせん）",
+        "学校（がっこう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～番線（～ばんせん） berarti peron nomor, jalur nomor."
+    },
+    {
+      "id": 55,
+      "question": "「Yang berikutnya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "秋分の日（しゅうぶんのひ）",
+        "今月（こんげつ）",
+        "次の（つぎの）",
+        "来月（らいげつ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "次の（つぎの） berarti yang berikutnya."
+    },
+    {
+      "id": 56,
+      "question": "「Biasa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "普通（ふつう）",
+        "何年（なんねん）",
+        "船（ふね）",
+        "帰ります（かえります）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "普通（ふつう） berarti biasa."
+    },
+    {
+      "id": 57,
+      "question": "「Ekspres」dalam bahasa Jepang adalah…?",
+      "options": [
+        "駅（えき）",
+        "祝祭日（しゅくさいじつ）",
+        "急行（きゅうこう）",
+        "十四日（じゅうよっか）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "急行（きゅうこう） berarti ekspres."
+    },
+    {
+      "id": 58,
+      "question": "「Super ekspres」dalam bahasa Jepang adalah…?",
+      "options": [
+        "特急（とっきゅう）",
+        "～月（～がつ）",
+        "海の日（うみのひ）",
+        "スーパー"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "特急（とっきゅう） berarti super ekspres."
+    },
+    {
+      "id": 59,
+      "question": "「Hari libur nasional」dalam bahasa Jepang adalah…?",
+      "options": [
+        "祝祭日（しゅくさいじつ）",
+        "一人で（ひとりで）",
+        "先月（せんげつ）",
+        "元日（がんじつ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "祝祭日（しゅくさいじつ） berarti hari libur nasional."
+    },
+    {
+      "id": 60,
+      "question": "「Tahun baru」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どういたしまして",
+        "元日（がんじつ）",
+        "急行（きゅうこう）",
+        "勤労感謝の日（きんろうかんしゃのひ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "元日（がんじつ） berarti tahun baru."
+    },
+    {
+      "id": 61,
+      "question": "「Hari perayaan menjadi dewasa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バス",
+        "友達（ともだち）",
+        "船（ふね）",
+        "成人の日（せいじんのひ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "成人の日（せいじんのひ） berarti hari perayaan menjadi dewasa."
+    },
+    {
+      "id": 62,
+      "question": "「Hari pembangunan nasional」dalam bahasa Jepang adalah…?",
+      "options": [
+        "二日（ふつか）",
+        "建国記念の日（けんこくきねんのひ）",
+        "歩いて（あるいて）",
+        "来ます（きます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "建国記念の日（けんこくきねんのひ） berarti hari pembangunan nasional."
+    },
+    {
+      "id": 63,
+      "question": "「Hari equinox pada musim semi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "今週（こんしゅう）",
+        "海の日（うみのひ）",
+        "新幹線（しんかんせん）",
+        "春分の日（しゅんぶんのひ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "春分の日（しゅんぶんのひ） berarti hari equinox pada musim semi."
+    },
+    {
+      "id": 64,
+      "question": "「Hari showa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～番線（～ばんせん）",
+        "昭和の日（しょうわのひ）",
+        "タクシー",
+        "六日（むいか）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "昭和の日（しょうわのひ） berarti hari showa."
+    },
+    {
+      "id": 65,
+      "question": "「Hari peringatan konstitusi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "八日（ようか）",
+        "憲法記念日（けんぽうきねんび）",
+        "次の（つぎの）",
+        "地下鉄（ちかてつ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "憲法記念日（けんぽうきねんび） berarti hari peringatan konstitusi."
+    },
+    {
+      "id": 66,
+      "question": "「Hari penghijauan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "来年（らいねん）",
+        "祝祭日（しゅくさいじつ）",
+        "何年（なんねん）",
+        "みどりのひ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "みどりのひ berarti hari penghijauan."
+    },
+    {
+      "id": 67,
+      "question": "「Hari anak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "こどものひ",
+        "どういたしまして",
+        "先週（せんしゅう）",
+        "来年（らいねん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "こどものひ berarti hari anak."
+    },
+    {
+      "id": 68,
+      "question": "「Hari bahari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "誕生日（たんじょうび）",
+        "九日（ここのか）",
+        "海の日（うみのひ）",
+        "みどりのひ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "海の日（うみのひ） berarti hari bahari."
+    },
+    {
+      "id": 69,
+      "question": "「Hari gunung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "山の日（やまのひ）",
+        "何日（なんにち）",
+        "今年（ことし）",
+        "いつ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "山の日（やまのひ） berarti hari gunung."
+    },
+    {
+      "id": 70,
+      "question": "「Hari hormat kepada orang tua」dalam bahasa Jepang adalah…?",
+      "options": [
+        "敬老の日（けいろうのひ）",
+        "一日（ついたち）",
+        "急行（きゅうこう）",
+        "友達（ともだち）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "敬老の日（けいろうのひ） berarti hari hormat kepada orang tua."
+    },
+    {
+      "id": 71,
+      "question": "「Hari equinox pada musim gugur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スーパー",
+        "秋分の日（しゅうぶんのひ）",
+        "憲法記念日（けんぽうきねんび）",
+        "七日（なのか）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "秋分の日（しゅうぶんのひ） berarti hari equinox pada musim gugur."
+    },
+    {
+      "id": 72,
+      "question": "「Hari kesehatan olahraga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何日（なんにち）",
+        "九日（ここのか）",
+        "二十日（はつか）",
+        "体育の日（たいいくのひ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "体育の日（たいいくのひ） berarti hari kesehatan olahraga."
+    },
+    {
+      "id": 73,
+      "question": "「Hari kebudayaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "文化の日（ぶんかのひ）",
+        "今週（こんしゅう）",
+        "何年（なんねん）",
+        "～日（～にち）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "文化の日（ぶんかのひ） berarti hari kebudayaan."
+    },
+    {
+      "id": 74,
+      "question": "「Hari bersyukur untuk pekerjaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "彼女（かのじょ）",
+        "電車（でんしゃ）",
+        "新幹線（しんかんせん）",
+        "勤労感謝の日（きんろうかんしゃのひ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "勤労感謝の日（きんろうかんしゃのひ） berarti hari bersyukur untuk pekerjaan."
+    },
+    {
+      "id": 75,
+      "question": "「Hari ulang tahun kaisar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "急行（きゅうこう）",
+        "地下鉄（ちかてつ）",
+        "天皇誕生日（てんのうたんじょうび）",
+        "彼女（かのじょ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "天皇誕生日（てんのうたんじょうび） berarti hari ulang tahun kaisar."
+    }
+  ]
+}

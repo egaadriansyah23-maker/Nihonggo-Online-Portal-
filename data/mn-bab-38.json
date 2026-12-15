@@ -1,0 +1,660 @@
+{
+  "title": "Bab 38 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 38 (PDF)",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Memelihara, membesarkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "けんかします",
+        "小学校（しょうがっこう）",
+        "あ",
+        "育てます（そだてます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "育てます（そだてます） berarti memelihara, membesarkan."
+    },
+    {
+      "id": 2,
+      "question": "「Membawa, mengangkut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "姉妹（しまい）",
+        "うそ",
+        "運びます（はこびます）",
+        "大きな（おおきな）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "運びます（はこびます） berarti membawa, mengangkut."
+    },
+    {
+      "id": 3,
+      "question": "「Meninggal (hormat)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "海岸（かいがん）",
+        "入れます（いれます）",
+        "亡くなります（なくなります）",
+        "切ります（きります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "亡くなります（なくなります） berarti meninggal (hormat)."
+    },
+    {
+      "id": 4,
+      "question": "「Masuk rumah sakit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "小学校（しょうがっこう）",
+        "お先に失礼します（おさきにしつれいします）",
+        "入院します（にゅういんします）",
+        "クラス"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "入院します（にゅういんします） berarti masuk rumah sakit."
+    },
+    {
+      "id": 5,
+      "question": "「Keluar dari rumah sakit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お先に失礼します（おさきにしつれいします）",
+        "退院します（たいいんします）",
+        "はんこ",
+        "時間がたちます（じかんがたちます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "退院します（たいいんします） berarti keluar dari rumah sakit."
+    },
+    {
+      "id": 6,
+      "question": "「Menghidupkan (aliran listrik)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "姉妹（しまい）",
+        "きちんと",
+        "入れます（いれます）",
+        "掛けます（かけます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "入れます（いれます） berarti menghidupkan (aliran listrik)."
+    },
+    {
+      "id": 7,
+      "question": "「Mematikan (aliran listrik)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気持ちが悪い（きもちがわるい）",
+        "駅前（えきまえ）",
+        "似ています（にています）",
+        "切ります（きります）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "切ります（きります） berarti mematikan (aliran listrik)."
+    },
+    {
+      "id": 8,
+      "question": "「Mengunci」dalam bahasa Jepang adalah…?",
+      "options": [
+        "時間がたちます（じかんがたちます）",
+        "掛けます（かけます）",
+        "七夕（たなばた）",
+        "小学校（しょうがっこう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "掛けます（かけます） berarti mengunci."
+    },
+    {
+      "id": 9,
+      "question": "「Senang, merasa enak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "大好きな（だいすきな）",
+        "中学校（ちゅうがっこう）",
+        "整理します（せいりします）",
+        "気持ちがいい（きもちがいい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "気持ちがいい（きもちがいい） berarti senang, merasa enak."
+    },
+    {
+      "id": 10,
+      "question": "「Jijik, merasa tidak enak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気持ちが悪い（きもちがわるい）",
+        "似ています（にています）",
+        "大好きな（だいすきな）",
+        "～点（～てん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "気持ちが悪い（きもちがわるい） berarti jijik, merasa tidak enak."
+    },
+    {
+      "id": 11,
+      "question": "「Besar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "大きな（おおきな）",
+        "５年生（５ねんせい）",
+        "入院します（にゅういんします）",
+        "入れます（いれます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "大きな（おおきな） berarti besar."
+    },
+    {
+      "id": 12,
+      "question": "「Kecil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "回覧（かいらん）",
+        "赤ちゃん（あかちゃん）",
+        "小さな（ちいさな）",
+        "お盆（おぼん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "小さな（ちいさな） berarti kecil."
+    },
+    {
+      "id": 13,
+      "question": "「Bayi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "赤ちゃん（あかちゃん）",
+        "大みそか（おおみそか）",
+        "回覧（かいらん）",
+        "～点（～てん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "赤ちゃん（あかちゃん） berarti bayi."
+    },
+    {
+      "id": 14,
+      "question": "「SD」dalam bahasa Jepang adalah…?",
+      "options": [
+        "研究室（けんきゅうしつ）",
+        "小学校（しょうがっこう）",
+        "気持ちが悪い（きもちがわるい）",
+        "姉妹（しまい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "小学校（しょうがっこう） berarti sd."
+    },
+    {
+      "id": 15,
+      "question": "「SMP」dalam bahasa Jepang adalah…?",
+      "options": [
+        "姉妹（しまい）",
+        "～冊（～さつ）",
+        "中学校（ちゅうがっこう）",
+        "きちんと"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "中学校（ちゅうがっこう） berarti smp."
+    },
+    {
+      "id": 16,
+      "question": "「Depan stasiun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "けんかします",
+        "お正月（おしょうがつ）",
+        "駅前（えきまえ）",
+        "お盆（おぼん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "駅前（えきまえ） berarti depan stasiun."
+    },
+    {
+      "id": 17,
+      "question": "「Pantai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "海岸（かいがん）",
+        "入れます（いれます）",
+        "～点（～てん）",
+        "～冊（～さつ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "海岸（かいがん） berarti pantai."
+    },
+    {
+      "id": 18,
+      "question": "「Bohong, kebohongan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "掛けます（かけます）",
+        "世話をします（せわをします）",
+        "入院します（にゅういんします）",
+        "うそ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "うそ berarti bohong, kebohongan."
+    },
+    {
+      "id": 19,
+      "question": "「Dokumen, surat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入院します（にゅういんします）",
+        "書類（しょるい）",
+        "海岸（かいがん）",
+        "時間がたちます（じかんがたちます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "書類（しょるい） berarti dokumen, surat."
+    },
+    {
+      "id": 20,
+      "question": "「Aliran listrik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "小さな（ちいさな）",
+        "回覧（かいらん）",
+        "電源（でんげん）",
+        "掛けます（かけます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "電源（でんげん） berarti aliran listrik."
+    },
+    {
+      "id": 21,
+      "question": "「Buatan -」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～製（～せい）",
+        "双子（ふたご）",
+        "大好きな（だいすきな）",
+        "性格（せいかく）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "～製（～せい） berarti buatan -."
+    },
+    {
+      "id": 22,
+      "question": "「Aduh celaka (dipakai saat keliru/gagal)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "小さな（ちいさな）",
+        "書類（しょるい）",
+        "うそ",
+        "あ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "あ berarti aduh celaka (dipakai saat keliru/gagal)."
+    },
+    {
+      "id": 23,
+      "question": "「Saya permisi duluan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "大好きな（だいすきな）",
+        "お先に失礼します（おさきにしつれいします）",
+        "運びます（はこびます）",
+        "お正月（おしょうがつ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "お先に失礼します（おさきにしつれいします） berarti saya permisi duluan."
+    },
+    {
+      "id": 24,
+      "question": "「Edaran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "時間がたちます（じかんがたちます）",
+        "小さな（ちいさな）",
+        "姉妹（しまい）",
+        "回覧（かいらん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "回覧（かいらん） berarti edaran."
+    },
+    {
+      "id": 25,
+      "question": "「Ruang penelitian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "海岸（かいがん）",
+        "性格（せいかく）",
+        "切ります（きります）",
+        "研究室（けんきゅうしつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "研究室（けんきゅうしつ） berarti ruang penelitian."
+    },
+    {
+      "id": 26,
+      "question": "「Dengan rapi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "七夕（たなばた）",
+        "大好きな（だいすきな）",
+        "きちんと",
+        "退院します（たいいんします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "きちんと berarti dengan rapi."
+    },
+    {
+      "id": 27,
+      "question": "「Merapikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気持ちがいい（きもちがいい）",
+        "大好きな（だいすきな）",
+        "運びます（はこびます）",
+        "整理します（せいりします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "整理します（せいりします） berarti merapikan."
+    },
+    {
+      "id": 28,
+      "question": "「Buah (satuan untuk buku)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中学校（ちゅうがっこう）",
+        "小さな（ちいさな）",
+        "駅前（えきまえ）",
+        "～冊（～さつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "～冊（～さつ） berarti buah (satuan untuk buku)."
+    },
+    {
+      "id": 29,
+      "question": "「Cap/stempel」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中学校（ちゅうがっこう）",
+        "似ています（にています）",
+        "はんこ",
+        "お先に失礼します（おさきにしつれいします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "はんこ berarti cap/stempel."
+    },
+    {
+      "id": 30,
+      "question": "「Mencap/menyetempel」dalam bahasa Jepang adalah…?",
+      "options": [
+        "運びます（はこびます）",
+        "研究室（けんきゅうしつ）",
+        "中学校（ちゅうがっこう）",
+        "押します（おします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "押します（おします） berarti mencap/menyetempel."
+    },
+    {
+      "id": 31,
+      "question": "「Kembar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お盆（おぼん）",
+        "研究室（けんきゅうしつ）",
+        "うそ",
+        "双子（ふたご）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "双子（ふたご） berarti kembar."
+    },
+    {
+      "id": 32,
+      "question": "「Saudara perempuan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中学校（ちゅうがっこう）",
+        "時間がたちます（じかんがたちます）",
+        "きちんと",
+        "姉妹（しまい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "姉妹（しまい） berarti saudara perempuan."
+    },
+    {
+      "id": 33,
+      "question": "「Kelas 5」dalam bahasa Jepang adalah…?",
+      "options": [
+        "５年生（５ねんせい）",
+        "きちんと",
+        "育てます（そだてます）",
+        "似ています（にています）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "５年生（５ねんせい） berarti kelas 5."
+    },
+    {
+      "id": 34,
+      "question": "「Mirip, menyerupai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "けんかします",
+        "掛けます（かけます）",
+        "気持ちが悪い（きもちがわるい）",
+        "似ています（にています）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "似ています（にています） berarti mirip, menyerupai."
+    },
+    {
+      "id": 35,
+      "question": "「Sifat, tabiat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "性格（せいかく）",
+        "はんこ",
+        "～製（～せい）",
+        "不思議な（ふしぎな）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "性格（せいかく） berarti sifat, tabiat."
+    },
+    {
+      "id": 36,
+      "question": "「Pendiam, patuh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "小さな（ちいさな）",
+        "双子（ふたご）",
+        "おとなしい",
+        "書類（しょるい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おとなしい berarti pendiam, patuh."
+    },
+    {
+      "id": 37,
+      "question": "「Mengurus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "世話をします（せわをします）",
+        "小学校（しょうがっこう）",
+        "～製（～せい）",
+        "大みそか（おおみそか）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "世話をします（せわをします） berarti mengurus."
+    },
+    {
+      "id": 38,
+      "question": "「Waktu berlalu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "姉妹（しまい）",
+        "～冊（～さつ）",
+        "時間がたちます（じかんがたちます）",
+        "掛けます（かけます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "時間がたちます（じかんがたちます） berarti waktu berlalu."
+    },
+    {
+      "id": 39,
+      "question": "「Suka sekali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "はんこ",
+        "気持ちがいい（きもちがいい）",
+        "うそ",
+        "大好きな（だいすきな）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "大好きな（だいすきな） berarti suka sekali."
+    },
+    {
+      "id": 40,
+      "question": "「Angka-, skor -」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～点（～てん）",
+        "お盆（おぼん）",
+        "育てます（そだてます）",
+        "小さな（ちいさな）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "～点（～てん） berarti angka-, skor -."
+    },
+    {
+      "id": 41,
+      "question": "「Kelas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気持ちがいい（きもちがいい）",
+        "クラス",
+        "性格（せいかく）",
+        "書類（しょるい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "クラス berarti kelas."
+    },
+    {
+      "id": 42,
+      "question": "「Bertengkar, berkelahi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "入れます（いれます）",
+        "入院します（にゅういんします）",
+        "おとなしい",
+        "けんかします"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "けんかします berarti bertengkar, berkelahi."
+    },
+    {
+      "id": 43,
+      "question": "「Luar biasa, aneh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "大好きな（だいすきな）",
+        "不思議な（ふしぎな）",
+        "気持ちが悪い（きもちがわるい）",
+        "育てます（そだてます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "不思議な（ふしぎな） berarti luar biasa, aneh."
+    },
+    {
+      "id": 44,
+      "question": "「Acara tahunan di jepang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "掛けます（かけます）",
+        "退院します（たいいんします）",
+        "押します（おします）",
+        "年中行事（ねんちゅうぎょうじ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "年中行事（ねんちゅうぎょうじ） berarti acara tahunan di jepang."
+    },
+    {
+      "id": 45,
+      "question": "「Tahun baru」dalam bahasa Jepang adalah…?",
+      "options": [
+        "時間がたちます（じかんがたちます）",
+        "七夕（たなばた）",
+        "駅前（えきまえ）",
+        "お正月（おしょうがつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お正月（おしょうがつ） berarti tahun baru."
+    },
+    {
+      "id": 46,
+      "question": "「Festival anak perempuan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "きちんと",
+        "ひなまつり",
+        "クラス",
+        "～冊（～さつ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ひなまつり berarti festival anak perempuan."
+    },
+    {
+      "id": 47,
+      "question": "「Festival bintang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ひなまつり",
+        "書類（しょるい）",
+        "七夕（たなばた）",
+        "姉妹（しまい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "七夕（たなばた） berarti festival bintang."
+    },
+    {
+      "id": 48,
+      "question": "「Festival bon」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気持ちがいい（きもちがいい）",
+        "似ています（にています）",
+        "お盆（おぼん）",
+        "ひなまつり"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "お盆（おぼん） berarti festival bon."
+    },
+    {
+      "id": 49,
+      "question": "「Memandang bulan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お月見（おつきみ）",
+        "似ています（にています）",
+        "退院します（たいいんします）",
+        "うそ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お月見（おつきみ） berarti memandang bulan."
+    },
+    {
+      "id": 50,
+      "question": "「Hari terakhir tahun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お盆（おぼん）",
+        "育てます（そだてます）",
+        "退院します（たいいんします）",
+        "大みそか（おおみそか）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "大みそか（おおみそか） berarti hari terakhir tahun."
+    }
+  ]
+}

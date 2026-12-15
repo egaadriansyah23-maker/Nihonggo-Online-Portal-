@@ -1,0 +1,504 @@
+{
+  "title": "Bab 23 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 23 (PDF)",
+  "totalQuestions": 38,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Bertanya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "聞きます（ききます）",
+        "故障（こしょう）",
+        "坂（さか）",
+        "止まれ（とまれ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "聞きます（ききます） berarti bertanya."
+    },
+    {
+      "id": 2,
+      "question": "「Memutar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "角（かど）",
+        "回します（まわします）",
+        "進入禁止（しんにゅうきんし）",
+        "触ります（さわります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "回します（まわします） berarti memutar."
+    },
+    {
+      "id": 3,
+      "question": "「Menarik, tarik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "道路（どうろ）",
+        "お湯（おゆ）",
+        "高速道路（こうそくどうろ）",
+        "引きます（ひきます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "引きます（ひきます） berarti menarik, tarik."
+    },
+    {
+      "id": 4,
+      "question": "「Mengubah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "変えます（かえます）",
+        "横断歩道（おうだんほどう）",
+        "寂しい（さびしい）",
+        "踏切（ふみきり）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "変えます（かえます） berarti mengubah."
+    },
+    {
+      "id": 5,
+      "question": "「Menyentuh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "駐車禁止（ちゅうしゃきんし）",
+        "触ります（さわります）",
+        "引きます（ひきます）",
+        "駐車場（ちゅうしゃじょう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "触ります（さわります） berarti menyentuh."
+    },
+    {
+      "id": 6,
+      "question": "「Keluar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "右折禁止（うせつきんし）",
+        "建物（たてもの）",
+        "出ます（でます）",
+        "渡ります（わたります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "出ます（でます） berarti keluar."
+    },
+    {
+      "id": 7,
+      "question": "「Berjalan kaki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歩きます（あるきます）",
+        "サイズ",
+        "高速道路（こうそくどうろ）",
+        "歩道（ほどう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "歩きます（あるきます） berarti berjalan kaki."
+    },
+    {
+      "id": 8,
+      "question": "「Menyeberang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歩道橋（ほどうきょう）",
+        "渡ります（わたります）",
+        "故障（こしょう）",
+        "駐車場（ちゅうしゃじょう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "渡ります（わたります） berarti menyeberang."
+    },
+    {
+      "id": 9,
+      "question": "「Belok」dalam bahasa Jepang adalah…?",
+      "options": [
+        "曲がります（まがります）",
+        "聞きます（ききます）",
+        "引きます（ひきます）",
+        "高速道路（こうそくどうろ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "曲がります（まがります） berarti belok."
+    },
+    {
+      "id": 10,
+      "question": "「Sepi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "交差点（こうさてん）",
+        "寂しい（さびしい）",
+        "～目（～め）",
+        "駐車場（ちゅうしゃじょう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "寂しい（さびしい） berarti sepi."
+    },
+    {
+      "id": 11,
+      "question": "「Air panas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "曲がります（まがります）",
+        "通り（とおり）",
+        "何回も（なんかいも）",
+        "お湯（おゆ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お湯（おゆ） berarti air panas."
+    },
+    {
+      "id": 12,
+      "question": "「Suara, bunyi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "通り（とおり）",
+        "曲がります（まがります）",
+        "音（おと）",
+        "信号（しんごう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "音（おと） berarti suara, bunyi."
+    },
+    {
+      "id": 13,
+      "question": "「Ukuran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "サイズ",
+        "建物（たてもの）",
+        "聞きます（ききます）",
+        "寂しい（さびしい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "サイズ berarti ukuran."
+    },
+    {
+      "id": 14,
+      "question": "「Kerusakan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "止まれ（とまれ）",
+        "信号（しんごう）",
+        "故障（こしょう）",
+        "横断歩道（おうだんほどう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "故障（こしょう） berarti kerusakan."
+    },
+    {
+      "id": 15,
+      "question": "「Jalan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "変えます（かえます）",
+        "横断歩道（おうだんほどう）",
+        "道路（どうろ）",
+        "道（みち）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "道（みち） berarti jalan."
+    },
+    {
+      "id": 16,
+      "question": "「Perempatan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "交差点（こうさてん）",
+        "故障（こしょう）",
+        "歩道橋（ほどうきょう）",
+        "出ます（でます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "交差点（こうさてん） berarti perempatan."
+    },
+    {
+      "id": 17,
+      "question": "「Lampu lalu lintas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "信号（しんごう）",
+        "触ります（さわります）",
+        "聞きます（ききます）",
+        "止まれ（とまれ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "信号（しんごう） berarti lampu lalu lintas."
+    },
+    {
+      "id": 18,
+      "question": "「Sudut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "回します（まわします）",
+        "建物（たてもの）",
+        "引きます（ひきます）",
+        "角（かど）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "角（かど） berarti sudut."
+    },
+    {
+      "id": 19,
+      "question": "「Jembatan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "道路（どうろ）",
+        "触ります（さわります）",
+        "聞きます（ききます）",
+        "橋（はし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "橋（はし） berarti jembatan."
+    },
+    {
+      "id": 20,
+      "question": "「Tempat parkir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "橋（はし）",
+        "歩道橋（ほどうきょう）",
+        "駐車場（ちゅうしゃじょう）",
+        "右折禁止（うせつきんし）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "駐車場（ちゅうしゃじょう） berarti tempat parkir."
+    },
+    {
+      "id": 21,
+      "question": "「Bangunan, gedung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "角（かど）",
+        "踏切（ふみきり）",
+        "建物（たてもの）",
+        "右折禁止（うせつきんし）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "建物（たてもの） berarti bangunan, gedung."
+    },
+    {
+      "id": 22,
+      "question": "「Berkali-kali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出ます（でます）",
+        "道（みち）",
+        "何回も（なんかいも）",
+        "角（かど）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "何回も（なんかいも） berarti berkali-kali."
+    },
+    {
+      "id": 23,
+      "question": "「Yang ke -」dalam bahasa Jepang adalah…?",
+      "options": [
+        "聞きます（ききます）",
+        "～目（～め）",
+        "歩道（ほどう）",
+        "坂（さか）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～目（～め） berarti yang ke -."
+    },
+    {
+      "id": 24,
+      "question": "「Jalan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歩きます（あるきます）",
+        "道路（どうろ）",
+        "触ります（さわります）",
+        "歩道橋（ほどうきょう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "道路（どうろ） berarti jalan."
+    },
+    {
+      "id": 25,
+      "question": "「Trotoar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お湯（おゆ）",
+        "駐車場（ちゅうしゃじょう）",
+        "歩道（ほどう）",
+        "出ます（でます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "歩道（ほどう） berarti trotoar."
+    },
+    {
+      "id": 26,
+      "question": "「Jalan mobil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "音（おと）",
+        "右折禁止（うせつきんし）",
+        "曲がります（まがります）",
+        "車道（しゃどう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "車道（しゃどう） berarti jalan mobil."
+    },
+    {
+      "id": 27,
+      "question": "「Jalan tol」dalam bahasa Jepang adalah…?",
+      "options": [
+        "右折禁止（うせつきんし）",
+        "高速道路（こうそくどうろ）",
+        "駐車場（ちゅうしゃじょう）",
+        "道（みち）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "高速道路（こうそくどうろ） berarti jalan tol."
+    },
+    {
+      "id": 28,
+      "question": "「Jalan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "サイズ",
+        "変えます（かえます）",
+        "通り（とおり）",
+        "寂しい（さびしい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "通り（とおり） berarti jalan."
+    },
+    {
+      "id": 29,
+      "question": "「Tempat menyeberang, zebra cros」dalam bahasa Jepang adalah…?",
+      "options": [
+        "横断歩道（おうだんほどう）",
+        "音（おと）",
+        "建物（たてもの）",
+        "坂（さか）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "横断歩道（おうだんほどう） berarti tempat menyeberang, zebra cros."
+    },
+    {
+      "id": 30,
+      "question": "「Jembatan penyeberangan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ガソリンスタンド",
+        "高速道路（こうそくどうろ）",
+        "建物（たてもの）",
+        "歩道橋（ほどうきょう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "歩道橋（ほどうきょう） berarti jembatan penyeberangan."
+    },
+    {
+      "id": 31,
+      "question": "「Lereng」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歩道橋（ほどうきょう）",
+        "坂（さか）",
+        "故障（こしょう）",
+        "寂しい（さびしい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "坂（さか） berarti lereng."
+    },
+    {
+      "id": 32,
+      "question": "「Lintasan kereta api」dalam bahasa Jepang adalah…?",
+      "options": [
+        "通り（とおり）",
+        "踏切（ふみきり）",
+        "橋（はし）",
+        "右折禁止（うせつきんし）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "踏切（ふみきり） berarti lintasan kereta api."
+    },
+    {
+      "id": 33,
+      "question": "「Pompa bensin, pom bensin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "回します（まわします）",
+        "ガソリンスタンド",
+        "高速道路（こうそくどうろ）",
+        "道（みち）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ガソリンスタンド berarti pompa bensin, pom bensin."
+    },
+    {
+      "id": 34,
+      "question": "「Berhenti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "回します（まわします）",
+        "止まれ（とまれ）",
+        "高速道路（こうそくどうろ）",
+        "何回も（なんかいも）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "止まれ（とまれ） berarti berhenti."
+    },
+    {
+      "id": 35,
+      "question": "「Dilarang masuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "曲がります（まがります）",
+        "右折禁止（うせつきんし）",
+        "橋（はし）",
+        "進入禁止（しんにゅうきんし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "進入禁止（しんにゅうきんし） berarti dilarang masuk."
+    },
+    {
+      "id": 36,
+      "question": "「Satu arah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "サイズ",
+        "お湯（おゆ）",
+        "一方通行（いっぽうつうこう）",
+        "進入禁止（しんにゅうきんし）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "一方通行（いっぽうつうこう） berarti satu arah."
+    },
+    {
+      "id": 37,
+      "question": "「Dilarang parkir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "回します（まわします）",
+        "聞きます（ききます）",
+        "駐車禁止（ちゅうしゃきんし）",
+        "駐車場（ちゅうしゃじょう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "駐車禁止（ちゅうしゃきんし） berarti dilarang parkir."
+    },
+    {
+      "id": 38,
+      "question": "「Dilarang belok kanan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歩道橋（ほどうきょう）",
+        "道路（どうろ）",
+        "駐車場（ちゅうしゃじょう）",
+        "右折禁止（うせつきんし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "右折禁止（うせつきんし） berarti dilarang belok kanan."
+    }
+  ]
+}

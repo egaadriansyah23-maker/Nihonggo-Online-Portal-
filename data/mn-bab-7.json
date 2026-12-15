@@ -1,0 +1,985 @@
+{
+  "title": "Bab 7 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 7 (PDF)",
+  "totalQuestions": 75,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Memotong / menggunting」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あげます",
+        "はさみ",
+        "シャツ",
+        "切ります（きります）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "切ります（きります） berarti memotong / menggunting."
+    },
+    {
+      "id": 2,
+      "question": "「Mengirim」dalam bahasa Jepang adalah…?",
+      "options": [
+        "送ります（おくります）",
+        "スペイン",
+        "ごきょうだい",
+        "パンチ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "送ります（おくります） berarti mengirim."
+    },
+    {
+      "id": 3,
+      "question": "「Memberikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スペイン",
+        "弟（おとうと）",
+        "あげます",
+        "父（ちち）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "あげます berarti memberikan."
+    },
+    {
+      "id": 4,
+      "question": "「Menerima / mendapatkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "フォーク",
+        "スペイン",
+        "かけます",
+        "もらいます"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "もらいます berarti menerima / mendapatkan."
+    },
+    {
+      "id": 5,
+      "question": "「Meminjamkan / menyewakan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "貸します（かします）",
+        "荷物（にもつ）",
+        "花（はな）",
+        "シャツ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "貸します（かします） berarti meminjamkan / menyewakan."
+    },
+    {
+      "id": 6,
+      "question": "「Meminjam / menyewa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "夫（おっと）",
+        "荷物（にもつ）",
+        "借ります（かります）",
+        "どうぞおあがりください"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "借ります（かります） berarti meminjam / menyewa."
+    },
+    {
+      "id": 7,
+      "question": "「Mengajar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "妻（つま）",
+        "教えます（おしえます）",
+        "娘（むすめ）",
+        "お母さん（おかあさん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "教えます（おしえます） berarti mengajar."
+    },
+    {
+      "id": 8,
+      "question": "「Belajar (kepada)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "習います（ならいます）",
+        "夫婦（ふうふ）",
+        "兄（あに）",
+        "祖母（そぼ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "習います（ならいます） berarti belajar (kepada)."
+    },
+    {
+      "id": 9,
+      "question": "「Menelpon」dalam bahasa Jepang adalah…?",
+      "options": [
+        "夫婦（ふうふ）",
+        "かけます",
+        "祖父（そふ）",
+        "～いかがですか"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "かけます berarti menelpon."
+    },
+    {
+      "id": 10,
+      "question": "「Tangan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どうぞおあがりください",
+        "メール",
+        "手（て）",
+        "お母さん（おかあさん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "手（て） berarti tangan."
+    },
+    {
+      "id": 11,
+      "question": "「Sumpit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "セロテープ",
+        "ごりょうしん",
+        "ナイフ",
+        "はし"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "はし berarti sumpit."
+    },
+    {
+      "id": 12,
+      "question": "「Sendok」dalam bahasa Jepang adalah…?",
+      "options": [
+        "もう",
+        "スプーン",
+        "母（はは）",
+        "妹（いもうと）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "スプーン berarti sendok."
+    },
+    {
+      "id": 13,
+      "question": "「Pisau」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ナイフ",
+        "まだ",
+        "これから",
+        "おねえさん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ナイフ berarti pisau."
+    },
+    {
+      "id": 14,
+      "question": "「Garpu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パソコン",
+        "もらいます",
+        "フォーク",
+        "手（て）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "フォーク berarti garpu."
+    },
+    {
+      "id": 15,
+      "question": "「Gunting」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～いかがですか",
+        "すてきですね",
+        "祖母（そぼ）",
+        "はさみ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "はさみ berarti gunting."
+    },
+    {
+      "id": 16,
+      "question": "「Laptop」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おくさん",
+        "子供（こども）",
+        "いらっしゃい",
+        "パソコン"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "パソコン berarti laptop."
+    },
+    {
+      "id": 17,
+      "question": "「HP」dalam bahasa Jepang adalah…?",
+      "options": [
+        "むすこさん",
+        "スペイン",
+        "あげます",
+        "ケータイ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ケータイ berarti hp."
+    },
+    {
+      "id": 18,
+      "question": "「Email」dalam bahasa Jepang adalah…?",
+      "options": [
+        "はし",
+        "メール",
+        "家族（かぞく）",
+        "ごちそうさまでした"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "メール berarti email."
+    },
+    {
+      "id": 19,
+      "question": "「Kartu tahun baru」dalam bahasa Jepang adalah…?",
+      "options": [
+        "年賀状（ねんがじょう）",
+        "ごりょうしん",
+        "もう",
+        "ごきょうだい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "年賀状（ねんがじょう） berarti kartu tahun baru."
+    },
+    {
+      "id": 20,
+      "question": "「Pelubang kertas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パンチ",
+        "スプーン",
+        "どうぞおあがりください",
+        "おねえさん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "パンチ berarti pelubang kertas."
+    },
+    {
+      "id": 21,
+      "question": "「Stapler」dalam bahasa Jepang adalah…?",
+      "options": [
+        "夫婦（ふうふ）",
+        "ホッチキス",
+        "あげます",
+        "シャツ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ホッチキス berarti stapler."
+    },
+    {
+      "id": 22,
+      "question": "「Selotip」dalam bahasa Jepang adalah…?",
+      "options": [
+        "セロテープ",
+        "むすこさん",
+        "もう",
+        "ごきょうだい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "セロテープ berarti selotip."
+    },
+    {
+      "id": 23,
+      "question": "「Penghapus karet」dalam bahasa Jepang adalah…?",
+      "options": [
+        "弟（おとうと）",
+        "教えます（おしえます）",
+        "～いかがですか",
+        "消しゴム（けしゴム）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "消しゴム（けしゴム） berarti penghapus karet."
+    },
+    {
+      "id": 24,
+      "question": "「Kertas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おこさん",
+        "荷物（にもつ）",
+        "セロテープ",
+        "紙（かみ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "紙（かみ） berarti kertas."
+    },
+    {
+      "id": 25,
+      "question": "「Bunga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あげます",
+        "花（はな）",
+        "送ります（おくります）",
+        "シャツ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "花（はな） berarti bunga."
+    },
+    {
+      "id": 26,
+      "question": "「Kemeja」dalam bahasa Jepang adalah…?",
+      "options": [
+        "子供（こども）",
+        "シャツ",
+        "妹（いもうと）",
+        "年賀状（ねんがじょう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "シャツ berarti kemeja."
+    },
+    {
+      "id": 27,
+      "question": "「Hadiah / kado」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どうぞおあがりください",
+        "弟（おとうと）",
+        "プレゼント",
+        "祖父（そふ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "プレゼント berarti hadiah / kado."
+    },
+    {
+      "id": 28,
+      "question": "「Barang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ケータイ",
+        "手（て）",
+        "父（ちち）",
+        "荷物（にもつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "荷物（にもつ） berarti barang."
+    },
+    {
+      "id": 29,
+      "question": "「Uang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お母さん（おかあさん）",
+        "年賀状（ねんがじょう）",
+        "習います（ならいます）",
+        "お金（おかね）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お金（おかね） berarti uang."
+    },
+    {
+      "id": 30,
+      "question": "「Karcis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "切符（きっぷ）",
+        "セロテープ",
+        "シャツ",
+        "はし"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "切符（きっぷ） berarti karcis."
+    },
+    {
+      "id": 31,
+      "question": "「Natal」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パソコン",
+        "クリスマス",
+        "送ります（おくります）",
+        "メール"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "クリスマス berarti natal."
+    },
+    {
+      "id": 32,
+      "question": "「Ayah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "父（ちち）",
+        "もらいます",
+        "メール",
+        "手（て）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "父（ちち） berarti ayah."
+    },
+    {
+      "id": 33,
+      "question": "「Ibu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "兄（あに）",
+        "荷物（にもつ）",
+        "母（はは）",
+        "おくさん"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "母（はは） berarti ibu."
+    },
+    {
+      "id": 34,
+      "question": "「Ayah orang lain」dalam bahasa Jepang adalah…?",
+      "options": [
+        "兄弟（きょうだい）",
+        "荷物（にもつ）",
+        "お母さん（おかあさん）",
+        "お父さん（おとうさん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お父さん（おとうさん） berarti ayah orang lain."
+    },
+    {
+      "id": 35,
+      "question": "「Ibu orang lain」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おじいさん",
+        "花（はな）",
+        "お母さん（おかあさん）",
+        "メール"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "お母さん（おかあさん） berarti ibu orang lain."
+    },
+    {
+      "id": 36,
+      "question": "「Sudah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おこさん",
+        "おくさん",
+        "もう",
+        "両親（りょうしん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "もう berarti sudah."
+    },
+    {
+      "id": 37,
+      "question": "「Belum」dalam bahasa Jepang adalah…?",
+      "options": [
+        "教えます（おしえます）",
+        "はさみ",
+        "姉（あね）",
+        "まだ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "まだ berarti belum."
+    },
+    {
+      "id": 38,
+      "question": "「Mulai dari sekarang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いただきます",
+        "お金（おかね）",
+        "母（はは）",
+        "これから"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "これから berarti mulai dari sekarang."
+    },
+    {
+      "id": 39,
+      "question": "「Bagus ya / indah ya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "すてきですね",
+        "おじいさん",
+        "夫婦（ふうふ）",
+        "母（はは）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "すてきですね berarti bagus ya / indah ya."
+    },
+    {
+      "id": 40,
+      "question": "「Selamat datang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "消しゴム（けしゴム）",
+        "夫婦（ふうふ）",
+        "夫（おっと）",
+        "いらっしゃい"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "いらっしゃい berarti selamat datang."
+    },
+    {
+      "id": 41,
+      "question": "「Silakan masuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "父（ちち）",
+        "プレゼント",
+        "どうぞおあがりください",
+        "むすめさん"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "どうぞおあがりください berarti silakan masuk."
+    },
+    {
+      "id": 42,
+      "question": "「Permisi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "父（ちち）",
+        "失礼します（しつれいします）",
+        "弟（おとうと）",
+        "花（はな）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "失礼します（しつれいします） berarti permisi."
+    },
+    {
+      "id": 43,
+      "question": "「Bagaimana ? (menawarkan sesuatu kepada orang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～いかがですか",
+        "花（はな）",
+        "習います（ならいます）",
+        "息子（むすこ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "～いかがですか berarti bagaimana ? (menawarkan sesuatu kepada orang)."
+    },
+    {
+      "id": 44,
+      "question": "「Selamat makan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いただきます",
+        "まだ",
+        "いもうとさん",
+        "おにいさん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "いただきます berarti selamat makan."
+    },
+    {
+      "id": 45,
+      "question": "「Terima kasih atas hidangannya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "借ります（かります）",
+        "ごちそうさまでした",
+        "消しゴム（けしゴム）",
+        "すてきですね"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ごちそうさまでした berarti terima kasih atas hidangannya."
+    },
+    {
+      "id": 46,
+      "question": "「Spanyol」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お母さん（おかあさん）",
+        "スペイン",
+        "荷物（にもつ）",
+        "ごきょうだい"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "スペイン berarti spanyol."
+    },
+    {
+      "id": 47,
+      "question": "「Keluarga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "年賀状（ねんがじょう）",
+        "おとうとさん",
+        "習います（ならいます）",
+        "家族（かぞく）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "家族（かぞく） berarti keluarga."
+    },
+    {
+      "id": 48,
+      "question": "「Nenek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "もらいます",
+        "どうぞおあがりください",
+        "まだ",
+        "祖母（そぼ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "祖母（そぼ） berarti nenek."
+    },
+    {
+      "id": 49,
+      "question": "「Kakek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "兄（あに）",
+        "かけます",
+        "おこさん",
+        "祖父（そふ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "祖父（そふ） berarti kakek."
+    },
+    {
+      "id": 50,
+      "question": "「Kakek nenek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おとうとさん",
+        "荷物（にもつ）",
+        "消しゴム（けしゴム）",
+        "祖父母（そふぼ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "祖父母（そふぼ） berarti kakek nenek."
+    },
+    {
+      "id": 51,
+      "question": "「Orang tua」dalam bahasa Jepang adalah…?",
+      "options": [
+        "両親（りょうしん）",
+        "むすめさん",
+        "フォーク",
+        "～いかがですか"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "両親（りょうしん） berarti orang tua."
+    },
+    {
+      "id": 52,
+      "question": "「Adik perempuan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "花（はな）",
+        "祖父（そふ）",
+        "おねえさん",
+        "妹（いもうと）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "妹（いもうと） berarti adik perempuan."
+    },
+    {
+      "id": 53,
+      "question": "「Adik laki-laki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "まだ",
+        "メール",
+        "妹（いもうと）",
+        "弟（おとうと）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "弟（おとうと） berarti adik laki-laki."
+    },
+    {
+      "id": 54,
+      "question": "「Kakak perempuan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "姉（あね）",
+        "祖父（そふ）",
+        "失礼します（しつれいします）",
+        "貸します（かします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "姉（あね） berarti kakak perempuan."
+    },
+    {
+      "id": 55,
+      "question": "「Kakak laki-laki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "兄（あに）",
+        "弟（おとうと）",
+        "フォーク",
+        "父（ちち）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "兄（あに） berarti kakak laki-laki."
+    },
+    {
+      "id": 56,
+      "question": "「Saudara kandung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ごきょうだい",
+        "兄弟（きょうだい）",
+        "おじいさん",
+        "お母さん（おかあさん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "兄弟（きょうだい） berarti saudara kandung."
+    },
+    {
+      "id": 57,
+      "question": "「Istri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "クリスマス",
+        "息子（むすこ）",
+        "お父さん（おとうさん）",
+        "妻（つま）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "妻（つま） berarti istri."
+    },
+    {
+      "id": 58,
+      "question": "「Suami」dalam bahasa Jepang adalah…?",
+      "options": [
+        "祖父母（そふぼ）",
+        "あげます",
+        "夫（おっと）",
+        "兄弟（きょうだい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "夫（おっと） berarti suami."
+    },
+    {
+      "id": 59,
+      "question": "「Pasangan suami istri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おとうとさん",
+        "切ります（きります）",
+        "紙（かみ）",
+        "夫婦（ふうふ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "夫婦（ふうふ） berarti pasangan suami istri."
+    },
+    {
+      "id": 60,
+      "question": "「Anak perempuan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "娘（むすめ）",
+        "フォーク",
+        "シャツ",
+        "メール"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "娘（むすめ） berarti anak perempuan."
+    },
+    {
+      "id": 61,
+      "question": "「Anak laki-laki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "切符（きっぷ）",
+        "どうぞおあがりください",
+        "息子（むすこ）",
+        "フォーク"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "息子（むすこ） berarti anak laki-laki."
+    },
+    {
+      "id": 62,
+      "question": "「Anak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "失礼します（しつれいします）",
+        "弟（おとうと）",
+        "祖父（そふ）",
+        "子供（こども）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "子供（こども） berarti anak."
+    },
+    {
+      "id": 63,
+      "question": "「Nenek (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おばあさん",
+        "いらっしゃい",
+        "スプーン",
+        "もらいます"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "おばあさん berarti nenek (orang lain)."
+    },
+    {
+      "id": 64,
+      "question": "「Kakek (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "習います（ならいます）",
+        "娘（むすめ）",
+        "おじいさん",
+        "おねえさん"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おじいさん berarti kakek (orang lain)."
+    },
+    {
+      "id": 65,
+      "question": "「Orang tua (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ごちそうさまでした",
+        "ごりょうしん",
+        "夫（おっと）",
+        "シャツ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ごりょうしん berarti orang tua (orang lain)."
+    },
+    {
+      "id": 66,
+      "question": "「Adik perempuan (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "兄（あに）",
+        "荷物（にもつ）",
+        "いもうとさん",
+        "家族（かぞく）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "いもうとさん berarti adik perempuan (orang lain)."
+    },
+    {
+      "id": 67,
+      "question": "「Adik laki-laki (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "メール",
+        "すてきですね",
+        "おとうとさん",
+        "切ります（きります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おとうとさん berarti adik laki-laki (orang lain)."
+    },
+    {
+      "id": 68,
+      "question": "「Kakak perempuan (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "失礼します（しつれいします）",
+        "兄弟（きょうだい）",
+        "おねえさん",
+        "まだ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おねえさん berarti kakak perempuan (orang lain)."
+    },
+    {
+      "id": 69,
+      "question": "「Kakak laki-laki (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おにいさん",
+        "夫（おっと）",
+        "ごふうふ",
+        "貸します（かします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "おにいさん berarti kakak laki-laki (orang lain)."
+    },
+    {
+      "id": 70,
+      "question": "「Saudara kandung (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "はし",
+        "ごきょうだい",
+        "クリスマス",
+        "ホッチキス"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ごきょうだい berarti saudara kandung (orang lain)."
+    },
+    {
+      "id": 71,
+      "question": "「Istri (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おくさん",
+        "息子（むすこ）",
+        "はさみ",
+        "スペイン"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "おくさん berarti istri (orang lain)."
+    },
+    {
+      "id": 72,
+      "question": "「Pasangan suami istri (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おねえさん",
+        "祖父（そふ）",
+        "ごふうふ",
+        "夫（おっと）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ごふうふ berarti pasangan suami istri (orang lain)."
+    },
+    {
+      "id": 73,
+      "question": "「Anak perempuan (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パンチ",
+        "もらいます",
+        "おねえさん",
+        "むすめさん"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "むすめさん berarti anak perempuan (orang lain)."
+    },
+    {
+      "id": 74,
+      "question": "「Anak laki-laki (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ごちそうさまでした",
+        "すてきですね",
+        "むすこさん",
+        "お金（おかね）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "むすこさん berarti anak laki-laki (orang lain)."
+    },
+    {
+      "id": 75,
+      "question": "「Anak (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おじいさん",
+        "手（て）",
+        "おこさん",
+        "パソコン"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おこさん berarti anak (orang lain)."
+    }
+  ]
+}

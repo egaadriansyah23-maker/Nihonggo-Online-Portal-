@@ -1,0 +1,504 @@
+{
+  "title": "Bab 1 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 1 (PDF)",
+  "totalQuestions": 38,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Saya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "私（わたし）",
+        "おいくつ",
+        "会社員（かいしゃいん）",
+        "どうぞよろしくお願します（どうぞよろしくおねがいします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "私（わたし） berarti saya."
+    },
+    {
+      "id": 2,
+      "question": "「Kamu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あなた",
+        "中国（ちゅうごく）",
+        "何歳（なんさい）",
+        "～人（～じん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "あなた berarti kamu."
+    },
+    {
+      "id": 3,
+      "question": "「Orang itu (biasa)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どなた",
+        "～さん",
+        "あの人（あのひと）",
+        "銀行員（ぎんこういん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "あの人（あのひと） berarti orang itu (biasa)."
+    },
+    {
+      "id": 4,
+      "question": "「Orang itu (sopan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "イギリス",
+        "あの方（あのかた）",
+        "フランス",
+        "日本（にほん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "あの方（あのかた） berarti orang itu (sopan)."
+    },
+    {
+      "id": 5,
+      "question": "「Saudara…….」dalam bahasa Jepang adalah…?",
+      "options": [
+        "日本（にほん）",
+        "～さん",
+        "病院（びょういん）",
+        "あなた"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～さん berarti saudara…….."
+    },
+    {
+      "id": 6,
+      "question": "「Panggilan untuk anak laki/perempuan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～さん",
+        "はじめまして",
+        "～ちゃん",
+        "韓国（かんこく）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～ちゃん berarti panggilan untuk anak laki/perempuan."
+    },
+    {
+      "id": 7,
+      "question": "「Orang…….」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～人（～じん）",
+        "～から来ました（～からきました）",
+        "社員（しゃいん）",
+        "だれ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "～人（～じん） berarti orang…….."
+    },
+    {
+      "id": 8,
+      "question": "「Guru,dosen」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あの人（あのひと）",
+        "フランス",
+        "先生（せんせい）",
+        "～ちゃん"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "先生（せんせい） berarti guru,dosen."
+    },
+    {
+      "id": 9,
+      "question": "「Guru,dosen (dipakai untuk kalangan sendiri)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中国（ちゅうごく）",
+        "はい",
+        "失礼ですが（しつれいですが）",
+        "教師（きょうし）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "教師（きょうし） berarti guru,dosen (dipakai untuk kalangan sendiri)."
+    },
+    {
+      "id": 10,
+      "question": "「Siswa,murid」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会社員（かいしゃいん）",
+        "学生（がくせい）",
+        "～ちゃん",
+        "研究者（けんきゅうしゃ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "学生（がくせい） berarti siswa,murid."
+    },
+    {
+      "id": 11,
+      "question": "「Pegawai perusahaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "だれ",
+        "会社員（かいしゃいん）",
+        "あの人（あのひと）",
+        "はい"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "会社員（かいしゃいん） berarti pegawai perusahaan."
+    },
+    {
+      "id": 12,
+      "question": "「Pegawai perusahaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あなた",
+        "病院（びょういん）",
+        "～ちゃん",
+        "社員（しゃいん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "社員（しゃいん） berarti pegawai perusahaan."
+    },
+    {
+      "id": 13,
+      "question": "「Pegawai bank」dalam bahasa Jepang adalah…?",
+      "options": [
+        "アメリカ",
+        "イギリス",
+        "～歳（～さい）",
+        "銀行員（ぎんこういん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "銀行員（ぎんこういん） berarti pegawai bank."
+    },
+    {
+      "id": 14,
+      "question": "「Dokter」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いいえ",
+        "医者（いしゃ）",
+        "日本（にほん）",
+        "病院（びょういん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "医者（いしゃ） berarti dokter."
+    },
+    {
+      "id": 15,
+      "question": "「Peneliti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "先生（せんせい）",
+        "～歳（～さい）",
+        "私（わたし）",
+        "研究者（けんきゅうしゃ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "研究者（けんきゅうしゃ） berarti peneliti."
+    },
+    {
+      "id": 16,
+      "question": "「Universitas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "大学（だいがく）",
+        "病院（びょういん）",
+        "あの方（あのかた）",
+        "はじめまして"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "大学（だいがく） berarti universitas."
+    },
+    {
+      "id": 17,
+      "question": "「Rumah sakit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～さん",
+        "はい",
+        "教師（きょうし）",
+        "病院（びょういん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "病院（びょういん） berarti rumah sakit."
+    },
+    {
+      "id": 18,
+      "question": "「Siapa (biasa)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～さん",
+        "いいえ",
+        "医者（いしゃ）",
+        "だれ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "だれ berarti siapa (biasa)."
+    },
+    {
+      "id": 19,
+      "question": "「Siapa (sopan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どうぞよろしくお願します（どうぞよろしくおねがいします）",
+        "インドネシア",
+        "教師（きょうし）",
+        "どなた"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "どなた berarti siapa (sopan)."
+    },
+    {
+      "id": 20,
+      "question": "「Umur…..」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～人（～じん）",
+        "日本（にほん）",
+        "～歳（～さい）",
+        "先生（せんせい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～歳（～さい） berarti umur…..."
+    },
+    {
+      "id": 21,
+      "question": "「Umur berapa?(biasa)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会社員（かいしゃいん）",
+        "研究者（けんきゅうしゃ）",
+        "いいえ",
+        "何歳（なんさい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "何歳（なんさい） berarti umur berapa?(biasa)."
+    },
+    {
+      "id": 22,
+      "question": "「Umur berapa?(sopan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "だれ",
+        "～さん",
+        "韓国（かんこく）",
+        "おいくつ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "おいくつ berarti umur berapa?(sopan)."
+    },
+    {
+      "id": 23,
+      "question": "「Iya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "はい",
+        "あの方（あのかた）",
+        "どうぞよろしくお願します（どうぞよろしくおねがいします）",
+        "大学（だいがく）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "はい berarti iya."
+    },
+    {
+      "id": 24,
+      "question": "「Tidak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "銀行員（ぎんこういん）",
+        "いいえ",
+        "～さん",
+        "～ちゃん"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "いいえ berarti tidak."
+    },
+    {
+      "id": 25,
+      "question": "「Perkenalkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "学生（がくせい）",
+        "はじめまして",
+        "だれ",
+        "失礼ですが（しつれいですが）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "はじめまして berarti perkenalkan."
+    },
+    {
+      "id": 26,
+      "question": "「Datang dari…..」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会社員（かいしゃいん）",
+        "あの方（あのかた）",
+        "研究者（けんきゅうしゃ）",
+        "～から来ました（～からきました）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "～から来ました（～からきました） berarti datang dari…..."
+    },
+    {
+      "id": 27,
+      "question": "「Terimalah perkenalan saya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "私（わたし）",
+        "研究者（けんきゅうしゃ）",
+        "医者（いしゃ）",
+        "どうぞよろしくお願します（どうぞよろしくおねがいします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "どうぞよろしくお願します（どうぞよろしくおねがいします） berarti terimalah perkenalan saya."
+    },
+    {
+      "id": 28,
+      "question": "「Permisi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "フランス",
+        "病院（びょういん）",
+        "失礼ですが（しつれいですが）",
+        "あなた"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "失礼ですが（しつれいですが） berarti permisi."
+    },
+    {
+      "id": 29,
+      "question": "「Nama anda siapa?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お名前は（おなまえは）",
+        "おいくつ",
+        "社員（しゃいん）",
+        "教師（きょうし）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お名前は（おなまえは） berarti nama anda siapa?."
+    },
+    {
+      "id": 30,
+      "question": "「Amerika」dalam bahasa Jepang adalah…?",
+      "options": [
+        "韓国（かんこく）",
+        "アメリカ",
+        "失礼ですが（しつれいですが）",
+        "会社員（かいしゃいん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "アメリカ berarti amerika."
+    },
+    {
+      "id": 31,
+      "question": "「Inggris」dalam bahasa Jepang adalah…?",
+      "options": [
+        "イギリス",
+        "はい",
+        "だれ",
+        "あの方（あのかた）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "イギリス berarti inggris."
+    },
+    {
+      "id": 32,
+      "question": "「India」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あの人（あのひと）",
+        "韓国（かんこく）",
+        "学生（がくせい）",
+        "インド"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "インド berarti india."
+    },
+    {
+      "id": 33,
+      "question": "「Indonesia」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～さん",
+        "韓国（かんこく）",
+        "インドネシア",
+        "お名前は（おなまえは）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "インドネシア berarti indonesia."
+    },
+    {
+      "id": 34,
+      "question": "「Korea」dalam bahasa Jepang adalah…?",
+      "options": [
+        "韓国（かんこく）",
+        "～人（～じん）",
+        "社員（しゃいん）",
+        "イギリス"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "韓国（かんこく） berarti korea."
+    },
+    {
+      "id": 35,
+      "question": "「China」dalam bahasa Jepang adalah…?",
+      "options": [
+        "先生（せんせい）",
+        "イギリス",
+        "～歳（～さい）",
+        "中国（ちゅうごく）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "中国（ちゅうごく） berarti china."
+    },
+    {
+      "id": 36,
+      "question": "「Jerman」dalam bahasa Jepang adalah…?",
+      "options": [
+        "教師（きょうし）",
+        "社員（しゃいん）",
+        "病院（びょういん）",
+        "ドイツ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ドイツ berarti jerman."
+    },
+    {
+      "id": 37,
+      "question": "「Jepang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "病院（びょういん）",
+        "おいくつ",
+        "あなた",
+        "日本（にほん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "日本（にほん） berarti jepang."
+    },
+    {
+      "id": 38,
+      "question": "「Perancis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "フランス",
+        "イギリス",
+        "会社員（かいしゃいん）",
+        "あの人（あのひと）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "フランス berarti perancis."
+    }
+  ]
+}

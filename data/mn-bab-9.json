@@ -1,0 +1,1050 @@
+{
+  "title": "Bab 9 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 9 (PDF)",
+  "totalQuestions": 80,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Mengerti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "戦争（せんそう）",
+        "分かります（わかります）",
+        "全然（ぜんぜん）",
+        "テニス"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "分かります（わかります） berarti mengerti."
+    },
+    {
+      "id": 2,
+      "question": "「Ada / mempunyai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "だいたい",
+        "戦争（せんそう）",
+        "あります",
+        "歌舞伎（かぶき）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "あります berarti ada / mempunyai."
+    },
+    {
+      "id": 3,
+      "question": "「Suka, gemar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スポーツ",
+        "好きな（すき）",
+        "漢字（かんじ）",
+        "夫（おっと）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "好きな（すき） berarti suka, gemar."
+    },
+    {
+      "id": 4,
+      "question": "「Benci」dalam bahasa Jepang adalah…?",
+      "options": [
+        "嫌いな（きらい）",
+        "ミュージカル",
+        "バレーボール",
+        "いっしょにいかがですか"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "嫌いな（きらい） berarti benci."
+    },
+    {
+      "id": 5,
+      "question": "「Pandai, pintar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "早く（はやく）",
+        "上手な（じょうず）",
+        "～ちょっと",
+        "用事（ようじ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "上手な（じょうず） berarti pandai, pintar."
+    },
+    {
+      "id": 6,
+      "question": "「Tidak pandai, tidak pintar, bodoh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "民謡（みんよう）",
+        "ひらがな",
+        "下手な（へた）",
+        "よく"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "下手な（へた） berarti tidak pandai, tidak pintar, bodoh."
+    },
+    {
+      "id": 7,
+      "question": "「Minuman」dalam bahasa Jepang adalah…?",
+      "options": [
+        "チケット",
+        "クラシック",
+        "歌（うた）",
+        "飲み物（のみもの）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "飲み物（のみもの） berarti minuman."
+    },
+    {
+      "id": 8,
+      "question": "「Masakan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "料理（りょうり）",
+        "卓球（たっきゅう）",
+        "剣道（けんどう）",
+        "残念です（ざんねんです）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "料理（りょうり） berarti masakan."
+    },
+    {
+      "id": 9,
+      "question": "「Olahraga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "戦争（せんそう）",
+        "アニメ",
+        "ひらがな",
+        "スポーツ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "スポーツ berarti olahraga."
+    },
+    {
+      "id": 10,
+      "question": "「Baseball」dalam bahasa Jepang adalah…?",
+      "options": [
+        "野球（やきゅう）",
+        "バレーボール",
+        "どうして",
+        "好きな（すき）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "野球（やきゅう） berarti baseball."
+    },
+    {
+      "id": 11,
+      "question": "「Dansa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "文芸（ぶんげい）",
+        "貸してください（かしてください）",
+        "バレーボール",
+        "ダンス"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ダンス berarti dansa."
+    },
+    {
+      "id": 12,
+      "question": "「Tamasya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "奥さん（おくさん）",
+        "子供（こども）",
+        "旅行（りょこう）",
+        "分かります（わかります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "旅行（りょこう） berarti tamasya."
+    },
+    {
+      "id": 13,
+      "question": "「Musik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "音楽（おんがく）",
+        "ジャズ",
+        "～から",
+        "サッカー"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "音楽（おんがく） berarti musik."
+    },
+    {
+      "id": 14,
+      "question": "「Lagu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歌（うた）",
+        "ミステリー",
+        "水泳（すいえい）",
+        "ボウリング"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "歌（うた） berarti lagu."
+    },
+    {
+      "id": 15,
+      "question": "「Klasik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バレーボール",
+        "クラシック",
+        "旅行（りょこう）",
+        "妻（つま）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "クラシック berarti klasik."
+    },
+    {
+      "id": 16,
+      "question": "「Jaz」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ホラー",
+        "よく",
+        "ジャズ",
+        "コンサート"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ジャズ berarti jaz."
+    },
+    {
+      "id": 17,
+      "question": "「Konser」dalam bahasa Jepang adalah…?",
+      "options": [
+        "字（じ）",
+        "コンサート",
+        "カラオケ",
+        "たくさん"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "コンサート berarti konser."
+    },
+    {
+      "id": 18,
+      "question": "「Karaoke」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ドキュメンタリー",
+        "細かいお金（こまかいおかね）",
+        "カラオケ",
+        "だめですか"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "カラオケ berarti karaoke."
+    },
+    {
+      "id": 19,
+      "question": "「Kabuki (drama tradisional jepang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "水泳（すいえい）",
+        "相撲（すもう）",
+        "歌舞伎（かぶき）",
+        "奥さん（おくさん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "歌舞伎（かぶき） berarti kabuki (drama tradisional jepang)."
+    },
+    {
+      "id": 20,
+      "question": "「Gambar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "早く（はやく）",
+        "絵（え）",
+        "歌舞伎（かぶき）",
+        "音楽（おんがく）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "絵（え） berarti gambar."
+    },
+    {
+      "id": 21,
+      "question": "「Huruf」dalam bahasa Jepang adalah…?",
+      "options": [
+        "字（じ）",
+        "だめですか",
+        "妻（つま）",
+        "上手な（じょうず）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "字（じ） berarti huruf."
+    },
+    {
+      "id": 22,
+      "question": "「Kanji」dalam bahasa Jepang adalah…?",
+      "options": [
+        "クラシック",
+        "相撲（すもう）",
+        "バレーボール",
+        "漢字（かんじ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "漢字（かんじ） berarti kanji."
+    },
+    {
+      "id": 23,
+      "question": "「Hiragana」dalam bahasa Jepang adalah…?",
+      "options": [
+        "相撲（すもう）",
+        "ひらがな",
+        "どうして",
+        "ドキュメンタリー"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ひらがな berarti hiragana."
+    },
+    {
+      "id": 24,
+      "question": "「Katakana」dalam bahasa Jepang adalah…?",
+      "options": [
+        "旅行（りょこう）",
+        "よく",
+        "スキー",
+        "かたかな"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "かたかな berarti katakana."
+    },
+    {
+      "id": 25,
+      "question": "「Huruf latin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "残念です（ざんねんです）",
+        "妻（つま）",
+        "時間（じかん）",
+        "ローマじ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ローマじ berarti huruf latin."
+    },
+    {
+      "id": 26,
+      "question": "「Uang kecil, receh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "演歌（えんか）",
+        "アニメ",
+        "細かいお金（こまかいおかね）",
+        "子供（こども）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "細かいお金（こまかいおかね） berarti uang kecil, receh."
+    },
+    {
+      "id": 27,
+      "question": "「Tiket」dalam bahasa Jepang adalah…?",
+      "options": [
+        "演歌（えんか）",
+        "チケット",
+        "用事（ようじ）",
+        "歌舞伎（かぶき）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "チケット berarti tiket."
+    },
+    {
+      "id": 28,
+      "question": "「Waktu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "奥さん（おくさん）",
+        "いっしょにいかがですか",
+        "ポップス",
+        "時間（じかん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "時間（じかん） berarti waktu."
+    },
+    {
+      "id": 29,
+      "question": "「Urusan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いっしょにいかがですか",
+        "時間（じかん）",
+        "用事（ようじ）",
+        "よく"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "用事（ようじ） berarti urusan."
+    },
+    {
+      "id": 30,
+      "question": "「Janji」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ジャズ",
+        "いっしょにいかがですか",
+        "よく",
+        "約束（やくそく）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "約束（やくそく） berarti janji."
+    },
+    {
+      "id": 31,
+      "question": "「Kerja paruh waktu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "音楽（おんがく）",
+        "アルバイト",
+        "ボウリング",
+        "水泳（すいえい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "アルバイト berarti kerja paruh waktu."
+    },
+    {
+      "id": 32,
+      "question": "「Suami orang lain」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コンサート",
+        "ご主人（ごしゅじん）",
+        "スケート",
+        "ポップス"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ご主人（ごしゅじん） berarti suami orang lain."
+    },
+    {
+      "id": 33,
+      "question": "「Suami」dalam bahasa Jepang adalah…?",
+      "options": [
+        "夫（おっと）",
+        "クラシック",
+        "民謡（みんよう）",
+        "約束（やくそく）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "夫（おっと） berarti suami."
+    },
+    {
+      "id": 34,
+      "question": "「Istri orang lain」dalam bahasa Jepang adalah…?",
+      "options": [
+        "字（じ）",
+        "奥さん（おくさん）",
+        "ラグビー",
+        "よく"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "奥さん（おくさん） berarti istri orang lain."
+    },
+    {
+      "id": 35,
+      "question": "「Istri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ジャズ",
+        "上手な（じょうず）",
+        "貸してください（かしてください）",
+        "妻（つま）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "妻（つま） berarti istri."
+    },
+    {
+      "id": 36,
+      "question": "「Anak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "子供（こども）",
+        "ボウリング",
+        "あります",
+        "細かいお金（こまかいおかね）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "子供（こども） berarti anak."
+    },
+    {
+      "id": 37,
+      "question": "「Dengan baik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "旅行（りょこう）",
+        "オペラ",
+        "ミステリー",
+        "よく"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "よく berarti dengan baik."
+    },
+    {
+      "id": 38,
+      "question": "「Kira-kira」dalam bahasa Jepang adalah…?",
+      "options": [
+        "コンサート",
+        "スケート",
+        "だいたい",
+        "相撲（すもう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "だいたい berarti kira-kira."
+    },
+    {
+      "id": 39,
+      "question": "「Banyak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "チケット",
+        "相撲（すもう）",
+        "約束（やくそく）",
+        "たくさん"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "たくさん berarti banyak."
+    },
+    {
+      "id": 40,
+      "question": "「Sedikit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ドキュメンタリー",
+        "少し（すこし）",
+        "旅行（りょこう）",
+        "絵（え）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "少し（すこし） berarti sedikit."
+    },
+    {
+      "id": 41,
+      "question": "「Sama sekali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "アルバイト",
+        "全然（ぜんぜん）",
+        "チケット",
+        "分かります（わかります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "全然（ぜんぜん） berarti sama sekali."
+    },
+    {
+      "id": 42,
+      "question": "「Dengan Cepat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "子供（こども）",
+        "アクション",
+        "早く（はやく）",
+        "卓球（たっきゅう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "早く（はやく） berarti dengan cepat."
+    },
+    {
+      "id": 43,
+      "question": "「Karena」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ダンス",
+        "相撲（すもう）",
+        "野球（やきゅう）",
+        "～から"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "～から berarti karena."
+    },
+    {
+      "id": 44,
+      "question": "「Kenapa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どうして",
+        "スキー",
+        "スポーツ",
+        "ダンス"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "どうして berarti kenapa."
+    },
+    {
+      "id": 45,
+      "question": "「Tolong pinjamkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歌（うた）",
+        "だめですか",
+        "貸してください（かしてください）",
+        "文芸（ぶんげい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "貸してください（かしてください） berarti tolong pinjamkan."
+    },
+    {
+      "id": 46,
+      "question": "「Boleh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いいですよ",
+        "好きな（すき）",
+        "剣道（けんどう）",
+        "文芸（ぶんげい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "いいですよ berarti boleh."
+    },
+    {
+      "id": 47,
+      "question": "「Sayang sekali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ラグビー",
+        "嫌いな（きらい）",
+        "下手な（へた）",
+        "残念です（ざんねんです）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "残念です（ざんねんです） berarti sayang sekali."
+    },
+    {
+      "id": 48,
+      "question": "「Bagaimana kalau bersama-sama」dalam bahasa Jepang adalah…?",
+      "options": [
+        "カラオケ",
+        "～ちょっと",
+        "いっしょにいかがですか",
+        "ミュージカル"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "いっしょにいかがですか berarti bagaimana kalau bersama-sama."
+    },
+    {
+      "id": 49,
+      "question": "「Maaf, saya tidak bisa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～ちょっと",
+        "ラテン",
+        "喜劇（きげき）",
+        "たくさん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "～ちょっと berarti maaf, saya tidak bisa."
+    },
+    {
+      "id": 50,
+      "question": "「Tidak bisa ya / tidak boleh ya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あります",
+        "よく",
+        "旅行（りょこう）",
+        "だめですか"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "だめですか berarti tidak bisa ya / tidak boleh ya."
+    },
+    {
+      "id": 51,
+      "question": "「Maaf lain kali saja」dalam bahasa Jepang adalah…?",
+      "options": [
+        "また今度お願いします（またこんどおねがいします）",
+        "音楽（おんがく）",
+        "～から",
+        "卓球（たっきゅう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "また今度お願いします（またこんどおねがいします） berarti maaf lain kali saja."
+    },
+    {
+      "id": 52,
+      "question": "「Pop」dalam bahasa Jepang adalah…?",
+      "options": [
+        "漢字（かんじ）",
+        "サッカー",
+        "残念です（ざんねんです）",
+        "ポップス"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ポップス berarti pop."
+    },
+    {
+      "id": 53,
+      "question": "「Rock」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ラテン",
+        "全然（ぜんぜん）",
+        "テニス",
+        "ロック"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ロック berarti rock."
+    },
+    {
+      "id": 54,
+      "question": "「Musik latin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "上手な（じょうず）",
+        "バレーボール",
+        "ラテン",
+        "どうして"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ラテン berarti musik latin."
+    },
+    {
+      "id": 55,
+      "question": "「Musik rakyat / nyanyian daerah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "絵（え）",
+        "用事（ようじ）",
+        "民謡（みんよう）",
+        "剣道（けんどう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "民謡（みんよう） berarti musik rakyat / nyanyian daerah."
+    },
+    {
+      "id": 56,
+      "question": "「Lagu tradisional jepang populer」dalam bahasa Jepang adalah…?",
+      "options": [
+        "クラシック",
+        "文芸（ぶんげい）",
+        "演歌（えんか）",
+        "戦争（せんそう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "演歌（えんか） berarti lagu tradisional jepang populer."
+    },
+    {
+      "id": 57,
+      "question": "「Drama musikal」dalam bahasa Jepang adalah…?",
+      "options": [
+        "早く（はやく）",
+        "ジャズ",
+        "クラシック",
+        "ミュージカル"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ミュージカル berarti drama musikal."
+    },
+    {
+      "id": 58,
+      "question": "「Opera」dalam bahasa Jepang adalah…?",
+      "options": [
+        "妻（つま）",
+        "約束（やくそく）",
+        "オペラ",
+        "ひらがな"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "オペラ berarti opera."
+    },
+    {
+      "id": 59,
+      "question": "「Film horor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ホラー",
+        "ローマじ",
+        "コンサート",
+        "貸してください（かしてください）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ホラー berarti film horor."
+    },
+    {
+      "id": 60,
+      "question": "「Film kartun, animasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "妻（つま）",
+        "アニメ",
+        "アルバイト",
+        "ロック"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "アニメ berarti film kartun, animasi."
+    },
+    {
+      "id": 61,
+      "question": "「Film dokumentasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "漢字（かんじ）",
+        "用事（ようじ）",
+        "ドキュメンタリー",
+        "たくさん"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ドキュメンタリー berarti film dokumentasi."
+    },
+    {
+      "id": 62,
+      "question": "「Film percintaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "恋愛（れんあい）",
+        "また今度お願いします（またこんどおねがいします）",
+        "柔道（じゅうどう）",
+        "スキー"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "恋愛（れんあい） berarti film percintaan."
+    },
+    {
+      "id": 63,
+      "question": "「Film misteri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "文芸（ぶんげい）",
+        "ミステリー",
+        "～から",
+        "民謡（みんよう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ミステリー berarti film misteri."
+    },
+    {
+      "id": 64,
+      "question": "「Film kesusastraan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "字（じ）",
+        "奥さん（おくさん）",
+        "バレーボール",
+        "文芸（ぶんげい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "文芸（ぶんげい） berarti film kesusastraan."
+    },
+    {
+      "id": 65,
+      "question": "「Film peperangan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "戦争（せんそう）",
+        "柔道（じゅうどう）",
+        "ポップス",
+        "ジャズ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "戦争（せんそう） berarti film peperangan."
+    },
+    {
+      "id": 66,
+      "question": "「Film action」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ミュージカル",
+        "～から",
+        "アクション",
+        "嫌いな（きらい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "アクション berarti film action."
+    },
+    {
+      "id": 67,
+      "question": "「Film komedi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "上手な（じょうず）",
+        "喜劇（きげき）",
+        "音楽（おんがく）",
+        "また今度お願いします（またこんどおねがいします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "喜劇（きげき） berarti film komedi."
+    },
+    {
+      "id": 68,
+      "question": "「Softball」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ソフトボール",
+        "料理（りょうり）",
+        "絵（え）",
+        "旅行（りょこう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ソフトボール berarti softball."
+    },
+    {
+      "id": 69,
+      "question": "「Sepak bola」dalam bahasa Jepang adalah…?",
+      "options": [
+        "サッカー",
+        "クラシック",
+        "分かります（わかります）",
+        "バレーボール"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "サッカー berarti sepak bola."
+    },
+    {
+      "id": 70,
+      "question": "「Rugby」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ラグビー",
+        "歌舞伎（かぶき）",
+        "ホラー",
+        "いいですよ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ラグビー berarti rugby."
+    },
+    {
+      "id": 71,
+      "question": "「Voli」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バレーボール",
+        "全然（ぜんぜん）",
+        "水泳（すいえい）",
+        "戦争（せんそう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "バレーボール berarti voli."
+    },
+    {
+      "id": 72,
+      "question": "「Tenis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "妻（つま）",
+        "下手な（へた）",
+        "テニス",
+        "ポップス"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "テニス berarti tenis."
+    },
+    {
+      "id": 73,
+      "question": "「Bowling」dalam bahasa Jepang adalah…?",
+      "options": [
+        "少し（すこし）",
+        "料理（りょうり）",
+        "ボウリング",
+        "野球（やきゅう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ボウリング berarti bowling."
+    },
+    {
+      "id": 74,
+      "question": "「Sky」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スキー",
+        "相撲（すもう）",
+        "ジャズ",
+        "柔道（じゅうどう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "スキー berarti sky."
+    },
+    {
+      "id": 75,
+      "question": "「Skate」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ひらがな",
+        "アクション",
+        "スケート",
+        "子供（こども）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "スケート berarti skate."
+    },
+    {
+      "id": 76,
+      "question": "「Pingpong」dalam bahasa Jepang adalah…?",
+      "options": [
+        "野球（やきゅう）",
+        "卓球（たっきゅう）",
+        "下手な（へた）",
+        "ジャズ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "卓球（たっきゅう） berarti pingpong."
+    },
+    {
+      "id": 77,
+      "question": "「Sumo」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ドキュメンタリー",
+        "子供（こども）",
+        "相撲（すもう）",
+        "卓球（たっきゅう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "相撲（すもう） berarti sumo."
+    },
+    {
+      "id": 78,
+      "question": "「Judo」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いいですよ",
+        "奥さん（おくさん）",
+        "柔道（じゅうどう）",
+        "サッカー"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "柔道（じゅうどう） berarti judo."
+    },
+    {
+      "id": 79,
+      "question": "「Kendo」dalam bahasa Jepang adalah…?",
+      "options": [
+        "剣道（けんどう）",
+        "～ちょっと",
+        "かたかな",
+        "柔道（じゅうどう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "剣道（けんどう） berarti kendo."
+    },
+    {
+      "id": 80,
+      "question": "「Renang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "貸してください（かしてください）",
+        "ローマじ",
+        "水泳（すいえい）",
+        "だめですか"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "水泳（すいえい） berarti renang."
+    }
+  ]
+}

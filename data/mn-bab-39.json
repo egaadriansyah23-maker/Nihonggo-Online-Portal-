@@ -1,0 +1,699 @@
+{
+  "title": "Bab 39 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 39 (PDF)",
+  "totalQuestions": 53,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Menjawab (pertanyaan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "わくわくする",
+        "死にます（しにます）",
+        "答えます（こたえます）",
+        "通ります（とおります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "答えます（こたえます） berarti menjawab (pertanyaan)."
+    },
+    {
+      "id": 2,
+      "question": "「Roboh, tumbang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "倒れます（たおれます）",
+        "大人（おとな）",
+        "並びます（ならびます）",
+        "うっとりする"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "倒れます（たおれます） berarti roboh, tumbang."
+    },
+    {
+      "id": 3,
+      "question": "「Terbakar, dipanggang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "焼けます（やけます）",
+        "成人式（せいじんしき）",
+        "邪魔な（じゃまな）",
+        "うっとりする"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "焼けます（やけます） berarti terbakar, dipanggang."
+    },
+    {
+      "id": 4,
+      "question": "「Lewat (jalan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "がっかりします",
+        "通ります（とおります）",
+        "遅刻します（ちこくします）",
+        "死にます（しにます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "通ります（とおります） berarti lewat (jalan)."
+    },
+    {
+      "id": 5,
+      "question": "「Meninggal, mati」dalam bahasa Jepang adalah…?",
+      "options": [
+        "楽しい（たのしい）",
+        "汗（あせ）",
+        "トラック",
+        "死にます（しにます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "死にます（しにます） berarti meninggal, mati."
+    },
+    {
+      "id": 6,
+      "question": "「Terkejut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "がっかりします",
+        "安心します（あんしんします）",
+        "焼けます（やけます）",
+        "びっくりします"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "びっくりします berarti terkejut."
+    },
+    {
+      "id": 7,
+      "question": "「Kecewa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "恥ずかしい（はずかしい）",
+        "～号室（～ごうしつ）",
+        "並びます（ならびます）",
+        "がっかりします"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "がっかりします berarti kecewa."
+    },
+    {
+      "id": 8,
+      "question": "「Bersenang hati, merasa lega」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～号室（～ごうしつ）",
+        "安心します（あんしんします）",
+        "ぶつかります",
+        "離婚します（りこんします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "安心します（あんしんします） berarti bersenang hati, merasa lega."
+    },
+    {
+      "id": 9,
+      "question": "「Terlambat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "遅刻します（ちこくします）",
+        "大勢（おおぜい）",
+        "邪魔な（じゃまな）",
+        "けんかします"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "遅刻します（ちこくします） berarti terlambat."
+    },
+    {
+      "id": 10,
+      "question": "「Pulang sebelum waktunya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "早退します（そうたいします）",
+        "伺います（うかがいます）",
+        "複雑な（ふくざつな）",
+        "ぶつかります"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "早退します（そうたいします） berarti pulang sebelum waktunya."
+    },
+    {
+      "id": 11,
+      "question": "「Bercerai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うれしい",
+        "お疲れさまでした（おつかれさまでした）",
+        "離婚します（りこんします）",
+        "フロント"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "離婚します（りこんします） berarti bercerai."
+    },
+    {
+      "id": 12,
+      "question": "「Bertengkar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "けんかします",
+        "汗（あせ）",
+        "楽しい（たのしい）",
+        "悲しい（かなしい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "けんかします berarti bertengkar."
+    },
+    {
+      "id": 13,
+      "question": "「Rumit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "火事（かじ）",
+        "複雑な（ふくざつな）",
+        "西洋化します（せいようかします）",
+        "電話代（でんわだい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "複雑な（ふくざつな） berarti rumit."
+    },
+    {
+      "id": 14,
+      "question": "「Gangguan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "汚い（きたない）",
+        "邪魔な（じゃまな）",
+        "途中（とちゅう）",
+        "安心します（あんしんします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "邪魔な（じゃまな） berarti gangguan."
+    },
+    {
+      "id": 15,
+      "question": "「Kotor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "合います（あいます）",
+        "電話代（でんわだい）",
+        "汚い（きたない）",
+        "西洋化します（せいようかします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "汚い（きたない） berarti kotor."
+    },
+    {
+      "id": 16,
+      "question": "「Senang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "安心します（あんしんします）",
+        "～号室（～ごうしつ）",
+        "うれしい",
+        "どきどきする"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "うれしい berarti senang."
+    },
+    {
+      "id": 17,
+      "question": "「Sedih」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ぶつかります",
+        "悲しい（かなしい）",
+        "がっかりします",
+        "タオル"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "悲しい（かなしい） berarti sedih."
+    },
+    {
+      "id": 18,
+      "question": "「Malu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "死にます（しにます）",
+        "並びます（ならびます）",
+        "恥ずかしい（はずかしい）",
+        "通ります（とおります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "恥ずかしい（はずかしい） berarti malu."
+    },
+    {
+      "id": 19,
+      "question": "「Gampe bumi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "早退します（そうたいします）",
+        "うっとりする",
+        "答えます（こたえます）",
+        "地震（じしん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "地震（じしん） berarti gampe bumi."
+    },
+    {
+      "id": 20,
+      "question": "「Topan, taifun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "台風（たいふう）",
+        "通ります（とおります）",
+        "びっくりします",
+        "ぶつかります"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "台風（たいふう） berarti topan, taifun."
+    },
+    {
+      "id": 21,
+      "question": "「Kebakaran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うれしい",
+        "火事（かじ）",
+        "倒れます（たおれます）",
+        "わくわくする"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "火事（かじ） berarti kebakaran."
+    },
+    {
+      "id": 22,
+      "question": "「Kecelakaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "通ります（とおります）",
+        "事故（じこ）",
+        "わくわくする",
+        "洋服（ようふく）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "事故（じこ） berarti kecelakaan."
+    },
+    {
+      "id": 23,
+      "question": "「Pertemuan pertama perjodohan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お見合い（おみあい）",
+        "死にます（しにます）",
+        "答えます（こたえます）",
+        "伺います（うかがいます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お見合い（おみあい） berarti pertemuan pertama perjodohan."
+    },
+    {
+      "id": 24,
+      "question": "「Rekening telepon, biaya telepon」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気持ち（きもち）",
+        "けんかします",
+        "うれしい",
+        "電話代（でんわだい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "電話代（でんわだい） berarti rekening telepon, biaya telepon."
+    },
+    {
+      "id": 25,
+      "question": "「Rekening, ongkos, tarif, sewa, biaya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "答えます（こたえます）",
+        "～代（～だい）",
+        "びっくりします",
+        "ぶつかります"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～代（～だい） berarti rekening, ongkos, tarif, sewa, biaya."
+    },
+    {
+      "id": 26,
+      "question": "「Bagian resepsionis di hotel」dalam bahasa Jepang adalah…?",
+      "options": [
+        "寂しい（さびしい）",
+        "フロント",
+        "成人式（せいじんしき）",
+        "うれしい"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "フロント berarti bagian resepsionis di hotel."
+    },
+    {
+      "id": 27,
+      "question": "「Nomor kamar -」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～号室（～ごうしつ）",
+        "電話代（でんわだい）",
+        "複雑な（ふくざつな）",
+        "けんかします"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "～号室（～ごうしつ） berarti nomor kamar -."
+    },
+    {
+      "id": 28,
+      "question": "「Keringat (berkeringat)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "安心します（あんしんします）",
+        "火事（かじ）",
+        "トラック",
+        "汗（あせ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "汗（あせ） berarti keringat (berkeringat)."
+    },
+    {
+      "id": 29,
+      "question": "「Handuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "洋服（ようふく）",
+        "タオル",
+        "今では（いまでは）",
+        "お疲れさまでした（おつかれさまでした）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "タオル berarti handuk."
+    },
+    {
+      "id": 30,
+      "question": "「Sabun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "タオル",
+        "うらやましい",
+        "うれしい",
+        "せっけん"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "せっけん berarti sabun."
+    },
+    {
+      "id": 31,
+      "question": "「Banyak orang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "懐かしい（なつかしい）",
+        "うれしい",
+        "台風（たいふう）",
+        "大勢（おおぜい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "大勢（おおぜい） berarti banyak orang."
+    },
+    {
+      "id": 32,
+      "question": "「Terima kasih atas kerjasamanya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "事故（じこ）",
+        "お疲れさまでした（おつかれさまでした）",
+        "トラック",
+        "倒れます（たおれます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "お疲れさまでした（おつかれさまでした） berarti terima kasih atas kerjasamanya."
+    },
+    {
+      "id": 33,
+      "question": "「Saya akan datang (bentuk hormat いきます)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "電話代（でんわだい）",
+        "伺います（うかがいます）",
+        "今では（いまでは）",
+        "悲しい（かなしい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "伺います（うかがいます） berarti saya akan datang (bentuk hormat いきます)."
+    },
+    {
+      "id": 34,
+      "question": "「Ditengah perjalanan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "わくわくする",
+        "楽しい（たのしい）",
+        "途中（とちゅう）",
+        "火事（かじ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "途中（とちゅう） berarti ditengah perjalanan."
+    },
+    {
+      "id": 35,
+      "question": "「Truk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "けんかします",
+        "並びます（ならびます）",
+        "通ります（とおります）",
+        "トラック"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "トラック berarti truk."
+    },
+    {
+      "id": 36,
+      "question": "「Bertubrukan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "伺います（うかがいます）",
+        "ぶつかります",
+        "火事（かじ）",
+        "今では（いまでは）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ぶつかります berarti bertubrukan."
+    },
+    {
+      "id": 37,
+      "question": "「Antre」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うっとりする",
+        "並びます（ならびます）",
+        "事故（じこ）",
+        "懐かしい（なつかしい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "並びます（ならびます） berarti antre."
+    },
+    {
+      "id": 38,
+      "question": "「Orang dewasa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "大人（おとな）",
+        "安心します（あんしんします）",
+        "うっとりする",
+        "けんかします"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "大人（おとな） berarti orang dewasa."
+    },
+    {
+      "id": 39,
+      "question": "「Pakaian ala barat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "洋服（ようふく）",
+        "わくわくする",
+        "懐かしい（なつかしい）",
+        "汚い（きたない）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "洋服（ようふく） berarti pakaian ala barat."
+    },
+    {
+      "id": 40,
+      "question": "「Westernisasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "西洋化します（せいようかします）",
+        "事故（じこ）",
+        "早退します（そうたいします）",
+        "いらいらする"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "西洋化します（せいようかします） berarti westernisasi."
+    },
+    {
+      "id": 41,
+      "question": "「Cocok, sesuai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "複雑な（ふくざつな）",
+        "いらいらする",
+        "邪魔な（じゃまな）",
+        "合います（あいます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "合います（あいます） berarti cocok, sesuai."
+    },
+    {
+      "id": 42,
+      "question": "「Sekarang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "事故（じこ）",
+        "合います（あいます）",
+        "離婚します（りこんします）",
+        "今では（いまでは）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "今では（いまでは） berarti sekarang."
+    },
+    {
+      "id": 43,
+      "question": "「Upacara hari dewasa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "フロント",
+        "火事（かじ）",
+        "成人式（せいじんしき）",
+        "うらやましい"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "成人式（せいじんしき） berarti upacara hari dewasa."
+    },
+    {
+      "id": 44,
+      "question": "「Perasaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気持ち（きもち）",
+        "懐かしい（なつかしい）",
+        "いらいらする",
+        "悲しい（かなしい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "気持ち（きもち） berarti perasaan."
+    },
+    {
+      "id": 45,
+      "question": "「Senang, gembira」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うっとりする",
+        "離婚します（りこんします）",
+        "楽しい（たのしい）",
+        "汚い（きたない）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "楽しい（たのしい） berarti senang, gembira."
+    },
+    {
+      "id": 46,
+      "question": "「Kesepian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～号室（～ごうしつ）",
+        "けんかします",
+        "お疲れさまでした（おつかれさまでした）",
+        "寂しい（さびしい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "寂しい（さびしい） berarti kesepian."
+    },
+    {
+      "id": 47,
+      "question": "「Iri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "わくわくする",
+        "伺います（うかがいます）",
+        "火事（かじ）",
+        "うらやましい"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "うらやましい berarti iri."
+    },
+    {
+      "id": 48,
+      "question": "「Rindu,kangen」dalam bahasa Jepang adalah…?",
+      "options": [
+        "通ります（とおります）",
+        "離婚します（りこんします）",
+        "懐かしい（なつかしい）",
+        "事故（じこ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "懐かしい（なつかしい） berarti rindu,kangen."
+    },
+    {
+      "id": 49,
+      "question": "「Terpesona」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うっとりする",
+        "離婚します（りこんします）",
+        "うらやましい",
+        "焼けます（やけます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "うっとりする berarti terpesona."
+    },
+    {
+      "id": 50,
+      "question": "「Gelisah, kesal」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いらいらする",
+        "うっとりする",
+        "お見合い（おみあい）",
+        "どきどきする"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "いらいらする berarti gelisah, kesal."
+    },
+    {
+      "id": 51,
+      "question": "「Berdebar-debar, dag dig dug」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どきどきする",
+        "早退します（そうたいします）",
+        "合います（あいます）",
+        "台風（たいふう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "どきどきする berarti berdebar-debar, dag dig dug."
+    },
+    {
+      "id": 52,
+      "question": "「Hati berdebar-debar dan merasa khawatir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "はらはらする",
+        "～代（～だい）",
+        "フロント",
+        "早退します（そうたいします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "はらはらする berarti hati berdebar-debar dan merasa khawatir."
+    },
+    {
+      "id": 53,
+      "question": "「Tidak sabar menunggu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "焼けます（やけます）",
+        "わくわくする",
+        "早退します（そうたいします）",
+        "安心します（あんしんします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "わくわくする berarti tidak sabar menunggu."
+    }
+  ]
+}

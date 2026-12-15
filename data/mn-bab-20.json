@@ -1,0 +1,296 @@
+{
+  "title": "Bab 20 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 20 (PDF)",
+  "totalQuestions": 22,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Memerlukan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ことば",
+        "要ります（いります）",
+        "調べます（しらべます）",
+        "修理します（しゅうりします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "要ります（いります） berarti memerlukan."
+    },
+    {
+      "id": 2,
+      "question": "「Memeriksa,meneliti,mengecek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うん",
+        "あっち",
+        "調べます（しらべます）",
+        "みんなで"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "調べます（しらべます） berarti memeriksa,meneliti,mengecek."
+    },
+    {
+      "id": 3,
+      "question": "「Memperbaiki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おわり",
+        "要ります（いります）",
+        "僕（ぼく）",
+        "修理します（しゅうりします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "修理します（しゅうりします） berarti memperbaiki."
+    },
+    {
+      "id": 4,
+      "question": "「Aku」dalam bahasa Jepang adalah…?",
+      "options": [
+        "僕（ぼく）",
+        "調べます（しらべます）",
+        "そっち",
+        "要ります（いります）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "僕（ぼく） berarti aku."
+    },
+    {
+      "id": 5,
+      "question": "「Kamu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "よかったら",
+        "着物（きもの）",
+        "君（きみ）",
+        "うん"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "君（きみ） berarti kamu."
+    },
+    {
+      "id": 6,
+      "question": "「Saudara~」dalam bahasa Jepang adalah…?",
+      "options": [
+        "修理します（しゅうりします）",
+        "おわり",
+        "～君（～くん）",
+        "ビザ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～君（～くん） berarti saudara~."
+    },
+    {
+      "id": 7,
+      "question": "「Ya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "はじめ",
+        "～けど",
+        "うん",
+        "おわり"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "うん berarti ya."
+    },
+    {
+      "id": 8,
+      "question": "「Tidak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いろいろ",
+        "ことば",
+        "ううん",
+        "みんなで"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ううん berarti tidak."
+    },
+    {
+      "id": 9,
+      "question": "「Kata, kosakata,bahasa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ことば",
+        "みんなで",
+        "～けど",
+        "ううん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ことば berarti kata, kosakata,bahasa."
+    },
+    {
+      "id": 10,
+      "question": "「Kimono」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あっち",
+        "～君（～くん）",
+        "着物（きもの）",
+        "調べます（しらべます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "着物（きもの） berarti kimono."
+    },
+    {
+      "id": 11,
+      "question": "「Visa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "君（きみ）",
+        "おわり",
+        "調べます（しらべます）",
+        "ビザ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ビザ berarti visa."
+    },
+    {
+      "id": 12,
+      "question": "「Awal, mula-mula」dalam bahasa Jepang adalah…?",
+      "options": [
+        "はじめ",
+        "いろいろ",
+        "要ります（いります）",
+        "おわり"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "はじめ berarti awal, mula-mula."
+    },
+    {
+      "id": 13,
+      "question": "「Akhir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どっち",
+        "修理します（しゅうりします）",
+        "いろいろ",
+        "おわり"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "おわり berarti akhir."
+    },
+    {
+      "id": 14,
+      "question": "「Sini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あっち",
+        "どっち",
+        "こっち",
+        "うん"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "こっち berarti sini."
+    },
+    {
+      "id": 15,
+      "question": "「Situ」dalam bahasa Jepang adalah…?",
+      "options": [
+        "そっち",
+        "着物（きもの）",
+        "僕（ぼく）",
+        "うん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "そっち berarti situ."
+    },
+    {
+      "id": 16,
+      "question": "「Sana」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～けど",
+        "おなかがいっぱいです",
+        "あっち",
+        "修理します（しゅうりします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "あっち berarti sana."
+    },
+    {
+      "id": 17,
+      "question": "「mana」dalam bahasa Jepang adalah…?",
+      "options": [
+        "こっち",
+        "～君（～くん）",
+        "どっち",
+        "要ります（いります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "どっち berarti mana."
+    },
+    {
+      "id": 18,
+      "question": "「Kita semua」dalam bahasa Jepang adalah…?",
+      "options": [
+        "よかったら",
+        "あっち",
+        "いろいろ",
+        "みんなで"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "みんなで berarti kita semua."
+    },
+    {
+      "id": 19,
+      "question": "「Tetapi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ことば",
+        "みんなで",
+        "いろいろ",
+        "～けど"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "～けど berarti tetapi."
+    },
+    {
+      "id": 20,
+      "question": "「Kenyang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～君（～くん）",
+        "うん",
+        "おなかがいっぱいです",
+        "要ります（いります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おなかがいっぱいです berarti kenyang."
+    },
+    {
+      "id": 21,
+      "question": "「Kalau mau, kalau suka」dalam bahasa Jepang adalah…?",
+      "options": [
+        "こっち",
+        "～君（～くん）",
+        "ことば",
+        "よかったら"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "よかったら berarti kalau mau, kalau suka."
+    },
+    {
+      "id": 22,
+      "question": "「Macam-macam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "君（きみ）",
+        "いろいろ",
+        "調べます（しらべます）",
+        "～君（～くん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "いろいろ berarti macam-macam."
+    }
+  ]
+}

@@ -1,0 +1,1180 @@
+{
+  "title": "Bab 6 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 6 (PDF)",
+  "totalQuestions": 90,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Makan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "食べます（たべます）",
+        "飲みます（のみます）",
+        "卵（たまご）",
+        "まめ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "食べます（たべます） berarti makan."
+    },
+    {
+      "id": 2,
+      "question": "「Minum」dalam bahasa Jepang adalah…?",
+      "options": [
+        "まぐろ",
+        "飲みます（のみます）",
+        "聞きます（ききます）",
+        "卵（たまご）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "飲みます（のみます） berarti minum."
+    },
+    {
+      "id": 3,
+      "question": "「Menghisap / merokok」dalam bahasa Jepang adalah…?",
+      "options": [
+        "もも",
+        "吸います（すいます）",
+        "まめ",
+        "だいこん"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "吸います（すいます） berarti menghisap / merokok."
+    },
+    {
+      "id": 4,
+      "question": "「Melihat / menonton」dalam bahasa Jepang adalah…?",
+      "options": [
+        "見ます（みます）",
+        "卵（たまご）",
+        "昼ご飯（ひるごはん）",
+        "パン"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "見ます（みます） berarti melihat / menonton."
+    },
+    {
+      "id": 5,
+      "question": "「Mendengar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "キャベツ",
+        "なす",
+        "野菜（やさい）",
+        "聞きます（ききます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "聞きます（ききます） berarti mendengar."
+    },
+    {
+      "id": 6,
+      "question": "「Membaca」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いか",
+        "読みます（よみます）",
+        "たら",
+        "宿題（しゅくだい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "読みます（よみます） berarti membaca."
+    },
+    {
+      "id": 7,
+      "question": "「Menulis / menggambar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "見ます（みます）",
+        "とりにく",
+        "吸います（すいます）",
+        "書きます（かきます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "書きます（かきます） berarti menulis / menggambar."
+    },
+    {
+      "id": 8,
+      "question": "「Membeli」dalam bahasa Jepang adalah…?",
+      "options": [
+        "買います（かいます）",
+        "いつも",
+        "すいか",
+        "晩ご飯（ばんごはん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "買います（かいます） berarti membeli."
+    },
+    {
+      "id": 9,
+      "question": "「Mengambi (foto) / memotret」dalam bahasa Jepang adalah…?",
+      "options": [
+        "朝ご飯（あさごはん）",
+        "撮ります（とります）",
+        "肉（にく）",
+        "吸います（すいます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "撮ります（とります） berarti mengambi (foto) / memotret."
+    },
+    {
+      "id": 10,
+      "question": "「Melakukan / mengerjakan / berbuat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "します",
+        "時々（ときどき）",
+        "キャベツ",
+        "だいこん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "します berarti melakukan / mengerjakan / berbuat."
+    },
+    {
+      "id": 11,
+      "question": "「Bertemu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会います（あいます）",
+        "ちょっと",
+        "もも",
+        "さば"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "会います（あいます） berarti bertemu."
+    },
+    {
+      "id": 12,
+      "question": "「Nasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ご飯（ごはん）",
+        "さけ",
+        "だいこん",
+        "いわし"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ご飯（ごはん） berarti nasi."
+    },
+    {
+      "id": 13,
+      "question": "「Makan pagi / sarapan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "朝ご飯（あさごはん）",
+        "ハム",
+        "レポート",
+        "たまねぎ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "朝ご飯（あさごはん） berarti makan pagi / sarapan."
+    },
+    {
+      "id": 14,
+      "question": "「Makan siang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "りんご",
+        "昼ご飯（ひるごはん）",
+        "レタス",
+        "飲みます（のみます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "昼ご飯（ひるごはん） berarti makan siang."
+    },
+    {
+      "id": 15,
+      "question": "「Makan malam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お酒（おさけ）",
+        "ちょっと",
+        "晩ご飯（ばんごはん）",
+        "キャベツ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "晩ご飯（ばんごはん） berarti makan malam."
+    },
+    {
+      "id": 16,
+      "question": "「Roti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "さんま",
+        "テニス",
+        "なし",
+        "パン"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "パン berarti roti."
+    },
+    {
+      "id": 17,
+      "question": "「Telur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "卵（たまご）",
+        "じゃがいも",
+        "サッカー",
+        "ぶたにく"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "卵（たまご） berarti telur."
+    },
+    {
+      "id": 18,
+      "question": "「Daging」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ぶどう",
+        "こめ",
+        "はくさい",
+        "肉（にく）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "肉（にく） berarti daging."
+    },
+    {
+      "id": 19,
+      "question": "「Ikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パン",
+        "ええ",
+        "魚（さかな）",
+        "紅茶（こうちゃ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "魚（さかな） berarti ikan."
+    },
+    {
+      "id": 20,
+      "question": "「Sayuran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "果物（くだもの）",
+        "飲みます（のみます）",
+        "野菜（やさい）",
+        "庭（にわ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "野菜（やさい） berarti sayuran."
+    },
+    {
+      "id": 21,
+      "question": "「Buah-buahan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お酒（おさけ）",
+        "ハム",
+        "いわし",
+        "果物（くだもの）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "果物（くだもの） berarti buah-buahan."
+    },
+    {
+      "id": 22,
+      "question": "「Air」dalam bahasa Jepang adalah…?",
+      "options": [
+        "水（みず）",
+        "宿題（しゅくだい）",
+        "書きます（かきます）",
+        "吸います（すいます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "水（みず） berarti air."
+    },
+    {
+      "id": 23,
+      "question": "「Teh jepang / teh hijau」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お茶（おちゃ）",
+        "買います（かいます）",
+        "ハム",
+        "宿題（しゅくだい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お茶（おちゃ） berarti teh jepang / teh hijau."
+    },
+    {
+      "id": 24,
+      "question": "「Teh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "聞きます（ききます）",
+        "たばこ",
+        "紅茶（こうちゃ）",
+        "まめ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "紅茶（こうちゃ） berarti teh."
+    },
+    {
+      "id": 25,
+      "question": "「Susu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "すいか",
+        "牛乳（ぎゅうにゅう）",
+        "肉（にく）",
+        "何（なに）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "牛乳（ぎゅうにゅう） berarti susu."
+    },
+    {
+      "id": 26,
+      "question": "「Jus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会います（あいます）",
+        "いっしょに",
+        "ジュース",
+        "ビデオ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ジュース berarti jus."
+    },
+    {
+      "id": 27,
+      "question": "「Bir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ビール",
+        "トマト",
+        "吸います（すいます）",
+        "えび"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ビール berarti bir."
+    },
+    {
+      "id": 28,
+      "question": "「Minuman keras」dalam bahasa Jepang adalah…?",
+      "options": [
+        "サッカー",
+        "野菜（やさい）",
+        "とりにく",
+        "お酒（おさけ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お酒（おさけ） berarti minuman keras."
+    },
+    {
+      "id": 29,
+      "question": "「Rokok」dalam bahasa Jepang adalah…?",
+      "options": [
+        "買います（かいます）",
+        "たばこ",
+        "かき",
+        "手紙（てがみ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "たばこ berarti rokok."
+    },
+    {
+      "id": 30,
+      "question": "「Surat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ハム",
+        "手紙（てがみ）",
+        "お酒（おさけ）",
+        "まぐろ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "手紙（てがみ） berarti surat."
+    },
+    {
+      "id": 31,
+      "question": "「Laporan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "牛乳（ぎゅうにゅう）",
+        "レポート",
+        "たい",
+        "分かりました（わかりました）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "レポート berarti laporan."
+    },
+    {
+      "id": 32,
+      "question": "「Foto」dalam bahasa Jepang adalah…?",
+      "options": [
+        "昼ご飯（ひるごはん）",
+        "ハム",
+        "写真（しゃしん）",
+        "こめ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "写真（しゃしん） berarti foto."
+    },
+    {
+      "id": 33,
+      "question": "「Kaset video」dalam bahasa Jepang adalah…?",
+      "options": [
+        "レポート",
+        "店（みせ）",
+        "ビデオ",
+        "写真（しゃしん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ビデオ berarti kaset video."
+    },
+    {
+      "id": 34,
+      "question": "「Toko」dalam bahasa Jepang adalah…?",
+      "options": [
+        "店（みせ）",
+        "にんじん",
+        "魚（さかな）",
+        "はくさい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "店（みせ） berarti toko."
+    },
+    {
+      "id": 35,
+      "question": "「Halaman」dalam bahasa Jepang adalah…?",
+      "options": [
+        "庭（にわ）",
+        "ほうれんそう",
+        "みかん",
+        "かき"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "庭（にわ） berarti halaman."
+    },
+    {
+      "id": 36,
+      "question": "「Pekerjaan rumah / PR」dalam bahasa Jepang adalah…?",
+      "options": [
+        "見ます（みます）",
+        "宿題（しゅくだい）",
+        "いつも",
+        "聞きます（ききます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "宿題（しゅくだい） berarti pekerjaan rumah / pr."
+    },
+    {
+      "id": 37,
+      "question": "「Tenis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ぎゅうにく",
+        "さば",
+        "テニス",
+        "きゅうり"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "テニス berarti tenis."
+    },
+    {
+      "id": 38,
+      "question": "「Sepak bola」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ぶたにく",
+        "サッカー",
+        "きゅうり",
+        "果物（くだもの）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "サッカー berarti sepak bola."
+    },
+    {
+      "id": 39,
+      "question": "「Hanami (menikmati bunga sakura)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "野菜（やさい）",
+        "テニス",
+        "花見（はなみ）",
+        "いわし"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "花見（はなみ） berarti hanami (menikmati bunga sakura)."
+    },
+    {
+      "id": 40,
+      "question": "「Apa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いいですね",
+        "何（なに）",
+        "バナナ",
+        "牛乳（ぎゅうにゅう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "何（なに） berarti apa."
+    },
+    {
+      "id": 41,
+      "question": "「Bersama-sama」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いっしょに",
+        "ねぎ",
+        "晩ご飯（ばんごはん）",
+        "牛乳（ぎゅうにゅう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "いっしょに berarti bersama-sama."
+    },
+    {
+      "id": 42,
+      "question": "「Sebentar / sedikit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ソーセージ",
+        "すいか",
+        "ちょっと",
+        "えび"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ちょっと berarti sebentar / sedikit."
+    },
+    {
+      "id": 43,
+      "question": "「Selalu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "分かりました（わかりました）",
+        "なし",
+        "いつも",
+        "読みます（よみます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "いつも berarti selalu."
+    },
+    {
+      "id": 44,
+      "question": "「Kadang-kadang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "時々（ときどき）",
+        "晩ご飯（ばんごはん）",
+        "バナナ",
+        "すいか"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "時々（ときどき） berarti kadang-kadang."
+    },
+    {
+      "id": 45,
+      "question": "「Setelah itu / kemudian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いか",
+        "ちょっと",
+        "それから",
+        "きゅうり"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "それから berarti setelah itu / kemudian."
+    },
+    {
+      "id": 46,
+      "question": "「Ya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "飲みます（のみます）",
+        "魚（さかな）",
+        "さば",
+        "ええ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ええ berarti ya."
+    },
+    {
+      "id": 47,
+      "question": "「Bagus ya / baik ya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "かに",
+        "肉（にく）",
+        "いいですね",
+        "さば"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "いいですね berarti bagus ya / baik ya."
+    },
+    {
+      "id": 48,
+      "question": "「Mengerti / baik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "分かりました（わかりました）",
+        "します",
+        "こめ",
+        "にんじん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "分かりました（わかりました） berarti mengerti / baik."
+    },
+    {
+      "id": 49,
+      "question": "「Ok, sampai jumpa besok」dalam bahasa Jepang adalah…?",
+      "options": [
+        "それから",
+        "水（みず）",
+        "じゃ",
+        "まめ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "じゃ berarti ok, sampai jumpa besok."
+    },
+    {
+      "id": 50,
+      "question": "「Meksiko」dalam bahasa Jepang adalah…?",
+      "options": [
+        "メキシコ",
+        "かに",
+        "ほうれんそう",
+        "写真（しゃしん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "メキシコ berarti meksiko."
+    },
+    {
+      "id": 51,
+      "question": "「Timun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "きゅうり",
+        "庭（にわ）",
+        "します",
+        "ビール"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "きゅうり berarti timun."
+    },
+    {
+      "id": 52,
+      "question": "「Tomat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "レタス",
+        "トマト",
+        "ねぎ",
+        "聞きます（ききます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "トマト berarti tomat."
+    },
+    {
+      "id": 53,
+      "question": "「Terong」dalam bahasa Jepang adalah…?",
+      "options": [
+        "こめ",
+        "えび",
+        "じゃ",
+        "なす"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "なす berarti terong."
+    },
+    {
+      "id": 54,
+      "question": "「Kacang-kacangan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "まぐろ",
+        "なし",
+        "いちご",
+        "まめ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "まめ berarti kacang-kacangan."
+    },
+    {
+      "id": 55,
+      "question": "「Kol」dalam bahasa Jepang adalah…?",
+      "options": [
+        "読みます（よみます）",
+        "みかん",
+        "キャベツ",
+        "何（なに）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "キャベツ berarti kol."
+    },
+    {
+      "id": 56,
+      "question": "「Daun bawang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ねぎ",
+        "読みます（よみます）",
+        "分かりました（わかりました）",
+        "紅茶（こうちゃ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ねぎ berarti daun bawang."
+    },
+    {
+      "id": 57,
+      "question": "「Sawi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "とりにく",
+        "はくさい",
+        "ちょっと",
+        "ご飯（ごはん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "はくさい berarti sawi."
+    },
+    {
+      "id": 58,
+      "question": "「Bayam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ほうれんそう",
+        "魚（さかな）",
+        "牛乳（ぎゅうにゅう）",
+        "いちご"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ほうれんそう berarti bayam."
+    },
+    {
+      "id": 59,
+      "question": "「Letas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ほうれんそう",
+        "レタス",
+        "たまねぎ",
+        "まめ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "レタス berarti letas."
+    },
+    {
+      "id": 60,
+      "question": "「Kentang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "じゃがいも",
+        "まぐろ",
+        "りんご",
+        "花見（はなみ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "じゃがいも berarti kentang."
+    },
+    {
+      "id": 61,
+      "question": "「Lobak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "だいこん",
+        "いっしょに",
+        "朝ご飯（あさごはん）",
+        "バナナ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "だいこん berarti lobak."
+    },
+    {
+      "id": 62,
+      "question": "「Bawang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "さば",
+        "宿題（しゅくだい）",
+        "分かりました（わかりました）",
+        "たまねぎ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "たまねぎ berarti bawang."
+    },
+    {
+      "id": 63,
+      "question": "「Wortel」dalam bahasa Jepang adalah…?",
+      "options": [
+        "にんじん",
+        "かき",
+        "じゃがいも",
+        "果物（くだもの）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "にんじん berarti wortel."
+    },
+    {
+      "id": 64,
+      "question": "「Stroberi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パン",
+        "バナナ",
+        "りんご",
+        "いちご"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "いちご berarti stroberi."
+    },
+    {
+      "id": 65,
+      "question": "「Buah peach」dalam bahasa Jepang adalah…?",
+      "options": [
+        "みかん",
+        "書きます（かきます）",
+        "もも",
+        "りんご"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "もも berarti buah peach."
+    },
+    {
+      "id": 66,
+      "question": "「Semangka」dalam bahasa Jepang adalah…?",
+      "options": [
+        "じゃがいも",
+        "とりにく",
+        "パン",
+        "すいか"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "すいか berarti semangka."
+    },
+    {
+      "id": 67,
+      "question": "「Anggur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "晩ご飯（ばんごはん）",
+        "会います（あいます）",
+        "ぶどう",
+        "サッカー"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ぶどう berarti anggur."
+    },
+    {
+      "id": 68,
+      "question": "「Pir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "食べます（たべます）",
+        "なし",
+        "庭（にわ）",
+        "かに"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "なし berarti pir."
+    },
+    {
+      "id": 69,
+      "question": "「Kesemek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "かき",
+        "紅茶（こうちゃ）",
+        "たばこ",
+        "サッカー"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "かき berarti kesemek."
+    },
+    {
+      "id": 70,
+      "question": "「Jeruk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バナナ",
+        "なし",
+        "みかん",
+        "とりにく"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "みかん berarti jeruk."
+    },
+    {
+      "id": 71,
+      "question": "「Apel」dalam bahasa Jepang adalah…?",
+      "options": [
+        "はくさい",
+        "すいか",
+        "りんご",
+        "お酒（おさけ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "りんご berarti apel."
+    },
+    {
+      "id": 72,
+      "question": "「Pisang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "牛乳（ぎゅうにゅう）",
+        "えび",
+        "バナナ",
+        "ご飯（ごはん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "バナナ berarti pisang."
+    },
+    {
+      "id": 73,
+      "question": "「Daging sapi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "花見（はなみ）",
+        "まぐろ",
+        "ソーセージ",
+        "ぎゅうにく"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ぎゅうにく berarti daging sapi."
+    },
+    {
+      "id": 74,
+      "question": "「Daging ayam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "庭（にわ）",
+        "とりにく",
+        "いわし",
+        "レタス"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "とりにく berarti daging ayam."
+    },
+    {
+      "id": 75,
+      "question": "「Daging babi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "します",
+        "ぶたにく",
+        "書きます（かきます）",
+        "朝ご飯（あさごはん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ぶたにく berarti daging babi."
+    },
+    {
+      "id": 76,
+      "question": "「Sosis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ぎゅうにく",
+        "みかん",
+        "ソーセージ",
+        "ビール"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ソーセージ berarti sosis."
+    },
+    {
+      "id": 77,
+      "question": "「Ham」dalam bahasa Jepang adalah…?",
+      "options": [
+        "飲みます（のみます）",
+        "分かりました（わかりました）",
+        "パン",
+        "ハム"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ハム berarti ham."
+    },
+    {
+      "id": 78,
+      "question": "「Ikan mackerel」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あじ",
+        "野菜（やさい）",
+        "かに",
+        "さけ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "あじ berarti ikan mackerel."
+    },
+    {
+      "id": 79,
+      "question": "「Ikan sarden」dalam bahasa Jepang adalah…?",
+      "options": [
+        "じゃ",
+        "いわし",
+        "さんま",
+        "こめ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "いわし berarti ikan sarden."
+    },
+    {
+      "id": 80,
+      "question": "「Ikan kembung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "トマト",
+        "じゃ",
+        "さば",
+        "じゃがいも"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "さば berarti ikan kembung."
+    },
+    {
+      "id": 81,
+      "question": "「Ikan sauri pasifik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バナナ",
+        "読みます（よみます）",
+        "庭（にわ）",
+        "さんま"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "さんま berarti ikan sauri pasifik."
+    },
+    {
+      "id": 82,
+      "question": "「Ikan salmon」dalam bahasa Jepang adalah…?",
+      "options": [
+        "さけ",
+        "ええ",
+        "かき",
+        "じゃ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "さけ berarti ikan salmon."
+    },
+    {
+      "id": 83,
+      "question": "「Ikan tuna」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ぶたにく",
+        "まぐろ",
+        "魚（さかな）",
+        "こめ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "まぐろ berarti ikan tuna."
+    },
+    {
+      "id": 84,
+      "question": "「Ikan kakap」dalam bahasa Jepang adalah…?",
+      "options": [
+        "レタス",
+        "たい",
+        "手紙（てがみ）",
+        "野菜（やさい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "たい berarti ikan kakap."
+    },
+    {
+      "id": 85,
+      "question": "「Ikan gabus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "じゃがいも",
+        "たら",
+        "あじ",
+        "かに"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "たら berarti ikan gabus."
+    },
+    {
+      "id": 86,
+      "question": "「Udang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "えび",
+        "ビデオ",
+        "じゃがいも",
+        "さんま"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "えび berarti udang."
+    },
+    {
+      "id": 87,
+      "question": "「Kepiting」dalam bahasa Jepang adalah…?",
+      "options": [
+        "かに",
+        "かき",
+        "ハム",
+        "野菜（やさい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "かに berarti kepiting."
+    },
+    {
+      "id": 88,
+      "question": "「Cumi-cumi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いか",
+        "レタス",
+        "会います（あいます）",
+        "ビデオ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "いか berarti cumi-cumi."
+    },
+    {
+      "id": 89,
+      "question": "「Gurita」dalam bahasa Jepang adalah…?",
+      "options": [
+        "たこ",
+        "ハム",
+        "にんじん",
+        "水（みず）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "たこ berarti gurita."
+    },
+    {
+      "id": 90,
+      "question": "「Beras」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ちょっと",
+        "ぶどう",
+        "こめ",
+        "ほうれんそう"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "こめ berarti beras."
+    }
+  ]
+}

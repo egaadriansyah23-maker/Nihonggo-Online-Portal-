@@ -1,0 +1,842 @@
+{
+  "title": "Bab 37 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 37 (PDF)",
+  "totalQuestions": 64,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Memuji」dalam bahasa Jepang adalah…?",
+      "options": [
+        "褒めます（ほめます）",
+        "一生懸命（いっしょうけんめい）",
+        "衝突する（しょうとつする）",
+        "ねずみ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "褒めます（ほめます） berarti memuji."
+    },
+    {
+      "id": 2,
+      "question": "「Memarahi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "騒音（そうおん）",
+        "泥棒（どろぼう）",
+        "彫ります（ほります）",
+        "しかります"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "しかります berarti memarahi."
+    },
+    {
+      "id": 3,
+      "question": "「Mengajak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "泥棒（どろぼう）",
+        "彫刻（ちょうこく）",
+        "誘います（さそいます）",
+        "発明します（はつめいします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "誘います（さそいます） berarti mengajak."
+    },
+    {
+      "id": 4,
+      "question": "「Membangunkan (orang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "起こします（おこします）",
+        "世界中（せかいじゅう）",
+        "衝突する（しょうとつする）",
+        "ひく"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "起こします（おこします） berarti membangunkan (orang)."
+    },
+    {
+      "id": 5,
+      "question": "「Mengundang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "麦（むぎ）",
+        "刺す（さす）",
+        "招待します（しょうたいします）",
+        "土地（とち）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "招待します（しょうたいします） berarti mengundang."
+    },
+    {
+      "id": 6,
+      "question": "「Meminta」dalam bahasa Jepang adalah…?",
+      "options": [
+        "頼みます（たのみます）",
+        "発明します（はつめいします）",
+        "沈没する（ちんぼつする）",
+        "衝突する（しょうとつする）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "頼みます（たのみます） berarti meminta."
+    },
+    {
+      "id": 7,
+      "question": "「Memberi peringatan,memperingatkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "注意します（ちゅういします）",
+        "招待します（しょうたいします）",
+        "石油（せきゆ）",
+        "はねる"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "注意します（ちゅういします） berarti memberi peringatan,memperingatkan."
+    },
+    {
+      "id": 8,
+      "question": "「Mencuri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ハイジャックする",
+        "運ぶ（はこぶ）",
+        "とります",
+        "警官（けいかん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "とります berarti mencuri."
+    },
+    {
+      "id": 9,
+      "question": "「Menginjak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "そのあと",
+        "建築家（けんちくか）",
+        "漫画（まんが）",
+        "踏みます（ふみます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "踏みます（ふみます） berarti menginjak."
+    },
+    {
+      "id": 10,
+      "question": "「Memecahkan,merusakkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "衝突する（しょうとつする）",
+        "しかります",
+        "技術（ぎじゅつ）",
+        "壊します（こわします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "壊します（こわします） berarti memecahkan,merusakkan."
+    },
+    {
+      "id": 11,
+      "question": "「Mengotori」dalam bahasa Jepang adalah…?",
+      "options": [
+        "汚します（よごします）",
+        "しかります",
+        "ねずみ",
+        "運ぶ（はこぶ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "汚します（よごします） berarti mengotori."
+    },
+    {
+      "id": 12,
+      "question": "「Mengadakan, melangsungkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "行います（おこないます）",
+        "沈没する（ちんぼつする）",
+        "助ける（たすける）",
+        "埋め立てます（うめたてます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "行います（おこないます） berarti mengadakan, melangsungkan."
+    },
+    {
+      "id": 13,
+      "question": "「Mengekspor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "デート",
+        "招待します（しょうたいします）",
+        "麦（むぎ）",
+        "輸出します（ゆしゅつします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "輸出します（ゆしゅつします） berarti mengekspor."
+    },
+    {
+      "id": 14,
+      "question": "「Mengimpor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "起こします（おこします）",
+        "輸入します（ゆにゅうします）",
+        "建築家（けんちくか）",
+        "撃つ（うつ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "輸入します（ゆにゅうします） berarti mengimpor."
+    },
+    {
+      "id": 15,
+      "question": "「Menerjemahkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～世紀（～せいき）",
+        "壊します（こわします）",
+        "翻訳します（ほんやくします）",
+        "追突する（ついとつする）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "翻訳します（ほんやくします） berarti menerjemahkan."
+    },
+    {
+      "id": 16,
+      "question": "「Menciptakan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "そのあと",
+        "技術（ぎじゅつ）",
+        "発明します（はつめいします）",
+        "彫刻（ちょうこく）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "発明します（はつめいします） berarti menciptakan."
+    },
+    {
+      "id": 17,
+      "question": "「Menemukan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "彫ります（ほります）",
+        "発見します（はっけんします）",
+        "アクセス",
+        "～によって"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "発見します（はっけんします） berarti menemukan."
+    },
+    {
+      "id": 18,
+      "question": "「Merancang, mendesain」dalam bahasa Jepang adalah…?",
+      "options": [
+        "殺す（ころす）",
+        "建築家（けんちくか）",
+        "とります",
+        "設計します（せっけいします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "設計します（せっけいします） berarti merancang, mendesain."
+    },
+    {
+      "id": 19,
+      "question": "「Beras」dalam bahasa Jepang adalah…?",
+      "options": [
+        "米（こめ）",
+        "デート",
+        "騒音（そうおん）",
+        "～中（～じゅう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "米（こめ） berarti beras."
+    },
+    {
+      "id": 20,
+      "question": "「Gandum」dalam bahasa Jepang adalah…?",
+      "options": [
+        "麦（むぎ）",
+        "かむ",
+        "助ける（たすける）",
+        "技術（ぎじゅつ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "麦（むぎ） berarti gandum."
+    },
+    {
+      "id": 21,
+      "question": "「Minyak tanah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "石油（せきゆ）",
+        "かむ",
+        "泥棒（どろぼう）",
+        "起こします（おこします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "石油（せきゆ） berarti minyak tanah."
+    },
+    {
+      "id": 22,
+      "question": "「Bahan mentah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "沈没する（ちんぼつする）",
+        "褒めます（ほめます）",
+        "利用します（りようします）",
+        "原料（げんりょう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "原料（げんりょう） berarti bahan mentah."
+    },
+    {
+      "id": 23,
+      "question": "「Kencan,pacaran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "アクセス",
+        "眠り猫（ねむりねこ）",
+        "デート",
+        "彫ります（ほります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "デート berarti kencan,pacaran."
+    },
+    {
+      "id": 24,
+      "question": "「Pencuri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "建築家（けんちくか）",
+        "科学者（かがくしゃ）",
+        "彫刻（ちょうこく）",
+        "泥棒（どろぼう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "泥棒（どろぼう） berarti pencuri."
+    },
+    {
+      "id": 25,
+      "question": "「Polisi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "衝突する（しょうとつする）",
+        "追突する（ついとつする）",
+        "警官（けいかん）",
+        "仲間（なかま）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "警官（けいかん） berarti polisi."
+    },
+    {
+      "id": 26,
+      "question": "「Arsitek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "騒音（そうおん）",
+        "建築家（けんちくか）",
+        "ひく",
+        "衝突する（しょうとつする）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "建築家（けんちくか） berarti arsitek."
+    },
+    {
+      "id": 27,
+      "question": "「Ahli ilmu pengetahuan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "輸出します（ゆしゅつします）",
+        "米（こめ）",
+        "輸入します（ゆにゅうします）",
+        "科学者（かがくしゃ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "科学者（かがくしゃ） berarti ahli ilmu pengetahuan."
+    },
+    {
+      "id": 28,
+      "question": "「Komik, kartun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "しかります",
+        "撃つ（うつ）",
+        "漫画（まんが）",
+        "頼みます（たのみます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "漫画（まんが） berarti komik, kartun."
+    },
+    {
+      "id": 29,
+      "question": "「Seluruh dunia」dalam bahasa Jepang adalah…?",
+      "options": [
+        "漫画（まんが）",
+        "起こします（おこします）",
+        "世界中（せかいじゅう）",
+        "米（こめ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "世界中（せかいじゅう） berarti seluruh dunia."
+    },
+    {
+      "id": 30,
+      "question": "「Seluruh -」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～によって",
+        "ひく",
+        "米（こめ）",
+        "～中（～じゅう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "～中（～じゅう） berarti seluruh -."
+    },
+    {
+      "id": 31,
+      "question": "「Oleh -」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～によって",
+        "かむ",
+        "設計します（せっけいします）",
+        "騒音（そうおん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "～によって berarti oleh -."
+    },
+    {
+      "id": 32,
+      "question": "「Menimbun, menimbuni」dalam bahasa Jepang adalah…?",
+      "options": [
+        "運ぶ（はこぶ）",
+        "ハイジャックする",
+        "仲間（なかま）",
+        "埋め立てます（うめたてます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "埋め立てます（うめたてます） berarti menimbun, menimbuni."
+    },
+    {
+      "id": 33,
+      "question": "「Teknik, teknologi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "技術（ぎじゅつ）",
+        "頼みます（たのみます）",
+        "漫画（まんが）",
+        "爆発する（ばくはつする）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "技術（ぎじゅつ） berarti teknik, teknologi."
+    },
+    {
+      "id": 34,
+      "question": "「Tanah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "土地（とち）",
+        "踏みます（ふみます）",
+        "眠ります（ねむります）",
+        "そのあと"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "土地（とち） berarti tanah."
+    },
+    {
+      "id": 35,
+      "question": "「Suara bising」dalam bahasa Jepang adalah…?",
+      "options": [
+        "埋め立てます（うめたてます）",
+        "起こします（おこします）",
+        "一生懸命（いっしょうけんめい）",
+        "騒音（そうおん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "騒音（そうおん） berarti suara bising."
+    },
+    {
+      "id": 36,
+      "question": "「Memakai, memanfaatkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "褒めます（ほめます）",
+        "利用します（りようします）",
+        "発見します（はっけんします）",
+        "とります"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "利用します（りようします） berarti memakai, memanfaatkan."
+    },
+    {
+      "id": 37,
+      "question": "「Jalan masuk, akses」dalam bahasa Jepang adalah…?",
+      "options": [
+        "アクセス",
+        "デート",
+        "～によって",
+        "～中（～じゅう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "アクセス berarti jalan masuk, akses."
+    },
+    {
+      "id": 38,
+      "question": "「Abad -」dalam bahasa Jepang adalah…?",
+      "options": [
+        "土地（とち）",
+        "褒めます（ほめます）",
+        "しかります",
+        "～世紀（～せいき）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "～世紀（～せいき） berarti abad -."
+    },
+    {
+      "id": 39,
+      "question": "「Megah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "翻訳します（ほんやくします）",
+        "設計します（せっけいします）",
+        "豪華な（ごうかな）",
+        "爆発する（ばくはつする）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "豪華な（ごうかな） berarti megah."
+    },
+    {
+      "id": 40,
+      "question": "「Seni ukir, seni pahat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "とります",
+        "彫刻（ちょうこく）",
+        "豪華な（ごうかな）",
+        "建築家（けんちくか）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "彫刻（ちょうこく） berarti seni ukir, seni pahat."
+    },
+    {
+      "id": 41,
+      "question": "「Tidur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "踏みます（ふみます）",
+        "眠ります（ねむります）",
+        "仲間（なかま）",
+        "豪華な（ごうかな）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "眠ります（ねむります） berarti tidur."
+    },
+    {
+      "id": 42,
+      "question": "「Memahat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "彫ります（ほります）",
+        "誘います（さそいます）",
+        "そのあと",
+        "～によって"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "彫ります（ほります） berarti memahat."
+    },
+    {
+      "id": 43,
+      "question": "「Teman, kawan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ひく",
+        "仲間（なかま）",
+        "頼みます（たのみます）",
+        "爆発する（ばくはつする）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "仲間（なかま） berarti teman, kawan."
+    },
+    {
+      "id": 44,
+      "question": "「Sesudah itu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "刺す（さす）",
+        "～によって",
+        "そのあと",
+        "～中（～じゅう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "そのあと berarti sesudah itu."
+    },
+    {
+      "id": 45,
+      "question": "「Dengan sekuat tenaga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "刺す（さす）",
+        "注意します（ちゅういします）",
+        "一生懸命（いっしょうけんめい）",
+        "踏みます（ふみます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "一生懸命（いっしょうけんめい） berarti dengan sekuat tenaga."
+    },
+    {
+      "id": 46,
+      "question": "「Tikus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "招待します（しょうたいします）",
+        "ねずみ",
+        "石油（せきゆ）",
+        "刺す（さす）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ねずみ berarti tikus."
+    },
+    {
+      "id": 47,
+      "question": "「Seekorpun tidak ada」dalam bahasa Jepang adalah…?",
+      "options": [
+        "行います（おこないます）",
+        "技術（ぎじゅつ）",
+        "とります",
+        "一匹もいません（いっぴきもいません）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "一匹もいません（いっぴきもいません） berarti seekorpun tidak ada."
+    },
+    {
+      "id": 48,
+      "question": "「Kucing tidur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "科学者（かがくしゃ）",
+        "眠り猫（ねむりねこ）",
+        "豪華な（ごうかな）",
+        "そのあと"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "眠り猫（ねむりねこ） berarti kucing tidur."
+    },
+    {
+      "id": 49,
+      "question": "「Membunuh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "注意します（ちゅういします）",
+        "米（こめ）",
+        "殺す（ころす）",
+        "衝突する（しょうとつする）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "殺す（ころす） berarti membunuh."
+    },
+    {
+      "id": 50,
+      "question": "「Menembak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "撃つ（うつ）",
+        "騒音（そうおん）",
+        "追突する（ついとつする）",
+        "とります"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "撃つ（うつ） berarti menembak."
+    },
+    {
+      "id": 51,
+      "question": "「Menusuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "刺す（さす）",
+        "助ける（たすける）",
+        "～によって",
+        "発見します（はっけんします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "刺す（さす） berarti menusuk."
+    },
+    {
+      "id": 52,
+      "question": "「Menggigit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "かむ",
+        "輸入します（ゆにゅうします）",
+        "発明します（はつめいします）",
+        "原料（げんりょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "かむ berarti menggigit."
+    },
+    {
+      "id": 53,
+      "question": "「Menggilas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ひく",
+        "踏みます（ふみます）",
+        "建築家（けんちくか）",
+        "彫ります（ほります）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ひく berarti menggilas."
+    },
+    {
+      "id": 54,
+      "question": "「Menabrak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "はねる",
+        "米（こめ）",
+        "追突する（ついとつする）",
+        "誘拐する（ゆうかいする）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "はねる berarti menabrak."
+    },
+    {
+      "id": 55,
+      "question": "「Tabrakan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "米（こめ）",
+        "しかります",
+        "衝突する（しょうとつする）",
+        "そのあと"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "衝突する（しょうとつする） berarti tabrakan."
+    },
+    {
+      "id": 56,
+      "question": "「Menabrak dari belakang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "石油（せきゆ）",
+        "～世紀（～せいき）",
+        "アクセス",
+        "追突する（ついとつする）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "追突する（ついとつする） berarti menabrak dari belakang."
+    },
+    {
+      "id": 57,
+      "question": "「Mencuri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "盗む（ぬすむ）",
+        "そのあと",
+        "踏みます（ふみます）",
+        "ハイジャックする"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "盗む（ぬすむ） berarti mencuri."
+    },
+    {
+      "id": 58,
+      "question": "「Menculik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "誘拐する（ゆうかいする）",
+        "刺す（さす）",
+        "沈没する（ちんぼつする）",
+        "～によって"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "誘拐する（ゆうかいする） berarti menculik."
+    },
+    {
+      "id": 59,
+      "question": "「Membajak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "原料（げんりょう）",
+        "豪華な（ごうかな）",
+        "輸入します（ゆにゅうします）",
+        "ハイジャックする"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ハイジャックする berarti membajak."
+    },
+    {
+      "id": 60,
+      "question": "「Jatuh (kecelakaan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "しかります",
+        "豪華な（ごうかな）",
+        "墜落する（ついらくする）",
+        "漫画（まんが）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "墜落する（ついらくする） berarti jatuh (kecelakaan)."
+    },
+    {
+      "id": 61,
+      "question": "「Membawa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "運ぶ（はこぶ）",
+        "眠ります（ねむります）",
+        "～中（～じゅう）",
+        "踏みます（ふみます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "運ぶ（はこぶ） berarti membawa."
+    },
+    {
+      "id": 62,
+      "question": "「Meledak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ねずみ",
+        "はねる",
+        "頼みます（たのみます）",
+        "助ける（たすける）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "助ける（たすける） berarti meledak."
+    },
+    {
+      "id": 63,
+      "question": "「Menolong」dalam bahasa Jepang adalah…?",
+      "options": [
+        "爆発する（ばくはつする）",
+        "頼みます（たのみます）",
+        "彫刻（ちょうこく）",
+        "建築家（けんちくか）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "爆発する（ばくはつする） berarti menolong."
+    },
+    {
+      "id": 64,
+      "question": "「Tenggelam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～中（～じゅう）",
+        "沈没する（ちんぼつする）",
+        "かむ",
+        "しかります"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "沈没する（ちんぼつする） berarti tenggelam."
+    }
+  ]
+}

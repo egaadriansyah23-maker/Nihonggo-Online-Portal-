@@ -1,0 +1,608 @@
+{
+  "title": "Bab 18 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 18 (PDF)",
+  "totalQuestions": 46,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Dapat, bisa, mampu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お祈り（おいのり）",
+        "馬（うま）",
+        "できます",
+        "趣味（しゅみ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "できます berarti dapat, bisa, mampu."
+    },
+    {
+      "id": 2,
+      "question": "「Mencuci」dalam bahasa Jepang adalah…?",
+      "options": [
+        "洗います（あらいます）",
+        "伸ばす（のばす）",
+        "特に（とくに）",
+        "ぜひ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "洗います（あらいます） berarti mencuci."
+    },
+    {
+      "id": 3,
+      "question": "「Bermain (alat musik, piano)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "押す（おす）",
+        "もぐる",
+        "たたく",
+        "弾きます（ひきます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "弾きます（ひきます） berarti bermain (alat musik, piano)."
+    },
+    {
+      "id": 4,
+      "question": "「Menyanyi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "運転します（うんてんします）",
+        "現金（げんきん）",
+        "歌います（うたいます）",
+        "走る（はしる）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "歌います（うたいます） berarti menyanyi."
+    },
+    {
+      "id": 5,
+      "question": "「Mengumpulkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "集めます（あつめます）",
+        "部長（ぶちょう）",
+        "洗います（あらいます）",
+        "もぐる"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "集めます（あつめます） berarti mengumpulkan."
+    },
+    {
+      "id": 6,
+      "question": "「Membuang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "振る（ふる）",
+        "押す（おす）",
+        "捨てます（すてます）",
+        "走る（はしる）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "捨てます（すてます） berarti membuang."
+    },
+    {
+      "id": 7,
+      "question": "「Menukar, mengganti」dalam bahasa Jepang adalah…?",
+      "options": [
+        "振り向く（ふりむく）",
+        "たたく",
+        "趣味（しゅみ）",
+        "換えます（かえます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "換えます（かえます） berarti menukar, mengganti."
+    },
+    {
+      "id": 8,
+      "question": "「Menyetir, mengendarai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ぜひ",
+        "持ち上げる（もちあげる）",
+        "運転します（うんてんします）",
+        "弾きます（ひきます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "運転します（うんてんします） berarti menyetir, mengendarai."
+    },
+    {
+      "id": 9,
+      "question": "「Memesan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "振る（ふる）",
+        "歌います（うたいます）",
+        "予約します（よやくします）",
+        "運転します（うんてんします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "予約します（よやくします） berarti memesan."
+    },
+    {
+      "id": 10,
+      "question": "「Piano」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ピアノ",
+        "インターネット",
+        "振る（ふる）",
+        "課長（かちょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ピアノ berarti piano."
+    },
+    {
+      "id": 11,
+      "question": "「Meter」dalam bahasa Jepang adalah…?",
+      "options": [
+        "登る（のぼる）",
+        "それはおもしろいですね",
+        "お祈り（おいのり）",
+        "～メートル"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "～メートル berarti meter."
+    },
+    {
+      "id": 12,
+      "question": "「Uang tunai」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～メートル",
+        "趣味（しゅみ）",
+        "なかなか",
+        "現金（げんきん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "現金（げんきん） berarti uang tunai."
+    },
+    {
+      "id": 13,
+      "question": "「Hobi, kegemaran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "走る（はしる）",
+        "趣味（しゅみ）",
+        "課長（かちょう）",
+        "投げる（なげる）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "趣味（しゅみ） berarti hobi, kegemaran."
+    },
+    {
+      "id": 14,
+      "question": "「Catatan harian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "捨てます（すてます）",
+        "日記（にっき）",
+        "洗います（あらいます）",
+        "伸ばす（のばす）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "日記（にっき） berarti catatan harian."
+    },
+    {
+      "id": 15,
+      "question": "「Doa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "持ち上げる（もちあげる）",
+        "お祈り（おいのり）",
+        "引く（ひく）",
+        "飛ぶ（とぶ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "お祈り（おいのり） berarti doa."
+    },
+    {
+      "id": 16,
+      "question": "「Kepala seksi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "運転します（うんてんします）",
+        "課長（かちょう）",
+        "洗います（あらいます）",
+        "ピアノ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "課長（かちょう） berarti kepala seksi."
+    },
+    {
+      "id": 17,
+      "question": "「Kepala bagian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ピアノ",
+        "捨てます（すてます）",
+        "部長（ぶちょう）",
+        "インターネット"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "部長（ぶちょう） berarti kepala bagian."
+    },
+    {
+      "id": 18,
+      "question": "「Direktur utama」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ぜひ",
+        "弾きます（ひきます）",
+        "社長（しゃちょう）",
+        "洗います（あらいます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "社長（しゃちょう） berarti direktur utama."
+    },
+    {
+      "id": 19,
+      "question": "「Hewan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "飛び込む（とびこむ）",
+        "なかなか",
+        "換えます（かえます）",
+        "動物（どうぶつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "動物（どうぶつ） berarti hewan."
+    },
+    {
+      "id": 20,
+      "question": "「Kuda」dalam bahasa Jepang adalah…?",
+      "options": [
+        "馬（うま）",
+        "ほんとうですか",
+        "予約します（よやくします）",
+        "弾きます（ひきます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "馬（うま） berarti kuda."
+    },
+    {
+      "id": 21,
+      "question": "「Internet」dalam bahasa Jepang adalah…?",
+      "options": [
+        "特に（とくに）",
+        "現金（げんきん）",
+        "インターネット",
+        "課長（かちょう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "インターネット berarti internet."
+    },
+    {
+      "id": 22,
+      "question": "「Terutama, khususnya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "跳ぶ（とぶ）",
+        "特に（とくに）",
+        "それはおもしろいですね",
+        "できます"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "特に（とくに） berarti terutama, khususnya."
+    },
+    {
+      "id": 23,
+      "question": "「Itu menarik ya...」dalam bahasa Jepang adalah…?",
+      "options": [
+        "跳ぶ（とぶ）",
+        "振る（ふる）",
+        "洗います（あらいます）",
+        "それはおもしろいですね"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "それはおもしろいですね berarti itu menarik ya...."
+    },
+    {
+      "id": 24,
+      "question": "「Betulkah, benarkah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "はう",
+        "ほんとうですか",
+        "予約します（よやくします）",
+        "換えます（かえます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ほんとうですか berarti betulkah, benarkah."
+    },
+    {
+      "id": 25,
+      "question": "「Pasti, benar-benar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "飛び込む（とびこむ）",
+        "跳ぶ（とぶ）",
+        "ぜひ",
+        "運転します（うんてんします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ぜひ berarti pasti, benar-benar."
+    },
+    {
+      "id": 26,
+      "question": "「Jarang, tidak mudah (diikuti bentuk negatif)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "課長（かちょう）",
+        "なかなか",
+        "持ち上げる（もちあげる）",
+        "捨てます（すてます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "なかなか berarti jarang, tidak mudah (diikuti bentuk negatif)."
+    },
+    {
+      "id": 27,
+      "question": "「Terbang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "歌います（うたいます）",
+        "飛ぶ（とぶ）",
+        "～メートル",
+        "お祈り（おいのり）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "飛ぶ（とぶ） berarti terbang."
+    },
+    {
+      "id": 28,
+      "question": "「Meloncat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "跳ぶ（とぶ）",
+        "予約します（よやくします）",
+        "飛び込む（とびこむ）",
+        "振る（ふる）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "跳ぶ（とぶ） berarti meloncat."
+    },
+    {
+      "id": 29,
+      "question": "「Memanjat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ける",
+        "ほんとうですか",
+        "登る（のぼる）",
+        "もぐる"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "登る（のぼる） berarti memanjat."
+    },
+    {
+      "id": 30,
+      "question": "「Berlari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "走る（はしる）",
+        "特に（とくに）",
+        "ほんとうですか",
+        "運転します（うんてんします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "走る（はしる） berarti berlari."
+    },
+    {
+      "id": 31,
+      "question": "「Berenang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "引く（ひく）",
+        "予約します（よやくします）",
+        "泳ぐ（およぐ）",
+        "曲げる（まげる）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "泳ぐ（およぐ） berarti berenang."
+    },
+    {
+      "id": 32,
+      "question": "「Menyelam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "課長（かちょう）",
+        "集めます（あつめます）",
+        "ほんとうですか",
+        "もぐる"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "もぐる berarti menyelam."
+    },
+    {
+      "id": 33,
+      "question": "「Terjun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "インターネット",
+        "振り向く（ふりむく）",
+        "飛び込む（とびこむ）",
+        "ピアノ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "飛び込む（とびこむ） berarti terjun."
+    },
+    {
+      "id": 34,
+      "question": "「Berjungkir balik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お祈り（おいのり）",
+        "集めます（あつめます）",
+        "引く（ひく）",
+        "逆立ちする（さかだちする）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "逆立ちする（さかだちする） berarti berjungkir balik."
+    },
+    {
+      "id": 35,
+      "question": "「Merayap」dalam bahasa Jepang adalah…?",
+      "options": [
+        "それはおもしろいですね",
+        "課長（かちょう）",
+        "はう",
+        "押す（おす）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "はう berarti merayap."
+    },
+    {
+      "id": 36,
+      "question": "「Menendang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "日記（にっき）",
+        "部長（ぶちょう）",
+        "ぜひ",
+        "ける"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ける berarti menendang."
+    },
+    {
+      "id": 37,
+      "question": "「Melambaikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "インターネット",
+        "投げる（なげる）",
+        "運転します（うんてんします）",
+        "振る（ふる）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "振る（ふる） berarti melambaikan."
+    },
+    {
+      "id": 38,
+      "question": "「Mengangkat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "走る（はしる）",
+        "できます",
+        "持ち上げる（もちあげる）",
+        "課長（かちょう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "持ち上げる（もちあげる） berarti mengangkat."
+    },
+    {
+      "id": 39,
+      "question": "「Melempar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "換えます（かえます）",
+        "ピアノ",
+        "それはおもしろいですね",
+        "投げる（なげる）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "投げる（なげる） berarti melempar."
+    },
+    {
+      "id": 40,
+      "question": "「Memukul」dalam bahasa Jepang adalah…?",
+      "options": [
+        "現金（げんきん）",
+        "～メートル",
+        "たたく",
+        "振り向く（ふりむく）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "たたく berarti memukul."
+    },
+    {
+      "id": 41,
+      "question": "「Menarik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "引く（ひく）",
+        "趣味（しゅみ）",
+        "飛び込む（とびこむ）",
+        "泳ぐ（およぐ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "引く（ひく） berarti menarik."
+    },
+    {
+      "id": 42,
+      "question": "「Menekan, mendorong」dalam bahasa Jepang adalah…?",
+      "options": [
+        "それはおもしろいですね",
+        "逆立ちする（さかだちする）",
+        "押す（おす）",
+        "曲げる（まげる）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "押す（おす） berarti menekan, mendorong."
+    },
+    {
+      "id": 43,
+      "question": "「Membengkokkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "馬（うま）",
+        "それはおもしろいですね",
+        "登る（のぼる）",
+        "曲げる（まげる）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "曲げる（まげる） berarti membengkokkan."
+    },
+    {
+      "id": 44,
+      "question": "「Meluruskan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "飛び込む（とびこむ）",
+        "伸ばす（のばす）",
+        "～メートル",
+        "洗います（あらいます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "伸ばす（のばす） berarti meluruskan."
+    },
+    {
+      "id": 45,
+      "question": "「Jatuh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ほんとうですか",
+        "転ぶ（ころぶ）",
+        "～メートル",
+        "インターネット"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "転ぶ（ころぶ） berarti jatuh."
+    },
+    {
+      "id": 46,
+      "question": "「Menengok ke belakang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "泳ぐ（およぐ）",
+        "登る（のぼる）",
+        "特に（とくに）",
+        "振り向く（ふりむく）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "振り向く（ふりむく） berarti menengok ke belakang."
+    }
+  ]
+}

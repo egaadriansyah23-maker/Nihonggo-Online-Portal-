@@ -1,0 +1,881 @@
+{
+  "title": "Bab 3 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 3 (PDF)",
+  "totalQuestions": 67,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Disini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "部屋（へや）",
+        "見せてください（みせてください）",
+        "いくら",
+        "ここ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ここ berarti disini."
+    },
+    {
+      "id": 2,
+      "question": "「Disitu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どちら",
+        "そこ",
+        "会議室（かいぎしつ）",
+        "スイス"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "そこ berarti disitu."
+    },
+    {
+      "id": 3,
+      "question": "「Disana」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あそこ",
+        "エレベーター",
+        "靴（くつ）",
+        "電話（でんわ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "あそこ berarti disana."
+    },
+    {
+      "id": 4,
+      "question": "「Dimana?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "食器（しょっき）",
+        "部屋（へや）",
+        "どこ",
+        "旅行用品（りょこうようひん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "どこ berarti dimana?."
+    },
+    {
+      "id": 5,
+      "question": "「Disini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "トイレ",
+        "家（うち）",
+        "こちら",
+        "千（せん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "こちら berarti disini."
+    },
+    {
+      "id": 6,
+      "question": "「Disitu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会社（かいしゃ）",
+        "どこ",
+        "そちら",
+        "万（まん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "そちら berarti disitu."
+    },
+    {
+      "id": 7,
+      "question": "「Disana」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バンコク",
+        "千（せん）",
+        "何階（なんがい）",
+        "あちら"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "あちら berarti disana."
+    },
+    {
+      "id": 8,
+      "question": "「Dimana ?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ここ",
+        "部屋（へや）",
+        "どちら",
+        "どうも"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "どちら berarti dimana ?."
+    },
+    {
+      "id": 9,
+      "question": "「Ruang kelas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "電話（でんわ）",
+        "～円（～えん）",
+        "あそこ",
+        "教室（きょうしつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "教室（きょうしつ） berarti ruang kelas."
+    },
+    {
+      "id": 10,
+      "question": "「Ruang makan, Kantin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おもちゃ",
+        "食堂（しょくどう）",
+        "バンコク",
+        "あちら"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "食堂（しょくどう） berarti ruang makan, kantin."
+    },
+    {
+      "id": 11,
+      "question": "「Kantor」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ベルリン",
+        "ロビー",
+        "事務所（じむしょ）",
+        "ネクタイ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "事務所（じむしょ） berarti kantor."
+    },
+    {
+      "id": 12,
+      "question": "「Ruang rapat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "レストラン",
+        "どちら",
+        "百（ひゃく）",
+        "会議室（かいぎしつ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "会議室（かいぎしつ） berarti ruang rapat."
+    },
+    {
+      "id": 13,
+      "question": "「Meja informasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "眼鏡（めがね）",
+        "ワイン",
+        "部屋（へや）",
+        "受付（うけつけ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "受付（うけつけ） berarti meja informasi."
+    },
+    {
+      "id": 14,
+      "question": "「Ruang tunggu, lobi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "見せてください（みせてください）",
+        "ロビー",
+        "紳士服（しんしふく）",
+        "遊園地（ゆうえんち）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ロビー berarti ruang tunggu, lobi."
+    },
+    {
+      "id": 15,
+      "question": "「Kamar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "屋上（おくじょう）",
+        "事務所（じむしょ）",
+        "部屋（へや）",
+        "会議室（かいぎしつ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "部屋（へや） berarti kamar."
+    },
+    {
+      "id": 16,
+      "question": "「Kamar kecil, WC」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あそこ",
+        "エスカレーター",
+        "食品（しょくひん）",
+        "お手洗い（おてあらい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お手洗い（おてあらい） berarti kamar kecil, wc."
+    },
+    {
+      "id": 17,
+      "question": "「Toilet」dalam bahasa Jepang adalah…?",
+      "options": [
+        "アクセサリー",
+        "どうも",
+        "会社（かいしゃ）",
+        "トイレ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "トイレ berarti toilet."
+    },
+    {
+      "id": 18,
+      "question": "「Tangga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いくら",
+        "どこ",
+        "電化製品（でんかせいひん）",
+        "階段（かいだん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "階段（かいだん） berarti tangga."
+    },
+    {
+      "id": 19,
+      "question": "「Lift」dalam bahasa Jepang adalah…?",
+      "options": [
+        "電話（でんわ）",
+        "スイス",
+        "エレベーター",
+        "階段（かいだん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "エレベーター berarti lift."
+    },
+    {
+      "id": 20,
+      "question": "「Eskalator, tangga berjalan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何階（なんがい）",
+        "地下（ちか）",
+        "あそこ",
+        "エスカレーター"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "エスカレーター berarti eskalator, tangga berjalan."
+    },
+    {
+      "id": 21,
+      "question": "「Mesin jual otomatis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "遊園地（ゆうえんち）",
+        "自動販売機（じどうはんばいき）",
+        "食堂（しょくどう）",
+        "エスカレーター"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "自動販売機（じどうはんばいき） berarti mesin jual otomatis."
+    },
+    {
+      "id": 22,
+      "question": "「Telepon」dalam bahasa Jepang adalah…?",
+      "options": [
+        "千（せん）",
+        "子供の服（こどものふく）",
+        "電話（でんわ）",
+        "自動販売機（じどうはんばいき）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "電話（でんわ） berarti telepon."
+    },
+    {
+      "id": 23,
+      "question": "「Negara」dalam bahasa Jepang adalah…?",
+      "options": [
+        "事務所（じむしょ）",
+        "お国（おくに）",
+        "売り場（うりば）",
+        "そこ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "お国（おくに） berarti negara."
+    },
+    {
+      "id": 24,
+      "question": "「Perusahaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会社（かいしゃ）",
+        "食器（しょっき）",
+        "フランス",
+        "どちら"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "会社（かいしゃ） berarti perusahaan."
+    },
+    {
+      "id": 25,
+      "question": "「Rumah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "家（うち）",
+        "万（まん）",
+        "売り場（うりば）",
+        "ジャカルタ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "家（うち） berarti rumah."
+    },
+    {
+      "id": 26,
+      "question": "「Sepatu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "地下（ちか）",
+        "靴（くつ）",
+        "～をください",
+        "婦人服（ふじんふく）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "靴（くつ） berarti sepatu."
+    },
+    {
+      "id": 27,
+      "question": "「Dasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "百（ひゃく）",
+        "じゃ",
+        "階段（かいだん）",
+        "ネクタイ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ネクタイ berarti dasi."
+    },
+    {
+      "id": 28,
+      "question": "「Anggur putih」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あそこ",
+        "ワイン",
+        "会議室（かいぎしつ）",
+        "文房具（ぶんぼうぐ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ワイン berarti anggur putih."
+    },
+    {
+      "id": 29,
+      "question": "「Tempat penjualan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "エレベーター",
+        "家（うち）",
+        "見せてください（みせてください）",
+        "売り場（うりば）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "売り場（うりば） berarti tempat penjualan."
+    },
+    {
+      "id": 30,
+      "question": "「Bawah tanah, basement」dalam bahasa Jepang adalah…?",
+      "options": [
+        "地下（ちか）",
+        "会議室（かいぎしつ）",
+        "ここ",
+        "教室（きょうしつ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "地下（ちか） berarti bawah tanah, basement."
+    },
+    {
+      "id": 31,
+      "question": "「lantai～/ tingkat～」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～階（～かい）",
+        "子供の服（こどものふく）",
+        "エスカレーター",
+        "文房具（ぶんぼうぐ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "～階（～かい） berarti lantai～/ tingkat～."
+    },
+    {
+      "id": 32,
+      "question": "「Lantai berapa?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あちら",
+        "何階（なんがい）",
+        "会議室（かいぎしつ）",
+        "いくら"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "何階（なんがい） berarti lantai berapa?."
+    },
+    {
+      "id": 33,
+      "question": "「～yen」dalam bahasa Jepang adalah…?",
+      "options": [
+        "家具（かぐ）",
+        "～階（～かい）",
+        "～円（～えん）",
+        "屋上（おくじょう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～円（～えん） berarti ～yen."
+    },
+    {
+      "id": 34,
+      "question": "「Berapa?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "部屋（へや）",
+        "会議室（かいぎしつ）",
+        "いくら",
+        "トイレ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "いくら berarti berapa?."
+    },
+    {
+      "id": 35,
+      "question": "「Seratus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "婦人服（ふじんふく）",
+        "あそこ",
+        "百（ひゃく）",
+        "食堂（しょくどう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "百（ひゃく） berarti seratus."
+    },
+    {
+      "id": 36,
+      "question": "「Seribu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "屋上（おくじょう）",
+        "電話（でんわ）",
+        "ロビー",
+        "千（せん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "千（せん） berarti seribu."
+    },
+    {
+      "id": 37,
+      "question": "「Puluh ribu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "万（まん）",
+        "紳士服（しんしふく）",
+        "すみません",
+        "家具（かぐ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "万（まん） berarti puluh ribu."
+    },
+    {
+      "id": 38,
+      "question": "「Maaf」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あそこ",
+        "すみません",
+        "百（ひゃく）",
+        "会社（かいしゃ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "すみません berarti maaf."
+    },
+    {
+      "id": 39,
+      "question": "「Terima kasih」dalam bahasa Jepang adalah…?",
+      "options": [
+        "靴（くつ）",
+        "文房具（ぶんぼうぐ）",
+        "ワイン",
+        "どうも"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "どうも berarti terima kasih."
+    },
+    {
+      "id": 40,
+      "question": "「Selamat datang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～円（～えん）",
+        "エスカレーター",
+        "いらっしゃいませ",
+        "お手洗い（おてあらい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "いらっしゃいませ berarti selamat datang."
+    },
+    {
+      "id": 41,
+      "question": "「Tolong perlihatkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "部屋（へや）",
+        "ネクタイ",
+        "見せてください（みせてください）",
+        "エレベーター"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "見せてください（みせてください） berarti tolong perlihatkan."
+    },
+    {
+      "id": 42,
+      "question": "「Kalau begitu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "じゃ",
+        "電化製品（でんかせいひん）",
+        "部屋（へや）",
+        "すみません"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "じゃ berarti kalau begitu."
+    },
+    {
+      "id": 43,
+      "question": "「Tolong ～」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お手洗い（おてあらい）",
+        "～をください",
+        "子供の服（こどものふく）",
+        "遊園地（ゆうえんち）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～をください berarti tolong ～."
+    },
+    {
+      "id": 44,
+      "question": "「Italia」dalam bahasa Jepang adalah…?",
+      "options": [
+        "靴（くつ）",
+        "すみません",
+        "ベルリン",
+        "イタリア"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "イタリア berarti italia."
+    },
+    {
+      "id": 45,
+      "question": "「Swis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会社（かいしゃ）",
+        "スイス",
+        "千（せん）",
+        "催し物会場（もよおしものかいじょう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "スイス berarti swis."
+    },
+    {
+      "id": 46,
+      "question": "「Perancis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "イタリア",
+        "ジャカルタ",
+        "ここ",
+        "フランス"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "フランス berarti perancis."
+    },
+    {
+      "id": 47,
+      "question": "「Jakarta」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どうも",
+        "ジャカルタ",
+        "～階（～かい）",
+        "アクセサリー"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ジャカルタ berarti jakarta."
+    },
+    {
+      "id": 48,
+      "question": "「Bangkok」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バンコク",
+        "自動販売機（じどうはんばいき）",
+        "百（ひゃく）",
+        "ロビー"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "バンコク berarti bangkok."
+    },
+    {
+      "id": 49,
+      "question": "「Berlin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おもちゃ",
+        "ベルリン",
+        "イタリア",
+        "ロビー"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ベルリン berarti berlin."
+    },
+    {
+      "id": 50,
+      "question": "「Lantai atas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "屋上（おくじょう）",
+        "こちら",
+        "売り場（うりば）",
+        "お手洗い（おてあらい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "屋上（おくじょう） berarti lantai atas."
+    },
+    {
+      "id": 51,
+      "question": "「Restoran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "部屋（へや）",
+        "～円（～えん）",
+        "子供の服（こどものふく）",
+        "レストラン"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "レストラン berarti restoran."
+    },
+    {
+      "id": 52,
+      "question": "「Tempat hiburan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "教室（きょうしつ）",
+        "レストラン",
+        "遊園地（ゆうえんち）",
+        "いくら"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "遊園地（ゆうえんち） berarti tempat hiburan."
+    },
+    {
+      "id": 53,
+      "question": "「Tempat pertunjukan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "催し物会場（もよおしものかいじょう）",
+        "食堂（しょくどう）",
+        "おもちゃ",
+        "売り場（うりば）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "催し物会場（もよおしものかいじょう） berarti tempat pertunjukan."
+    },
+    {
+      "id": 54,
+      "question": "「Kacamata」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お国（おくに）",
+        "眼鏡（めがね）",
+        "会議室（かいぎしつ）",
+        "あそこ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "眼鏡（めがね） berarti kacamata."
+    },
+    {
+      "id": 55,
+      "question": "「Peralatan olahraga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "スポーツ用品（スポーツようひん）",
+        "靴（くつ）",
+        "百（ひゃく）",
+        "～円（～えん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "スポーツ用品（スポーツようひん） berarti peralatan olahraga."
+    },
+    {
+      "id": 56,
+      "question": "「Peralatan wisata」dalam bahasa Jepang adalah…?",
+      "options": [
+        "旅行用品（りょこうようひん）",
+        "屋上（おくじょう）",
+        "アクセサリー",
+        "スイス"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "旅行用品（りょこうようひん） berarti peralatan wisata."
+    },
+    {
+      "id": 57,
+      "question": "「Pakaian anak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "催し物会場（もよおしものかいじょう）",
+        "あちら",
+        "子供の服（こどものふく）",
+        "ジャカルタ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "子供の服（こどものふく） berarti pakaian anak."
+    },
+    {
+      "id": 58,
+      "question": "「Mainan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "文房具（ぶんぼうぐ）",
+        "こちら",
+        "おもちゃ",
+        "スイス"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おもちゃ berarti mainan."
+    },
+    {
+      "id": 59,
+      "question": "「Alat tulis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "会社（かいしゃ）",
+        "ここ",
+        "文房具（ぶんぼうぐ）",
+        "ベルリン"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "文房具（ぶんぼうぐ） berarti alat tulis."
+    },
+    {
+      "id": 60,
+      "question": "「Perlengkapan rumah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あちら",
+        "家具（かぐ）",
+        "そこ",
+        "部屋（へや）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "家具（かぐ） berarti perlengkapan rumah."
+    },
+    {
+      "id": 61,
+      "question": "「Peralatan makan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ここ",
+        "スポーツ用品（スポーツようひん）",
+        "文房具（ぶんぼうぐ）",
+        "食器（しょっき）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "食器（しょっき） berarti peralatan makan."
+    },
+    {
+      "id": 62,
+      "question": "「Barang elektronik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いらっしゃいませ",
+        "電化製品（でんかせいひん）",
+        "紳士服（しんしふく）",
+        "眼鏡（めがね）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "電化製品（でんかせいひん） berarti barang elektronik."
+    },
+    {
+      "id": 63,
+      "question": "「Pakaian pria」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お国（おくに）",
+        "紳士服（しんしふく）",
+        "家具（かぐ）",
+        "会議室（かいぎしつ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "紳士服（しんしふく） berarti pakaian pria."
+    },
+    {
+      "id": 64,
+      "question": "「Pakaian wanita」dalam bahasa Jepang adalah…?",
+      "options": [
+        "遊園地（ゆうえんち）",
+        "婦人服（ふじんふく）",
+        "そちら",
+        "紳士服（しんしふく）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "婦人服（ふじんふく） berarti pakaian wanita."
+    },
+    {
+      "id": 65,
+      "question": "「Perhiasan, aksesoris」dalam bahasa Jepang adalah…?",
+      "options": [
+        "婦人服（ふじんふく）",
+        "アクセサリー",
+        "家（うち）",
+        "千（せん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "アクセサリー berarti perhiasan, aksesoris."
+    },
+    {
+      "id": 66,
+      "question": "「Kosmetik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "化粧品（けしょうひん）",
+        "千（せん）",
+        "フランス",
+        "ベルリン"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "化粧品（けしょうひん） berarti kosmetik."
+    },
+    {
+      "id": 67,
+      "question": "「Makanan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バンコク",
+        "どうも",
+        "おもちゃ",
+        "食品（しょくひん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "食品（しょくひん） berarti makanan."
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "title": "Bab 43 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 43 (PDF)",
+  "totalQuestions": 45,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Meningkat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "増えます（ふえます）",
+        "収入（しゅうにゅう）",
+        "冷房（れいぼう）",
+        "とれます"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "増えます（ふえます） berarti meningkat."
+    },
+    {
+      "id": 2,
+      "question": "「Menurun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "減ります（へります）",
+        "火（ひ）",
+        "幸せな（しあわせな）",
+        "なくなります"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "減ります（へります） berarti menurun."
+    },
+    {
+      "id": 3,
+      "question": "「Naik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "誠実な（せいじつな）",
+        "神経質な（しんけいしつな）",
+        "上がります（あがります）",
+        "変な（へんな）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "上がります（あがります） berarti naik."
+    },
+    {
+      "id": 4,
+      "question": "「Turun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ばら",
+        "とれます",
+        "下がります（さがります）",
+        "気が短い（きがみじかい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "下がります（さがります） berarti turun."
+    },
+    {
+      "id": 5,
+      "question": "「Putus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "素直な（すなおな）",
+        "暗い（くらい）",
+        "冷たい（つめたい）",
+        "切れます（きれます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "切れます（きれます） berarti putus."
+    },
+    {
+      "id": 6,
+      "question": "「Lepas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "冷房（れいぼう）",
+        "会員（かいいん）",
+        "落ちます（おちます）",
+        "とれます"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "とれます berarti lepas."
+    },
+    {
+      "id": 7,
+      "question": "「Jatuh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ドライブ",
+        "今にも（いまにも）",
+        "落ちます（おちます）",
+        "わがままな"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "落ちます（おちます） berarti jatuh."
+    },
+    {
+      "id": 8,
+      "question": "「Habis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "活発な（かっぱつな）",
+        "～といいます",
+        "変な（へんな）",
+        "なくなります"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "なくなります berarti habis."
+    },
+    {
+      "id": 9,
+      "question": "「Kuat, sehat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "丈夫な（じょうぶな）",
+        "わがままな",
+        "～といいます",
+        "変な（へんな）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "丈夫な（じょうぶな） berarti kuat, sehat."
+    },
+    {
+      "id": 10,
+      "question": "「Aneh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "神経質な（しんけいしつな）",
+        "収入（しゅうにゅう）",
+        "変な（へんな）",
+        "とれます"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "変な（へんな） berarti aneh."
+    },
+    {
+      "id": 11,
+      "question": "「Bahagia」dalam bahasa Jepang adalah…?",
+      "options": [
+        "暗い（くらい）",
+        "勝気な（かちきな）",
+        "幸せな（しあわせな）",
+        "まずい"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "幸せな（しあわせな） berarti bahagia."
+    },
+    {
+      "id": 12,
+      "question": "「Enak, ahli dalam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "センス",
+        "うまい",
+        "幸せな（しあわせな）",
+        "冷房（れいぼう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "うまい berarti enak, ahli dalam."
+    },
+    {
+      "id": 13,
+      "question": "「Tidak enak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "上がります（あがります）",
+        "火（ひ）",
+        "明るい（あかるい）",
+        "まずい"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "まずい berarti tidak enak."
+    },
+    {
+      "id": 14,
+      "question": "「Bosan, tidak menarik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "厳しい（きびしい）",
+        "素直な（すなおな）",
+        "つまらない",
+        "上がります（あがります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "つまらない berarti bosan, tidak menarik."
+    },
+    {
+      "id": 15,
+      "question": "「Bensin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "変な（へんな）",
+        "今にも（いまにも）",
+        "ガソリン",
+        "気が強い（きがつよい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ガソリン berarti bensin."
+    },
+    {
+      "id": 16,
+      "question": "「Api」dalam bahasa Jepang adalah…?",
+      "options": [
+        "うまい",
+        "センス",
+        "火（ひ）",
+        "なくなります"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "火（ひ） berarti api."
+    },
+    {
+      "id": 17,
+      "question": "「Pemanas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～といいます",
+        "冷房（れいぼう）",
+        "誠実な（せいじつな）",
+        "暖房（だんぼう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "暖房（だんぼう） berarti pemanas."
+    },
+    {
+      "id": 18,
+      "question": "「AC」dalam bahasa Jepang adalah…?",
+      "options": [
+        "火（ひ）",
+        "素直な（すなおな）",
+        "～といいます",
+        "冷房（れいぼう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "冷房（れいぼう） berarti ac."
+    },
+    {
+      "id": 19,
+      "question": "「Selera (punya selera pakaian)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "センス",
+        "冷たい（つめたい）",
+        "そのうえ",
+        "収入（しゅうにゅう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "センス berarti selera (punya selera pakaian)."
+    },
+    {
+      "id": 20,
+      "question": "「Sekarangpun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "今にも（いまにも）",
+        "落ちます（おちます）",
+        "気が短い（きがみじかい）",
+        "明るい（あかるい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "今にも（いまにも） berarti sekarangpun."
+    },
+    {
+      "id": 21,
+      "question": "「Anggota」dalam bahasa Jepang adalah…?",
+      "options": [
+        "意地悪な（いじわるな）",
+        "気が短い（きがみじかい）",
+        "会員（かいいん）",
+        "誠実な（せいじつな）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "会員（かいいん） berarti anggota."
+    },
+    {
+      "id": 22,
+      "question": "「Cocok」dalam bahasa Jepang adalah…?",
+      "options": [
+        "幸せな（しあわせな）",
+        "上がります（あがります）",
+        "適当な（てきとうな）",
+        "落ちます（おちます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "適当な（てきとうな） berarti cocok."
+    },
+    {
+      "id": 23,
+      "question": "「Umur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "なくなります",
+        "そのうえ",
+        "ぴったり",
+        "年齢（ねんれい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "年齢（ねんれい） berarti umur."
+    },
+    {
+      "id": 24,
+      "question": "「Pendapatan, penghasilan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気が強い（きがつよい）",
+        "変な（へんな）",
+        "とれます",
+        "収入（しゅうにゅう）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "収入（しゅうにゅう） berarti pendapatan, penghasilan."
+    },
+    {
+      "id": 25,
+      "question": "「Pas sekali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "活発な（かっぱつな）",
+        "適当な（てきとうな）",
+        "ぴったり",
+        "神経質な（しんけいしつな）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ぴったり berarti pas sekali."
+    },
+    {
+      "id": 26,
+      "question": "「Lagi pula」dalam bahasa Jepang adalah…?",
+      "options": [
+        "誠実な（せいじつな）",
+        "冷たい（つめたい）",
+        "そのうえ",
+        "うまい"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "そのうえ berarti lagi pula."
+    },
+    {
+      "id": 27,
+      "question": "「Bernama -」dalam bahasa Jepang adalah…?",
+      "options": [
+        "上がります（あがります）",
+        "～といいます",
+        "センス",
+        "丈夫な（じょうぶな）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "～といいます berarti bernama -."
+    },
+    {
+      "id": 28,
+      "question": "「Bunga mawar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "誠実な（せいじつな）",
+        "収入（しゅうにゅう）",
+        "ばら",
+        "気が強い（きがつよい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ばら berarti bunga mawar."
+    },
+    {
+      "id": 29,
+      "question": "「Bepergian naik mobil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ドライブ",
+        "気が長い（きがながい）",
+        "火（ひ）",
+        "活発な（かっぱつな）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ドライブ berarti bepergian naik mobil."
+    },
+    {
+      "id": 30,
+      "question": "「Ceria」dalam bahasa Jepang adalah…?",
+      "options": [
+        "明るい（あかるい）",
+        "ぴったり",
+        "神経質な（しんけいしつな）",
+        "火（ひ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "明るい（あかるい） berarti ceria."
+    },
+    {
+      "id": 31,
+      "question": "「Muram」dalam bahasa Jepang adalah…?",
+      "options": [
+        "暗い（くらい）",
+        "とれます",
+        "ドライブ",
+        "気が長い（きがながい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "暗い（くらい） berarti muram."
+    },
+    {
+      "id": 32,
+      "question": "「Aktif」dalam bahasa Jepang adalah…?",
+      "options": [
+        "増えます（ふえます）",
+        "幸せな（しあわせな）",
+        "気が弱い（きがよわい）",
+        "活発な（かっぱつな）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "活発な（かっぱつな） berarti aktif."
+    },
+    {
+      "id": 33,
+      "question": "「Tulus」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気が短い（きがみじかい）",
+        "誠実な（せいじつな）",
+        "変な（へんな）",
+        "厳しい（きびしい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "誠実な（せいじつな） berarti tulus."
+    },
+    {
+      "id": 34,
+      "question": "「Egois」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ぴったり",
+        "減ります（へります）",
+        "とれます",
+        "わがままな"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "わがままな berarti egois."
+    },
+    {
+      "id": 35,
+      "question": "「Kaku, dingin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "変な（へんな）",
+        "冷たい（つめたい）",
+        "収入（しゅうにゅう）",
+        "気が強い（きがつよい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "冷たい（つめたい） berarti kaku, dingin."
+    },
+    {
+      "id": 36,
+      "question": "「Keras, disiplin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "適当な（てきとうな）",
+        "厳しい（きびしい）",
+        "気が長い（きがながい）",
+        "今にも（いまにも）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "厳しい（きびしい） berarti keras, disiplin."
+    },
+    {
+      "id": 37,
+      "question": "「Penyabar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気が弱い（きがよわい）",
+        "気が長い（きがながい）",
+        "切れます（きれます）",
+        "～といいます"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "気が長い（きがながい） berarti penyabar."
+    },
+    {
+      "id": 38,
+      "question": "「Cepat marah, tidak sabar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "適当な（てきとうな）",
+        "気が短い（きがみじかい）",
+        "頑固な（がんこな）",
+        "わがままな"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "気が短い（きがみじかい） berarti cepat marah, tidak sabar."
+    },
+    {
+      "id": 39,
+      "question": "「Keras kepala」dalam bahasa Jepang adalah…?",
+      "options": [
+        "頑固な（がんこな）",
+        "気が長い（きがながい）",
+        "今にも（いまにも）",
+        "気が弱い（きがよわい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "頑固な（がんこな） berarti keras kepala."
+    },
+    {
+      "id": 40,
+      "question": "「Penurut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気が長い（きがながい）",
+        "素直な（すなおな）",
+        "厳しい（きびしい）",
+        "神経質な（しんけいしつな）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "素直な（すなおな） berarti penurut."
+    },
+    {
+      "id": 41,
+      "question": "「Berkemauan keras」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ばら",
+        "気が強い（きがつよい）",
+        "そのうえ",
+        "活発な（かっぱつな）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "気が強い（きがつよい） berarti berkemauan keras."
+    },
+    {
+      "id": 42,
+      "question": "「Penakut, berjiwa lemah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "今にも（いまにも）",
+        "気が弱い（きがよわい）",
+        "厳しい（きびしい）",
+        "気が短い（きがみじかい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "気が弱い（きがよわい） berarti penakut, berjiwa lemah."
+    },
+    {
+      "id": 43,
+      "question": "「Jahat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "落ちます（おちます）",
+        "冷房（れいぼう）",
+        "ばら",
+        "意地悪な（いじわるな）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "意地悪な（いじわるな） berarti jahat."
+    },
+    {
+      "id": 44,
+      "question": "「Tidak mau kalah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "神経質な（しんけいしつな）",
+        "今にも（いまにも）",
+        "勝気な（かちきな）",
+        "上がります（あがります）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "勝気な（かちきな） berarti tidak mau kalah."
+    },
+    {
+      "id": 45,
+      "question": "「Penggugup, mudah gelisah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ドライブ",
+        "下がります（さがります）",
+        "神経質な（しんけいしつな）",
+        "気が弱い（きがよわい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "神経質な（しんけいしつな） berarti penggugup, mudah gelisah."
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "title": "Bab 35 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 35 (PDF)",
+  "totalQuestions": 45,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Mekar (bunga)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "咲きます（さきます）",
+        "詳しい（くわしい）",
+        "夜行バス（やこうバス）",
+        "ふた"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "咲きます（さきます） berarti mekar (bunga)."
+    },
+    {
+      "id": 2,
+      "question": "「Berubah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "旅行社（りょこうしゃ）",
+        "向こう（むこう）",
+        "変わります（かわります）",
+        "海外（かいがい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "変わります（かわります） berarti berubah."
+    },
+    {
+      "id": 3,
+      "question": "「Mengalami kesulitan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "珍しい（めずらしい）",
+        "変わります（かわります）",
+        "困ります（こまります）",
+        "咲きます（さきます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "困ります（こまります） berarti mengalami kesulitan."
+    },
+    {
+      "id": 4,
+      "question": "「Memberi tanda」dalam bahasa Jepang adalah…?",
+      "options": [
+        "港（みなと）",
+        "操作（そうさ）",
+        "旅行社（りょこうしゃ）",
+        "付けます（つけます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "付けます（つけます） berarti memberi tanda."
+    },
+    {
+      "id": 5,
+      "question": "「Memungut,mengambil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "付けます（つけます）",
+        "ふた",
+        "拾います（ひろいます）",
+        "操作（そうさ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "拾います（ひろいます） berarti memungut,mengambil."
+    },
+    {
+      "id": 6,
+      "question": "「Ada (telpon)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "アフリカ",
+        "かかります",
+        "丸（まる）",
+        "咲きます（さきます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "かかります berarti ada (telpon)."
+    },
+    {
+      "id": 7,
+      "question": "「Mudah,ringan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "葉（は）",
+        "楽しみ（たのしみ）",
+        "港（みなと）",
+        "楽な（らくな）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "楽な（らくな） berarti mudah,ringan."
+    },
+    {
+      "id": 8,
+      "question": "「Betul,benar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "方法（ほうほう）",
+        "許可（きょか）",
+        "正しい（ただしい）",
+        "葉（は）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "正しい（ただしい） berarti betul,benar."
+    },
+    {
+      "id": 9,
+      "question": "「Aneh,langka」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ひも",
+        "詳しい（くわしい）",
+        "拾います（ひろいます）",
+        "珍しい（めずらしい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "珍しい（めずらしい） berarti aneh,langka."
+    },
+    {
+      "id": 10,
+      "question": "「Orang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "拾います（ひろいます）",
+        "方（かた）",
+        "朱（しゅ）",
+        "ハイキング"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "方（かた） berarti orang."
+    },
+    {
+      "id": 11,
+      "question": "「Di sebelah sana」dalam bahasa Jepang adalah…?",
+      "options": [
+        "これでおわります",
+        "向こう（むこう）",
+        "かかります",
+        "必要な（ひつような）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "向こう（むこう） berarti di sebelah sana."
+    },
+    {
+      "id": 12,
+      "question": "「Pulau」dalam bahasa Jepang adalah…?",
+      "options": [
+        "詳しい（くわしい）",
+        "島（しま）",
+        "方（かた）",
+        "もっと"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "島（しま） berarti pulau."
+    },
+    {
+      "id": 13,
+      "question": "「Kampung,desa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "旅行社（りょこうしゃ）",
+        "村（むら）",
+        "楽しみ（たのしみ）",
+        "スキー場（スキーじょう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "村（むら） berarti kampung,desa."
+    },
+    {
+      "id": 14,
+      "question": "「Pelabuhan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "港（みなと）",
+        "許可（きょか）",
+        "ハイキング",
+        "向こう（むこう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "港（みなと） berarti pelabuhan."
+    },
+    {
+      "id": 15,
+      "question": "「Tetangga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "交わります（まじわります）",
+        "これでおわります",
+        "近所（きんじょ）",
+        "機会（きかい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "近所（きんじょ） berarti tetangga."
+    },
+    {
+      "id": 16,
+      "question": "「Atap,lantai puncak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "屋上（おくじょう）",
+        "海外（かいがい）",
+        "機会（きかい）",
+        "操作（そうさ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "屋上（おくじょう） berarti atap,lantai puncak."
+    },
+    {
+      "id": 17,
+      "question": "「Luar negri」dalam bahasa Jepang adalah…?",
+      "options": [
+        "海外（かいがい）",
+        "村（むら）",
+        "ひも",
+        "朱（しゅ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "海外（かいがい） berarti luar negri."
+    },
+    {
+      "id": 18,
+      "question": "「Pendakian gunung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "操作（そうさ）",
+        "詳しい（くわしい）",
+        "ふた",
+        "山登り（やまのぼり）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "山登り（やまのぼり） berarti pendakian gunung."
+    },
+    {
+      "id": 19,
+      "question": "「Hiking, piknik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "仲よくします（なかよくします）",
+        "機会（きかい）",
+        "ひも",
+        "ハイキング"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ハイキング berarti hiking, piknik."
+    },
+    {
+      "id": 20,
+      "question": "「Kesempatan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "許可（きょか）",
+        "機会（きかい）",
+        "もっと",
+        "葉（は）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "機会（きかい） berarti kesempatan."
+    },
+    {
+      "id": 21,
+      "question": "「Ijin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "珍しい（めずらしい）",
+        "許可（きょか）",
+        "機会（きかい）",
+        "山登り（やまのぼり）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "許可（きょか） berarti ijin."
+    },
+    {
+      "id": 22,
+      "question": "「Lingkaran」dalam bahasa Jepang adalah…?",
+      "options": [
+        "海外（かいがい）",
+        "丸（まる）",
+        "許可（きょか）",
+        "港（みなと）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "丸（まる） berarti lingkaran."
+    },
+    {
+      "id": 23,
+      "question": "「Pengoperasian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "方法（ほうほう）",
+        "操作（そうさ）",
+        "設備（せつび）",
+        "近所（きんじょ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "操作（そうさ） berarti pengoperasian."
+    },
+    {
+      "id": 24,
+      "question": "「Cara」dalam bahasa Jepang adalah…?",
+      "options": [
+        "かかります",
+        "交わります（まじわります）",
+        "方法（ほうほう）",
+        "旅行社（りょこうしゃ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "方法（ほうほう） berarti cara."
+    },
+    {
+      "id": 25,
+      "question": "「Peralatan, fasilitas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "設備（せつび）",
+        "拾います（ひろいます）",
+        "港（みなと）",
+        "機会（きかい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "設備（せつび） berarti peralatan, fasilitas."
+    },
+    {
+      "id": 26,
+      "question": "「Korden」dalam bahasa Jepang adalah…?",
+      "options": [
+        "カーテン",
+        "咲きます（さきます）",
+        "近所（きんじょ）",
+        "朱（しゅ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "カーテン berarti korden."
+    },
+    {
+      "id": 27,
+      "question": "「Tali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ひも",
+        "スキー場（スキーじょう）",
+        "近所（きんじょ）",
+        "方（かた）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ひも berarti tali."
+    },
+    {
+      "id": 28,
+      "question": "「Penutup,tutup」dalam bahasa Jepang adalah…?",
+      "options": [
+        "それなら",
+        "ふた",
+        "付けます（つけます）",
+        "変わります（かわります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ふた berarti penutup,tutup."
+    },
+    {
+      "id": 29,
+      "question": "「Daun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "これでおわります",
+        "かかります",
+        "許可（きょか）",
+        "葉（は）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "葉（は） berarti daun."
+    },
+    {
+      "id": 30,
+      "question": "「Lagu,musik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "曲（きょく）",
+        "付けます（つけます）",
+        "朱（しゅ）",
+        "楽しみ（たのしみ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "曲（きょく） berarti lagu,musik."
+    },
+    {
+      "id": 31,
+      "question": "「Kesenangan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "珍しい（めずらしい）",
+        "近所（きんじょ）",
+        "楽しみ（たのしみ）",
+        "それなら"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "楽しみ（たのしみ） berarti kesenangan."
+    },
+    {
+      "id": 32,
+      "question": "「Lebih」dalam bahasa Jepang adalah…?",
+      "options": [
+        "葉（は）",
+        "カーテン",
+        "港（みなと）",
+        "もっと"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "もっと berarti lebih."
+    },
+    {
+      "id": 33,
+      "question": "「Awal, pertama-tama」dalam bahasa Jepang adalah…?",
+      "options": [
+        "初めに（はじめに）",
+        "変わります（かわります）",
+        "操作（そうさ）",
+        "ふた"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "初めに（はじめに） berarti awal, pertama-tama."
+    },
+    {
+      "id": 34,
+      "question": "「Kita akhiri sampai di sini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "島（しま）",
+        "交わります（まじわります）",
+        "これでおわります",
+        "ひも"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "これでおわります berarti kita akhiri sampai di sini."
+    },
+    {
+      "id": 35,
+      "question": "「Afrika」dalam bahasa Jepang adalah…?",
+      "options": [
+        "丸（まる）",
+        "困ります（こまります）",
+        "アフリカ",
+        "スキー場（スキーじょう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "アフリカ berarti afrika."
+    },
+    {
+      "id": 36,
+      "question": "「Kalau begitu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "向こう（むこう）",
+        "楽しみ（たのしみ）",
+        "楽な（らくな）",
+        "それなら"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "それなら berarti kalau begitu."
+    },
+    {
+      "id": 37,
+      "question": "「Bis malam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ハイキング",
+        "曲（きょく）",
+        "夜行バス（やこうバス）",
+        "設備（せつび）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "夜行バス（やこうバス） berarti bis malam."
+    },
+    {
+      "id": 38,
+      "question": "「Agen perjalanan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "機会（きかい）",
+        "旅行社（りょこうしゃ）",
+        "朱（しゅ）",
+        "カーテン"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "旅行社（りょこうしゃ） berarti agen perjalanan."
+    },
+    {
+      "id": 39,
+      "question": "「Terperinci,detail」dalam bahasa Jepang adalah…?",
+      "options": [
+        "操作（そうさ）",
+        "詳しい（くわしい）",
+        "近所（きんじょ）",
+        "向こう（むこう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "詳しい（くわしい） berarti terperinci,detail."
+    },
+    {
+      "id": 40,
+      "question": "「Tempat bermain ski」dalam bahasa Jepang adalah…?",
+      "options": [
+        "正しい（ただしい）",
+        "機会（きかい）",
+        "スキー場（スキーじょう）",
+        "旅行社（りょこうしゃ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "スキー場（スキーじょう） berarti tempat bermain ski."
+    },
+    {
+      "id": 41,
+      "question": "「Warna merah terang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "村（むら）",
+        "かかります",
+        "向こう（むこう）",
+        "朱（しゅ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "朱（しゅ） berarti warna merah terang."
+    },
+    {
+      "id": 42,
+      "question": "「Bergaul」dalam bahasa Jepang adalah…?",
+      "options": [
+        "交わります（まじわります）",
+        "屋上（おくじょう）",
+        "山登り（やまのぼり）",
+        "珍しい（めずらしい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "交わります（まじわります） berarti bergaul."
+    },
+    {
+      "id": 43,
+      "question": "「Peribahasa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "変わります（かわります）",
+        "ことわざ",
+        "付けます（つけます）",
+        "曲（きょく）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ことわざ berarti peribahasa."
+    },
+    {
+      "id": 44,
+      "question": "「Hidup rukun, hubungannya akrab」dalam bahasa Jepang adalah…?",
+      "options": [
+        "許可（きょか）",
+        "仲よくします（なかよくします）",
+        "必要な（ひつような）",
+        "拾います（ひろいます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "仲よくします（なかよくします） berarti hidup rukun, hubungannya akrab."
+    },
+    {
+      "id": 45,
+      "question": "「Perlu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "丸（まる）",
+        "必要な（ひつような）",
+        "これでおわります",
+        "島（しま）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "必要な（ひつような） berarti perlu."
+    }
+  ]
+}

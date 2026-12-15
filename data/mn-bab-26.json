@@ -1,0 +1,842 @@
+{
+  "title": "Bab 26 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 26 (PDF)",
+  "totalQuestions": 64,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Melihat, memeriksa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ごみ",
+        "ガス",
+        "見ます（みます）",
+        "参加します（さんかします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "見ます（みます） berarti melihat, memeriksa."
+    },
+    {
+      "id": 2,
+      "question": "「Mencari」dalam bahasa Jepang adalah…?",
+      "options": [
+        "古新聞（ふるしんぶん）",
+        "ごみ",
+        "探します（さがします）",
+        "可燃ごみ（かねんごみ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "探します（さがします） berarti mencari."
+    },
+    {
+      "id": 3,
+      "question": "「Terlambat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "缶（かん）",
+        "紙くず（かみくず）",
+        "可燃ごみ（かねんごみ）",
+        "遅れます（おくれます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "遅れます（おくれます） berarti terlambat."
+    },
+    {
+      "id": 4,
+      "question": "「Tepat waktu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "金属製台所用品（きんぞくせいだいだいどころようひん）",
+        "間に合います（まにあいます）",
+        "第 3 火曜日（だい３かようび）",
+        "ごみ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "間に合います（まにあいます） berarti tepat waktu."
+    },
+    {
+      "id": 5,
+      "question": "「Melakukan, mengerjakan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "やります",
+        "出します（だします）",
+        "ボランティア",
+        "瓶（びん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "やります berarti melakukan, mengerjakan."
+    },
+    {
+      "id": 6,
+      "question": "「Turut serta, ikut, berpartisipasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "参加します（さんかします）",
+        "宇宙飛行士（うちゅうひこうし）",
+        "可燃ごみ（かねんごみ）",
+        "宇宙（うちゅう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "参加します（さんかします） berarti turut serta, ikut, berpartisipasi."
+    },
+    {
+      "id": 7,
+      "question": "「Mendaftar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "申し込みます（もうしこみます）",
+        "遅れます（おくれます）",
+        "片付きます（かたづきます）",
+        "収集日（しゅうしゅうび）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "申し込みます（もうしこみます） berarti mendaftar."
+    },
+    {
+      "id": 8,
+      "question": "「Tidak ada halangan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "都合がいい（つごうがいい）",
+        "別の（べつの）",
+        "運動会（うんどうかい）",
+        "瓶（びん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "都合がいい（つごうがいい） berarti tidak ada halangan."
+    },
+    {
+      "id": 9,
+      "question": "「Ada halangan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "遅れます（おくれます）",
+        "空きびん（あきびん）",
+        "参加します（さんかします）",
+        "都合が悪い（つごうがわるい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "都合が悪い（つごうがわるい） berarti ada halangan."
+    },
+    {
+      "id": 10,
+      "question": "「Kondisi badan / perasaan baik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "でんしメール",
+        "そんな",
+        "ずいぶん",
+        "気分がいい（きぶんがいい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "気分がいい（きぶんがいい） berarti kondisi badan / perasaan baik."
+    },
+    {
+      "id": 11,
+      "question": "「Tidak enak badan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気分が悪い（きぶんがわるい）",
+        "生ごみ（なまごみ）",
+        "新聞社（しんぶんしゃ）",
+        "怖い（こわい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "気分が悪い（きぶんがわるい） berarti tidak enak badan."
+    },
+    {
+      "id": 12,
+      "question": "「Perusahaan surat kabar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "空きびん（あきびん）",
+        "新聞社（しんぶんしゃ）",
+        "申し込みます（もうしこみます）",
+        "出します（だします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "新聞社（しんぶんしゃ） berarti perusahaan surat kabar."
+    },
+    {
+      "id": 13,
+      "question": "「Judo(olahraga tradisional jepang)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "やります",
+        "ずいぶん",
+        "柔道（じゅうどう）",
+        "ガラス製品（ガラスせいひん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "柔道（じゅうどう） berarti judo(olahraga tradisional jepang)."
+    },
+    {
+      "id": 14,
+      "question": "「Pesta olahraga, pertandingan olahraga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どこでも",
+        "探します（さがします）",
+        "気分がいい（きぶんがいい）",
+        "運動会（うんどうかい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "運動会（うんどうかい） berarti pesta olahraga, pertandingan olahraga."
+    },
+    {
+      "id": 15,
+      "question": "「Tempat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "こんな",
+        "場所（ばしょ）",
+        "空きびん（あきびん）",
+        "家庭電化製品（かていでんかせいひん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "場所（ばしょ） berarti tempat."
+    },
+    {
+      "id": 16,
+      "question": "「Volunteer, sukarelawan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "あんな",
+        "資源ごみ（しげんごみ）",
+        "ボランティア",
+        "連絡します（れんらくします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "ボランティア berarti volunteer, sukarelawan."
+    },
+    {
+      "id": 17,
+      "question": "「Logat ~, dialek~」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何でも（なんでも）",
+        "あんな",
+        "～弁（～べん）",
+        "月（げつ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "～弁（～べん） berarti logat ~, dialek~."
+    },
+    {
+      "id": 18,
+      "question": "「Berikutnya, lain kali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "今度（こんど）",
+        "宇宙船（うちゅうせん）",
+        "直接（ちょくせつ）",
+        "空きびん（あきびん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "今度（こんど） berarti berikutnya, lain kali."
+    },
+    {
+      "id": 19,
+      "question": "「Cukup (lebih dari perkiraan)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ずいぶん",
+        "宇宙飛行士（うちゅうひこうし）",
+        "ごみ収集日のお知らせ（ごみしゅうしゅうびのおしらせ）",
+        "参加します（さんかします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ずいぶん berarti cukup (lebih dari perkiraan)."
+    },
+    {
+      "id": 20,
+      "question": "「Langsung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "都合がいい（つごうがいい）",
+        "プラスチック製品（プラスチックせいひん）",
+        "直接（ちょくせつ）",
+        "別の（べつの）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "直接（ちょくせつ） berarti langsung."
+    },
+    {
+      "id": 21,
+      "question": "「Kapanpun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "月（げつ）",
+        "燃えます（もえます）",
+        "いつでも",
+        "宇宙飛行士（うちゅうひこうし）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "いつでも berarti kapanpun."
+    },
+    {
+      "id": 22,
+      "question": "「Dimanapun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どこでも",
+        "あんな",
+        "別の（べつの）",
+        "宇宙飛行士（うちゅうひこうし）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "どこでも berarti dimanapun."
+    },
+    {
+      "id": 23,
+      "question": "「Siapapun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "間に合います（まにあいます）",
+        "探します（さがします）",
+        "だれでも",
+        "家具（かぐ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "だれでも berarti siapapun."
+    },
+    {
+      "id": 24,
+      "question": "「Apapun」dalam bahasa Jepang adalah…?",
+      "options": [
+        "何でも（なんでも）",
+        "缶（かん）",
+        "いつでも",
+        "気分がいい（きぶんがいい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "何でも（なんでも） berarti apapun."
+    },
+    {
+      "id": 25,
+      "question": "「~seperti ini」dalam bahasa Jepang adalah…?",
+      "options": [
+        "横（よこ）",
+        "ごみの出し方（ごみのだしかた）",
+        "こんな",
+        "片付きます（かたづきます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "こんな berarti ~seperti ini."
+    },
+    {
+      "id": 26,
+      "question": "「~seperti itu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "可燃ごみ（かねんごみ）",
+        "運動会（うんどうかい）",
+        "そんな",
+        "参加します（さんかします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "そんな berarti ~seperti itu."
+    },
+    {
+      "id": 27,
+      "question": "「Seperti yang di sana」dalam bahasa Jepang adalah…?",
+      "options": [
+        "参加します（さんかします）",
+        "あんな",
+        "困ったなあ（こまったなあ）",
+        "不燃ごみ（ふねんごみ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "あんな berarti seperti yang di sana."
+    },
+    {
+      "id": 28,
+      "question": "「Dibereskan, dirapikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "都合がいい（つごうがいい）",
+        "連絡します（れんらくします）",
+        "瓶（びん）",
+        "片付きます（かたづきます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "片付きます（かたづきます） berarti dibereskan, dirapikan."
+    },
+    {
+      "id": 29,
+      "question": "「Sampah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ごみ",
+        "第 3 火曜日（だい３かようび）",
+        "今度（こんど）",
+        "連絡します（れんらくします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ごみ berarti sampah."
+    },
+    {
+      "id": 30,
+      "question": "「Membuang (sampah)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "だれでも",
+        "出します（だします）",
+        "別の（べつの）",
+        "そんな"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "出します（だします） berarti membuang (sampah)."
+    },
+    {
+      "id": 31,
+      "question": "「Dapat dibakar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "宇宙船（うちゅうせん）",
+        "燃えます（もえます）",
+        "生ごみ（なまごみ）",
+        "宇宙（うちゅう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "燃えます（もえます） berarti dapat dibakar."
+    },
+    {
+      "id": 32,
+      "question": "「Senin.rabu.jumat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "～弁（～べん）",
+        "今度（こんど）",
+        "月（げつ）",
+        "可燃ごみ（かねんごみ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "月（げつ） berarti senin.rabu.jumat."
+    },
+    {
+      "id": 33,
+      "question": "「Tempat pembuangan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "場所（ばしょ）",
+        "家庭電化製品（かていでんかせいひん）",
+        "置き場（おきば）",
+        "柔道（じゅうどう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "置き場（おきば） berarti tempat pembuangan."
+    },
+    {
+      "id": 34,
+      "question": "「Sebelah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "資源ごみ（しげんごみ）",
+        "横（よこ）",
+        "どこでも",
+        "出します（だします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "横（よこ） berarti sebelah."
+    },
+    {
+      "id": 35,
+      "question": "「Botol」dalam bahasa Jepang adalah…?",
+      "options": [
+        "空きびん（あきびん）",
+        "瓶（びん）",
+        "お湯（おゆ）",
+        "空き缶（あきかん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "瓶（びん） berarti botol."
+    },
+    {
+      "id": 36,
+      "question": "「Kaleng」dalam bahasa Jepang adalah…?",
+      "options": [
+        "缶（かん）",
+        "別の（べつの）",
+        "今度（こんど）",
+        "何でも（なんでも）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "缶（かん） berarti kaleng."
+    },
+    {
+      "id": 37,
+      "question": "「Air panas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ガラス製品（ガラスせいひん）",
+        "運動会（うんどうかい）",
+        "都合が悪い（つごうがわるい）",
+        "お湯（おゆ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お湯（おゆ） berarti air panas."
+    },
+    {
+      "id": 38,
+      "question": "「Gas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "宇宙飛行士（うちゅうひこうし）",
+        "ガス",
+        "場所（ばしょ）",
+        "都合がいい（つごうがいい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ガス berarti gas."
+    },
+    {
+      "id": 39,
+      "question": "「Menghubungi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出します（だします）",
+        "怖い（こわい）",
+        "柔道（じゅうどう）",
+        "連絡します（れんらくします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "連絡します（れんらくします） berarti menghubungi."
+    },
+    {
+      "id": 40,
+      "question": "「Payah ya. Gawat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "気分が悪い（きぶんがわるい）",
+        "困ったなあ（こまったなあ）",
+        "都合がいい（つごうがいい）",
+        "出します（だします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "困ったなあ（こまったなあ） berarti payah ya. gawat."
+    },
+    {
+      "id": 41,
+      "question": "「Email」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ボランティア",
+        "でんしメール",
+        "家庭電化製品（かていでんかせいひん）",
+        "不燃ごみ（ふねんごみ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "でんしメール berarti email."
+    },
+    {
+      "id": 42,
+      "question": "「Luar angkasa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "連絡します（れんらくします）",
+        "古新聞（ふるしんぶん）",
+        "宇宙（うちゅう）",
+        "お湯（おゆ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "宇宙（うちゅう） berarti luar angkasa."
+    },
+    {
+      "id": 43,
+      "question": "「Takut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "困ったなあ（こまったなあ）",
+        "怖い（こわい）",
+        "宇宙（うちゅう）",
+        "置き場（おきば）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "怖い（こわい） berarti takut."
+    },
+    {
+      "id": 44,
+      "question": "「Pesawat ruang angkasa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "宇宙（うちゅう）",
+        "宇宙船（うちゅうせん）",
+        "第 3 火曜日（だい３かようび）",
+        "見ます（みます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "宇宙船（うちゅうせん） berarti pesawat ruang angkasa."
+    },
+    {
+      "id": 45,
+      "question": "「Yang lain」dalam bahasa Jepang adalah…?",
+      "options": [
+        "宇宙（うちゅう）",
+        "ずいぶん",
+        "困ったなあ（こまったなあ）",
+        "別の（べつの）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "別の（べつの） berarti yang lain."
+    },
+    {
+      "id": 46,
+      "question": "「Astronot」dalam bahasa Jepang adalah…?",
+      "options": [
+        "月（げつ）",
+        "あんな",
+        "宇宙飛行士（うちゅうひこうし）",
+        "出します（だします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "宇宙飛行士（うちゅうひこうし） berarti astronot."
+    },
+    {
+      "id": 47,
+      "question": "「Cara membuang sampah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "家庭電化製品（かていでんかせいひん）",
+        "空きびん（あきびん）",
+        "資源ごみ（しげんごみ）",
+        "ごみの出し方（ごみのだしかた）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ごみの出し方（ごみのだしかた） berarti cara membuang sampah."
+    },
+    {
+      "id": 48,
+      "question": "「Pemberitahuan hari pembuangan sampah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ごみ収集日のお知らせ（ごみしゅうしゅうびのおしらせ）",
+        "月（げつ）",
+        "家具（かぐ）",
+        "ずいぶん"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ごみ収集日のお知らせ（ごみしゅうしゅうびのおしらせ） berarti pemberitahuan hari pembuangan sampah."
+    },
+    {
+      "id": 49,
+      "question": "「Sampah yang dapat dibakar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "困ったなあ（こまったなあ）",
+        "怖い（こわい）",
+        "ガス",
+        "可燃ごみ（かねんごみ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "可燃ごみ（かねんごみ） berarti sampah yang dapat dibakar."
+    },
+    {
+      "id": 50,
+      "question": "「Hari pengumpulan sampah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "収集日（しゅうしゅうび）",
+        "そんな",
+        "ボランティア",
+        "今度（こんど）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "収集日（しゅうしゅうび） berarti hari pengumpulan sampah."
+    },
+    {
+      "id": 51,
+      "question": "「Sampah kertas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "見ます（みます）",
+        "紙くず（かみくず）",
+        "空きびん（あきびん）",
+        "参加します（さんかします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "紙くず（かみくず） berarti sampah kertas."
+    },
+    {
+      "id": 52,
+      "question": "「Sampah dapur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "探します（さがします）",
+        "家具（かぐ）",
+        "空きびん（あきびん）",
+        "生ごみ（なまごみ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "生ごみ（なまごみ） berarti sampah dapur."
+    },
+    {
+      "id": 53,
+      "question": "「Sampah yang tidak dapat dibakar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "不燃ごみ（ふねんごみ）",
+        "場所（ばしょ）",
+        "宇宙（うちゅう）",
+        "探します（さがします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "不燃ごみ（ふねんごみ） berarti sampah yang tidak dapat dibakar."
+    },
+    {
+      "id": 54,
+      "question": "「Barang-barang yang terbuat dari kaca」dalam bahasa Jepang adalah…?",
+      "options": [
+        "怖い（こわい）",
+        "ガラス製品（ガラスせいひん）",
+        "探します（さがします）",
+        "場所（ばしょ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ガラス製品（ガラスせいひん） berarti barang-barang yang terbuat dari kaca."
+    },
+    {
+      "id": 55,
+      "question": "「Barang yang dipakai di dapur dan terbuat dari logam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "申し込みます（もうしこみます）",
+        "金属製台所用品（きんぞくせいだいだいどころようひん）",
+        "困ったなあ（こまったなあ）",
+        "資源ごみ（しげんごみ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "金属製台所用品（きんぞくせいだいだいどころようひん） berarti barang yang dipakai di dapur dan terbuat dari logam."
+    },
+    {
+      "id": 56,
+      "question": "「Sampah besar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "宇宙船（うちゅうせん）",
+        "粗大ごみ（そだいごみ）",
+        "家具（かぐ）",
+        "ごみ収集日のお知らせ（ごみしゅうしゅうびのおしらせ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "粗大ごみ（そだいごみ） berarti sampah besar."
+    },
+    {
+      "id": 57,
+      "question": "「Perabot rumah tangga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "別の（べつの）",
+        "家具（かぐ）",
+        "いつでも",
+        "都合が悪い（つごうがわるい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "家具（かぐ） berarti perabot rumah tangga."
+    },
+    {
+      "id": 58,
+      "question": "「Barang-barang elektronik rumah tangga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "困ったなあ（こまったなあ）",
+        "家庭電化製品（かていでんかせいひん）",
+        "柔道（じゅうどう）",
+        "出します（だします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "家庭電化製品（かていでんかせいひん） berarti barang-barang elektronik rumah tangga."
+    },
+    {
+      "id": 59,
+      "question": "「Sampah yang bisa didaur ulang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "粗大ごみ（そだいごみ）",
+        "横（よこ）",
+        "ごみ",
+        "資源ごみ（しげんごみ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "資源ごみ（しげんごみ） berarti sampah yang bisa didaur ulang."
+    },
+    {
+      "id": 60,
+      "question": "「Kaleng bekas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "空き缶（あきかん）",
+        "生ごみ（なまごみ）",
+        "瓶（びん）",
+        "怖い（こわい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "空き缶（あきかん） berarti kaleng bekas."
+    },
+    {
+      "id": 61,
+      "question": "「Botol bekas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "プラスチック製品（プラスチックせいひん）",
+        "空きびん（あきびん）",
+        "こんな",
+        "宇宙（うちゅう）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "空きびん（あきびん） berarti botol bekas."
+    },
+    {
+      "id": 62,
+      "question": "「Koran bekas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "探します（さがします）",
+        "ずいぶん",
+        "～弁（～べん）",
+        "古新聞（ふるしんぶん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "古新聞（ふるしんぶん） berarti koran bekas."
+    },
+    {
+      "id": 63,
+      "question": "「Barang-barang yang terbuat dari plastik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "プラスチック製品（プラスチックせいひん）",
+        "ガス",
+        "あんな",
+        "こんな"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "プラスチック製品（プラスチックせいひん） berarti barang-barang yang terbuat dari plastik."
+    },
+    {
+      "id": 64,
+      "question": "「Hari selasa minggu ke 3」dalam bahasa Jepang adalah…?",
+      "options": [
+        "やります",
+        "宇宙飛行士（うちゅうひこうし）",
+        "あんな",
+        "第 3 火曜日（だい３かようび）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "第 3 火曜日（だい３かようび） berarti hari selasa minggu ke 3."
+    }
+  ]
+}

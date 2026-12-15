@@ -1,0 +1,530 @@
+{
+  "title": "Bab 12 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 12 (PDF)",
+  "totalQuestions": 40,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Mudah, gampang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "軽い（かるい）",
+        "お帰りなさい（おかえりなさい）",
+        "祭り（まつり）",
+        "簡単な（かんたん）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "簡単な（かんたん） berarti mudah, gampang."
+    },
+    {
+      "id": 2,
+      "question": "「Dekat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "近い（ちかい）",
+        "シンガポール",
+        "暖かい（あたたかい）",
+        "辛い（からい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "近い（ちかい） berarti dekat."
+    },
+    {
+      "id": 3,
+      "question": "「Jauh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "天気（てんき）",
+        "遠い（とおい）",
+        "海（うみ）",
+        "名所（めいしょ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "遠い（とおい） berarti jauh."
+    },
+    {
+      "id": 4,
+      "question": "「Cepat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "早い，速い（はやい）",
+        "暖かい（あたたかい）",
+        "曇り（くもり）",
+        "どちら"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "早い，速い（はやい） berarti cepat."
+    },
+    {
+      "id": 5,
+      "question": "「Lambat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "遅い（おそい）",
+        "甘い（あまい）",
+        "いい",
+        "雪（ゆき）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "遅い（おそい） berarti lambat."
+    },
+    {
+      "id": 6,
+      "question": "「Banyak」dalam bahasa Jepang adalah…?",
+      "options": [
+        "レモン",
+        "生け花（いけばな）",
+        "多い（おおい）",
+        "世界（せかい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "多い（おおい） berarti banyak."
+    },
+    {
+      "id": 7,
+      "question": "「Sedikit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "重い（おもい）",
+        "ずっと",
+        "少ない（すくない）",
+        "シンガポール"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "少ない（すくない） berarti sedikit."
+    },
+    {
+      "id": 8,
+      "question": "「Hangat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "暖かい（あたたかい）",
+        "いちばん",
+        "ただいま",
+        "どちらも"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "暖かい（あたたかい） berarti hangat."
+    },
+    {
+      "id": 9,
+      "question": "「Sejuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "曇り（くもり）",
+        "涼しい（すずしい）",
+        "遠い（とおい）",
+        "ホテル"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "涼しい（すずしい） berarti sejuk."
+    },
+    {
+      "id": 10,
+      "question": "「Manis」dalam bahasa Jepang adalah…?",
+      "options": [
+        "遅い（おそい）",
+        "天気（てんき）",
+        "涼しい（すずしい）",
+        "甘い（あまい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "甘い（あまい） berarti manis."
+    },
+    {
+      "id": 11,
+      "question": "「Pedas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "辛い（からい）",
+        "涼しい（すずしい）",
+        "いちばん",
+        "わあ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "辛い（からい） berarti pedas."
+    },
+    {
+      "id": 12,
+      "question": "「Berat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "辛い（からい）",
+        "曇り（くもり）",
+        "わあ",
+        "重い（おもい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "重い（おもい） berarti berat."
+    },
+    {
+      "id": 13,
+      "question": "「Ringan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ただいま",
+        "多い（おおい）",
+        "涼しい（すずしい）",
+        "軽い（かるい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "軽い（かるい） berarti ringan."
+    },
+    {
+      "id": 14,
+      "question": "「Lebih baik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どちら",
+        "軽い（かるい）",
+        "いい",
+        "辛い（からい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "いい berarti lebih baik."
+    },
+    {
+      "id": 15,
+      "question": "「Musim」dalam bahasa Jepang adalah…?",
+      "options": [
+        "甘い（あまい）",
+        "早い，速い（はやい）",
+        "季節（きせつ）",
+        "近い（ちかい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "季節（きせつ） berarti musim."
+    },
+    {
+      "id": 16,
+      "question": "「Cuaca」dalam bahasa Jepang adalah…?",
+      "options": [
+        "簡単な（かんたん）",
+        "いちばん",
+        "天気（てんき）",
+        "ただいま"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "天気（てんき） berarti cuaca."
+    },
+    {
+      "id": 17,
+      "question": "「Hujan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "辛い（からい）",
+        "ホンコン",
+        "雨（あめ）",
+        "ずっと"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "雨（あめ） berarti hujan."
+    },
+    {
+      "id": 18,
+      "question": "「Salju」dalam bahasa Jepang adalah…?",
+      "options": [
+        "多い（おおい）",
+        "ホンコン",
+        "雪（ゆき）",
+        "お帰りなさい（おかえりなさい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "雪（ゆき） berarti salju."
+    },
+    {
+      "id": 19,
+      "question": "「Mendung」dalam bahasa Jepang adalah…?",
+      "options": [
+        "軽い（かるい）",
+        "曇り（くもり）",
+        "レモン",
+        "わあ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "曇り（くもり） berarti mendung."
+    },
+    {
+      "id": 20,
+      "question": "「Hotel」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ホテル",
+        "パーティー",
+        "多い（おおい）",
+        "雪（ゆき）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ホテル berarti hotel."
+    },
+    {
+      "id": 21,
+      "question": "「Bandara」dalam bahasa Jepang adalah…?",
+      "options": [
+        "名所（めいしょ）",
+        "いちばん",
+        "空港（くうこう）",
+        "甘い（あまい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "空港（くうこう） berarti bandara."
+    },
+    {
+      "id": 22,
+      "question": "「Laut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ホンコン",
+        "天気（てんき）",
+        "海（うみ）",
+        "近い（ちかい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "海（うみ） berarti laut."
+    },
+    {
+      "id": 23,
+      "question": "「Dunia」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ずっと",
+        "近い（ちかい）",
+        "涼しい（すずしい）",
+        "世界（せかい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "世界（せかい） berarti dunia."
+    },
+    {
+      "id": 24,
+      "question": "「Pesta」dalam bahasa Jepang adalah…?",
+      "options": [
+        "どちらも",
+        "遠い（とおい）",
+        "パーティー",
+        "空港（くうこう）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "パーティー berarti pesta."
+    },
+    {
+      "id": 25,
+      "question": "「Perayaan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "祭り（まつり）",
+        "少ない（すくない）",
+        "曇り（くもり）",
+        "軽い（かるい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "祭り（まつり） berarti perayaan."
+    },
+    {
+      "id": 26,
+      "question": "「Lemon」dalam bahasa Jepang adalah…?",
+      "options": [
+        "パーティー",
+        "レモン",
+        "辛い（からい）",
+        "曇り（くもり）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "レモン berarti lemon."
+    },
+    {
+      "id": 27,
+      "question": "「Seni merangkai bunga」dalam bahasa Jepang adalah…?",
+      "options": [
+        "生け花（いけばな）",
+        "甘い（あまい）",
+        "季節（きせつ）",
+        "どちらも"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "生け花（いけばな） berarti seni merangkai bunga."
+    },
+    {
+      "id": 28,
+      "question": "「Maple」dalam bahasa Jepang adalah…?",
+      "options": [
+        "わあ",
+        "紅葉（もみじ）",
+        "近い（ちかい）",
+        "多い（おおい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "紅葉（もみじ） berarti maple."
+    },
+    {
+      "id": 29,
+      "question": "「Yang mana」dalam bahasa Jepang adalah…?",
+      "options": [
+        "疲れました（つかれました）",
+        "遅い（おそい）",
+        "季節（きせつ）",
+        "どちら"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "どちら berarti yang mana."
+    },
+    {
+      "id": 30,
+      "question": "「Dua-duanya / yang mana saja」dalam bahasa Jepang adalah…?",
+      "options": [
+        "紅葉（もみじ）",
+        "生け花（いけばな）",
+        "簡単な（かんたん）",
+        "どちらも"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "どちらも berarti dua-duanya / yang mana saja."
+    },
+    {
+      "id": 31,
+      "question": "「Yang paling」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いちばん",
+        "紅葉（もみじ）",
+        "少ない（すくない）",
+        "ずっと"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "いちばん berarti yang paling."
+    },
+    {
+      "id": 32,
+      "question": "「Selamanya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ずっと",
+        "名所（めいしょ）",
+        "近い（ちかい）",
+        "辛い（からい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ずっと berarti selamanya."
+    },
+    {
+      "id": 33,
+      "question": "「Pertama kali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "名所（めいしょ）",
+        "初めて（はじめて）",
+        "いちばん",
+        "暖かい（あたたかい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "初めて（はじめて） berarti pertama kali."
+    },
+    {
+      "id": 34,
+      "question": "「Saya pulang / saya kembali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ただいま",
+        "重い（おもい）",
+        "涼しい（すずしい）",
+        "レモン"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ただいま berarti saya pulang / saya kembali."
+    },
+    {
+      "id": 35,
+      "question": "「Sudah pulang ya...」dalam bahasa Jepang adalah…?",
+      "options": [
+        "遠い（とおい）",
+        "お帰りなさい（おかえりなさい）",
+        "遅い（おそい）",
+        "世界（せかい）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "お帰りなさい（おかえりなさい） berarti sudah pulang ya...."
+    },
+    {
+      "id": 36,
+      "question": "「Wah...banyak orang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "わあ",
+        "少ない（すくない）",
+        "重い（おもい）",
+        "簡単な（かんたん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "わあ berarti wah...banyak orang."
+    },
+    {
+      "id": 37,
+      "question": "「Capek / lelah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "レモン",
+        "どちら",
+        "遅い（おそい）",
+        "疲れました（つかれました）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "疲れました（つかれました） berarti capek / lelah."
+    },
+    {
+      "id": 38,
+      "question": "「Hongkong」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ホンコン",
+        "ホテル",
+        "少ない（すくない）",
+        "涼しい（すずしい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ホンコン berarti hongkong."
+    },
+    {
+      "id": 39,
+      "question": "「Singapura」dalam bahasa Jepang adalah…?",
+      "options": [
+        "シンガポール",
+        "多い（おおい）",
+        "わあ",
+        "名所（めいしょ）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "シンガポール berarti singapura."
+    },
+    {
+      "id": 40,
+      "question": "「Tempat terkenal」dalam bahasa Jepang adalah…?",
+      "options": [
+        "名所（めいしょ）",
+        "遠い（とおい）",
+        "近い（ちかい）",
+        "いい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "名所（めいしょ） berarti tempat terkenal."
+    }
+  ]
+}

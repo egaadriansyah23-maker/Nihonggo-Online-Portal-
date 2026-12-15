@@ -1,0 +1,673 @@
+{
+  "title": "Bab 41 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 41 (PDF)",
+  "totalQuestions": 51,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Menerima (kata merendah dari もらいます)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いただきます",
+        "猿（さる）",
+        "ドライバー",
+        "かわいい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "いただきます berarti menerima (kata merendah dari もらいます)."
+    },
+    {
+      "id": 2,
+      "question": "「Memberi (kata hormat untuk くれます)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "かわいい",
+        "絵はがき（えはがき）",
+        "お城（おしろ）",
+        "くださいます"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "くださいます berarti memberi (kata hormat untuk くれます)."
+    },
+    {
+      "id": 3,
+      "question": "「Memberikan (bawahan,binatang,tanaman)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "陸（りく）",
+        "すると",
+        "やります",
+        "興味（きょうみ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "やります berarti memberikan (bawahan,binatang,tanaman)."
+    },
+    {
+      "id": 4,
+      "question": "「Memangil」dalam bahasa Jepang adalah…?",
+      "options": [
+        "助けます（たすけます）",
+        "靴下（くつした）",
+        "呼びます（よびます）",
+        "バッグ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "呼びます（よびます） berarti memangil."
+    },
+    {
+      "id": 5,
+      "question": "「Mengganti, menukar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "取り替えます（とりかえます）",
+        "お姫様（おひめさま）",
+        "親切にします（しんせつにします）",
+        "楽しく（たのしく）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "取り替えます（とりかえます） berarti mengganti, menukar."
+    },
+    {
+      "id": 6,
+      "question": "「Bersikap ramah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "煙（けむり）",
+        "手袋（てぶくろ）",
+        "お見舞い（おみまい）",
+        "親切にします（しんせつにします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "親切にします（しんせつにします） berarti bersikap ramah."
+    },
+    {
+      "id": 7,
+      "question": "「Manis (wajah), cantik」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お年玉（おとしだま）",
+        "かわいい",
+        "バッグ",
+        "助かります（たすかります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "かわいい berarti manis (wajah), cantik."
+    },
+    {
+      "id": 8,
+      "question": "「Perayaan, hadiah, merayakan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お祝い（おいわい します）",
+        "興味（きょうみ）",
+        "親切にします（しんせつにします）",
+        "くださいます"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お祝い（おいわい します） berarti perayaan, hadiah, merayakan."
+    },
+    {
+      "id": 9,
+      "question": "「Hadiah uang di tahun baru」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おじ",
+        "お年玉（おとしだま）",
+        "情報（じょうほう）",
+        "煙（けむり）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "お年玉（おとしだま） berarti hadiah uang di tahun baru."
+    },
+    {
+      "id": 10,
+      "question": "「Besuk, menengok orang sakit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お見舞い（おみまい）",
+        "靴下（くつした）",
+        "すると",
+        "孫（まご）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "お見舞い（おみまい） berarti besuk, menengok orang sakit."
+    },
+    {
+      "id": 11,
+      "question": "「Minat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "楽しく（たのしく）",
+        "昔話（むかしはなし）",
+        "興味（きょうみ）",
+        "絵はがき（えはがき）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "興味（きょうみ） berarti minat."
+    },
+    {
+      "id": 12,
+      "question": "「Penerangan, informasi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "情報（じょうほう）",
+        "おばさん",
+        "ある",
+        "バッグ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "情報（じょうほう） berarti penerangan, informasi."
+    },
+    {
+      "id": 13,
+      "question": "「Tata bahasa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "文法（ぶんぽう）",
+        "呼びます（よびます）",
+        "興味（きょうみ）",
+        "おば"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "文法（ぶんぽう） berarti tata bahasa."
+    },
+    {
+      "id": 14,
+      "question": "「Ucapan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "発音（はつおん）",
+        "暮らします（くらします）",
+        "指輪（ゆびわ）",
+        "お姫様（おひめさま）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "発音（はつおん） berarti ucapan."
+    },
+    {
+      "id": 15,
+      "question": "「Monyet」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ある",
+        "お年玉（おとしだま）",
+        "猿（さる）",
+        "真っ白な（まっしろな）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "猿（さる） berarti monyet."
+    },
+    {
+      "id": 16,
+      "question": "「Makanan hewan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お姫様（おひめさま）",
+        "えさ",
+        "取り替えます（とりかえます）",
+        "先日（せんじつ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "えさ berarti makanan hewan."
+    },
+    {
+      "id": 17,
+      "question": "「Mainan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "靴下（くつした）",
+        "お年玉（おとしだま）",
+        "楽しく（たのしく）",
+        "おもちゃ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "おもちゃ berarti mainan."
+    },
+    {
+      "id": 18,
+      "question": "「Buku bergambar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おじさん",
+        "祖父（そふ）",
+        "絵本（えほん）",
+        "えさ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "絵本（えほん） berarti buku bergambar."
+    },
+    {
+      "id": 19,
+      "question": "「Kartu pos bergambar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "お姫様（おひめさま）",
+        "お祝い（おいわい します）",
+        "絵はがき（えはがき）",
+        "助けます（たすけます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "絵はがき（えはがき） berarti kartu pos bergambar."
+    },
+    {
+      "id": 20,
+      "question": "「Obeng」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ドライバー",
+        "呼びます（よびます）",
+        "お年玉（おとしだま）",
+        "取り替えます（とりかえます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ドライバー berarti obeng."
+    },
+    {
+      "id": 21,
+      "question": "「Sapu tangan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "呼びます（よびます）",
+        "いただきます",
+        "絵本（えほん）",
+        "ハンカチ"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ハンカチ berarti sapu tangan."
+    },
+    {
+      "id": 22,
+      "question": "「Kaos kaki」dalam bahasa Jepang adalah…?",
+      "options": [
+        "中身（なかみ）",
+        "絵はがき（えはがき）",
+        "靴下（くつした）",
+        "いじめます"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "靴下（くつした） berarti kaos kaki."
+    },
+    {
+      "id": 23,
+      "question": "「Sarung tangan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "手袋（てぶくろ）",
+        "やります",
+        "おじさん",
+        "暮らします（くらします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "手袋（てぶくろ） berarti sarung tangan."
+    },
+    {
+      "id": 24,
+      "question": "「Cincin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おじさん",
+        "指輪（ゆびわ）",
+        "楽しく（たのしく）",
+        "バッグ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "指輪（ゆびわ） berarti cincin."
+    },
+    {
+      "id": 25,
+      "question": "「Tas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "真っ白な（まっしろな）",
+        "預かります（あずかります）",
+        "バッグ",
+        "ある"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "バッグ berarti tas."
+    },
+    {
+      "id": 26,
+      "question": "「Kakek ( sendiri)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "手袋（てぶくろ）",
+        "煙（けむり）",
+        "祖父（そふ）",
+        "絵はがき（えはがき）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "祖父（そふ） berarti kakek ( sendiri)."
+    },
+    {
+      "id": 27,
+      "question": "「Nenek (sendiri)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "祖母（そぼ）",
+        "お城（おしろ）",
+        "煙（けむり）",
+        "発音（はつおん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "祖母（そぼ） berarti nenek (sendiri)."
+    },
+    {
+      "id": 28,
+      "question": "「Cucu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "孫（まご）",
+        "真っ白な（まっしろな）",
+        "情報（じょうほう）",
+        "陸（りく）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "孫（まご） berarti cucu."
+    },
+    {
+      "id": 29,
+      "question": "「Paman (sendiri)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おもちゃ",
+        "おじ",
+        "祖父（そふ）",
+        "絵本（えほん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "おじ berarti paman (sendiri)."
+    },
+    {
+      "id": 30,
+      "question": "「Paman (orang kain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ドライバー",
+        "指輪（ゆびわ）",
+        "すると",
+        "おじさん"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "おじさん berarti paman (orang kain)."
+    },
+    {
+      "id": 31,
+      "question": "「Bibi (sendiri)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "先日（せんじつ）",
+        "おば",
+        "煙（けむり）",
+        "預かります（あずかります）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "おば berarti bibi (sendiri)."
+    },
+    {
+      "id": 32,
+      "question": "「Bibi (orang lain)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "指輪（ゆびわ）",
+        "お城（おしろ）",
+        "おばさん",
+        "バッグ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "おばさん berarti bibi (orang lain)."
+    },
+    {
+      "id": 33,
+      "question": "「2 tahun yang lalu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おば",
+        "猿（さる）",
+        "お年玉（おとしだま）",
+        "おととし"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "おととし berarti 2 tahun yang lalu."
+    },
+    {
+      "id": 34,
+      "question": "「Maaf」dalam bahasa Jepang adalah…?",
+      "options": [
+        "孫（まご）",
+        "祖父（そふ）",
+        "暮らします（くらします）",
+        "申し訳ありません（もうしわけありません）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "申し訳ありません（もうしわけありません） berarti maaf."
+    },
+    {
+      "id": 35,
+      "question": "「Menjagakan sesuatu, menitipkan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "えさ",
+        "暮らします（くらします）",
+        "いじめます",
+        "預かります（あずかります）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "預かります（あずかります） berarti menjagakan sesuatu, menitipkan."
+    },
+    {
+      "id": 36,
+      "question": "「Beberapa hari yang lalu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おばさん",
+        "お城（おしろ）",
+        "先日（せんじつ）",
+        "孫（まご）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "先日（せんじつ） berarti beberapa hari yang lalu."
+    },
+    {
+      "id": 37,
+      "question": "「Tertolong」dalam bahasa Jepang adalah…?",
+      "options": [
+        "やります",
+        "おもちゃ",
+        "助かります（たすかります）",
+        "おととし"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "助かります（たすかります） berarti tertolong."
+    },
+    {
+      "id": 38,
+      "question": "「Cerita zaman dahulu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "いただきます",
+        "昔話（むかしはなし）",
+        "預かります（あずかります）",
+        "絵はがき（えはがき）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "昔話（むかしはなし） berarti cerita zaman dahulu."
+    },
+    {
+      "id": 39,
+      "question": "「Sesuatu -」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ある",
+        "くださいます",
+        "楽しく（たのしく）",
+        "えさ"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ある berarti sesuatu -."
+    },
+    {
+      "id": 40,
+      "question": "「Menyakiti, menyiksa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "バッグ",
+        "いじめます",
+        "えさ",
+        "祖母（そぼ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "いじめます berarti menyakiti, menyiksa."
+    },
+    {
+      "id": 41,
+      "question": "「Kura-kura」dalam bahasa Jepang adalah…?",
+      "options": [
+        "興味（きょうみ）",
+        "指輪（ゆびわ）",
+        "かめ",
+        "中身（なかみ）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "かめ berarti kura-kura."
+    },
+    {
+      "id": 42,
+      "question": "「Menolong」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おととし",
+        "発音（はつおん）",
+        "お城（おしろ）",
+        "助けます（たすけます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "助けます（たすけます） berarti menolong."
+    },
+    {
+      "id": 43,
+      "question": "「Kastil, istana」dalam bahasa Jepang adalah…?",
+      "options": [
+        "手袋（てぶくろ）",
+        "すると",
+        "おじ",
+        "お城（おしろ）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "お城（おしろ） berarti kastil, istana."
+    },
+    {
+      "id": 44,
+      "question": "「Putri raja」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おばさん",
+        "お祝い（おいわい します）",
+        "お姫様（おひめさま）",
+        "絵本（えほん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "お姫様（おひめさま） berarti putri raja."
+    },
+    {
+      "id": 45,
+      "question": "「Dengan gembira」dalam bahasa Jepang adalah…?",
+      "options": [
+        "祖父（そふ）",
+        "楽しく（たのしく）",
+        "おもちゃ",
+        "バッグ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "楽しく（たのしく） berarti dengan gembira."
+    },
+    {
+      "id": 46,
+      "question": "「Hidup」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おととし",
+        "取り替えます（とりかえます）",
+        "くださいます",
+        "暮らします（くらします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "暮らします（くらします） berarti hidup."
+    },
+    {
+      "id": 47,
+      "question": "「Daratan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "助かります（たすかります）",
+        "おじ",
+        "陸（りく）",
+        "発音（はつおん）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "陸（りく） berarti daratan."
+    },
+    {
+      "id": 48,
+      "question": "「Kemudian, lalu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "すると",
+        "おじさん",
+        "助けます（たすけます）",
+        "かわいい"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "すると berarti kemudian, lalu."
+    },
+    {
+      "id": 49,
+      "question": "「Asap」dalam bahasa Jepang adalah…?",
+      "options": [
+        "煙（けむり）",
+        "おととし",
+        "ある",
+        "すると"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "煙（けむり） berarti asap."
+    },
+    {
+      "id": 50,
+      "question": "「Putih sekali」dalam bahasa Jepang adalah…?",
+      "options": [
+        "猿（さる）",
+        "かめ",
+        "親切にします（しんせつにします）",
+        "真っ白な（まっしろな）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "真っ白な（まっしろな） berarti putih sekali."
+    },
+    {
+      "id": 51,
+      "question": "「Isi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "祖母（そぼ）",
+        "中身（なかみ）",
+        "絵はがき（えはがき）",
+        "取り替えます（とりかえます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "中身（なかみ） berarti isi."
+    }
+  ]
+}

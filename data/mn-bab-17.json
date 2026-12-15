@@ -1,0 +1,725 @@
+{
+  "title": "Bab 17 (MN)",
+  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
+  "level": "N5-N4",
+  "category": "Kotoba",
+  "source": "Minna no Nihongo, kosakata Bab 17 (PDF)",
+  "totalQuestions": 55,
+  "questions": [
+    {
+      "id": 1,
+      "question": "「Mengingat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "なくします",
+        "せきが出ます（せきがでます）",
+        "心配します（しんぱいします）",
+        "覚えます（おぼえます）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "覚えます（おぼえます） berarti mengingat."
+    },
+    {
+      "id": 2,
+      "question": "「Lupa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "体がだるい（からだがだるい）",
+        "までに",
+        "忘れます（わすれます）",
+        "ですから"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "忘れます（わすれます） berarti lupa."
+    },
+    {
+      "id": 3,
+      "question": "「Kehilangan, hilang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "薬（くすり）",
+        "までに",
+        "どうしましたか",
+        "なくします"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "なくします berarti kehilangan, hilang."
+    },
+    {
+      "id": 4,
+      "question": "「Membayar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "払います（はらいます）",
+        "やけどをします",
+        "せきが出ます（せきがでます）",
+        "出張します（しゅっちょうします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "払います（はらいます） berarti membayar."
+    },
+    {
+      "id": 5,
+      "question": "「Mengembalikan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "心配します（しんぱいします）",
+        "返します（かえします）",
+        "病気（びょうき）",
+        "払います（はらいます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "返します（かえします） berarti mengembalikan."
+    },
+    {
+      "id": 6,
+      "question": "「Keluar rumah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出かけます（でかけます）",
+        "ですから",
+        "めまいがします",
+        "頭が痛い（あたまがいたい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "出かけます（でかけます） berarti keluar rumah."
+    },
+    {
+      "id": 7,
+      "question": "「Melepas pakaian」dalam bahasa Jepang adalah…?",
+      "options": [
+        "吐き気がします（はきけがします）",
+        "めまいがします",
+        "脱ぎます（ぬぎます）",
+        "下痢をします（げりをします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "脱ぎます（ぬぎます） berarti melepas pakaian."
+    },
+    {
+      "id": 8,
+      "question": "「Membawa pergi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "返します（かえします）",
+        "持って行きます（もっていきます）",
+        "出張します（しゅっちょうします）",
+        "めまいがします"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "持って行きます（もっていきます） berarti membawa pergi."
+    },
+    {
+      "id": 9,
+      "question": "「Membawa datang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "持って来ます（もってきます）",
+        "心配します（しんぱいします）",
+        "大切な（たいせつな）",
+        "健康保険証（けんこうほけんしょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "持って来ます（もってきます） berarti membawa datang."
+    },
+    {
+      "id": 10,
+      "question": "「Khawatir」dalam bahasa Jepang adalah…?",
+      "options": [
+        "心配します（しんぱいします）",
+        "ねんざ",
+        "寒気がします（さむけがします）",
+        "禁煙（きんえん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "心配します（しんぱいします） berarti khawatir."
+    },
+    {
+      "id": 11,
+      "question": "「Lembur」dalam bahasa Jepang adalah…?",
+      "options": [
+        "残業します（ざんぎょうします）",
+        "熱があります（ねつがあります）",
+        "までに",
+        "下痢をします（げりをします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "残業します（ざんぎょうします） berarti lembur."
+    },
+    {
+      "id": 12,
+      "question": "「Dinas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出張します（しゅっちょうします）",
+        "頭が痛い（あたまがいたい）",
+        "大丈夫な（だいじょうぶな）",
+        "肩が凝ります（かたがこります）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "出張します（しゅっちょうします） berarti dinas."
+    },
+    {
+      "id": 13,
+      "question": "「Penting」dalam bahasa Jepang adalah…?",
+      "options": [
+        "かゆい",
+        "までに",
+        "かぜ",
+        "大切な（たいせつな）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "大切な（たいせつな） berarti penting."
+    },
+    {
+      "id": 14,
+      "question": "「Tidak apa-apa」dalam bahasa Jepang adalah…?",
+      "options": [
+        "大丈夫な（だいじょうぶな）",
+        "けがをします",
+        "歯が痛い（はがいたい）",
+        "出張します（しゅっちょうします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "大丈夫な（だいじょうぶな） berarti tidak apa-apa."
+    },
+    {
+      "id": 15,
+      "question": "「Berbahaya」dalam bahasa Jepang adalah…?",
+      "options": [
+        "肩が凝ります（かたがこります）",
+        "危ない（あぶない）",
+        "覚えます（おぼえます）",
+        "吐き気がします（はきけがします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "危ない（あぶない） berarti berbahaya."
+    },
+    {
+      "id": 16,
+      "question": "「Dilarang merokok」dalam bahasa Jepang adalah…?",
+      "options": [
+        "禁煙（きんえん）",
+        "吐き気がします（はきけがします）",
+        "血が出ます（ちがでます）",
+        "下痢をします（げりをします）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "禁煙（きんえん） berarti dilarang merokok."
+    },
+    {
+      "id": 17,
+      "question": "「Kartu asuransi kesehatan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "痛い（いたい）",
+        "健康保険証（けんこうほけんしょう）",
+        "大丈夫な（だいじょうぶな）",
+        "禁煙（きんえん）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "健康保険証（けんこうほけんしょう） berarti kartu asuransi kesehatan."
+    },
+    {
+      "id": 18,
+      "question": "「Demam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "熱があります（ねつがあります）",
+        "熱（ねつ）",
+        "盲腸（もうちょう）",
+        "返します（かえします）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "熱（ねつ） berarti demam."
+    },
+    {
+      "id": 19,
+      "question": "「Sakit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "出張します（しゅっちょうします）",
+        "病気（びょうき）",
+        "危ない（あぶない）",
+        "ぎっくり腰（ぎっくりごし）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "病気（びょうき） berarti sakit."
+    },
+    {
+      "id": 20,
+      "question": "「Obat」dalam bahasa Jepang adalah…?",
+      "options": [
+        "寒気がします（さむけがします）",
+        "下着（したぎ）",
+        "頭が痛い（あたまがいたい）",
+        "薬（くすり）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "薬（くすり） berarti obat."
+    },
+    {
+      "id": 21,
+      "question": "「Kamar mandi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おふろ",
+        "大切な（たいせつな）",
+        "禁煙（きんえん）",
+        "盲腸（もうちょう）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "おふろ berarti kamar mandi."
+    },
+    {
+      "id": 22,
+      "question": "「Baju,jaket」dalam bahasa Jepang adalah…?",
+      "options": [
+        "までに",
+        "大切な（たいせつな）",
+        "上着（うわぎ）",
+        "危ない（あぶない）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "上着（うわぎ） berarti baju,jaket."
+    },
+    {
+      "id": 23,
+      "question": "「Pakaian dalam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "下着（したぎ）",
+        "薬（くすり）",
+        "鼻水が出ます（はなみずがでます）",
+        "めまいがします"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "下着（したぎ） berarti pakaian dalam."
+    },
+    {
+      "id": 24,
+      "question": "「Sampai dengan ( menyatakan batas waktu )」dalam bahasa Jepang adalah…?",
+      "options": [
+        "危ない（あぶない）",
+        "熱（ねつ）",
+        "までに",
+        "返します（かえします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "までに berarti sampai dengan ( menyatakan batas waktu )."
+    },
+    {
+      "id": 25,
+      "question": "「Oleh karena itu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "のど",
+        "吐き気がします（はきけがします）",
+        "肩が凝ります（かたがこります）",
+        "ですから"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "ですから berarti oleh karena itu."
+    },
+    {
+      "id": 26,
+      "question": "「Apa yang terjadi, ada masalah apa?」dalam bahasa Jepang adalah…?",
+      "options": [
+        "残業します（ざんぎょうします）",
+        "熱（ねつ）",
+        "やけどをします",
+        "どうしましたか"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "どうしましたか berarti apa yang terjadi, ada masalah apa?."
+    },
+    {
+      "id": 27,
+      "question": "「Tenggorokan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "のど",
+        "ぎっくり腰（ぎっくりごし）",
+        "払います（はらいます）",
+        "せきが出ます（せきがでます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "のど berarti tenggorokan."
+    },
+    {
+      "id": 28,
+      "question": "「Sakit (nyeri)」dalam bahasa Jepang adalah…?",
+      "options": [
+        "痛い（いたい）",
+        "鼻水が出ます（はなみずがでます）",
+        "までに",
+        "脱ぎます（ぬぎます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "痛い（いたい） berarti sakit (nyeri)."
+    },
+    {
+      "id": 29,
+      "question": "「Masuk angin」dalam bahasa Jepang adalah…?",
+      "options": [
+        "薬（くすり）",
+        "かぜ",
+        "インフルエンザ",
+        "やけどをします"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "かぜ berarti masuk angin."
+    },
+    {
+      "id": 30,
+      "question": "「Setelah itu, kemudian, dan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "骨折（こっせつ）",
+        "体がだるい（からだがだるい）",
+        "ねんざ",
+        "それから"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "それから berarti setelah itu, kemudian, dan."
+    },
+    {
+      "id": 31,
+      "question": "「Semoga lekas sembuh」dalam bahasa Jepang adalah…?",
+      "options": [
+        "忘れます（わすれます）",
+        "お大事に（おだいじに）",
+        "寒気がします（さむけがします）",
+        "覚えます（おぼえます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "お大事に（おだいじに） berarti semoga lekas sembuh."
+    },
+    {
+      "id": 32,
+      "question": "「Sakit kepala」dalam bahasa Jepang adalah…?",
+      "options": [
+        "下痢をします（げりをします）",
+        "痛い（いたい）",
+        "ですから",
+        "頭が痛い（あたまがいたい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "頭が痛い（あたまがいたい） berarti sakit kepala."
+    },
+    {
+      "id": 33,
+      "question": "「Sakit perut」dalam bahasa Jepang adalah…?",
+      "options": [
+        "持って来ます（もってきます）",
+        "おなががいたい",
+        "せきが出ます（せきがでます）",
+        "のど"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "おなががいたい berarti sakit perut."
+    },
+    {
+      "id": 34,
+      "question": "「Sakit gigi」dalam bahasa Jepang adalah…?",
+      "options": [
+        "鼻水が出ます（はなみずがでます）",
+        "かぜ",
+        "危ない（あぶない）",
+        "歯が痛い（はがいたい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "歯が痛い（はがいたい） berarti sakit gigi."
+    },
+    {
+      "id": 35,
+      "question": "「Demam」dalam bahasa Jepang adalah…?",
+      "options": [
+        "肩が凝ります（かたがこります）",
+        "頭が痛い（あたまがいたい）",
+        "熱があります（ねつがあります）",
+        "出かけます（でかけます）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "熱があります（ねつがあります） berarti demam."
+    },
+    {
+      "id": 36,
+      "question": "「Batuk」dalam bahasa Jepang adalah…?",
+      "options": [
+        "せきが出ます（せきがでます）",
+        "のど",
+        "おなががいたい",
+        "それから"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "せきが出ます（せきがでます） berarti batuk."
+    },
+    {
+      "id": 37,
+      "question": "「Pilek」dalam bahasa Jepang adalah…?",
+      "options": [
+        "鼻水が出ます（はなみずがでます）",
+        "肩が凝ります（かたがこります）",
+        "どうしましたか",
+        "病気（びょうき）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "鼻水が出ます（はなみずがでます） berarti pilek."
+    },
+    {
+      "id": 38,
+      "question": "「Berdarah」dalam bahasa Jepang adalah…?",
+      "options": [
+        "禁煙（きんえん）",
+        "出かけます（でかけます）",
+        "血が出ます（ちがでます）",
+        "薬（くすり）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "血が出ます（ちがでます） berarti berdarah."
+    },
+    {
+      "id": 39,
+      "question": "「Mual」dalam bahasa Jepang adalah…?",
+      "options": [
+        "肩が凝ります（かたがこります）",
+        "脱ぎます（ぬぎます）",
+        "吐き気がします（はきけがします）",
+        "体がだるい（からだがだるい）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "吐き気がします（はきけがします） berarti mual."
+    },
+    {
+      "id": 40,
+      "question": "「Kedinginan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "肩が凝ります（かたがこります）",
+        "出張します（しゅっちょうします）",
+        "せきが出ます（せきがでます）",
+        "寒気がします（さむけがします）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "寒気がします（さむけがします） berarti kedinginan."
+    },
+    {
+      "id": 41,
+      "question": "「Pusing」dalam bahasa Jepang adalah…?",
+      "options": [
+        "払います（はらいます）",
+        "ねんざ",
+        "めまいがします",
+        "返します（かえします）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "めまいがします berarti pusing."
+    },
+    {
+      "id": 42,
+      "question": "「Mencret, diare」dalam bahasa Jepang adalah…?",
+      "options": [
+        "持って行きます（もっていきます）",
+        "食欲がありません（しょくよくがありません）",
+        "下痢をします（げりをします）",
+        "ぎっくり腰（ぎっくりごし）"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "下痢をします（げりをします） berarti mencret, diare."
+    },
+    {
+      "id": 43,
+      "question": "「Sembelit」dalam bahasa Jepang adalah…?",
+      "options": [
+        "便秘をします（べんぴをします）",
+        "歯が痛い（はがいたい）",
+        "かぜ",
+        "なくします"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "便秘をします（べんぴをします） berarti sembelit."
+    },
+    {
+      "id": 44,
+      "question": "「Terluka」dalam bahasa Jepang adalah…?",
+      "options": [
+        "けがをします",
+        "肩が凝ります（かたがこります）",
+        "禁煙（きんえん）",
+        "熱があります（ねつがあります）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "けがをします berarti terluka."
+    },
+    {
+      "id": 45,
+      "question": "「Terbakar」dalam bahasa Jepang adalah…?",
+      "options": [
+        "返します（かえします）",
+        "払います（はらいます）",
+        "健康保険証（けんこうほけんしょう）",
+        "やけどをします"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "やけどをします berarti terbakar."
+    },
+    {
+      "id": 46,
+      "question": "「Tidak nafsu makan」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おふろ",
+        "食欲がありません（しょくよくがありません）",
+        "禁煙（きんえん）",
+        "熱（ねつ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "食欲がありません（しょくよくがありません） berarti tidak nafsu makan."
+    },
+    {
+      "id": 47,
+      "question": "「Bahu pegal」dalam bahasa Jepang adalah…?",
+      "options": [
+        "おなががいたい",
+        "下痢をします（げりをします）",
+        "肩が凝ります（かたがこります）",
+        "ねんざ"
+      ],
+      "answer": 2,
+      "meaning": "",
+      "explanation": "肩が凝ります（かたがこります） berarti bahu pegal."
+    },
+    {
+      "id": 48,
+      "question": "「Badan lemas」dalam bahasa Jepang adalah…?",
+      "options": [
+        "なくします",
+        "薬（くすり）",
+        "ねんざ",
+        "体がだるい（からだがだるい）"
+      ],
+      "answer": 3,
+      "meaning": "",
+      "explanation": "体がだるい（からだがだるい） berarti badan lemas."
+    },
+    {
+      "id": 49,
+      "question": "「Gatal」dalam bahasa Jepang adalah…?",
+      "options": [
+        "上着（うわぎ）",
+        "かゆい",
+        "下着（したぎ）",
+        "出かけます（でかけます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "かゆい berarti gatal."
+    },
+    {
+      "id": 50,
+      "question": "「Flu, influenza」dalam bahasa Jepang adalah…?",
+      "options": [
+        "心配します（しんぱいします）",
+        "インフルエンザ",
+        "めまいがします",
+        "鼻水が出ます（はなみずがでます）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "インフルエンザ berarti flu, influenza."
+    },
+    {
+      "id": 51,
+      "question": "「Usus buntu」dalam bahasa Jepang adalah…?",
+      "options": [
+        "禁煙（きんえん）",
+        "盲腸（もうちょう）",
+        "それから",
+        "熱（ねつ）"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "盲腸（もうちょう） berarti usus buntu."
+    },
+    {
+      "id": 52,
+      "question": "「Sakit pinggang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "忘れます（わすれます）",
+        "ぎっくり腰（ぎっくりごし）",
+        "せきが出ます（せきがでます）",
+        "インフルエンザ"
+      ],
+      "answer": 1,
+      "meaning": "",
+      "explanation": "ぎっくり腰（ぎっくりごし） berarti sakit pinggang."
+    },
+    {
+      "id": 53,
+      "question": "「Keseleo」dalam bahasa Jepang adalah…?",
+      "options": [
+        "ねんざ",
+        "熱（ねつ）",
+        "心配します（しんぱいします）",
+        "二日酔い（ふつかよい）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "ねんざ berarti keseleo."
+    },
+    {
+      "id": 54,
+      "question": "「Patah tulang」dalam bahasa Jepang adalah…?",
+      "options": [
+        "骨折（こっせつ）",
+        "けがをします",
+        "盲腸（もうちょう）",
+        "覚えます（おぼえます）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "骨折（こっせつ） berarti patah tulang."
+    },
+    {
+      "id": 55,
+      "question": "「Efek sesudah minum」dalam bahasa Jepang adalah…?",
+      "options": [
+        "二日酔い（ふつかよい）",
+        "上着（うわぎ）",
+        "めまいがします",
+        "禁煙（きんえん）"
+      ],
+      "answer": 0,
+      "meaning": "",
+      "explanation": "二日酔い（ふつかよい） berarti efek sesudah minum."
+    }
+  ]
+}

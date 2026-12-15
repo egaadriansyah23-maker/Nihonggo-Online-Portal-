@@ -74,6 +74,18 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:25px}
       <div id="answerEmpty" class="empty hidden">Belum ada jawaban yang tersimpan.</div>
     </section>
     <section class="panel">
+      <h2>Daftar peserta</h2>
+      <p class="muted">Semua akun yang pernah masuk. Klik "Riwayat" untuk melihat latihan, ujian, turnamen, dan battle peserta tersebut.</p>
+      <div class="toolbar" style="margin-top:8px"><input id="pSearch" type="search" placeholder="Cari nama atau email…" aria-label="Cari peserta"></div>
+      <div class="table-wrap" style="margin-top:12px"><table style="min-width:980px"><thead><tr><th>Peserta</th><th>Login terakhir</th><th>Latihan</th><th>Ujian</th><th>Turnamen</th><th>Battle</th><th>Rank</th><th>Riwayat</th></tr></thead><tbody id="pRows"></tbody></table></div>
+      <div id="pEmpty" class="empty hidden">Belum ada peserta.</div>
+    </section>
+    <section class="panel hidden" id="pDetail">
+      <div class="detail-head"><div><h2 id="pdTitle">Riwayat peserta</h2><div id="pdSub" class="muted"></div></div><button class="secondary" id="pdClose">Tutup</button></div>
+      <div class="table-wrap" style="margin-top:12px"><table style="min-width:820px"><thead><tr><th>Tanggal</th><th>Jenis</th><th>Soal / Lawan</th><th>Hasil</th><th>Keterangan</th></tr></thead><tbody id="pdRows"></tbody></table></div>
+      <div id="pdEmpty" class="empty hidden">Belum ada riwayat.</div>
+    </section>
+    <section class="panel">
       <h2>Room turnamen</h2>
       <p class="muted">Buat room dengan deck campuran. Peserta gabung di lobi sebelum mulai. Minimal 30 soal. Setelah selesai, klik "Terapkan poin & bonus" untuk menambah poin ke rank.</p>
       <div class="tgrid">
@@ -462,6 +474,89 @@ async function showRank() {
 }
 $("rankLoad").addEventListener("click", showRank);
 
+/* ---------- daftar peserta ---------- */
+let participants = [], entriesCache = [], battlesCache = [], ranksCache = {};
+async function loadParticipants() {
+  const [us, es, bs, rs] = await Promise.all([
+    getDocs(collection(db, "users")),
+    getDocs(collection(db, "tournamentEntries")),
+    getDocs(collection(db, "battles")),
+    getDocs(collection(db, "rankState"))
+  ]);
+  entriesCache = es.docs.map(d => d.data());
+  battlesCache = bs.docs.map(d => d.data()).filter(b => b.status === "finished");
+  ranksCache = {};
+  rs.docs.forEach(d => { ranksCache[d.id] = d.data(); });
+  participants = us.docs.map(d => ({ uid: d.id, ...d.data() }));
+  renderParticipants();
+}
+function countFor(uid) {
+  const att = historyCache.filter(h => h.uid === uid);
+  const bat = battlesCache.filter(b => b.hostUid === uid || b.guestUid === uid);
+  return {
+    latihan: att.filter(h => h.mode !== "exam").length,
+    ujian: att.filter(h => h.mode === "exam").length,
+    turnamen: entriesCache.filter(e => e.uid === uid).length,
+    battle: bat.length,
+    menang: bat.filter(b => b.winnerUid === uid).length
+  };
+}
+function renderParticipants() {
+  const t = ($("pSearch").value || "").trim().toLowerCase();
+  const list = participants
+    .filter(p => !t || [p.displayName, p.email].some(x => String(x || "").toLowerCase().includes(t)))
+    .sort((a, b) => String(a.displayName || a.email || "").localeCompare(String(b.displayName || b.email || "")));
+  $("pRows").innerHTML = list.map(p => {
+    const c = countFor(p.uid);
+    const r = ranksCache[p.uid];
+    const rank = r ? `<span style="display:inline-flex;align-items:center;gap:6px">${rankBadge(r.tier, 24)}${safe(TIERS_ADM[r.tier] || "-")} · ${r.points ?? 0} poin</span>` : '<span class="muted">Belum ada</span>';
+    const foto = p.photoURL ? `<img src="${safe(p.photoURL)}" alt="" referrerpolicy="no-referrer" style="width:32px;height:32px;border-radius:50%">` : "";
+    return `<tr>
+      <td><div style="display:flex;align-items:center;gap:8px">${foto}<div><strong>${safe(p.displayName || "Tanpa nama")}</strong><div class="muted">${safe(p.email || "")}</div></div></div></td>
+      <td>${safe(dateText(p.lastLoginAt || p.updatedAt))}</td>
+      <td>${c.latihan}</td><td>${c.ujian}</td><td>${c.turnamen}</td>
+      <td>${c.battle} <span class="muted">(${c.menang} menang)</span></td>
+      <td>${rank}</td>
+      <td><button class="secondary" data-peserta="${safe(p.uid)}">Riwayat</button></td></tr>`;
+  }).join("");
+  $("pEmpty").classList.toggle("hidden", list.length !== 0);
+}
+function showParticipantHistory(uid) {
+  const p = participants.find(x => x.uid === uid) || {};
+  $("pdTitle").textContent = "Riwayat · " + (p.displayName || p.email || uid);
+  $("pdSub").textContent = p.email || "";
+  const rows = [];
+  historyCache.filter(h => h.uid === uid).forEach(h => rows.push({
+    at: h.completedAt, type: h.mode === "exam" ? "Ujian" : "Latihan",
+    name: deckLabel(h), result: h.percentage == null ? "—" : h.percentage + "%",
+    note: h.mode === "exam" && h.passed != null
+      ? (h.passed ? "Lulus" : "Belum lulus") + " · pelanggaran " + (h.violations ?? 0)
+      : `Benar ${h.correct ?? "—"} · Salah ${h.wrong ?? "—"} · Kosong ${h.empty ?? "—"}`
+  }));
+  entriesCache.filter(e => e.uid === uid).forEach(e => rows.push({
+    at: e.submittedAt, type: "Turnamen", name: "Room " + (e.tid || ""),
+    result: e.percentage + "%", note: `Benar ${e.correct} / ${e.totalQuestions}`
+  }));
+  battlesCache.filter(b => b.hostUid === uid || b.guestUid === uid).forEach(b => {
+    const host = b.hostUid === uid;
+    const mine = host ? b.hostCorrect : b.guestCorrect, opp = host ? b.guestCorrect : b.hostCorrect;
+    const name = host ? b.guestName : b.hostName;
+    const res = b.winnerUid === "draw" ? "Seri" : b.winnerUid === uid ? "Menang" : "Kalah";
+    rows.push({ at: b.finishedAt, type: "Battle", name: "vs " + (name || "lawan") + " · " + (b.deckTitle || ""),
+      result: res, note: `${mine ?? "—"} – ${opp ?? "—"} benar${b.forfeitBy ? " · ada yang keluar" : ""}` });
+  });
+  rows.sort((a, b) => (b.at?.toMillis?.() ?? 0) - (a.at?.toMillis?.() ?? 0));
+  $("pdRows").innerHTML = rows.map(r => `<tr>
+    <td>${safe(dateText(r.at))}</td><td>${safe(r.type)}</td><td>${safe(r.name)}</td>
+    <td><strong>${safe(r.result)}</strong></td><td>${safe(r.note)}</td></tr>`).join("");
+  $("pdEmpty").classList.toggle("hidden", rows.length !== 0);
+  $("pDetail").classList.remove("hidden");
+  $("pDetail").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+$("pSearch").addEventListener("input", renderParticipants);
+$("pRows").addEventListener("click", e => { const b = e.target.closest("button[data-peserta]"); if (b) showParticipantHistory(b.dataset.peserta); });
+$("pdClose").addEventListener("click", () => $("pDetail").classList.add("hidden"));
+
 async function renderStats() {
   const box = $("statsBody");
   const history = historyCache;
@@ -536,6 +631,7 @@ async function loadData() {
     renderAttempts();
     historyCache = history;
     renderHistory();
+    renderParticipants();
     renderStats();
     $("status").textContent = `Data berhasil dimuat · diperbarui ${new Date().toLocaleTimeString("id-ID")}`;
   } catch (err) {
@@ -558,7 +654,7 @@ onAuthStateChanged(auth, user => {
   loadData();
   renderTournaments();
   showRank();
-  showRank();
+  loadParticipants();
 });
 $("refreshBtn").addEventListener("click", loadData);
 $("search").addEventListener("input", () => { renderAttempts(); renderHistory(); });

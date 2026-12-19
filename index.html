@@ -432,13 +432,19 @@ const parentOf = {
   mnMateriPanel: "materialsPanel",
   mnBunpouPanel: "mnMateriPanel"
 };
-function showPortalView(id) {
+function showPortalView(id, opts) {
+  const push = !(opts && opts.push === false);
   viewIds.forEach(viewId => $(viewId).classList.toggle("hidden", viewId !== id));
   // Profil dan riwayat hanya tampil di beranda dan saat sudah masuk.
   const home = id === "coursePanel" && !!auth.currentUser;
   document.querySelectorAll(".home-only").forEach(el => el.classList.toggle("hidden", !home));
-  // Simpan posisi menu agar tombol back browser dari latihan.html kembali ke menu yang sama.
-  try { history.replaceState(null, "", id === "coursePanel" ? location.pathname + location.search : "#" + id); } catch (e) {}
+  // Setiap pindah menu dicatat di riwayat browser, jadi tombol Kembali di HP membuka menu sebelumnya.
+  try {
+    const url = id === "coursePanel" ? location.pathname + location.search : "#" + id;
+    const cur = location.hash.replace("#", "") || "coursePanel";
+    if (push && cur !== id) history.pushState(null, "", url);
+    else history.replaceState(null, "", url);
+  } catch (e) {}
   if (id === "mnBunpouPanel") ensureBunpou();
   else if (window.speechSynthesis) speechSynthesis.cancel();
 }
@@ -447,8 +453,9 @@ function currentView() {
 }
 function restoreView() {
   const id = location.hash.replace("#", "");
-  showPortalView(viewIds.includes(id) ? id : "coursePanel");
+  showPortalView(viewIds.includes(id) ? id : "coursePanel", { push: false });
 }
+window.addEventListener("popstate", restoreView);
 document.querySelector('[data-level="n5n4"]').addEventListener("click", () => showPortalView("levelPanel"));
 const viewByChoice = { materials: "materialsPanel", questions: "questionsPanel", kanjiPanel: "kanjiPanel", kotobaPanel: "kotobaPanel", mn: "mnPanel", mnMateri: "mnMateriPanel" };
 document.querySelectorAll(".menu-choice").forEach(button => {

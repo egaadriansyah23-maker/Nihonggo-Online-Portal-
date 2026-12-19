@@ -129,10 +129,15 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:25px}
 <section class="panel hidden" id="materialsPanel">
   <div class="row"><div><h2>Materi N5–N4</h2><div class="muted">Pilih sumber belajar bahasa Jepang.</div></div><button class="secondary back-level">← Kembali</button></div>
   <div class="menu-grid">
-    <article class="menu-card disabled" style="--accent:#4f46e5"><div class="jp">みんなの日本語</div><h3>MINNA NO NIHONGO</h3><p>Materi pembelajaran bahasa Jepang</p><span class="coming">SEGERA HADIR</span></article>
+    <button class="menu-card menu-choice" data-view="minnaPanel" style="--accent:#4f46e5"><div class="jp">みんなの日本語</div><h3>MINNA NO NIHONGO</h3><p>Materi pembelajaran bahasa Jepang</p><span class="start">Buka Materi</span></button>
     <article class="menu-card disabled" style="--accent:#059669"><div class="jp">いろどり</div><h3>IRODORI</h3><p>Bahasa Jepang untuk kehidupan sehari-hari</p><span class="coming">SEGERA HADIR</span></article>
     <article class="menu-card disabled wide" style="--accent:#d97706"><div class="jp">みどりの日本語</div><h3>MIDORI NO NIHONGO</h3><p>Sumber materi pembelajaran bahasa Jepang</p><span class="coming">SEGERA HADIR</span></article>
   </div>
+</section>
+<section class="panel hidden" id="minnaPanel">
+  <div class="row"><div><h2>Minna no Nihongo I</h2><div class="muted">Pilih bab yang ingin dipelajari.</div></div><button class="secondary back-level">← Kembali</button></div>
+  <div id="minnaChapterStatus" class="muted" style="margin:12px 0">Memuat daftar Bab 1–50…</div>
+  <div id="minnaChapterList" class="menu-grid"></div>
 </section>
 <section class="panel hidden" id="questionsPanel">
   <div class="row"><div><h2>Latihan Soal N5–N4</h2><div class="muted">Pilih jenis latihan yang ingin dikerjakan.</div></div><button class="secondary back-level">← Kembali</button></div>
@@ -297,11 +302,12 @@ onAuthStateChanged(auth, async user => {
   }
 });
 
-const viewIds = ["coursePanel", "levelPanel", "materialsPanel", "questionsPanel", "bunpouPanel", "kanjiPanel", "kotobaPanel", "mnPanel"];
+const viewIds = ["coursePanel", "levelPanel", "materialsPanel", "minnaPanel", "questionsPanel", "bunpouPanel", "kanjiPanel", "kotobaPanel", "mnPanel"];
 // Panel induk, dipakai tombol "Kembali" pada menu bertingkat.
 const parentOf = {
   levelPanel: "coursePanel",
   materialsPanel: "levelPanel",
+  minnaPanel: "materialsPanel",
   questionsPanel: "levelPanel",
   bunpouPanel: "questionsPanel",
   kanjiPanel: "questionsPanel",
@@ -324,15 +330,22 @@ function restoreView() {
   showPortalView(viewIds.includes(id) ? id : "coursePanel");
 }
 document.querySelector('[data-level="n5n4"]').addEventListener("click", () => showPortalView("levelPanel"));
-const viewByChoice = { materials: "materialsPanel", questions: "questionsPanel", bunpouPanel: "bunpouPanel", kanjiPanel: "kanjiPanel", kotobaPanel: "kotobaPanel", mn: "mnPanel" };
+const viewByChoice = { materials: "materialsPanel", questions: "questionsPanel", minnaPanel: "minnaPanel", bunpouPanel: "bunpouPanel", kanjiPanel: "kanjiPanel", kotobaPanel: "kotobaPanel", mn: "mnPanel" };
+let bunpouReturnView = "questionsPanel";
 document.querySelectorAll(".menu-choice").forEach(button => {
   button.addEventListener("click", () => {
     const target = viewByChoice[button.dataset.view];
+    if (target === "bunpouPanel") {
+      bunpouReturnView = currentView();
+      loadBunpou();
+    }
+    if (target === "minnaPanel") loadBunpou();
     showPortalView(target);
   });
 });
 document.querySelectorAll(".back-level").forEach(button => button.addEventListener("click", () => {
-  showPortalView(parentOf[currentView()] || "coursePanel");
+  const view = currentView();
+  showPortalView(view === "bunpouPanel" ? bunpouReturnView : (parentOf[view] || "coursePanel"));
 }));
 
 
@@ -341,7 +354,7 @@ let bunpouData = null;
 async function loadBunpou() {
   const status = $("bunpouStatus");
   const list = $("bunpouChapters");
-  if (bunpouData) return renderBunpouChapters();
+  if (bunpouData) { renderBunpouChapters(); renderMinnaChapters(); $("minnaChapterStatus").textContent = "Bab 1–25 tersedia · Bab 26–50 segera hadir."; return; }
   status.textContent = "Memuat materi Bunpou…";
   try {
     const response = await fetch("data/bunpou-minna1-bab1-25.json", { cache: "no-cache" });
@@ -359,10 +372,13 @@ async function loadBunpou() {
       };
     });
     renderBunpouChapters();
+    renderMinnaChapters();
     status.textContent = "Materi Bab 1–25 berhasil dimuat.";
+    $("minnaChapterStatus").textContent = "Bab 1–25 tersedia · Bab 26–50 segera hadir.";
   } catch (error) {
     console.error("Gagal memuat Bunpou JSON:", error);
     status.textContent = "Materi belum bisa dimuat. Pastikan file data/bunpou-minna1-bab1-25.json sudah diunggah ke folder data.";
+    if ($("minnaChapterStatus")) $("minnaChapterStatus").textContent = "Gagal memuat JSON. Periksa file di folder data.";
   }
 }
 function renderBunpouChapters() {
@@ -380,6 +396,33 @@ function renderBunpouChapters() {
     list.appendChild(card);
   });
 }
+
+function renderMinnaChapters() {
+  const list = $("minnaChapterList");
+  if (!list) return;
+  list.innerHTML = "";
+  for (let n = 1; n <= 50; n++) {
+    const available = n <= 25 && !!bunpouData?.[String(n)];
+    const card = document.createElement(available ? "button" : "article");
+    if (available) card.type = "button";
+    card.className = "menu-card" + (available ? "" : " disabled");
+    card.style.setProperty("--accent", available ? "#d97706" : "#94a3b8");
+    if (available) {
+      const lesson = bunpouData[String(n)];
+      const count = Array.isArray(lesson.patterns) ? lesson.patterns.length : 0;
+      card.innerHTML = `<div class="jp">第${n}課</div><h3>BAB ${n}</h3><p>${escHtml(lesson.title || "Minna no Nihongo")}</p><span class="start">Pelajari Bab</span>`;
+      card.addEventListener("click", () => {
+        bunpouReturnView = "minnaPanel";
+        showPortalView("bunpouPanel");
+        openBunpouChapter(String(n));
+      });
+    } else {
+      card.innerHTML = `<div class="jp">第${n}課</div><h3>BAB ${n}</h3><p>Materi belum tersedia</p><span class="coming">SEGERA HADIR</span>`;
+    }
+    list.appendChild(card);
+  }
+}
+
 function openBunpouChapter(ch) {
   const lesson = bunpouData?.[ch] || { patterns: [] };
   const patterns = lesson.patterns || [];
@@ -397,11 +440,14 @@ function openBunpouChapter(ch) {
   $("bunpouDetail").classList.remove("hidden");
 }
 $("bunpouBack").addEventListener("click", () => {
+  if (bunpouReturnView === "minnaPanel") {
+    showPortalView("minnaPanel");
+    return;
+  }
   $("bunpouDetail").classList.add("hidden");
   $("bunpouChapters").classList.remove("hidden");
 });
-// Memuat JSON saat menu Bunpou pertama kali dibuka.
-document.querySelector('[data-view="bunpouPanel"]').addEventListener("click", loadBunpou);
+// JSON dimuat saat Bunpou dibuka dari menu Materi maupun menu Soal.
 
 // ---- Profil, rank, dan riwayat di beranda ----
 const TIERS_RANK = ["Genin","Chunin","Jonin","ANBU","Kage"];

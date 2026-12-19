@@ -1,13 +1,21 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "course": "Minna no Nihongo I",
   "module": "bunpou",
   "level": "JLPT N5",
-  "description": "Ringkasan materi tata bahasa Pelajaran 1–25. Penjelasan dan contoh ditulis ulang secara ringkas untuk pembelajaran digital.",
+  "description": "Tata bahasa (bunpou) Pelajaran 1–25 dengan penjelasan bertahap, rumus kalimat, dan contoh kalimat lengkap (tulisan Jepang, romaji, terjemahan Indonesia).",
+  "abbreviations": {
+    "KB": "Kata Benda (meishi), contoh: がくせい, ほん",
+    "KS": "Kata Sifat (keiyoushi)",
+    "KS-i": "Kata Sifat i (berakhir い), contoh: たかい, おおきい",
+    "KS-na": "Kata Sifat na (diikuti な sebelum kata benda), contoh: しずか, きれい",
+    "KK": "Kata Kerja (doushi), contoh: たべます, いきます",
+    "ますstem": "Bentuk kata kerja tanpa ます, contoh: たべます → たべ"
+  },
   "source": {
     "title": "Minna no Nihongo I - Terjemahan dan Keterangan Tata Bahasa (Edisi 2)",
     "scope": "Pelajaran 1–25",
-    "note": "Gunakan sebagai materi pendamping; bukan salinan halaman buku."
+    "note": "Urutan poin tata bahasa mengikuti daftar isi buku. Penjelasan dan contoh ditulis ulang untuk pembelajaran digital, bukan salinan halaman buku."
   },
   "lessons": [
     {
@@ -18,59 +26,189 @@
       "bunpou": [
         {
           "pattern": "KB1 は KB2 です",
-          "explanation": "Menyatakan identitas, pekerjaan, asal, atau status seseorang/benda secara sopan. は menandai topik dan dibaca wa.",
-          "tip": "Susunan dasarnya topik + keterangan + です.",
+          "structure": "KB1 + は + KB2 + です",
+          "explanation": "Pola paling dasar untuk menyatakan \"A adalah B\". KB1 adalah topik (hal yang dibicarakan), KB2 adalah keterangannya, misalnya nama, pekerjaan, atau asal negara. Partikel は ditulis \"ha\" tetapi dibaca \"wa\". です membuat kalimat menjadi sopan dan bentuknya tidak berubah untuk saya, kamu, maupun dia.",
+          "notes": [
+            "Tidak ada kata \"adalah\" tersendiri. です sudah mewakili arti \"adalah\"."
+          ],
+          "tip": "Rumus gampang: Topik + は + keterangan + です.",
+          "mistake": "は dibaca \"wa\", jadi jangan ditulis わたしわ.",
           "examples": [
             {
-              "jp": "わたしは がくせいです。",
-              "ro": "Watashi wa gakusei desu.",
-              "id": "Saya adalah pelajar."
+              "jp": "わたしは ミラーです。",
+              "ro": "Watashi wa miraa desu.",
+              "id": "Saya Miller."
             },
             {
-              "jp": "あのひとは せんせいです。",
-              "ro": "Ano hito wa sensei desu.",
-              "id": "Orang itu adalah guru."
+              "jp": "サントスさんは がくせいです。",
+              "ro": "Santosu-san wa gakusei desu.",
+              "id": "Santos adalah pelajar."
+            },
+            {
+              "jp": "あの ひとは にほんじんです。",
+              "ro": "Ano hito wa nihonjin desu.",
+              "id": "Orang itu adalah orang Jepang."
+            },
+            {
+              "jp": "わたしは ぎんこういんです。",
+              "ro": "Watashi wa ginkouin desu.",
+              "id": "Saya pegawai bank."
             }
           ]
         },
         {
-          "pattern": "KB1 は KB2 じゃありません",
-          "explanation": "Bentuk negatif sopan untuk menyatakan bahwa topik bukan sesuatu atau bukan seseorang.",
-          "tip": "じゃありません mengikuti kata benda; bentuk yang lebih formal adalah ではありません.",
+          "pattern": "KB1 は KB2 じゃ ありません",
+          "structure": "KB1 + は + KB2 + じゃ ありません",
+          "explanation": "Bentuk negatif (tidak/bukan) dari です. Dalam percakapan dipakai じゃ ありません. Dalam tulisan atau situasi lebih resmi dipakai では ありません. Artinya sama: \"A bukan B\".",
+          "notes": [
+            "です → じゃ ありません (percakapan) / では ありません (resmi)."
+          ],
+          "tip": "Ingat です = \"adalah\", じゃ ありません = \"bukan\".",
+          "mistake": "Jangan menulis ありません saja tanpa じゃ. Kalimat \"わたしは せんせい ありません\" tidak lengkap.",
           "examples": [
             {
-              "jp": "わたしは いしゃじゃありません。",
-              "ro": "Watashi wa isha ja arimasen.",
-              "id": "Saya bukan dokter."
+              "jp": "わたしは せんせいじゃ ありません。",
+              "ro": "Watashi wa sensei ja arimasen.",
+              "id": "Saya bukan guru."
+            },
+            {
+              "jp": "サントスさんは いしゃじゃ ありません。",
+              "ro": "Santosu-san wa isha ja arimasen.",
+              "id": "Santos bukan dokter."
+            },
+            {
+              "jp": "ミラーさんは かいしゃいんでは ありません。",
+              "ro": "Miraa-san wa kaishain de wa arimasen.",
+              "id": "Miller bukan karyawan perusahaan (bentuk resmi)."
             }
           ]
         },
         {
           "pattern": "KB1 は KB2 ですか",
-          "explanation": "Membuat pertanyaan ya/tidak dengan menambahkan か di akhir kalimat.",
-          "tip": "Jawaban dapat diawali はい atau いいえ, lalu ulangi informasi yang diperlukan.",
+          "structure": "KB1 + は + KB2 + ですか",
+          "explanation": "Untuk membuat pertanyaan \"ya/tidak\", tambahkan か di akhir kalimat. Nada suara dinaikkan sedikit di akhir. Tanda tanya (?) tidak wajib karena か sudah menandai pertanyaan. Jawabannya diawali はい (ya) atau いいえ (bukan/tidak).",
+          "notes": [
+            "Jawaban positif: はい、KB2 です。",
+            "Jawaban negatif: いいえ、KB2 じゃ ありません。"
+          ],
+          "tip": "Kalau ditanya pakai ですか, jawaban boleh mengulang bagian KB2 saja.",
           "examples": [
             {
-              "jp": "あなたは インドネシアじんですか。",
-              "ro": "Anata wa Indoneshia-jin desu ka.",
-              "id": "Apakah Anda orang Indonesia?"
+              "jp": "ミラーさんは アメリカじんですか。",
+              "ro": "Miraa-san wa amerikajin desu ka.",
+              "id": "Apakah Miller orang Amerika?"
+            },
+            {
+              "jp": "はい、アメリカじんです。",
+              "ro": "Hai, amerikajin desu.",
+              "id": "Ya, (dia) orang Amerika."
+            },
+            {
+              "jp": "いいえ、アメリカじんじゃ ありません。",
+              "ro": "Iie, amerikajinja arimasen.",
+              "id": "Bukan, (dia) bukan orang Amerika."
             }
           ]
         },
         {
-          "pattern": "KB1 の KB2 / KB1 も N2",
-          "explanation": "の menghubungkan kata benda untuk menunjukkan hubungan atau afiliasi. も berarti juga dan dapat menggantikan は.",
-          "tip": "KB1 menerangkan KB2; も digunakan ketika informasi kedua sejalan dengan informasi sebelumnya.",
+          "pattern": "KB も",
+          "structure": "KB1 は KB2 です。KB3 も KB2 です。",
+          "explanation": "も berarti \"juga\". も menggantikan は ketika informasi kalimat kedua sama dengan kalimat sebelumnya. Jadi jangan memakai は dan も bersamaan pada kata yang sama.",
+          "tip": "Kalau hal yang dibandingkan sama, pakai も. Kalau berbeda, pakai は.",
+          "mistake": "Salah: わたしは も がくせいです。 Benar: わたしも がくせいです。",
           "examples": [
             {
-              "jp": "わたしは がっこうの せんせいです。",
-              "ro": "Watashi wa gakkou no sensei desu.",
-              "id": "Saya guru di sekolah."
+              "jp": "ワンさんも エンジニアです。",
+              "ro": "Wan-san mo enjinia desu.",
+              "id": "Wan juga insinyur."
             },
             {
-              "jp": "たなかさんも せんせいです。",
-              "ro": "Tanaka-san mo sensei desu.",
-              "id": "Tanaka juga guru."
+              "jp": "わたしも がくせいです。",
+              "ro": "Watashi mo gakusei desu.",
+              "id": "Saya juga pelajar."
+            },
+            {
+              "jp": "カリナさんも いしゃじゃ ありません。",
+              "ro": "Karina-san mo isha ja arimasen.",
+              "id": "Karina juga bukan dokter."
+            }
+          ]
+        },
+        {
+          "pattern": "KB1 の KB2",
+          "structure": "KB1 + の + KB2",
+          "explanation": "の menghubungkan dua kata benda. KB1 menerangkan KB2, misalnya menyatakan asal, milik, atau kelompok. Urutannya dibalik dari bahasa Indonesia: \"guru bahasa Jepang\" menjadi \"Jepang-の guru\" (にほんごの せんせい).",
+          "notes": [
+            "Di bab ini の dipakai untuk menunjukkan organisasi atau kelompok seperti sekolah, perusahaan, dan universitas."
+          ],
+          "tip": "Terjemahkan dari belakang ke depan: KB2 dari/milik KB1.",
+          "examples": [
+            {
+              "jp": "わたしは さくらだいがくの がくせいです。",
+              "ro": "Watashi wa sakuradaigaku no gakusei desu.",
+              "id": "Saya mahasiswa Universitas Sakura."
+            },
+            {
+              "jp": "ワンさんは びょういんの いしゃです。",
+              "ro": "Wan-san wa byouin no isha desu.",
+              "id": "Wan adalah dokter rumah sakit."
+            },
+            {
+              "jp": "あの ひとは にほんごの せんせいです。",
+              "ro": "Ano hito wa nihongo no sensei desu.",
+              "id": "Orang itu guru bahasa Jepang."
+            }
+          ]
+        },
+        {
+          "pattern": "なん・だれ・なんさい (kata tanya)",
+          "structure": "KB1 は なん／だれ／なんさい ですか",
+          "explanation": "なん berarti \"apa\", だれ berarti \"siapa\" (sopan: どなた), dan なんさい berarti \"berapa umur\". Kata tanya menggantikan bagian yang ditanyakan dan kalimat diakhiri ですか. Untuk menanyakan umur dengan sopan kepada orang dewasa dipakai おいくつですか.",
+          "tip": "Cara menjawab: ganti kata tanya dengan jawabannya, misalnya なんさい → さんじゅうごさい.",
+          "examples": [
+            {
+              "jp": "おなまえは なんですか。",
+              "ro": "Onamae wa nan desu ka.",
+              "id": "Siapa nama Anda?"
+            },
+            {
+              "jp": "あの ひとは どなたですか。",
+              "ro": "Ano hito wa donata desu ka.",
+              "id": "Siapa orang itu? (sopan)"
+            },
+            {
+              "jp": "ミラーさんは なんさいですか。",
+              "ro": "Miraa-san wa nansai desu ka.",
+              "id": "Berapa umur Miller?"
+            },
+            {
+              "jp": "さんじゅうごさいです。",
+              "ro": "Sanjuugosai desu.",
+              "id": "Umur 35 tahun."
+            }
+          ]
+        },
+        {
+          "pattern": "～さん",
+          "structure": "Nama + さん",
+          "explanation": "さん ditambahkan di belakang nama orang lain sebagai tanda hormat, mirip \"Bapak/Ibu/Saudara\". さん tidak boleh dipakai untuk nama diri sendiri.",
+          "tip": "Untuk nama sendiri cukup nama saja: わたしは ミラーです。",
+          "mistake": "Jangan menulis わたしは ミラーさんです ketika memperkenalkan diri.",
+          "examples": [
+            {
+              "jp": "はじめまして。ミラーです。",
+              "ro": "Hajimemashite.miraa desu.",
+              "id": "Perkenalkan, saya Miller."
+            },
+            {
+              "jp": "あちらは サントスさんです。",
+              "ro": "Achira wa santosu-san desu.",
+              "id": "Beliau adalah Pak/Bu Santos."
+            },
+            {
+              "jp": "ワンさんは にほんじんじゃ ありません。",
+              "ro": "Wan-san wa nihonjinja arimasen.",
+              "id": "Wan bukan orang Jepang."
             }
           ]
         }
@@ -83,50 +221,185 @@
       "source_pages": "PDF hlm. 15, 39–41",
       "bunpou": [
         {
-          "pattern": "これ・それ・あれ は KB/KS です",
-          "explanation": "Kata tunjuk benda yang berdiri sendiri: これ dekat pembicara, それ dekat lawan bicara, あれ jauh dari keduanya.",
-          "tip": "Kata tunjuk ini tidak langsung diikuti kata benda tetapi langsung bertemu partikel.",
+          "pattern": "これ・それ・あれ",
+          "structure": "これ／それ／あれ は KB です",
+          "explanation": "Kata tunjuk yang berdiri sendiri (tidak diikuti kata benda). これ untuk benda dekat pembicara, それ untuk benda dekat lawan bicara, あれ untuk benda yang jauh dari keduanya. Kata tanyanya adalah どれ (yang mana).",
+          "tip": "Urutan ko-so-a: これ (dekat saya), それ (dekat Anda), あれ (jauh dari kita).",
+          "mistake": "これ tidak boleh langsung diikuti kata benda. Salah: これ ほん. Benar: この ほん.",
           "examples": [
             {
-              "jp": "これは じしょです。",
-              "ro": "Kore wa jisho desu.",
-              "id": "Ini kamus."
+              "jp": "これは ほんです。",
+              "ro": "Kore wa hon desu.",
+              "id": "Ini adalah buku."
+            },
+            {
+              "jp": "それは じしょですか。",
+              "ro": "Sore wa jisho desu ka.",
+              "id": "Apakah itu kamus?"
+            },
+            {
+              "jp": "あれは わたしの くるまです。",
+              "ro": "Are wa watashi no kuruma desu.",
+              "id": "Itu mobil saya."
             }
           ]
         },
         {
-          "pattern": "この・その・あの KB1 は KB/KS です",
-          "explanation": "Menunjuk benda tertentu dan harus diikuti kata benda. この dekat pembicara, その dekat lawan bicara, あの jauh dari keduanya.",
-          "tip": "Jangan gunakan この・その・あの tanpa kata benda sesudahnya.",
+          "pattern": "この・その・あの KB",
+          "structure": "この／その／あの + KB",
+          "explanation": "Kata tunjuk yang harus diikuti kata benda. この KB berarti \"KB ini\", その KB berarti \"KB itu (dekat lawan bicara)\", あの KB berarti \"KB itu (jauh)\". Bisa dipakai untuk benda maupun orang.",
+          "tip": "これ berdiri sendiri, この harus diikuti kata benda.",
           "examples": [
             {
-              "jp": "このほんは おもしろいです。",
-              "ro": "Kono hon wa omoshiroi desu.",
-              "id": "Buku ini menarik."
+              "jp": "この ほんは わたしのです。",
+              "ro": "Kono hon wa watashi no desu.",
+              "id": "Buku ini milik saya."
+            },
+            {
+              "jp": "その かばんは サントスさんのですか。",
+              "ro": "Sono kaban wa santosu-san no desu ka.",
+              "id": "Apakah tas itu milik Santos?"
+            },
+            {
+              "jp": "あの ひとは だれですか。",
+              "ro": "Ano hito wa dare desu ka.",
+              "id": "Siapa orang itu?"
             }
           ]
         },
         {
-          "pattern": "KB1 の KB2 / KB1 も KB2",
-          "explanation": "の dapat menyatakan pemilik atau hubungan antarkata benda. も menyatakan 'juga'.",
-          "tip": "Jika kata benda yang dimaksud sudah jelas, N2 kadang dapat tidak disebutkan.",
+          "pattern": "そうです・そうじゃ ありません",
+          "structure": "はい、そうです／いいえ、そうじゃ ありません",
+          "explanation": "そう berarti \"begitu\". Dipakai untuk menjawab pertanyaan ya/tidak yang memakai です agar tidak mengulang kalimat. Jika dugaan penanya benar, jawab そうです. Jika salah, jawab そうじゃ ありません.",
+          "tip": "そうですか (dengan nada turun) dipakai untuk menanggapi informasi baru: \"Oh, begitu.\"",
           "examples": [
             {
-              "jp": "これは わたしの かばんです。",
-              "ro": "Kore wa watashi no kaban desu.",
-              "id": "Ini tas saya."
+              "jp": "これは ほんですか。",
+              "ro": "Kore wa hon desu ka.",
+              "id": "Apakah ini buku?"
+            },
+            {
+              "jp": "はい、そうです。",
+              "ro": "Hai, sou desu.",
+              "id": "Ya, benar."
+            },
+            {
+              "jp": "いいえ、そうじゃ ありません。ノートです。",
+              "ro": "Iie, sou ja arimasen.nooto desu.",
+              "id": "Bukan. Ini buku catatan."
             }
           ]
         },
         {
-          "pattern": "KB は いくらですか / KB は だれのですか",
-          "explanation": "Pola tanya untuk menanyakan harga atau pemilik suatu benda.",
-          "tip": "Gunakan kata tanya yang sesuai: いくら untuk harga dan だれ untuk orang/pemilik.",
+          "pattern": "KB1 の KB2 (milik dan jenis)",
+          "structure": "KB1 + の + KB2",
+          "explanation": "の menyatakan pemilik (わたしの かばん = tas saya) atau jenis/topik (にほんごの ほん = buku bahasa Jepang). Pertanyaan untuk pemilik memakai だれの (milik siapa).",
+          "tip": "Pertanyaan: これは だれの ですか。 Jawab: わたしのです。",
           "examples": [
             {
-              "jp": "このノートは いくらですか。",
-              "ro": "Kono nooto wa ikura desu ka.",
-              "id": "Buku catatan ini berapa harganya?"
+              "jp": "これは わたしの かさです。",
+              "ro": "Kore wa watashi no kasa desu.",
+              "id": "Ini payung saya."
+            },
+            {
+              "jp": "それは にほんごの ほんです。",
+              "ro": "Sore wa nihongo no hon desu.",
+              "id": "Itu buku bahasa Jepang."
+            },
+            {
+              "jp": "あれは だれの くるまですか。",
+              "ro": "Are wa dare no kuruma desu ka.",
+              "id": "Itu mobil siapa?"
+            }
+          ]
+        },
+        {
+          "pattern": "の sebagai pengganti KB",
+          "structure": "KB1 は KB2 の です",
+          "explanation": "Jika benda yang dimaksud sudah jelas, kata bendanya boleh dihilangkan dan diganti の. Contoh: わたしの かばん → わたしの (milik saya). Ini mirip kata \"punya saya\".",
+          "mistake": "の pengganti KB hanya boleh dipakai bila KB-nya sudah diketahui. Tidak dipakai untuk orang. Salah: あの ひとは せんせいのです。",
+          "examples": [
+            {
+              "jp": "この かばんは わたしのです。",
+              "ro": "Kono kaban wa watashi no desu.",
+              "id": "Tas ini punya saya."
+            },
+            {
+              "jp": "あの かさは だれのですか。",
+              "ro": "Ano kasa wa dare no desu ka.",
+              "id": "Payung itu punya siapa?"
+            },
+            {
+              "jp": "それは ミラーさんのじゃ ありません。",
+              "ro": "Sore wa miraa-san no ja arimasen.",
+              "id": "Itu bukan punya Miller."
+            }
+          ]
+        },
+        {
+          "pattern": "～か、～か (pertanyaan pilihan)",
+          "structure": "KB1 ですか、KB2 ですか",
+          "explanation": "Dipakai untuk menanyakan pilihan \"A atau B?\". Kedua kalimat pertanyaan disusun berurutan, lalu jawaban dengan memilih salah satu secara lengkap (jangan jawab はい atau いいえ).",
+          "examples": [
+            {
+              "jp": "これは ペンですか、えんぴつですか。",
+              "ro": "Kore wa pen desu ka, enpitsu desu ka.",
+              "id": "Ini pulpen atau pensil?"
+            },
+            {
+              "jp": "えんぴつです。",
+              "ro": "Enpitsu desu.",
+              "id": "Pensil."
+            },
+            {
+              "jp": "あの ひとは せんせいですか、がくせいですか。",
+              "ro": "Ano hito wa sensei desu ka, gakusei desu ka.",
+              "id": "Orang itu guru atau pelajar?"
+            }
+          ]
+        },
+        {
+          "pattern": "お～ (awalan hormat)",
+          "structure": "お + KB",
+          "explanation": "お (atau ご) ditambahkan di depan kata benda yang berhubungan dengan lawan bicara atau untuk membuat bahasa lebih sopan, misalnya おなまえ (nama Anda), おくに (negara Anda), おしごと (pekerjaan Anda). Jangan dipakai untuk diri sendiri.",
+          "tip": "Untuk kata Cina-Jepang biasanya memakai ご (ごかぞく), sedangkan kata asli Jepang memakai お (おなまえ).",
+          "examples": [
+            {
+              "jp": "おなまえは なんですか。",
+              "ro": "Onamae wa nan desu ka.",
+              "id": "Siapa nama Anda?"
+            },
+            {
+              "jp": "おくには どちらですか。",
+              "ro": "Okuni wa dochira desu ka.",
+              "id": "Anda berasal dari negara mana?"
+            },
+            {
+              "jp": "おしごとは なんですか。",
+              "ro": "Oshigoto wa nan desu ka.",
+              "id": "Apa pekerjaan Anda?"
+            }
+          ]
+        },
+        {
+          "pattern": "そうですか",
+          "structure": "そうですか (nada turun)",
+          "explanation": "Dipakai untuk menanggapi informasi baru yang baru diketahui: \"Oh, begitu.\" Nada suara turun di akhir. Berbeda dengan そうですか dengan nada naik yang berarti \"Benarkah?\".",
+          "examples": [
+            {
+              "jp": "これは わたしの ほんです。",
+              "ro": "Kore wa watashi no hon desu.",
+              "id": "Ini buku saya."
+            },
+            {
+              "jp": "そうですか。",
+              "ro": "Sou desu ka.",
+              "id": "Oh begitu."
+            },
+            {
+              "jp": "あの ひとは ミラーさんの おとうさんです。",
+              "ro": "Ano hito wa miraa-san no otou-san desu.",
+              "id": "Orang itu ayahnya Miller."
             }
           ]
         }
@@ -139,50 +412,139 @@
       "source_pages": "PDF hlm. 15, 42–45",
       "bunpou": [
         {
-          "pattern": "ここ・そこ・あそこ は KB です",
-          "explanation": "Menunjukkan lokasi: ここ dekat pembicara, そこ dekat lawan bicara, dan あそこ jauh dari keduanya.",
-          "tip": "Bentuk sopannya adalah こちら・そちら・あちら.",
+          "pattern": "ここ・そこ・あそこ・どこ",
+          "structure": "ここ／そこ／あそこ は KB です",
+          "explanation": "Kata tunjuk tempat. ここ = di sini (dekat pembicara), そこ = di situ (dekat lawan bicara), あそこ = di sana (jauh dari keduanya), どこ = di mana. Bentuk sopannya adalah こちら, そちら, あちら, どちら.",
+          "tip": "Pola ko-so-a-do sama dengan bab 2: ko (dekat saya), so (dekat Anda), a (jauh), do (tanya).",
           "examples": [
             {
               "jp": "ここは きょうしつです。",
               "ro": "Koko wa kyoushitsu desu.",
-              "id": "Di sini ruang kelas."
+              "id": "Di sini adalah ruang kelas."
+            },
+            {
+              "jp": "そこは しょくどうです。",
+              "ro": "Soko wa shokudou desu.",
+              "id": "Di situ adalah kantin."
+            },
+            {
+              "jp": "あそこは じむしょです。",
+              "ro": "Asoko wa jimusho desu.",
+              "id": "Di sana adalah kantor."
             }
           ]
         },
         {
-          "pattern": "KB は KB(tempat) です",
-          "explanation": "Menyatakan lokasi keberadaan suatu benda, orang, atau ruangan.",
-          "tip": "Tempat diletakkan sebelum です.",
+          "pattern": "KB は tempat です",
+          "structure": "KB + は + ここ／そこ／あそこ／tempat + です",
+          "explanation": "Menyatakan letak suatu benda, orang, atau ruangan. Topik (KB) diletakkan di depan dan lokasinya disebut sebelum です.",
+          "tip": "\"KB ada di tempat\" dalam bahasa Jepang disusun menjadi \"KB は tempat です\".",
           "examples": [
             {
               "jp": "トイレは あそこです。",
               "ro": "Toire wa asoko desu.",
               "id": "Toilet ada di sana."
+            },
+            {
+              "jp": "ミラーさんは じむしょです。",
+              "ro": "Miraa-san wa jimusho desu.",
+              "id": "Miller ada di kantor."
+            },
+            {
+              "jp": "でんわは そこです。",
+              "ro": "Denwa wa soko desu.",
+              "id": "Telepon ada di situ."
             }
           ]
         },
         {
-          "pattern": "KB は どこ／どちらですか",
-          "explanation": "Menanyakan lokasi atau arah. どちら merupakan pilihan yang lebih sopan daripada どこ dalam konteks tertentu.",
-          "tip": "Jawab dengan nama tempat atau kata tunjuk lokasi.",
+          "pattern": "どこ・どちら (menanyakan tempat)",
+          "structure": "KB は どこ／どちら ですか",
+          "explanation": "どこ menanyakan tempat dan どちら adalah bentuk sopannya. どちら juga bisa menanyakan arah atau menanyakan asal negara dan perusahaan dengan sopan (おくには どちらですか = Anda dari negara mana?).",
+          "tip": "Untuk situasi resmi atau kepada orang yang lebih tua, gunakan どちら.",
           "examples": [
             {
               "jp": "じむしょは どこですか。",
               "ro": "Jimusho wa doko desu ka.",
-              "id": "Kantor ada di mana?"
+              "id": "Di mana kantornya?"
+            },
+            {
+              "jp": "エレベーターは どちらですか。",
+              "ro": "Erebeetaa wa dochira desu ka.",
+              "id": "Di sebelah mana lift berada? (sopan)"
+            },
+            {
+              "jp": "おくには どちらですか。",
+              "ro": "Okuni wa dochira desu ka.",
+              "id": "Anda berasal dari negara mana? (sopan)"
             }
           ]
         },
         {
-          "pattern": "KB1 の KB2",
-          "explanation": "Menghubungkan nama negara, perusahaan, atau tempat dengan benda/produk yang berasal darinya atau menjadi bagiannya.",
-          "tip": "Urutan bahasa Jepang menempatkan keterangan sebelum kata benda utama.",
+          "pattern": "こちら・そちら・あちら (bentuk sopan)",
+          "structure": "こちら／そちら／あちら は KB です",
+          "explanation": "Bentuk sopan dari ここ／そこ／あそこ. Juga dipakai untuk memperkenalkan orang secara hormat, misalnya こちらは ミラーさんです (Ini Bapak/Ibu Miller).",
+          "tip": "こちら juga berarti \"arah ini\" sehingga terdengar lebih halus.",
+          "examples": [
+            {
+              "jp": "こちらは ミラーさんです。",
+              "ro": "Kochira wa miraa-san desu.",
+              "id": "Ini adalah Pak Miller."
+            },
+            {
+              "jp": "あちらは うけつけです。",
+              "ro": "Achira wa uketsuke desu.",
+              "id": "Di sebelah sana adalah resepsionis."
+            },
+            {
+              "jp": "しょくどうは そちらです。",
+              "ro": "Shokudou wa sochira desu.",
+              "id": "Kantin ada di sebelah situ."
+            }
+          ]
+        },
+        {
+          "pattern": "KB1 の KB2 (asal dan produsen)",
+          "structure": "KB1 (negara/perusahaan) の KB2",
+          "explanation": "の menunjukkan asal atau pembuat suatu benda: negara, perusahaan, tempat pembuatan. Untuk menanyakannya dipakai どこの (buatan mana/dari mana).",
           "examples": [
             {
               "jp": "これは にほんの くるまです。",
-              "ro": "Kore wa Nihon no kuruma desu.",
+              "ro": "Kore wa nihon no kuruma desu.",
               "id": "Ini mobil buatan Jepang."
+            },
+            {
+              "jp": "この とけいは スイスのです。",
+              "ro": "Kono tokei wa suisu no desu.",
+              "id": "Jam ini buatan Swiss."
+            },
+            {
+              "jp": "それは どこの パソコンですか。",
+              "ro": "Sore wa doko no pasokon desu ka.",
+              "id": "Itu komputer buatan mana?"
+            }
+          ]
+        },
+        {
+          "pattern": "いくら (menanyakan harga)",
+          "structure": "KB は いくらですか",
+          "explanation": "いくら berarti \"berapa harga\". Harga disebut dengan angka diikuti えん (yen). Cocok dipakai saat berbelanja.",
+          "tip": "Jawaban: angka + えん です.",
+          "examples": [
+            {
+              "jp": "このくつは いくらですか。",
+              "ro": "Konokutsu wa ikura desu ka.",
+              "id": "Berapa harga sepatu ini?"
+            },
+            {
+              "jp": "ごひゃくえんです。",
+              "ro": "Gohyakuen desu.",
+              "id": "Harganya lima ratus yen."
+            },
+            {
+              "jp": "その ほんは さんぜんえんです。",
+              "ro": "Sono hon wa sanzen'en desu.",
+              "id": "Buku itu tiga ribu yen."
             }
           ]
         }
@@ -196,54 +558,163 @@
       "bunpou": [
         {
           "pattern": "いま ～じ ～ふんです",
-          "explanation": "Menyatakan waktu sekarang menggunakan jam dan menit.",
-          "tip": "Perhatikan pelafalan khusus beberapa angka pada jam dan menit.",
+          "structure": "いま + angka + じ + angka + ふん + です",
+          "explanation": "Menyatakan jam dan menit. じ untuk jam dan ふん／ぷん untuk menit. はん berarti \"setengah\" (30 menit). Kata tanya: なんじ (jam berapa), なんぷん (menit berapa).",
+          "notes": [
+            "Jam: いちじ、にじ、さんじ、よじ、くじ (perhatikan よじ dan くじ).",
+            "Menit: いっぷん、にふん、さんぷん、よんぷん、ごふん、ろっぷん、じゅっぷん."
+          ],
+          "tip": "Tambahkan ごぜん (pagi/AM) atau ごご (siang-malam/PM) di depan jam.",
           "examples": [
             {
+              "jp": "いま なんじですか。",
+              "ro": "Ima nanji desu ka.",
+              "id": "Sekarang jam berapa?"
+            },
+            {
               "jp": "いま しちじはんです。",
-              "ro": "Ima shichiji han desu.",
-              "id": "Sekarang pukul setengah delapan."
+              "ro": "Ima shichijihan desu.",
+              "id": "Sekarang jam setengah delapan."
+            },
+            {
+              "jp": "ごご さんじ じゅっぷんです。",
+              "ro": "Gogo sanji juppun desu.",
+              "id": "Jam tiga lewat sepuluh menit siang."
             }
           ]
         },
         {
-          "pattern": "KKVます(+)・KKVません(-)・KKVました( + LAMPAU )・KKVませんでした( - LAMPAU )",
-          "explanation": "Perubahan bentuk sopan kata kerja untuk menyatakan kegiatan sekarang/kebiasaan, negatif, lampau, dan negatif lampau.",
-          "tip": "Pilih bentuk berdasarkan waktu dan apakah kegiatan dilakukan atau tidak.",
+          "pattern": "KKます・KKません",
+          "structure": "KK ます (positif) ／ KK ません (negatif)",
+          "explanation": "Bentuk sopan kata kerja untuk kegiatan yang dilakukan rutin atau akan dilakukan (masa kini dan masa depan). ます = melakukan, ません = tidak melakukan. Jepang tidak membedakan kata kerja masa kini dan masa depan, waktunya dilihat dari kata keterangan seperti まいにち (setiap hari) atau あした (besok).",
+          "tip": "Konjugasi kata kerja dasar: おきます (bangun), ねます (tidur), はたらきます (bekerja), やすみます (istirahat), べんきょうします (belajar).",
           "examples": [
             {
               "jp": "まいにち はたらきます。",
               "ro": "Mainichi hatarakimasu.",
-              "id": "Saya bekerja setiap hari."
+              "id": "Setiap hari saya bekerja."
             },
             {
-              "jp": "きのう はたらきませんでした。",
-              "ro": "Kinou hatarakimasen deshita.",
-              "id": "Kemarin saya tidak bekerja."
+              "jp": "あした はたらきません。",
+              "ro": "Ashita hatarakimasen.",
+              "id": "Besok saya tidak bekerja."
+            },
+            {
+              "jp": "まいあさ ろくじに おきます。",
+              "ro": "Maiasa rokuji ni okimasu.",
+              "id": "Setiap pagi saya bangun jam enam."
+            }
+          ]
+        },
+        {
+          "pattern": "KKました・KKませんでした",
+          "structure": "KK ました (lampau positif) ／ KK ませんでした (lampau negatif)",
+          "explanation": "Bentuk lampau sopan: ました = melakukan (sudah), ませんでした = tidak melakukan (waktu lampau). Dipakai bersama kata waktu lampau seperti きのう (kemarin), けさ (pagi tadi), せんしゅう (minggu lalu).",
+          "examples": [
+            {
+              "jp": "きのう べんきょうしました。",
+              "ro": "Kinou benkyoushimashita.",
+              "id": "Kemarin saya belajar."
+            },
+            {
+              "jp": "けさ ろくじに おきませんでした。",
+              "ro": "Kesa rokuji ni okimasendeshita.",
+              "id": "Tadi pagi saya tidak bangun jam enam."
+            },
+            {
+              "jp": "せんしゅう はたらきました。",
+              "ro": "Senshuu hatarakimashita.",
+              "id": "Minggu lalu saya bekerja."
             }
           ]
         },
         {
           "pattern": "Waktu に KKます",
-          "explanation": "に menandai waktu tertentu ketika suatu kegiatan dilakukan.",
-          "tip": "に biasanya dipakai bersama waktu yang jelas, seperti jam atau tanggal tertentu.",
+          "structure": "KB (waktu) + に + KK",
+          "explanation": "Partikel に menandai titik waktu yang pasti, misalnya jam atau tanggal: ７じに (jam tujuh), にちようびに (pada hari Minggu). Kata seperti きょう, あした, まいにち, いま tidak memakai に karena bukan titik waktu yang pasti.",
+          "tip": "Pakai に jika waktunya berupa angka (jam, tanggal, hari dalam seminggu). Tidak pakai に jika kata waktu relatif (kemarin, besok).",
+          "mistake": "Salah: あしたに いきます. Benar: あした いきます.",
           "examples": [
             {
               "jp": "ろくじに おきます。",
               "ro": "Rokuji ni okimasu.",
-              "id": "Saya bangun pukul enam."
+              "id": "Saya bangun jam enam."
+            },
+            {
+              "jp": "にちようびに やすみます。",
+              "ro": "Nichiyoubi ni yasumimasu.",
+              "id": "Saya libur pada hari Minggu."
+            },
+            {
+              "jp": "あした べんきょうします。",
+              "ro": "Ashita benkyoushimasu.",
+              "id": "Besok saya belajar."
             }
           ]
         },
         {
-          "pattern": "KB から KB まで / KB と KB",
-          "explanation": "(から:DARI) dan (まで:SAMPAI) menyatakan awal dan akhir rentang. (と:DAN) menghubungkan kata benda dalam daftar.",
-          "tip": "Rentang waktu dapat menggunakan から saja, まで saja, atau keduanya.",
+          "pattern": "KB1 から KB2 まで",
+          "structure": "から (dari) ／ まで (sampai)",
+          "explanation": "から menunjukkan titik awal dan まで menunjukkan titik akhir, bisa untuk waktu maupun tempat. Keduanya bisa dipakai bersama atau terpisah. Jika diikuti です, artinya \"dari ... sampai ...\".",
           "examples": [
             {
               "jp": "くじから ごじまで はたらきます。",
               "ro": "Kuji kara goji made hatarakimasu.",
-              "id": "Saya bekerja dari pukul sembilan sampai pukul lima."
+              "id": "Saya bekerja dari jam sembilan sampai jam lima."
+            },
+            {
+              "jp": "ぎんこうは くじから さんじまでです。",
+              "ro": "Ginkou wa kuji kara sanji made desu.",
+              "id": "Bank buka dari jam sembilan sampai jam tiga."
+            },
+            {
+              "jp": "とうきょうから おおさかまで いきます。",
+              "ro": "Toukyou kara oosaka made ikimasu.",
+              "id": "Saya pergi dari Tokyo sampai Osaka."
+            }
+          ]
+        },
+        {
+          "pattern": "KB1 と KB2",
+          "structure": "KB1 + と + KB2",
+          "explanation": "と berarti \"dan\" untuk menghubungkan dua kata benda. Tidak bisa dipakai untuk menghubungkan kalimat atau kata kerja.",
+          "examples": [
+            {
+              "jp": "やすみは どようびと にちようびです。",
+              "ro": "Yasumi wa doyoubi to nichiyoubi desu.",
+              "id": "Hari liburnya adalah Sabtu dan Minggu."
+            },
+            {
+              "jp": "パンと たまごを かいます。",
+              "ro": "Pan to tamago o kaimasu.",
+              "id": "Saya membeli roti dan telur."
+            },
+            {
+              "jp": "ミラーさんと サントスさんは がくせいです。",
+              "ro": "Miraa-san to santosu-san wa gakusei desu.",
+              "id": "Miller dan Santos adalah pelajar."
+            }
+          ]
+        },
+        {
+          "pattern": "～ね",
+          "structure": "Kalimat + ね",
+          "explanation": "ね di akhir kalimat dipakai untuk meminta persetujuan atau mengonfirmasi, seperti \"ya?\", \"kan?\", atau \"betul ya?\". Nada suara naik sedikit bila bertanya dan datar bila berbagi perasaan.",
+          "examples": [
+            {
+              "jp": "まいにち ろくじに おきますね。",
+              "ro": "Mainichi rokuji ni okimasu ne.",
+              "id": "Setiap hari bangun jam enam, ya."
+            },
+            {
+              "jp": "たいへんですね。",
+              "ro": "Taihen desu ne.",
+              "id": "Repot ya."
+            },
+            {
+              "jp": "くじからですね。",
+              "ro": "Kuji kara desu ne.",
+              "id": "Mulai jam sembilan, ya?"
             }
           ]
         }
@@ -256,50 +727,165 @@
       "source_pages": "PDF hlm. 15, 49–53",
       "bunpou": [
         {
-          "pattern": "KB(Tempat) へ 行きます・来ます・帰ります",
-          "explanation": "(へ:KE) menandai arah atau tujuan perpindahan ketika pergi, datang, atau pulang.",
-          "tip": "へ dibaca e sebagai partikel arah.",
+          "pattern": "KB (tempat) へ いきます・きます・かえります",
+          "structure": "tempat + へ + いきます／きます／かえります",
+          "explanation": "へ (dibaca \"e\") menandai arah atau tujuan perpindahan. いきます = pergi, きます = datang, かえります = pulang. Pada bab ini へ boleh diganti に tanpa mengubah arti.",
+          "tip": "へ pada pola ini dibaca \"e\", bukan \"he\".",
           "examples": [
             {
               "jp": "あした がっこうへ いきます。",
               "ro": "Ashita gakkou e ikimasu.",
               "id": "Besok saya pergi ke sekolah."
+            },
+            {
+              "jp": "にほんへ きました。",
+              "ro": "Nihon e kimashita.",
+              "id": "Saya datang ke Jepang."
+            },
+            {
+              "jp": "ごじに うちへ かえります。",
+              "ro": "Goji ni uchi e kaerimasu.",
+              "id": "Saya pulang ke rumah jam lima."
             }
           ]
         },
         {
-          "pattern": "Kendaraan で 行きます",
-          "explanation": "(で:MENGGUNAKAN) menunjukkan alat atau kendaraan yang digunakan untuk berpindah.",
-          "tip": "Untuk berjalan kaki, gunakan ungkapan あるいて tanpa で.",
+          "pattern": "どこ[へ]も いきません",
+          "structure": "どこ [へ] も + KK ません／ませんでした",
+          "explanation": "どこへも + bentuk negatif artinya \"tidak ke mana pun\". Ini adalah negasi total untuk tempat yang ditanyakan.",
+          "tip": "Pasangan lainnya: なにも (tidak apa pun) di bab 6, だれも (tidak seorang pun).",
+          "examples": [
+            {
+              "jp": "きょう どこへも いきません。",
+              "ro": "Kyou doko e mo ikimasen.",
+              "id": "Hari ini saya tidak pergi ke mana pun."
+            },
+            {
+              "jp": "きのう どこへも いきませんでした。",
+              "ro": "Kinou doko e mo ikimasendeshita.",
+              "id": "Kemarin saya tidak pergi ke mana pun."
+            },
+            {
+              "jp": "あした どこへも いきません。",
+              "ro": "Ashita doko e mo ikimasen.",
+              "id": "Besok saya tidak ke mana-mana."
+            }
+          ]
+        },
+        {
+          "pattern": "KB (kendaraan) で いきます",
+          "structure": "kendaraan + で + いきます／きます／かえります",
+          "explanation": "で menunjukkan sarana atau kendaraan: でんしゃ (kereta listrik), バス (bus), くるま (mobil), じてんしゃ (sepeda), タクシー (taksi), ひこうき (pesawat). Jika berjalan kaki dipakai あるいて tanpa partikel で.",
+          "tip": "Kendaraan で, jalan kaki: あるいて.",
           "examples": [
             {
               "jp": "でんしゃで かいしゃへ いきます。",
               "ro": "Densha de kaisha e ikimasu.",
-              "id": "Saya pergi ke kantor menggunakan kereta."
+              "id": "Saya pergi ke kantor naik kereta."
+            },
+            {
+              "jp": "バスで がっこうへ きました。",
+              "ro": "Basu de gakkou e kimashita.",
+              "id": "Saya datang ke sekolah naik bus."
+            },
+            {
+              "jp": "えきから あるいて かえります。",
+              "ro": "Eki kara aruite kaerimasu.",
+              "id": "Dari stasiun saya pulang jalan kaki."
             }
           ]
         },
         {
-          "pattern": "Orang と Vます",
-          "explanation": "と menunjukkan orang yang melakukan kegiatan bersama.",
-          "tip": "Bedakan と (bersama) dari で (alat atau tempat kegiatan).",
+          "pattern": "KB (orang) と KK",
+          "structure": "orang + と + KK",
+          "explanation": "と menunjukkan teman melakukan sesuatu, \"bersama dengan ...\". Jika sendirian, dipakai ひとりで (sendiri).",
+          "notes": [
+            "Hewan juga bisa dengan と."
+          ],
+          "tip": "Orang と = bersama siapa. ひとりで = sendirian.",
           "examples": [
             {
               "jp": "ともだちと えいがを みます。",
               "ro": "Tomodachi to eiga o mimasu.",
               "id": "Saya menonton film bersama teman."
+            },
+            {
+              "jp": "かぞくと にほんへ きました。",
+              "ro": "Kazoku to nihon e kimashita.",
+              "id": "Saya datang ke Jepang bersama keluarga."
+            },
+            {
+              "jp": "ひとりで うちへ かえります。",
+              "ro": "Hitori de uchi e kaerimasu.",
+              "id": "Saya pulang ke rumah sendirian."
             }
           ]
         },
         {
-          "pattern": "いつ KKますか",
-          "explanation": "(いつ:KAPAN) digunakan untuk menanyakan kapan suatu kegiatan dilakukan.",
-          "tip": "Jawaban dapat berupa hari, tanggal, atau keterangan waktu.",
+          "pattern": "いつ",
+          "structure": "いつ KK ますか",
+          "explanation": "いつ berarti \"kapan\". Dipakai untuk menanyakan waktu secara umum. Karena いつ adalah kata tanya waktu, partikel に tidak dipakai setelah いつ.",
+          "tip": "Tanggal: ～がつ ～にち (misalnya さんがつ ついたち = 1 Maret). たんじょうび = ulang tahun.",
           "examples": [
             {
               "jp": "いつ にほんへ いきますか。",
-              "ro": "Itsu Nihon e ikimasu ka.",
-              "id": "Kapan pergi ke Jepang?"
+              "ro": "Itsu nihon e ikimasu ka.",
+              "id": "Kapan Anda pergi ke Jepang?"
+            },
+            {
+              "jp": "らいしゅう いきます。",
+              "ro": "Raishuu ikimasu.",
+              "id": "Minggu depan."
+            },
+            {
+              "jp": "たんじょうびは いつですか。",
+              "ro": "Tanjoubi wa itsu desu ka.",
+              "id": "Kapan ulang tahun Anda?"
+            }
+          ]
+        },
+        {
+          "pattern": "～よ",
+          "structure": "Kalimat + よ",
+          "explanation": "よ di akhir kalimat dipakai untuk memberi tahu informasi baru yang mungkin belum diketahui lawan bicara, atau untuk menegaskan. Berbeda dengan ね yang meminta persetujuan.",
+          "tip": "ね = mencari persamaan pendapat, よ = memberi tahu.",
+          "examples": [
+            {
+              "jp": "この でんしゃは こうしえんへ いきますよ。",
+              "ro": "Kono densha wa koushien e ikimasu yo.",
+              "id": "Kereta ini menuju Koshien, lho."
+            },
+            {
+              "jp": "あした やすみですよ。",
+              "ro": "Ashita yasumi desu yo.",
+              "id": "Besok libur, lho."
+            },
+            {
+              "jp": "ごじに かえりますよ。",
+              "ro": "Goji ni kaerimasu yo.",
+              "id": "Saya pulang jam lima, ya (memberi tahu)."
+            }
+          ]
+        },
+        {
+          "pattern": "そうですね",
+          "structure": "そうですね",
+          "explanation": "Dipakai untuk menyetujui pendapat lawan bicara atau untuk mengisi jeda saat berpikir: \"Iya ya...\", \"Hmm, ya ...\". Nada suara datar atau turun sedikit.",
+          "examples": [
+            {
+              "jp": "きょうは あついですね。",
+              "ro": "Kyou wa atsui desu ne.",
+              "id": "Hari ini panas ya."
+            },
+            {
+              "jp": "そうですね。",
+              "ro": "Sou desu ne.",
+              "id": "Iya ya."
+            },
+            {
+              "jp": "そうですね、ごじに いきましょう。",
+              "ro": "Sou desu ne, goji ni ikimashou.",
+              "id": "Hmm, mari pergi jam lima."
             }
           ]
         }
@@ -312,50 +898,143 @@
       "source_pages": "PDF hlm. 16, 53–57",
       "bunpou": [
         {
-          "pattern": "KB を KKます",
-          "explanation": "を menandai objek langsung yang dikenai tindakan kata kerja transitif.",
-          "tip": "を dibaca o sebagai partikel.",
+          "pattern": "KB を KK (kata kerja transitif)",
+          "structure": "objek + を + KK",
+          "explanation": "を (dibaca \"o\") menandai objek langsung, yaitu benda yang dikenai tindakan kata kerja transitif seperti たべます (makan), のみます (minum), かいます (membeli), みます (melihat), ききます (mendengar), よみます (membaca).",
+          "tip": "Susunan kalimat Jepang: pelaku は objek を kata kerja.",
+          "mistake": "を dibaca \"o\". Jangan menulis おを atau oを.",
           "examples": [
+            {
+              "jp": "ごはんを たべます。",
+              "ro": "Gohan o tabemasu.",
+              "id": "Saya makan nasi."
+            },
             {
               "jp": "みずを のみます。",
               "ro": "Mizu o nomimasu.",
               "id": "Saya minum air."
+            },
+            {
+              "jp": "にほんごの ほんを よみます。",
+              "ro": "Nihongo no hon o yomimasu.",
+              "id": "Saya membaca buku bahasa Jepang."
             }
           ]
         },
         {
-          "pattern": "KB(Tempat) で KKます",
-          "explanation": "(で:DI) menandai tempat berlangsungnya suatu kegiatan atau tindakan.",
-          "tip": "Bedakan に untuk titik keberadaan/tujuan tertentu dan で untuk lokasi aktivitas.",
+          "pattern": "KB を します",
+          "structure": "KB + を します",
+          "explanation": "します berarti \"melakukan\". Banyak kegiatan dibentuk dengan KB を します, misalnya サッカーを します (bermain sepak bola), かいものを します (berbelanja), しごとを します (bekerja), パーティーを します (mengadakan pesta). Kata benda kegiatan seperti べんきょう juga bisa langsung digabung: べんきょうします.",
           "examples": [
             {
-              "jp": "としょかんで べんきょうします。",
-              "ro": "Toshokan de benkyou shimasu.",
-              "id": "Saya belajar di perpustakaan."
+              "jp": "サッカーを します。",
+              "ro": "Sakkaa o shimasu.",
+              "id": "Saya bermain sepak bola."
+            },
+            {
+              "jp": "かいものを します。",
+              "ro": "Kaimono o shimasu.",
+              "id": "Saya berbelanja."
+            },
+            {
+              "jp": "にほんごを べんきょうします。",
+              "ro": "Nihongo o benkyoushimasu.",
+              "id": "Saya belajar bahasa Jepang."
             }
           ]
         },
         {
-          "pattern": "KKませんか",
-          "explanation": "Bentuk penawaran sopan untuk mengundang lawan bicara melakukan sesuatu bersama.",
-          "tip": "Biasanya dijawab dengan menerima atau menolak ajakan secara sopan.",
+          "pattern": "なにを・なにも",
+          "structure": "なにを KK ますか ／ なにも KK ません",
+          "explanation": "なにを berarti \"apa\" sebagai objek. なにも + bentuk negatif berarti \"tidak apa pun\". Perhatikan: なにも hanya cocok bila kalimat berakhir negatif.",
+          "tip": "Tanya なにを たべますか、jawab パンを たべます (ada) atau なにも たべません (tidak ada).",
+          "examples": [
+            {
+              "jp": "あした なにを しますか。",
+              "ro": "Ashita nani o shimasu ka.",
+              "id": "Besok Anda melakukan apa?"
+            },
+            {
+              "jp": "きょうは なにも たべません。",
+              "ro": "Kyou wa nani mo tabemasen.",
+              "id": "Hari ini saya tidak makan apa pun."
+            },
+            {
+              "jp": "きのう なにも かいませんでした。",
+              "ro": "Kinou nani mo kaimasendeshita.",
+              "id": "Kemarin saya tidak membeli apa pun."
+            }
+          ]
+        },
+        {
+          "pattern": "tempat で KK",
+          "structure": "tempat + で + KK",
+          "explanation": "で menunjukkan tempat berlangsungnya suatu kegiatan. Jangan tertukar dengan に yang menunjukkan tujuan. Misalnya としょかんで べんきょうします (belajar di perpustakaan), tetapi としょかんへ いきます (pergi ke perpustakaan).",
+          "tip": "で = tempat kegiatan, へ = tujuan perpindahan.",
+          "examples": [
+            {
+              "jp": "としょかんで ほんを よみます。",
+              "ro": "Toshokande hon o yomimasu.",
+              "id": "Saya membaca buku di perpustakaan."
+            },
+            {
+              "jp": "えきで しんぶんを かいます。",
+              "ro": "Eki de shinbun o kaimasu.",
+              "id": "Saya membeli koran di stasiun."
+            },
+            {
+              "jp": "レストランで ひるごはんを たべます。",
+              "ro": "Resutoran de hirugohan o tabemasu.",
+              "id": "Saya makan siang di restoran."
+            }
+          ]
+        },
+        {
+          "pattern": "KK ませんか",
+          "structure": "KK ますstem + ませんか",
+          "explanation": "Ajakan sopan \"Maukah Anda ...?\". Secara harfiah bertanya \"Apakah tidak melakukan?\" sehingga terdengar halus. Biasanya disertai いっしょに (bersama).",
+          "notes": [
+            "Menerima: ええ、いいですね。 (Ya, bagus.)",
+            "Menolak halus: ちょっと…。 (Sepertinya sulit.)"
+          ],
           "examples": [
             {
               "jp": "いっしょに ひるごはんを たべませんか。",
               "ro": "Issho ni hirugohan o tabemasen ka.",
               "id": "Maukah makan siang bersama?"
+            },
+            {
+              "jp": "ええ、いいですね。",
+              "ro": "Ee, ii desu ne.",
+              "id": "Ya, boleh."
+            },
+            {
+              "jp": "はちじに あいませんか。",
+              "ro": "Hachiji ni aimasen ka.",
+              "id": "Maukah bertemu jam delapan?"
             }
           ]
         },
         {
-          "pattern": "KKましょう",
-          "explanation": "Menyatakan ajakan atau usulan untuk melakukan kegiatan bersama.",
-          "tip": "Gunakan setelah bentuk masu dengan mengganti ます menjadi ましょう.",
+          "pattern": "KK ましょう",
+          "structure": "KK ますstem + ましょう",
+          "explanation": "Dipakai untuk mengajak atau mengusulkan \"Mari ...\". Dipakai juga untuk menjawab ajakan: そうしましょう (mari lakukan begitu). Berbeda dengan ませんか yang menanyakan keinginan, ましょう adalah ajakan lebih langsung.",
+          "tip": "ませんか = \"Maukah?\" (menawarkan pilihan), ましょう = \"Mari!\" (mengajak).",
           "examples": [
             {
               "jp": "いっしょに かえりましょう。",
               "ro": "Issho ni kaerimashou.",
               "id": "Mari pulang bersama."
+            },
+            {
+              "jp": "ちょっと やすみましょう。",
+              "ro": "Chotto yasumimashou.",
+              "id": "Mari istirahat sebentar."
+            },
+            {
+              "jp": "ここで まちましょう。",
+              "ro": "Koko de machimashou.",
+              "id": "Mari menunggu di sini."
             }
           ]
         }
@@ -368,50 +1047,139 @@
       "source_pages": "PDF hlm. 16, 57–61",
       "bunpou": [
         {
-          "pattern": "KB(Alat) で KKます",
-          "explanation": "で menunjukkan alat atau bahasa yang dipakai untuk melakukan suatu tindakan.",
-          "tip": "Kata benda alat/bahasa ditempatkan sebelum で.",
+          "pattern": "KB (alat) で KK",
+          "structure": "alat／bahasa + で + KK",
+          "explanation": "で menunjukkan alat atau cara melakukan sesuatu: はしで (dengan sumpit), ペンで (dengan pulpen), にほんごで (dalam bahasa Jepang). Alat boleh berupa bahasa, benda, atau sarana lain.",
           "examples": [
             {
               "jp": "はしで ごはんを たべます。",
               "ro": "Hashi de gohan o tabemasu.",
               "id": "Saya makan nasi dengan sumpit."
+            },
+            {
+              "jp": "ペンで なまえを かきます。",
+              "ro": "Pen de namae o kakimasu.",
+              "id": "Saya menulis nama dengan pulpen."
+            },
+            {
+              "jp": "にほんごで てがみを かきます。",
+              "ro": "Nihongo de tegami o kakimasu.",
+              "id": "Saya menulis surat dalam bahasa Jepang."
             }
           ]
         },
         {
-          "pattern": "KB(Penerima) に KB(Barangnya) を あげます",
-          "explanation": "Menyatakan pemberian sesuatu kepada orang lain; に menandai penerima.",
-          "tip": "Perhatikan sudut pandang pemberi dan penerima saat memilih kata kerja memberi/menerima.",
+          "pattern": "「kata／kalimat」は ～ごで なんですか",
+          "structure": "「KB」は 言語 + で なんですか",
+          "explanation": "Dipakai untuk menanyakan arti atau padanan suatu kata dalam bahasa lain: \"Apa ... dalam bahasa ...?\". Contoh: 「ありがとう」は えいごで なんですか。",
+          "tip": "～ご berarti \"bahasa\". Contoh: にほんご (Jepang), えいご (Inggris), インドネシアご (Indonesia).",
           "examples": [
             {
-              "jp": "ともだちに はなを あげます。",
-              "ro": "Tomodachi ni hana o agemasu.",
+              "jp": "「ありがとう」は えいごで なんですか。",
+              "ro": "\"Arigatou\" wa eigo de nan desu ka.",
+              "id": "Apa bahasa Inggrisnya \"arigatou\"?"
+            },
+            {
+              "jp": "「サンキュー」です。",
+              "ro": "\"Sankyuu\" desu.",
+              "id": "Jawabannya \"Thank you\"."
+            },
+            {
+              "jp": "「ごはん」は インドネシアごで なんですか。",
+              "ro": "\"Gohan\" wa indoneshiago de nan desu ka.",
+              "id": "Apa bahasa Indonesianya \"gohan\"?"
+            }
+          ]
+        },
+        {
+          "pattern": "KB1 (orang) に KB2 を あげます",
+          "structure": "penerima + に + benda + を + あげます",
+          "explanation": "あげます berarti \"memberi\" (dari kita kepada orang lain). に menandai penerima dan を menandai benda yang diberikan. Kata kerja lain yang memakai pola sama: かします (meminjamkan), おしえます (mengajar), かきます (menulis), かけます (menelepon).",
+          "tip": "Susunan: pemberi は penerima に benda を あげます.",
+          "mistake": "Jangan dipakai untuk \"memberi kepada saya\". Untuk itu dipakai くれます (bab 24).",
+          "examples": [
+            {
+              "jp": "わたしは ともだちに はなを あげます。",
+              "ro": "Watashi wa tomodachi ni hana o agemasu.",
               "id": "Saya memberi bunga kepada teman."
+            },
+            {
+              "jp": "ミラーさんは サントスさんに ほんを かします。",
+              "ro": "Miraa-san wa santosu-san ni hon o kashimasu.",
+              "id": "Miller meminjamkan buku kepada Santos."
+            },
+            {
+              "jp": "わたしは せんせいに でんわを かけます。",
+              "ro": "Watashi wa sensei ni denwa o kakemasu.",
+              "id": "Saya menelepon guru."
             }
           ]
         },
         {
-          "pattern": "KB(Pemberi) に／から KB(Barangnya) を もらいます",
-          "explanation": "Menyatakan menerima sesuatu dari seseorang.",
-          "tip": "に atau から dapat menandai sumber/pemberi sesuai konteks.",
+          "pattern": "KB1 (orang) に KB2 を もらいます",
+          "structure": "pemberi + に／から + benda + を + もらいます",
+          "explanation": "もらいます berarti \"menerima\". に (atau から) menunjukkan pemberi. Sudut pandang penerima. Kata kerja serupa: ならいます (belajar dari/kepada) dan かります (meminjam).",
+          "tip": "あげます = memberi, もらいます = menerima. Arah panahnya berlawanan.",
           "examples": [
             {
-              "jp": "せんせいに ほんを もらいました。",
-              "ro": "Sensei ni hon o moraimashita.",
+              "jp": "わたしは せんせいに ほんを もらいました。",
+              "ro": "Watashi wa sensei ni hon o moraimashita.",
               "id": "Saya menerima buku dari guru."
+            },
+            {
+              "jp": "ともだちから おみやげを もらいました。",
+              "ro": "Tomodachi kara omiyage o moraimashita.",
+              "id": "Saya menerima oleh-oleh dari teman."
+            },
+            {
+              "jp": "ミラーさんは ともだちに にほんごを ならいます。",
+              "ro": "Miraa-san wa tomodachi ni nihongo o naraimasu.",
+              "id": "Miller belajar bahasa Jepang dari temannya."
             }
           ]
         },
         {
           "pattern": "もう KKました",
-          "explanation": "もう digunakan untuk menyatakan bahwa suatu kegiatan sudah selesai dilakukan.",
-          "tip": "Jawaban negatif yang umum untuk pertanyaan apakah sudah dilakukan adalah まだです.",
+          "structure": "もう + KK ました ／ まだです",
+          "explanation": "もう berarti \"sudah\". Pertanyaan もう ～ましたか artinya \"Apakah sudah ...?\". Jawaban positif: はい、もう ～ました. Jawaban negatif: いいえ、まだです (belum). Jangan menjawab dengan ～ませんでした karena artinya \"tidak melakukan\".",
+          "tip": "まだ ＝ belum. Tidak perlu mengulang kata kerja.",
           "examples": [
             {
-              "jp": "もう しゅくだいを しました。",
-              "ro": "Mou shukudai o shimashita.",
-              "id": "Saya sudah mengerjakan PR."
+              "jp": "もう ひるごはんを たべましたか。",
+              "ro": "Mou hirugohan o tabemashita ka.",
+              "id": "Apakah Anda sudah makan siang?"
+            },
+            {
+              "jp": "はい、もう たべました。",
+              "ro": "Hai, mou tabemashita.",
+              "id": "Ya, sudah makan."
+            },
+            {
+              "jp": "いいえ、まだです。",
+              "ro": "Iie, mada desu.",
+              "id": "Belum."
+            }
+          ]
+        },
+        {
+          "pattern": "Menghilangkan partikel",
+          "structure": "Partikel boleh dihilangkan dalam percakapan",
+          "explanation": "Dalam percakapan sehari-hari, partikel は, が, を, dan へ sering dihilangkan jika maknanya sudah jelas. Partikel yang menentukan arti penting seperti に, で, と biasanya tetap dipertahankan.",
+          "examples": [
+            {
+              "jp": "これ、いくらですか。",
+              "ro": "Kore, ikura desu ka.",
+              "id": "Ini berapa harganya?"
+            },
+            {
+              "jp": "ごはん、たべましたか。",
+              "ro": "Gohan, tabemashita ka.",
+              "id": "Sudah makan?"
+            },
+            {
+              "jp": "あした、どこ いきますか。",
+              "ro": "Ashita, doko ikimasu ka.",
+              "id": "Besok mau ke mana?"
             }
           ]
         }
@@ -424,55 +1192,122 @@
       "source_pages": "PDF hlm. 16, 61–65",
       "bunpou": [
         {
-          "pattern": "KB は KSな／KSい です",
-          "explanation": "Kata sifat na dan i digunakan sebagai predikat untuk menjelaskan keadaan atau sifat topik.",
-          "tip": "Kata sifat i umumnya berakhir dengan い kecuali (きれい、すき、きらい), kata sifat na memerlukan な saat menerangkan kata benda.",
+          "pattern": "KS-na dan KS-i sebagai predikat",
+          "structure": "KB は KS-na です ／ KB は KS-i です",
+          "explanation": "Ada dua jenis kata sifat. KS-na (kata sifat na) berakhir tanpa い atau な, misalnya しずか (tenang), きれい (cantik/bersih), ゆうめい (terkenal), しんせつ (baik hati). KS-i (kata sifat i) berakhir い, misalnya おおきい (besar), ちいさい (kecil), あたらしい (baru), たかい (mahal/tinggi). Di akhir kalimat keduanya diikuti です.",
+          "notes": [
+            "Positif: しずかです ／ たかいです.",
+            "Negatif KS-na: しずかじゃ ありません.",
+            "Negatif KS-i: たかくないです (い → く + ないです)."
+          ],
+          "tip": "Pengecualian: いい (bagus) menjadi よくないです (bentuk negatif).",
+          "mistake": "Jangan memakai じゃ ありません untuk KS-i. Salah: たかいじゃ ありません. Benar: たかくないです.",
           "examples": [
             {
-              "jp": "このまちは しずかです。",
+              "jp": "この まちは しずかです。",
               "ro": "Kono machi wa shizuka desu.",
               "id": "Kota ini tenang."
             },
             {
-              "jp": "このほんは おもしろいです。",
-              "ro": "Kono hon wa omoshiroi desu.",
-              "id": "Buku ini menarik."
+              "jp": "この くるまは たかいです。",
+              "ro": "Kono kuruma wa takai desu.",
+              "id": "Mobil ini mahal."
+            },
+            {
+              "jp": "ここは あまり にぎやかじゃ ありません。",
+              "ro": "Koko wa amari nigiyaka ja arimasen.",
+              "id": "Di sini tidak begitu ramai."
             }
           ]
         },
         {
-          "pattern": "KSな/い KB",
-          "explanation": "Kata sifat menerangkan kata benda. KSな memakai な sebelum kata benda, KSい juga sama い nya tidak dihilangkan atau tetap ada.",
-          "tip": "Jangan menambahkan な setelah kata sifat i.",
+          "pattern": "KS + KB (menerangkan kata benda)",
+          "structure": "KS-na な + KB ／ KS-i + KB",
+          "explanation": "Kata sifat diletakkan sebelum kata benda untuk menerangkannya. KS-na memakai な di antara kata sifat dan kata benda. KS-i langsung diikuti kata benda tanpa な.",
+          "tip": "Urutan: sifat → benda (kebalikan dari bahasa Indonesia).",
           "examples": [
             {
               "jp": "しずかな へやです。",
-              "ro": "Shizuka na heya desu.",
+              "ro": "Shizukana heya desu.",
               "id": "Ini kamar yang tenang."
+            },
+            {
+              "jp": "あたらしい くるまです。",
+              "ro": "Atarashii kuruma desu.",
+              "id": "Ini mobil yang baru."
+            },
+            {
+              "jp": "ゆうめいな ひとです。",
+              "ro": "Yuumeina hito desu.",
+              "id": "Dia orang yang terkenal."
+            }
+          ]
+        },
+        {
+          "pattern": "とても・あまり",
+          "structure": "とても + KS ／ あまり + KS bentuk negatif",
+          "explanation": "とても berarti \"sangat\" dan dipakai pada kalimat positif. あまり berarti \"tidak begitu\" dan harus diikuti bentuk negatif.",
+          "mistake": "あまり dipakai dengan bentuk negatif, jadi あまり たかいです adalah salah.",
+          "examples": [
+            {
+              "jp": "この かばんは とても たかいです。",
+              "ro": "Kono kaban wa totemo takai desu.",
+              "id": "Tas ini sangat mahal."
+            },
+            {
+              "jp": "この へやは あまり ひろくないです。",
+              "ro": "Kono heya wa amari hirokunai desu.",
+              "id": "Kamar ini tidak begitu luas."
+            },
+            {
+              "jp": "ここは あまり しずかじゃ ありません。",
+              "ro": "Koko wa amari shizuka ja arimasen.",
+              "id": "Di sini tidak begitu tenang."
             }
           ]
         },
         {
           "pattern": "KB は どうですか／どんな KB ですか",
-          "explanation": "どうですか menanyakan kesan atau keadaan; どんな menanyakan jenis atau sifat suatu benda/orang.",
-          "tip": "どう berdiri sebagai kata tanya predikat, sedangkan どんな harus diikuti kata benda.",
+          "structure": "どう (bagaimana) ／ どんな + KB (kata benda seperti apa)",
+          "explanation": "どうですか menanyakan kesan, keadaan, atau pendapat. どんな + KB menanyakan jenis atau sifat benda: \"KB yang seperti apa?\". Dalam jawaban, sebut sifat atau jenisnya.",
+          "tip": "どう = bagaimana (kesan), どんな + KB = seperti apa (jenis).",
           "examples": [
             {
-              "jp": "にほんのせいかつは どうですか。",
+              "jp": "にほんの せいかつは どうですか。",
               "ro": "Nihon no seikatsu wa dou desu ka.",
               "id": "Bagaimana kehidupan di Jepang?"
+            },
+            {
+              "jp": "たのしいです。",
+              "ro": "Tanoshii desu.",
+              "id": "Menyenangkan."
+            },
+            {
+              "jp": "ふじさんは どんな やまですか。",
+              "ro": "Fuji-san wa donna yama desu ka.",
+              "id": "Gunung Fuji itu gunung seperti apa?"
             }
           ]
         },
         {
-          "pattern": "とても／あまり",
-          "explanation": "とても memperkuat makna 'sangat'. あまり lazim dipakai bersama bentuk negatif untuk menyatakan 'tidak terlalu'.",
-          "tip": "Perhatikan bentuk positif atau negatif yang mengikuti kata keterangan.",
+          "pattern": "～が、～ dan そして",
+          "structure": "Kalimat1 が、Kalimat2",
+          "explanation": "が berarti \"tetapi\" dan menghubungkan dua kalimat yang bertentangan. そして berarti \"dan/kemudian\" untuk menambah informasi. Kalimat sebelum が dalam bentuk sopan lengkap.",
           "examples": [
             {
-              "jp": "このへやは あまり ひろくないです。",
-              "ro": "Kono heya wa amari hirokunai desu.",
-              "id": "Kamar ini tidak terlalu luas."
+              "jp": "にほんごは おもしろいですが、むずかしいです。",
+              "ro": "Nihongo wa omoshiroi desu ga, muzukashii desu.",
+              "id": "Bahasa Jepang menarik tetapi sulit."
+            },
+            {
+              "jp": "この へやは ひろいです。そして あかるいです。",
+              "ro": "Kono heya wa hiroidesu.soshite akarui desu.",
+              "id": "Kamar ini luas. Dan juga terang."
+            },
+            {
+              "jp": "この くるまは ふるいですが、じょうぶです。",
+              "ro": "Kono kuruma wa furui desu ga, joubu desu.",
+              "id": "Mobil ini tua tetapi kuat."
             }
           ]
         }
@@ -485,50 +1320,138 @@
       "source_pages": "PDF hlm. 17, 65–69",
       "bunpou": [
         {
-          "pattern": "KB が すききです／きらいです／じょうずです／へたです",
-          "explanation": "Menyatakan kesukaan, ketidaksukaan, kemahiran, atau ketidakmairan. Hal yang dinilai ditandai が.",
-          "tip": "Pola ini berbeda dari pola objek biasa yang menggunakan を.",
+          "pattern": "KB が すきです・きらいです・じょうずです・へたです",
+          "structure": "KB + が + すき／きらい／じょうず／へた + です",
+          "explanation": "Pola ini menyatakan kesukaan atau kemampuan. Objek yang disukai/dibenci/dikuasai ditandai が, bukan を. すき = suka, きらい = tidak suka, じょうず = pandai, へた = tidak pandai. Semuanya adalah KS-na.",
+          "tip": "Untuk perasaan \"sangat suka\" tambahkan だいすき (suka sekali).",
+          "mistake": "Jangan memakai を. Salah: りょうりを すきです. Benar: りょうりが すきです.",
           "examples": [
             {
               "jp": "わたしは おんがくが すきです。",
               "ro": "Watashi wa ongaku ga suki desu.",
               "id": "Saya suka musik."
+            },
+            {
+              "jp": "ミラーさんは サッカーが じょうずです。",
+              "ro": "Miraa-san wa sakkaa ga jouzu desu.",
+              "id": "Miller pandai sepak bola."
+            },
+            {
+              "jp": "わたしは りょうりが へたです。",
+              "ro": "Watashi wa ryouri ga heta desu.",
+              "id": "Saya tidak pandai memasak."
             }
           ]
         },
         {
-          "pattern": "よく／だいたい／たくさん／すこし／あまり／ぜんぜん",
-          "explanation": "Kata keterangan ini menyatakan tingkat atau jumlah: sering/baik, kira-kira, banyak, sedikit, tidak terlalu, dan sama sekali tidak.",
-          "tip": "あまり dan ぜんぜん biasanya dipasangkan dengan predikat negatif.",
+          "pattern": "KB が わかります・あります",
+          "structure": "KB + が + わかります／あります",
+          "explanation": "わかります berarti \"mengerti/paham\". あります pada bab ini berarti \"memiliki\". Objek ditandai が. Jika yang dipahami adalah bahasa, bentuknya KB が わかります.",
           "examples": [
             {
-              "jp": "わたしは にほんごが すこし わかります。",
-              "ro": "Watashi wa nihongo ga sukoshi wakarimasu.",
-              "id": "Saya sedikit mengerti bahasa Jepang."
+              "jp": "にほんごが わかります。",
+              "ro": "Nihongo ga wakarimasu.",
+              "id": "Saya mengerti bahasa Jepang."
+            },
+            {
+              "jp": "わたしは くるまが あります。",
+              "ro": "Watashi wa kuruma ga arimasu.",
+              "id": "Saya punya mobil."
+            },
+            {
+              "jp": "ミラーさんは こどもが います。",
+              "ro": "Miraa-san wa kodomo ga imasu.",
+              "id": "Miller punya anak."
             }
           ]
         },
         {
-          "pattern": "~から、～",
-          "explanation": "から menghubungkan alasan dengan akibat atau keputusan yang dinyatakan sesudahnya.",
-          "tip": "Letakkan alasan sebelum から/diakhir kalimat yang menyatakan alasan.",
+          "pattern": "どんな KB が すきですか",
+          "structure": "どんな + KB + が + すきですか",
+          "explanation": "Menanyakan jenis dari suatu kategori yang disukai, misalnya どんな スポーツ (olahraga yang seperti apa). Jawaban menyebut contoh dari kategori tersebut.",
           "examples": [
+            {
+              "jp": "どんな スポーツが すきですか。",
+              "ro": "Donna supootsu ga suki desu ka.",
+              "id": "Anda suka olahraga apa?"
+            },
+            {
+              "jp": "サッカーが すきです。",
+              "ro": "Sakkaa ga suki desu.",
+              "id": "Saya suka sepak bola."
+            },
+            {
+              "jp": "どんな おんがくが すきですか。",
+              "ro": "Donna ongaku ga suki desu ka.",
+              "id": "Anda suka musik seperti apa?"
+            }
+          ]
+        },
+        {
+          "pattern": "よく・だいたい・たくさん・すこし・あまり・ぜんぜん",
+          "structure": "Kata keterangan tingkat dan jumlah",
+          "explanation": "よく = dengan baik (paham), だいたい = kira-kira/sebagian besar, たくさん = banyak, すこし = sedikit, あまり = tidak begitu (+ negatif), ぜんぜん = sama sekali tidak (+ negatif). Kata keterangan diletakkan sebelum kata kerja atau sifat yang diterangkan.",
+          "tip": "あまり dan ぜんぜん harus diikuti bentuk negatif.",
+          "examples": [
+            {
+              "jp": "にほんごが よく わかります。",
+              "ro": "Nihongo ga yoku wakarimasu.",
+              "id": "Saya paham bahasa Jepang dengan baik."
+            },
+            {
+              "jp": "ひらがなが すこし わかります。",
+              "ro": "Hiragana ga sukoshi wakarimasu.",
+              "id": "Saya sedikit mengerti hiragana."
+            },
+            {
+              "jp": "えいごが ぜんぜん わかりません。",
+              "ro": "Eigo ga zenzen wakarimasen.",
+              "id": "Saya sama sekali tidak paham bahasa Inggris."
+            }
+          ]
+        },
+        {
+          "pattern": "KALIMAT1 から、KALIMAT2",
+          "structure": "Alasan + から、 akibat",
+          "explanation": "から (setelah kalimat) berarti \"karena\". Alasan diletakkan di depan, lalu akibat atau keputusan di belakang. Bentuk sopan です／ます biasanya dipakai sebelum から.",
+          "tip": "Urutan Jepang: alasan から akibat. Kebalikan dari bahasa Indonesia (\"akibat karena alasan\").",
+          "examples": [
+            {
+              "jp": "いそがしいですから、パーティーに いきません。",
+              "ro": "Isogashii desu kara, paatii ni ikimasen.",
+              "id": "Karena sibuk, saya tidak pergi ke pesta."
+            },
             {
               "jp": "あした やすみですから、うちに います。",
               "ro": "Ashita yasumi desu kara, uchi ni imasu.",
-              "id": "Karena besok libur, saya berada di rumah."
+              "id": "Karena besok libur, saya ada di rumah."
+            },
+            {
+              "jp": "あついですから、みずを のみます。",
+              "ro": "Atsui desu kara, mizu o nomimasu.",
+              "id": "Karena panas, saya minum air."
             }
           ]
         },
         {
-          "pattern": "どうして～か",
-          "explanation": "どうして digunakan untuk menanyakan alasan; jawaban dapat menggunakan から.",
-          "tip": "Sertakan alasan secara langsung dan tambahkan から bila diperlukan.",
+          "pattern": "どうして",
+          "structure": "どうして ～ か、～から です",
+          "explanation": "どうして berarti \"mengapa\". Jawabannya memakai から. Dalam jawaban boleh langsung memakai alasan + から です.",
           "examples": [
             {
               "jp": "どうして はやく かえりますか。",
               "ro": "Doushite hayaku kaerimasu ka.",
-              "id": "Mengapa pulang lebih awal?"
+              "id": "Mengapa Anda pulang cepat?"
+            },
+            {
+              "jp": "ようじが ありますから。",
+              "ro": "Youji ga arimasu kara.",
+              "id": "Karena ada urusan."
+            },
+            {
+              "jp": "どうして いきませんか。",
+              "ro": "Doushite ikimasen ka.",
+              "id": "Mengapa tidak pergi?"
             }
           ]
         }
@@ -541,50 +1464,116 @@
       "source_pages": "PDF hlm. 17, 69–73",
       "bunpou": [
         {
-          "pattern": "KB が あります／います",
-          "explanation": "あります menyatakan keberadaan benda atau tumbuhan; います menyatakan keberadaan manusia dan hewan.",
-          "tip": "Pilih kata kerja berdasarkan jenis hal yang keberadaannya dinyatakan.",
+          "pattern": "あります・います",
+          "structure": "KB が あります／います",
+          "explanation": "Dua kata kerja untuk menyatakan keberadaan. います untuk makhluk hidup yang bergerak (orang, hewan). あります untuk benda mati dan tumbuhan (termasuk kejadian seperti acara atau pesta). Keduanya dipakai dengan partikel が pada subjek.",
+          "tip": "Hidup dan bergerak → います. Selain itu → あります.",
+          "mistake": "Jangan memakai います untuk tumbuhan atau benda. Salah: ほんが います.",
           "examples": [
             {
-              "jp": "つくえのうえに ほんが あります。",
+              "jp": "つくえの うえに ほんが あります。",
               "ro": "Tsukue no ue ni hon ga arimasu.",
               "id": "Ada buku di atas meja."
-            }
-          ]
-        },
-        {
-          "pattern": "KB(Tempat) に KB(objek) が あります／います",
-          "explanation": "Menunjukkan bahwa sesuatu atau seseorang berada di suatu tempat.",
-          "tip": "Tempat ditandai に dan hal yang ada ditandai が.",
-          "examples": [
+            },
             {
               "jp": "へやに ねこが います。",
               "ro": "Heya ni neko ga imasu.",
               "id": "Ada kucing di kamar."
+            },
+            {
+              "jp": "あした パーティーが あります。",
+              "ro": "Ashita paatii ga arimasu.",
+              "id": "Besok ada pesta."
             }
           ]
         },
         {
-          "pattern": "KB(objek) は KB(tempat) に あります／います",
-          "explanation": "Menjadikan benda atau orang sebagai topik, lalu menyebutkan lokasinya.",
-          "tip": "Pola ini menekankan lokasi benda/orang yang sudah diketahui.",
+          "pattern": "tempat に KB が あります／います",
+          "structure": "tempat + に + KB + が + あります／います",
+          "explanation": "Menyatakan \"di tempat ada KB\". Tempat ditandai に, benda atau orang ditandai が. Fokus kalimat adalah \"apa yang ada\" di tempat itu. Kata tanya: なにが (apa) dan だれが (siapa).",
           "examples": [
             {
-              "jp": "ぎんこうは えきのまえに あります。",
+              "jp": "こうえんに こどもが います。",
+              "ro": "Kouen ni kodomo ga imasu.",
+              "id": "Di taman ada anak-anak."
+            },
+            {
+              "jp": "にわに きが あります。",
+              "ro": "Niwa ni ki ga arimasu.",
+              "id": "Di halaman ada pohon."
+            },
+            {
+              "jp": "つくえの うえに なにが ありますか。",
+              "ro": "Tsukue no ue ni nani ga arimasu ka.",
+              "id": "Di atas meja ada apa?"
+            }
+          ]
+        },
+        {
+          "pattern": "KB は tempat に あります／います",
+          "structure": "KB + は + tempat + に + あります／います",
+          "explanation": "Fokus pada benda tertentu yang sudah diketahui, lalu menyebutkan lokasinya: \"KB ada di tempat\". KB menjadi topik ditandai は. Pertanyaannya: KB は どこに ありますか／いますか.",
+          "tip": "Pola 2 untuk \"ada apa di tempat?\", pola 3 untuk \"di mana benda tertentu?\".",
+          "examples": [
+            {
+              "jp": "ぎんこうは えきの まえに あります。",
               "ro": "Ginkou wa eki no mae ni arimasu.",
-              "id": "Bank berada di depan stasiun."
+              "id": "Bank ada di depan stasiun."
+            },
+            {
+              "jp": "ミラーさんは じむしょに います。",
+              "ro": "Miraa-san wa jimusho ni imasu.",
+              "id": "Miller ada di kantor."
+            },
+            {
+              "jp": "トイレは どこに ありますか。",
+              "ro": "Toire wa doko ni arimasu ka.",
+              "id": "Toilet ada di mana?"
             }
           ]
         },
         {
-          "pattern": "KB1 や KB2 など",
-          "explanation": "や menyebut beberapa contoh dari kelompok yang lebih luas; など memberi makna 'dan sebagainya/dan lain-lain'.",
-          "tip": "Berbeda dari と yang cenderung menyebut daftar secara lengkap.",
+          "pattern": "Kata posisi",
+          "structure": "KB1 の + うえ／した／まえ／うしろ／なか／そと／となり／よこ／ちかく／あいだ",
+          "explanation": "Kata posisi dipakai untuk menjelaskan letak yang lebih tepat. うえ = atas, した = bawah, まえ = depan, うしろ = belakang, なか = dalam, そと = luar, となり = sebelah, よこ = samping, ちかく = dekat, あいだ = antara. Polanya KB1 の posisi, lalu diikuti に.",
+          "tip": "Urutan \"ujung ke pangkal\": つくえの うえ (atas meja).",
           "examples": [
             {
-              "jp": "つくえのうえに ほんや ペンなどが あります。",
-              "ro": "Tsukue no ue ni hon ya pen nado ga arimasu.",
-              "id": "Di atas meja ada buku, pena, dan sebagainya."
+              "jp": "はこの なかに ねこが います。",
+              "ro": "Hakono naka ni neko ga imasu.",
+              "id": "Ada kucing di dalam kotak."
+            },
+            {
+              "jp": "ほんやは ぎんこうの となりに あります。",
+              "ro": "Hon ya wa ginkou no tonari ni arimasu.",
+              "id": "Toko buku ada di sebelah bank."
+            },
+            {
+              "jp": "ゆうびんきょくは えきと ぎんこうの あいだに あります。",
+              "ro": "Yuubinkyoku wa eki to ginkou no aida ni arimasu.",
+              "id": "Kantor pos ada di antara stasiun dan bank."
+            }
+          ]
+        },
+        {
+          "pattern": "KB1 や KB2 (など)",
+          "structure": "KB1 や KB2 (など)",
+          "explanation": "や menyebutkan beberapa contoh dari kelompok yang lebih banyak (\"A dan B, serta lainnya\"). Berbeda dengan と yang menyebut semuanya. など (dan sebagainya) bisa ditambahkan di akhir daftar.",
+          "examples": [
+            {
+              "jp": "つくえの うえに ほんや ノートが あります。",
+              "ro": "Tsukue no ue ni hon ya nooto ga arimasu.",
+              "id": "Di atas meja ada buku, buku catatan, dan lainnya."
+            },
+            {
+              "jp": "はこの なかに ペンや えんぴつなどが あります。",
+              "ro": "Hakono naka ni pen ya enpitsu nado ga arimasu.",
+              "id": "Di dalam kotak ada pulpen, pensil, dan sebagainya."
+            },
+            {
+              "jp": "スーパーで パンや たまごを かいました。",
+              "ro": "Suupaa de pan ya tamago o kaimashita.",
+              "id": "Di supermarket saya membeli roti, telur, dan lainnya."
             }
           ]
         }
@@ -597,50 +1586,115 @@
       "source_pages": "PDF hlm. 17, 73–77",
       "bunpou": [
         {
-          "pattern": "Bilangan + kata bantu bilangan",
-          "explanation": "Kata bantu bilangan dipilih sesuai jenis benda, orang, benda panjang, benda kecil, dan sebagainya.",
-          "tip": "Hafalkan pasangan bilangan dan kata bantu yang sering dipakai dalam konteks sehari-hari.",
+          "pattern": "Menghitung benda",
+          "structure": "ひとつ・ふたつ・みっつ… / ひとり・ふたり・さんにん",
+          "explanation": "Benda umum dihitung dengan ひとつ (1), ふたつ (2), みっつ (3), よっつ (4), いつつ (5), むっつ (6), ななつ (7), やっつ (8), ここのつ (9), とお (10). Untuk orang: ひとり (1 orang), ふたり (2 orang), sisanya angka + にん (さんにん, よにん). Kata tanya: いくつ (berapa buah), なんにん (berapa orang).",
+          "tip": "Kata bantu bilangan lain: ～まい (benda tipis), ～だい (mesin/kendaraan), ～ほん (benda panjang), ～ひき (hewan kecil), ～さつ (buku).",
           "examples": [
             {
               "jp": "りんごを みっつ かいました。",
               "ro": "Ringo o mittsu kaimashita.",
-              "id": "Saya membeli tiga apel."
+              "id": "Saya membeli tiga buah apel."
+            },
+            {
+              "jp": "かぞくは よにんです。",
+              "ro": "Kazoku wa yonin desu.",
+              "id": "Keluarga saya empat orang."
+            },
+            {
+              "jp": "ノートを にさつ ください。",
+              "ro": "Nooto o nisatsu kudasai.",
+              "id": "Tolong berikan dua buah buku catatan."
             }
           ]
         },
         {
-          "pattern": "Durasi + KKます",
-          "explanation": "Menyatakan lama berlangsungnya suatu kegiatan; durasi umumnya tidak memerlukan に.",
-          "tip": "Bedakan durasi (にじかん) dengan waktu mulai tertentu (くじに).",
+          "pattern": "Jumlah + KK",
+          "structure": "KB を + jumlah + KK",
+          "explanation": "Jumlah diletakkan sebelum kata kerja, biasanya setelah partikel を (atau が). Tidak ada partikel tambahan setelah jumlah.",
+          "tip": "Urutan: benda を jumlah kata kerja.",
+          "examples": [
+            {
+              "jp": "きってを ごまい かいました。",
+              "ro": "Kitte o gomai kaimashita.",
+              "id": "Saya membeli lima lembar perangko."
+            },
+            {
+              "jp": "リンゴを よっつ ください。",
+              "ro": "Ringo o yottsu kudasai.",
+              "id": "Berikan saya empat buah apel."
+            },
+            {
+              "jp": "こどもが ふたり います。",
+              "ro": "Kodomo ga futari imasu.",
+              "id": "Saya punya dua orang anak."
+            }
+          ]
+        },
+        {
+          "pattern": "Durasi (lama waktu)",
+          "structure": "～じかん／～かげつ／～ねん + KK",
+          "explanation": "Lama berlangsungnya kegiatan disebut sebelum kata kerja tanpa partikel に. Satuan: ～じかん (jam), ～ふん (menit), ～にち (hari), ～しゅうかん (minggu), ～かげつ (bulan), ～ねん (tahun). Kata tanya: どのくらい／どのぐらい (berapa lama). ～ぐらい berarti \"sekitar\".",
           "examples": [
             {
               "jp": "まいにち にじかん べんきょうします。",
-              "ro": "Mainichi nijikan benkyou shimasu.",
-              "id": "Saya belajar dua jam setiap hari."
+              "ro": "Mainichi nijikan benkyoushimasu.",
+              "id": "Setiap hari saya belajar dua jam."
+            },
+            {
+              "jp": "ここから えきまで どのくらい かかりますか。",
+              "ro": "Koko kara eki made donokurai kakarimasu ka.",
+              "id": "Dari sini ke stasiun butuh berapa lama?"
+            },
+            {
+              "jp": "にじゅっぷんぐらい かかります。",
+              "ro": "Nijuppun gurai kakarimasu.",
+              "id": "Butuh sekitar dua puluh menit."
             }
           ]
         },
         {
-          "pattern": "Jangka Waktu に ～Frekuensi(かい”回”） KKます",
-          "explanation": "Menyatakan berapa kali kegiatan dilakukan dalam rentang waktu tertentu.",
-          "tip": "Letakkan frekuensi sebelum kata kerja.",
+          "pattern": "Frekuensi に ～かい",
+          "structure": "durasi + に + ～かい + KK",
+          "explanation": "Menyatakan berapa kali dalam suatu rentang waktu. Rentang waktu diikuti に, lalu jumlah kali (～かい = kali). Contoh: いっしゅうかんに にかい (dua kali seminggu).",
+          "tip": "Rumus: dalam sehari/seminggu/sebulan に jumlah かい.",
           "examples": [
             {
-              "jp": "いっしゅうかんに さんかい はしります。",
-              "ro": "Isshuukan ni sankai hashirimasu.",
-              "id": "Saya berlari tiga kali seminggu."
+              "jp": "いっしゅうかんに さんかい およぎます。",
+              "ro": "Isshuukan ni sankai oyogimasu.",
+              "id": "Saya berenang tiga kali seminggu."
+            },
+            {
+              "jp": "いっかげつに いっかい えいがを みます。",
+              "ro": "Ikkagetsu ni ikkai eiga o mimasu.",
+              "id": "Saya menonton film sekali sebulan."
+            },
+            {
+              "jp": "いちにちに にかい はを みがきます。",
+              "ro": "Ichinichi ni nikai ha o migakimasu.",
+              "id": "Saya menyikat gigi dua kali sehari."
             }
           ]
         },
         {
           "pattern": "だけ",
-          "explanation": "だけ membatasi jumlah atau pilihan dengan arti 'hanya'.",
-          "tip": "Letakkan だけ setelah unsur yang dibatasi.",
+          "structure": "KB／jumlah + だけ",
+          "explanation": "だけ berarti \"hanya\". Dipakai untuk membatasi hal atau jumlah. Dapat dipakai bersama bentuk positif maupun negatif.",
           "examples": [
             {
               "jp": "みずだけ のみます。",
               "ro": "Mizu dake nomimasu.",
               "id": "Saya hanya minum air."
+            },
+            {
+              "jp": "やすみは にちようびだけです。",
+              "ro": "Yasumi wa nichiyoubi dake desu.",
+              "id": "Liburnya hanya hari Minggu."
+            },
+            {
+              "jp": "ひとりだけ きました。",
+              "ro": "Hitori dake kimashita.",
+              "id": "Hanya satu orang yang datang."
             }
           ]
         }
@@ -653,50 +1707,119 @@
       "source_pages": "PDF hlm. 17–18, 77–81",
       "bunpou": [
         {
-          "pattern": "Kata sifat / kata benda bentuk lampau",
-          "explanation": "Mengubah predikat kata sifat dan kata benda menjadi bentuk lampau positif atau negatif.",
-          "tip": "Perubahan bentuk kata sifat i berbeda dari kata sifat na dan kata benda.",
+          "pattern": "Lampau KB dan KS-na",
+          "structure": "KB／KS-na + でした ／ じゃ ありませんでした",
+          "explanation": "Bentuk lampau untuk kata benda dan KS-na: です → でした (adalah/dulu), じゃ ありません → じゃ ありませんでした (bukan/dulu bukan). Penanda waktu lampau seperti きのう dan せんしゅう menyertai kalimat.",
+          "tip": "です → でした, じゃありません → じゃありませんでした.",
+          "examples": [
+            {
+              "jp": "きのうは あめでした。",
+              "ro": "Kinou wa amedeshita.",
+              "id": "Kemarin hujan."
+            },
+            {
+              "jp": "きのうは ひまでした。",
+              "ro": "Kinou wa himadeshita.",
+              "id": "Kemarin saya tidak ada kesibukan."
+            },
+            {
+              "jp": "コンサートは しずかじゃ ありませんでした。",
+              "ro": "Konsaato wa shizuka ja arimasendeshita.",
+              "id": "Konsernya tidak tenang."
+            }
+          ]
+        },
+        {
+          "pattern": "Lampau KS-i",
+          "structure": "KS-i い → かったです ／ くなかったです",
+          "explanation": "Pada KS-i, huruf い terakhir diganti かった untuk bentuk lampau positif dan くなかった untuk lampau negatif, lalu ditambah です. Contoh: あつい → あつかったです (dulu panas), あつくなかったです (dulu tidak panas).",
+          "tip": "Pengecualian いい menjadi よかったです (lampau) dan よくなかったです (lampau negatif).",
+          "mistake": "Jangan menulis あついでした.",
           "examples": [
             {
               "jp": "きのうは さむかったです。",
               "ro": "Kinou wa samukatta desu.",
               "id": "Kemarin dingin."
+            },
+            {
+              "jp": "さんじは いそがしくなかったです。",
+              "ro": "Sanji wa isogashikunakatta desu.",
+              "id": "Pukul tiga tidak sibuk."
+            },
+            {
+              "jp": "パーティーは たのしかったです。",
+              "ro": "Paatii wa tanoshikatta desu.",
+              "id": "Pestanya menyenangkan."
             }
           ]
         },
         {
           "pattern": "KB1 は KB2 より KS です",
-          "explanation": "Membandingkan dua hal dengan menyatakan bahwa N1 lebih memiliki sifat tertentu daripada N2.",
-          "tip": "より diletakkan setelah pembanding.",
+          "structure": "KB1 + は + KB2 + より + KS + です",
+          "explanation": "Membandingkan dua hal. より berarti \"daripada\". KB1 lebih KS daripada KB2. Dalam kalimat ini, KB2 (setelah より) adalah pembanding.",
+          "tip": "Terjemahkan dari belakang: KB1 lebih KS daripada KB2.",
           "examples": [
             {
               "jp": "でんしゃは バスより はやいです。",
               "ro": "Densha wa basu yori hayai desu.",
               "id": "Kereta lebih cepat daripada bus."
+            },
+            {
+              "jp": "この かばんは あの かばんより たかいです。",
+              "ro": "Kono kaban wa ano kaban yori takai desu.",
+              "id": "Tas ini lebih mahal daripada tas itu."
+            },
+            {
+              "jp": "にほんは インドネシアより さむいです。",
+              "ro": "Nihon wa indoneshia yori samui desu.",
+              "id": "Jepang lebih dingin daripada Indonesia."
             }
           ]
         },
         {
           "pattern": "KB1 と KB2 と どちらが KS ですか",
-          "explanation": "Menanyakan mana di antara dua hal yang lebih memiliki sifat tertentu.",
-          "tip": "Jawaban dapat memakai N のほうが ～です.",
+          "structure": "KB1 と KB2 と どちらが + KS + ですか",
+          "explanation": "Menanyakan mana yang lebih KS di antara dua hal. どちら berarti \"yang mana (dari dua)\". Jawab dengan KB の ほうが KS です.",
+          "notes": [
+            "Jawaban: KB の ほうが KS です."
+          ],
           "examples": [
             {
               "jp": "コーヒーと おちゃと どちらが すきですか。",
               "ro": "Koohii to ocha to dochira ga suki desu ka.",
-              "id": "Antara kopi dan teh, mana yang lebih disukai?"
+              "id": "Mana yang lebih Anda suka, kopi atau teh?"
+            },
+            {
+              "jp": "コーヒーの ほうが すきです。",
+              "ro": "Koohii no hou ga suki desu.",
+              "id": "Saya lebih suka kopi."
+            },
+            {
+              "jp": "バスと でんしゃと どちらが はやいですか。",
+              "ro": "Basu to densha to dochira ga hayai desu ka.",
+              "id": "Mana yang lebih cepat, bus atau kereta?"
             }
           ]
         },
         {
-          "pattern": "KB の なか(opsional) で いちばん KS です",
-          "explanation": "Menyatakan sesuatu yang paling menonjol dalam suatu kelompok/kategori.",
-          "tip": "Sebutkan kelompok dengan の中で sebelum いちばん.",
+          "pattern": "～で なにが いちばん KS ですか",
+          "structure": "kelompok の なか で + なに／どこ／だれ／いつ + が いちばん KS ですか",
+          "explanation": "いちばん berarti \"paling\". Untuk menanyakan yang paling di antara tiga hal atau lebih. Pilih kata tanya sesuai jenis: なに (benda), どこ (tempat), だれ (orang), いつ (waktu). Jawab dengan KB が いちばん KS です.",
           "examples": [
             {
-              "jp": "くだもののなかで りんごが いちばん すきです。",
-              "ro": "Kudamono no naka de ringo ga ichiban suki desu.",
-              "id": "Di antara buah-buahan, saya paling suka apel."
+              "jp": "くだものの なかで なにが いちばん すきですか。",
+              "ro": "Kudamono no naka de nani ga ichiban suki desu ka.",
+              "id": "Di antara buah-buahan, mana yang paling Anda suka?"
+            },
+            {
+              "jp": "りんごが いちばん すきです。",
+              "ro": "Ringo ga ichiban suki desu.",
+              "id": "Saya paling suka apel."
+            },
+            {
+              "jp": "いちねんで いつが いちばん あついですか。",
+              "ro": "Ichinen de itsu ga ichiban atsui desu ka.",
+              "id": "Dalam setahun kapan paling panas?"
             }
           ]
         }
@@ -710,58 +1833,137 @@
       "bunpou": [
         {
           "pattern": "KB が ほしいです",
-          "explanation": "Menyatakan keinginan untuk memiliki suatu benda.",
-          "tip": "Benda yang diinginkan ditandai が.",
+          "structure": "KB + が + ほしいです",
+          "explanation": "ほしい (KS-i) berarti \"ingin memiliki (suatu benda)\". Benda yang diinginkan ditandai が. Bentuk negatif: ほしくないです. Hanya dipakai untuk keinginan pembicara atau saat menanyakan keinginan lawan bicara.",
+          "tip": "Untuk orang ketiga tidak dipakai ほしいです secara langsung.",
           "examples": [
             {
-              "jp": "あたらしい じてんしゃが ほしいです。",
-              "ro": "Atarashii jitensha ga hoshii desu.",
-              "id": "Saya ingin sepeda baru."
+              "jp": "わたしは あたらしい くるまが ほしいです。",
+              "ro": "Watashi wa atarashii kuruma ga hoshii desu.",
+              "id": "Saya ingin mobil baru."
+            },
+            {
+              "jp": "いま なにが ほしいですか。",
+              "ro": "Ima nani ga hoshii desu ka.",
+              "id": "Sekarang Anda ingin apa?"
+            },
+            {
+              "jp": "いまは なにも ほしくないです。",
+              "ro": "Ima wa nani mo hoshikunai desu.",
+              "id": "Sekarang saya tidak ingin apa pun."
             }
           ]
         },
         {
-          "pattern": "KKます => ます nya dihilangkan + たいです",
-          "explanation": "Menyatakan keinginan pembicara untuk melakukan suatu kegiatan.",
-          "tip": "Hilangkan ます dari bentuk masu, lalu tambahkan たいです.",
+          "pattern": "KKますstem + たいです",
+          "structure": "KK (tanpa ます) + たいです",
+          "explanation": "Menyatakan keinginan untuk melakukan sesuatu. Buang ます dari kata kerja lalu tambahkan たいです. たい berubah seperti KS-i: たいです (ingin), たくないです (tidak ingin), たかったです (dulu ingin). Objek boleh ditandai を atau が.",
+          "tip": "たべます → たべたいです, いきます → いきたいです.",
           "examples": [
             {
               "jp": "にほんへ いきたいです。",
               "ro": "Nihon e ikitai desu.",
               "id": "Saya ingin pergi ke Jepang."
+            },
+            {
+              "jp": "すしを たべたいです。",
+              "ro": "Sushi o tabetai desu.",
+              "id": "Saya ingin makan sushi."
+            },
+            {
+              "jp": "きょうは なにも したくないです。",
+              "ro": "Kyou wa nani mo shitakunai desu.",
+              "id": "Hari ini saya tidak ingin melakukan apa-apa."
             }
           ]
         },
         {
-          "pattern": "KB(Tempat) へ　KB(Objek) を KKます(ます nya dihilangkan) に いきます／きます／かえります",
-          "explanation": "Menyatakan tujuan pergi, datang atau pulang untuk melakukan suatu kegiatan.",
-          "tip": "Bagian sebelum に menjelaskan tujuan kegiatan, bukan alat transportasi.",
+          "pattern": "tempat へ KKますstem に いきます",
+          "structure": "tempat + へ + KK (tanpa ます) + に + いきます／きます／かえります",
+          "explanation": "Menyatakan tujuan pergi atau datang ke suatu tempat untuk melakukan sesuatu. KK sebelum に dalam bentuk ますstem (tanpa ます). Untuk kata benda kegiatan, ます tidak diperlukan: べんきょうに いきます.",
+          "tip": "Tujuan に + kata kerja gerak (いきます／きます／かえります).",
           "examples": [
             {
-              "jp": "みせ　へ　ほん　を かいにいきます。",
-              "ro": "Hon o kai ni mise e ikimasu.",
-              "id": "Saya pergi ke toko untuk membeli buku."
+              "jp": "スーパーへ かいものに いきます。",
+              "ro": "Suupaa e kaimono ni ikimasu.",
+              "id": "Saya pergi ke supermarket untuk berbelanja."
+            },
+            {
+              "jp": "ほんを かいに ほんやへ いきます。",
+              "ro": "Hon o kai ni hon ya e ikimasu.",
+              "id": "Saya pergi ke toko buku untuk membeli buku."
+            },
+            {
+              "jp": "にほんへ べんきょうに きました。",
+              "ro": "Nihon e benkyou ni kimashita.",
+              "id": "Saya datang ke Jepang untuk belajar."
             }
           ]
         },
         {
-          "pattern": "どこか／なにか／だれか／いつか",
-          "explanation": "どこか berarti suatu tempat , なにか berarti sesuatu , だれか berarti seseorang , いつか berarti suatu saat/kapan-kapan. ketika tempat , benda atau waktu tidak ditentukan secara khusus.",
-          "tip": "Digunakan saat menyatakan atau menanyakan sesuatu yang belum spesifik.",
+          "pattern": "KB に いきます (kegiatan／acara)",
+          "structure": "KB (kegiatan) + に + いきます",
+          "explanation": "Kata benda kegiatan atau acara seperti おまつり (festival), コンサート (konser), さんぽ (jalan-jalan) bisa diikuti に untuk menyatakan tujuan pergi.",
           "examples": [
             {
-              "jp": "あした　やすみ　ですから　どこかへ いきたいです。",
-              "ro": "Ashita yasumi desukara Dokoka e ikitai desu.",
-              "id": "Besok karena libur ingin pergi ke suatu tempat."
-              "jp": "おなか　が　すきましたから　なにか　を たべたいです。",
-              "ro": "Onaka ga sukimashitakara Nanika o tabetai desu.",
-              "id": "Karena Perut Sudah Lapar ingin makan sesuatu."
-              "jp": "きょうしつ　に　だれか　います。",
-              "ro": "Kyoushitsu ni dareka imasu.",
-              "id": "Dikelas ada seseorang."
-              "jp": "いつか　にほん　へ いきたいです。",
-              "ro": "Itsuka Nihon e ikitai desu.",
-              "id": "Suatu saat ingin pergi ke Jepang."
+              "jp": "おまつりに いきます。",
+              "ro": "Omatsuri ni ikimasu.",
+              "id": "Saya pergi ke festival."
+            },
+            {
+              "jp": "コンサートに いきませんか。",
+              "ro": "Konsaato ni ikimasen ka.",
+              "id": "Maukah pergi ke konser?"
+            },
+            {
+              "jp": "さんぽに いきましょう。",
+              "ro": "Sanpo ni ikimashou.",
+              "id": "Mari jalan-jalan."
+            }
+          ]
+        },
+        {
+          "pattern": "どこか・なにか",
+          "structure": "どこか／なにか + KK",
+          "explanation": "か setelah kata tanya membuat artinya menjadi \"suatu ...\": どこか = suatu tempat, なにか = sesuatu, いつか = suatu hari. Kata ini dipakai saat tempat atau benda belum ditentukan.",
+          "tip": "どこ (di mana) → どこか (di suatu tempat) → どこも (tidak ke mana pun).",
+          "examples": [
+            {
+              "jp": "どこか いきたいです。",
+              "ro": "Doko ka ikitai desu.",
+              "id": "Saya ingin pergi ke suatu tempat."
+            },
+            {
+              "jp": "なにか たべませんか。",
+              "ro": "Nani ka tabemasen ka.",
+              "id": "Maukah makan sesuatu?"
+            },
+            {
+              "jp": "のどが かわきましたから、なにか のみたいです。",
+              "ro": "Nodo ga kawakimashita kara, nani ka nomitai desu.",
+              "id": "Karena haus, saya ingin minum sesuatu."
+            }
+          ]
+        },
+        {
+          "pattern": "ご～ (awalan hormat)",
+          "structure": "ご + KB",
+          "explanation": "ご ditambahkan pada kata benda tertentu untuk menghormati lawan bicara, misalnya ごちゅうもん (pesanan Anda), ごかぞく (keluarga Anda). Dipakai di toko dan restoran.",
+          "examples": [
+            {
+              "jp": "ごちゅうもんは なんですか。",
+              "ro": "Gochuumon wa nan desu ka.",
+              "id": "Apa pesanan Anda?"
+            },
+            {
+              "jp": "ごかぞくは なんにんですか。",
+              "ro": "Gokazoku wa nannin desu ka.",
+              "id": "Keluarga Anda berapa orang?"
+            },
+            {
+              "jp": "ごりょうしんは おげんきですか。",
+              "ro": "Goryoushin wa ogenki desu ka.",
+              "id": "Apakah orang tua Anda sehat?"
             }
           ]
         }
@@ -774,50 +1976,138 @@
       "source_pages": "PDF hlm. 18, 85–89",
       "bunpou": [
         {
-          "pattern": "Kata kerja bentuk て",
-          "explanation": "Bentuk sambung kata kerja yang menjadi dasar beberapa pola perintah, permintaan, dan keadaan.",
-          "tip": "Perubahan ke bentuk て bergantung pada kelompok kata kerja dan bunyi akhir.",
+          "pattern": "Golongan kata kerja",
+          "structure": "Gol. I ／ Gol. II ／ Gol. III",
+          "explanation": "Kata kerja Jepang dibagi tiga golongan. Gol. I: ます-stem berakhir bunyi い (かきます, のみます). Gol. II: ます-stem berakhir bunyi え atau umumnya い (たべます, みます, おきます). Gol. III: します dan きます saja (berubah tidak beraturan).",
+          "tip": "Mengetahui golongan penting untuk membentuk bentuk て, ない, kamus, dan lain-lain.",
           "examples": [
             {
-              "jp": "まいにち にほんごを べんきょうして、はたらきます。",
-              "ro": "Mainichi nihongo o benkyou shite, hatarakimasu.",
-              "id": "Setiap hari saya belajar bahasa Jepang lalu bekerja."
+              "jp": "まいにち にほんごを かきます。",
+              "ro": "Mainichi nihongo o kakimasu.",
+              "id": "Setiap hari saya menulis bahasa Jepang (かきます = Gol. I)."
+            },
+            {
+              "jp": "まいあさ パンを たべます。",
+              "ro": "Maiasa pan o tabemasu.",
+              "id": "Setiap pagi saya makan roti (たべます = Gol. II)."
+            },
+            {
+              "jp": "まいにち べんきょうします。",
+              "ro": "Mainichi benkyoushimasu.",
+              "id": "Setiap hari saya belajar (します = Gol. III)."
+            }
+          ]
+        },
+        {
+          "pattern": "Cara membentuk bentuk て",
+          "structure": "KK ます → KK て",
+          "explanation": "Bentuk て adalah dasar banyak pola. Aturan: Gol. I: い／ち／り → って (かいます → かって), に／び／み → んで (のみます → のんで), き → いて (かきます → かいて), ぎ → いで (およぎます → およいで), し → して (はなします → はなして). Gol. II: buang ます lalu tambah て (たべます → たべて). Gol. III: します → して, きます → きて. Pengecualian: いきます → いって.",
+          "tip": "Hafalkan lagu pola: i-chi-ri → tte, ni-bi-mi → nde, ki → ite, gi → ide, shi → shite.",
+          "examples": [
+            {
+              "jp": "かいます → かって。のみます → のんで。",
+              "ro": "Kaimasu  katte.nomimasu  nonde.",
+              "id": "Membeli → membeli (te-form). Minum → minum (te-form)."
+            },
+            {
+              "jp": "たべます → たべて。みます → みて。",
+              "ro": "Tabemasu  tabete.mimasu  mite.",
+              "id": "Makan → makan (te-form). Melihat → melihat (te-form)."
+            },
+            {
+              "jp": "します → して。きます → きて。",
+              "ro": "Shimasu  shite.kimasu  kite.",
+              "id": "Melakukan → te-form. Datang → te-form."
             }
           ]
         },
         {
           "pattern": "KKて ください",
-          "explanation": "Permintaan atau instruksi sopan agar lawan bicara melakukan sesuatu.",
-          "tip": "Gunakan bentuk て sebelum ください.",
+          "structure": "KK て + ください",
+          "explanation": "Meminta atau menginstruksikan dengan sopan: \"Tolong ...\". Untuk meminta lebih halus tambahkan すみませんが atau ちょっと, misalnya すみませんが、ちょっと まってください.",
+          "tip": "Jika menyuruh sesuatu secara resmi, bentuk ini sudah cukup sopan.",
           "examples": [
             {
-              "jp": "ここに なまえを かいてください。",
+              "jp": "ここに なまえを かいて ください。",
               "ro": "Koko ni namae o kaite kudasai.",
-              "id": "Tolong tulis nama di sini."
+              "id": "Tolong tulis nama Anda di sini."
+            },
+            {
+              "jp": "ちょっと まって ください。",
+              "ro": "Chotto matte kudasai.",
+              "id": "Tolong tunggu sebentar."
+            },
+            {
+              "jp": "もう いちど いって ください。",
+              "ro": "Mou ichido itte kudasai.",
+              "id": "Tolong ucapkan sekali lagi."
             }
           ]
         },
         {
-          "pattern": "Vています",
-          "explanation": "Dapat menyatakan kegiatan yang sedang berlangsung atau keadaan yang berlanjut, sesuai jenis kata kerja dan konteks.",
-          "tip": "Tentukan apakah maknanya sedang melakukan atau keadaan hasil yang masih berlaku.",
+          "pattern": "KKて います (sedang)",
+          "structure": "KK て います",
+          "explanation": "Menyatakan kegiatan yang sedang berlangsung saat ini: \"sedang ...\". Kata kerja bentuk て + います. Bentuk lampau: ていました (dulu sedang ...).",
+          "tip": "Pola ini juga bisa menunjukkan keadaan yang berlanjut (bab 15).",
           "examples": [
             {
-              "jp": "いま ほんを よんでいます。",
+              "jp": "いま ほんを よんで います。",
               "ro": "Ima hon o yonde imasu.",
               "id": "Sekarang saya sedang membaca buku."
+            },
+            {
+              "jp": "ミラーさんは でんわを かけて います。",
+              "ro": "Miraa-san wa denwa o kakete imasu.",
+              "id": "Miller sedang menelepon."
+            },
+            {
+              "jp": "あめが ふって います。",
+              "ro": "Ame ga futte imasu.",
+              "id": "Sedang hujan."
             }
           ]
         },
         {
-          "pattern": "Vましょうか",
-          "explanation": "Menawarkan bantuan atau mengusulkan tindakan yang akan dilakukan pembicara.",
-          "tip": "Perhatikan konteks agar jelas bahwa kalimat tersebut merupakan tawaran.",
+          "pattern": "KKますstem ましょうか",
+          "structure": "KK ますstem + ましょうか",
+          "explanation": "Menawarkan bantuan atau melakukan sesuatu: \"Perlukah saya ...?\". Jawaban menerima: おねがいします (tolong). Menolak halus: けっこうです (tidak usah, terima kasih).",
           "examples": [
             {
               "jp": "にもつを もちましょうか。",
               "ro": "Nimotsu o mochimashou ka.",
-              "id": "Bolehkah saya bawakan barangnya?"
+              "id": "Perlu saya bawakan barang Anda?"
+            },
+            {
+              "jp": "ええ、おねがいします。",
+              "ro": "Ee, onegaishimasu.",
+              "id": "Ya, tolong."
+            },
+            {
+              "jp": "まどを あけましょうか。",
+              "ro": "Mado o akemashou ka.",
+              "id": "Perlu saya buka jendelanya?"
+            }
+          ]
+        },
+        {
+          "pattern": "KB が KK",
+          "structure": "KB + が + KK (fenomena)",
+          "explanation": "Menyebutkan kejadian atau keadaan yang terlihat atau terdengar, dengan subjek ditandai が. Misalnya あめが ふって います (hujan turun). Fokus pada kejadian yang dapat diamati langsung.",
+          "examples": [
+            {
+              "jp": "あめが ふって います。",
+              "ro": "Ame ga futte imasu.",
+              "id": "Sedang turun hujan."
+            },
+            {
+              "jp": "ともだちが きました。",
+              "ro": "Tomodachi ga kimashita.",
+              "id": "Teman saya sudah datang."
+            },
+            {
+              "jp": "でんしゃが きました。",
+              "ro": "Densha ga kimashita.",
+              "id": "Kereta sudah datang."
             }
           ]
         }
@@ -830,50 +2120,115 @@
       "source_pages": "PDF hlm. 18, 89–93",
       "bunpou": [
         {
-          "pattern": "Vても いいです",
-          "explanation": "Meminta atau menyatakan izin untuk melakukan sesuatu.",
-          "tip": "Untuk bertanya, gunakan intonasi tanya atau tambahkan か.",
+          "pattern": "KKても いいですか",
+          "structure": "KK て + も + いいですか",
+          "explanation": "Meminta atau memberi izin: \"Boleh ...?\". Jawaban memberi izin: ええ、いいですよ／どうぞ. Menolak: すみません、ちょっと… atau いいえ、いけません.",
           "examples": [
             {
               "jp": "ここで しゃしんを とっても いいですか。",
-              "ro": "Koko de shashin o totte mo ii desu ka.",
-              "id": "Apakah boleh mengambil foto di sini?"
+              "ro": "Koko de shashin o tottemo ii desu ka.",
+              "id": "Bolehkah saya mengambil foto di sini?"
+            },
+            {
+              "jp": "ええ、いいですよ。",
+              "ro": "Ee, ii desu yo.",
+              "id": "Ya, silakan."
+            },
+            {
+              "jp": "この ペンを つかっても いいですか。",
+              "ro": "Kono pen o tsukatte mo ii desu ka.",
+              "id": "Bolehkah saya memakai pulpen ini?"
             }
           ]
         },
         {
-          "pattern": "Vては いけません",
-          "explanation": "Menyatakan larangan melakukan suatu tindakan.",
-          "tip": "Gunakan untuk aturan atau larangan yang berlaku pada situasi tertentu.",
+          "pattern": "KKては いけません",
+          "structure": "KK て + は + いけません",
+          "explanation": "Menyatakan larangan: \"Tidak boleh ...\". Kata ini cukup tegas, sehingga dipakai oleh orang yang berwenang atau untuk aturan umum. は pada pola ini dibaca \"wa\".",
+          "tip": "ても いいです = boleh, ては いけません = dilarang.",
           "examples": [
             {
               "jp": "ここで たばこを すっては いけません。",
               "ro": "Koko de tabako o sutte wa ikemasen.",
-              "id": "Tidak boleh merokok di sini."
+              "id": "Dilarang merokok di sini."
+            },
+            {
+              "jp": "ここに くるまを とめては いけません。",
+              "ro": "Koko ni kuruma o tomete wa ikemasen.",
+              "id": "Dilarang memarkir mobil di sini."
+            },
+            {
+              "jp": "しゅくだいを わすれては いけません。",
+              "ro": "Shukudai o wasurete wa ikemasen.",
+              "id": "Tidak boleh lupa mengerjakan PR."
             }
           ]
         },
         {
-          "pattern": "Vています (keadaan berlanjut)",
-          "explanation": "Menyatakan keadaan atau hasil tindakan yang masih berlangsung pada saat berbicara.",
-          "tip": "Makna pola ini bergantung pada kata kerja yang digunakan.",
+          "pattern": "KKて います (keadaan)",
+          "structure": "KK て います",
+          "explanation": "Beberapa kata kerja bentuk て + います menyatakan keadaan yang berlanjut atau hasil tindakan. Contoh: けっこんしています (sudah menikah), すんでいます (tinggal), もっています (memiliki/membawa), しっています (mengetahui), はたらいています (bekerja).",
+          "tip": "Dalam bahasa Indonesia sering diterjemahkan sebagai \"sudah menikah\" atau \"tinggal di\".",
           "examples": [
             {
-              "jp": "けっこんしています。",
-              "ro": "Kekkon shite imasu.",
-              "id": "Sudah menikah."
+              "jp": "けっこんして います。",
+              "ro": "Kekkonshite imasu.",
+              "id": "Saya sudah menikah."
+            },
+            {
+              "jp": "にほんに すんで います。",
+              "ro": "Nihon ni sunde imasu.",
+              "id": "Saya tinggal di Jepang."
+            },
+            {
+              "jp": "カメラを もって います。",
+              "ro": "Kamera o motte imasu.",
+              "id": "Saya punya kamera."
             }
           ]
         },
         {
-          "pattern": "N に N が あります／います",
-          "explanation": "Menyebutkan sesuatu yang berada atau tersedia pada suatu tempat/posisi tertentu.",
-          "tip": "Partikel に menandai tempat atau posisi keberadaan.",
+          "pattern": "しっています・しりません",
+          "structure": "KB を しっています ／ しりません",
+          "explanation": "しっています (mengetahui) dan bentuk negatifnya しりません (tidak tahu). Bentuk negatif memakai しりません, bukan しっていません.",
+          "mistake": "Jawaban \"tidak tahu\" yang benar: いいえ、しりません.",
           "examples": [
             {
-              "jp": "つくえのしたに ねこが います。",
-              "ro": "Tsukue no shita ni neko ga imasu.",
-              "id": "Ada kucing di bawah meja."
+              "jp": "ミラーさんの でんわばんごうを しって いますか。",
+              "ro": "Miraa-san no denwabangou o shitte imasu ka.",
+              "id": "Apakah Anda tahu nomor telepon Miller?"
+            },
+            {
+              "jp": "はい、しって います。",
+              "ro": "Hai, shitte imasu.",
+              "id": "Ya, saya tahu."
+            },
+            {
+              "jp": "いいえ、しりません。",
+              "ro": "Iie, shirimasen.",
+              "id": "Tidak, saya tidak tahu."
+            }
+          ]
+        },
+        {
+          "pattern": "KB に KK／KB1 に KB2 を KK",
+          "structure": "tempat／pekerjaan + に + KK",
+          "explanation": "Pola yang memakai に untuk menandai tempat tinggal, tempat bekerja, atau tempat belajar: にほんに すんで います (tinggal di Jepang), かいしゃに つとめて います (bekerja di perusahaan). Juga dipakai untuk \"memasukkan ke ...\".",
+          "examples": [
+            {
+              "jp": "かいしゃに つとめて います。",
+              "ro": "Kaisha ni tsutomete imasu.",
+              "id": "Saya bekerja di perusahaan."
+            },
+            {
+              "jp": "だいがくで べんきょうして います。",
+              "ro": "Daigaku de benkyoushite imasu.",
+              "id": "Saya belajar di universitas."
+            },
+            {
+              "jp": "にほんごを ならって います。",
+              "ro": "Nihongo o naratte imasu.",
+              "id": "Saya sedang belajar bahasa Jepang."
             }
           ]
         }
@@ -886,50 +2241,138 @@
       "source_pages": "PDF hlm. 18, 93–97",
       "bunpou": [
         {
-          "pattern": "Vて、Vて、～",
-          "explanation": "Menghubungkan beberapa kegiatan dalam satu rangkaian kalimat.",
-          "tip": "Urutan bentuk て mengikuti urutan kegiatan yang diceritakan.",
+          "pattern": "KKて、KKて、KK",
+          "structure": "Kegiatan1 て、Kegiatan2 て、Kegiatan3",
+          "explanation": "Bentuk て dipakai untuk merangkai beberapa kegiatan secara berurutan seperti \"dan lalu\". Waktu kalimat (lampau atau tidak) hanya ditunjukkan pada kata kerja terakhir.",
+          "tip": "Hanya kata kerja terakhir yang menentukan waktu dan kesopanan.",
           "examples": [
             {
-              "jp": "あさ おきて、シャワーを あびて、あさごはんを たべます。",
-              "ro": "Asa okite, shawaa o abite, asagohan o tabemasu.",
-              "id": "Pagi bangun, mandi, lalu sarapan."
+              "jp": "あさ おきて、シャワーを あびて、がっこうへ いきます。",
+              "ro": "Asa okite, shawaa o abite, gakkou e ikimasu.",
+              "id": "Pagi hari saya bangun, mandi, lalu pergi ke sekolah."
+            },
+            {
+              "jp": "きのう としょかんへ いって、ほんを かりました。",
+              "ro": "Kinou toshokan e itte, hon o karimashita.",
+              "id": "Kemarin saya pergi ke perpustakaan dan meminjam buku."
+            },
+            {
+              "jp": "かいものして、ごはんを たべて、うちへ かえります。",
+              "ro": "Kaimonoshite, gohan o tabete, uchi e kaerimasu.",
+              "id": "Saya berbelanja, makan, lalu pulang."
             }
           ]
         },
         {
-          "pattern": "Vてから、～",
-          "explanation": "Menyatakan bahwa tindakan berikutnya dilakukan setelah tindakan pertama selesai.",
-          "tip": "から menegaskan urutan waktu setelah kegiatan pertama.",
+          "pattern": "KS-i くて／KS-na で／KB で",
+          "structure": "menghubungkan sifat",
+          "explanation": "Untuk menghubungkan kata sifat, KS-i ganti い dengan くて (おおきくて), KS-na dan KB langsung tambah で (しずかで, がくせいで). Dipakai untuk menjelaskan beberapa sifat sekaligus.",
+          "tip": "KS-i い → くて. KS-na／KB + で.",
           "examples": [
             {
-              "jp": "しごとが おわってから、うちへ かえります。",
-              "ro": "Shigoto ga owatte kara, uchi e kaerimasu.",
-              "id": "Setelah pekerjaan selesai, saya pulang."
+              "jp": "この へやは ひろくて、あかるいです。",
+              "ro": "Kono heya wa hirokute, akarui desu.",
+              "id": "Kamar ini luas dan terang."
+            },
+            {
+              "jp": "ミラーさんは ハンサムで、しんせつです。",
+              "ro": "Miraa-san wa hansamu de, shinsetsu desu.",
+              "id": "Miller tampan dan baik hati."
+            },
+            {
+              "jp": "ワンさんは エンジニアで、にほんごが じょうずです。",
+              "ro": "Wan-san wa enjinia de, nihongo ga jouzu desu.",
+              "id": "Wan adalah insinyur dan pandai bahasa Jepang."
             }
           ]
         },
         {
-          "pattern": "N は N が adj",
-          "explanation": "Menyatakan sifat atau bagian dari suatu topik dengan menandai unsur yang dijelaskan memakai が.",
-          "tip": "Topik utama memakai は, sedangkan bagian atau karakteristik yang dijelaskan memakai が.",
+          "pattern": "KKてから",
+          "structure": "KK1 て から、KK2",
+          "explanation": "Menyatakan bahwa kegiatan kedua dilakukan setelah kegiatan pertama selesai. Berbeda dengan て saja, ～てから menekankan urutan \"setelah ... barulah ...\".",
+          "examples": [
+            {
+              "jp": "しごとが おわってから、のみに いきます。",
+              "ro": "Shigoto ga owatte kara, nomi ni ikimasu.",
+              "id": "Setelah pekerjaan selesai, saya pergi minum."
+            },
+            {
+              "jp": "ごはんを たべてから、はを みがきます。",
+              "ro": "Gohan o tabete kara, ha o migakimasu.",
+              "id": "Setelah makan, saya menyikat gigi."
+            },
+            {
+              "jp": "うちへ かえってから、でんわします。",
+              "ro": "Uchi e kaette kara, denwashimasu.",
+              "id": "Setelah pulang ke rumah, saya akan menelepon."
+            }
+          ]
+        },
+        {
+          "pattern": "KB1 は KB2 が KS",
+          "structure": "topik + は + bagian／aspek + が + KS",
+          "explanation": "Pola ini menjelaskan sifat suatu bagian dari topik. Topik (KB1) ditandai は, bagian yang dijelaskan (KB2) ditandai が, lalu kata sifat menerangkan bagian itu. Misalnya ぞうは はなが ながいです (gajah belalainya panjang).",
+          "tip": "Terjemahan bebas: \"KB1 itu KB2-nya KS\".",
           "examples": [
             {
               "jp": "ぞうは はなが ながいです。",
               "ro": "Zou wa hana ga nagai desu.",
-              "id": "Gajah memiliki belalai yang panjang."
+              "id": "Gajah itu belalainya panjang."
+            },
+            {
+              "jp": "ミラーさんは かみが ながいです。",
+              "ro": "Miraa-san wa kami ga nagai desu.",
+              "id": "Rambut Miller panjang."
+            },
+            {
+              "jp": "わたしは あたまが いたいです。",
+              "ro": "Watashi wa atama ga itai desu.",
+              "id": "Kepala saya sakit."
             }
           ]
         },
         {
-          "pattern": "どうやって／どれ",
-          "explanation": "どうやって menanyakan cara; どれ menanyakan pilihan benda dari beberapa pilihan.",
-          "tip": "Pilih kata tanya sesuai informasi yang ingin diketahui.",
+          "pattern": "どうやって",
+          "structure": "どうやって + KK",
+          "explanation": "Menanyakan cara atau metode melakukan sesuatu: \"bagaimana cara ...\". Jawaban menggunakan KK て untuk urutan langkah. Kemudian akhiri dengan ます.",
           "examples": [
             {
               "jp": "えきまで どうやって いきますか。",
               "ro": "Eki made douyatte ikimasu ka.",
-              "id": "Bagaimana cara pergi sampai stasiun?"
+              "id": "Bagaimana cara pergi ke stasiun?"
+            },
+            {
+              "jp": "バスに のって、ごばんで おります。",
+              "ro": "Basu ni notte, goban de orimasu.",
+              "id": "Naik bus lalu turun di pemberhentian kelima."
+            },
+            {
+              "jp": "さんばんの バスに のって ください。",
+              "ro": "Sanban no basu ni notte kudasai.",
+              "id": "Tolong naik bus nomor tiga."
+            }
+          ]
+        },
+        {
+          "pattern": "どれ・どの KB",
+          "structure": "どれ／どの + KB",
+          "explanation": "どれ menanyakan \"yang mana\" di antara tiga benda atau lebih. どの + KB menanyakan \"KB yang mana\". Keduanya berpasangan dengan これ／それ／あれ dan この／その／あの.",
+          "tip": "どれ berdiri sendiri; どの harus diikuti kata benda.",
+          "examples": [
+            {
+              "jp": "ミラーさんの かさは どれですか。",
+              "ro": "Miraa-san no kasa wa dore desu ka.",
+              "id": "Yang mana payung milik Miller?"
+            },
+            {
+              "jp": "あの あおい かさです。",
+              "ro": "Ano aoi kasa desu.",
+              "id": "Payung biru itu."
+            },
+            {
+              "jp": "どの くるまが ほしいですか。",
+              "ro": "Dono kuruma ga hoshii desu ka.",
+              "id": "Mobil yang mana Anda inginkan?"
             }
           ]
         }
@@ -942,50 +2385,138 @@
       "source_pages": "PDF hlm. 19, 97–101",
       "bunpou": [
         {
-          "pattern": "Kata kerja bentuk ない",
-          "explanation": "Bentuk negatif biasa kata kerja yang menjadi dasar beberapa pola pada pelajaran ini.",
-          "tip": "Perubahan bentuk nai berbeda menurut kelompok kata kerja.",
+          "pattern": "Bentuk ない",
+          "structure": "KK ます → KK ない",
+          "explanation": "Bentuk ない adalah bentuk negatif biasa (tidak sopan). Gol. I: ubah bunyi い terakhir menjadi bunyi あ lalu tambah ない (かきます → かかない, のみます → のまない; khusus かいます → かわない). Gol. II: buang ます lalu tambah ない (たべます → たべない). Gol. III: します → しない, きます → こない.",
+          "tip": "ない dipakai sebagai dasar untuk pola ないで ください, なければ なりません, dan なくても いいです.",
           "examples": [
             {
-              "jp": "きょうは はたらかない。",
-              "ro": "Kyou wa hatarakanai.",
-              "id": "Hari ini tidak bekerja."
+              "jp": "ここで はしらない。",
+              "ro": "Koko de hashiranai.",
+              "id": "Saya tidak berlari di sini."
+            },
+            {
+              "jp": "あした がっこうへ いかない。",
+              "ro": "Ashita gakkou e ikanai.",
+              "id": "Besok saya tidak pergi ke sekolah."
+            },
+            {
+              "jp": "にくを たべない。",
+              "ro": "Niku o tabenai.",
+              "id": "Saya tidak makan daging."
             }
           ]
         },
         {
-          "pattern": "Vないで ください",
-          "explanation": "Permintaan sopan agar lawan bicara tidak melakukan suatu tindakan.",
-          "tip": "Gunakan bentuk nai tanpa い, lalu tambahkan でください.",
+          "pattern": "KKないで ください",
+          "structure": "KK ない + で + ください",
+          "explanation": "Meminta lawan bicara agar tidak melakukan sesuatu: \"Tolong jangan ...\". Sopan, namun tegas.",
+          "tip": "ください (tolong lakukan) ↔ ないで ください (tolong jangan lakukan).",
           "examples": [
             {
               "jp": "ここで はしらないで ください。",
               "ro": "Koko de hashiranaide kudasai.",
               "id": "Tolong jangan berlari di sini."
+            },
+            {
+              "jp": "ここで しゃしんを とらないで ください。",
+              "ro": "Koko de shashin o toranaide kudasai.",
+              "id": "Tolong jangan memotret di sini."
+            },
+            {
+              "jp": "しんぱいしないで ください。",
+              "ro": "Shinpaishinaide kudasai.",
+              "id": "Tolong jangan khawatir."
             }
           ]
         },
         {
-          "pattern": "Vなければ なりません",
-          "explanation": "Menyatakan kewajiban atau keharusan melakukan sesuatu.",
-          "tip": "Bentuk ini menunjukkan bahwa tindakan perlu dilakukan.",
+          "pattern": "KKなければ なりません",
+          "structure": "KK ない → なければ なりません",
+          "explanation": "Menyatakan kewajiban atau keharusan: \"harus ...\". Bentuk ない diubah dengan menghilangkan い lalu menambah ければ なりません. Dalam percakapan biasa bisa dipendekkan menjadi なきゃ.",
+          "tip": "Bentuk negatifnya (tidak harus) dipakai ～なくても いいです.",
           "examples": [
             {
               "jp": "まいにち くすりを のまなければ なりません。",
               "ro": "Mainichi kusuri o nomanakereba narimasen.",
               "id": "Saya harus minum obat setiap hari."
+            },
+            {
+              "jp": "あした はやく おきなければ なりません。",
+              "ro": "Ashita hayaku okinakereba narimasen.",
+              "id": "Besok saya harus bangun pagi."
+            },
+            {
+              "jp": "パスポートを みせなければ なりません。",
+              "ro": "Pasupooto o misenakereba narimasen.",
+              "id": "Harus menunjukkan paspor."
             }
           ]
         },
         {
-          "pattern": "Vなくても いいです／N までに",
-          "explanation": "なくてもいい menyatakan bahwa sesuatu tidak wajib dilakukan. までに menunjukkan batas waktu penyelesaian.",
-          "tip": "Bedakan まで (sampai) dengan までに (paling lambat sebelum/batas waktu).",
+          "pattern": "KKなくても いいです",
+          "structure": "KK ない → なくても いいです",
+          "explanation": "Menyatakan bahwa sesuatu tidak perlu dilakukan: \"tidak perlu ...\". Dalam kalimat ini い pada ない diganti くて, lalu ditambah も いいです.",
           "examples": [
             {
-              "jp": "あしたは こなくても いいです。",
-              "ro": "Ashita wa konakute mo ii desu.",
+              "jp": "あした こなくても いいです。",
+              "ro": "Ashita konakute mo ii desu.",
               "id": "Besok tidak perlu datang."
+            },
+            {
+              "jp": "くつを ぬがなくても いいです。",
+              "ro": "Kutsu o nuganakute mo ii desu.",
+              "id": "Tidak perlu melepas sepatu."
+            },
+            {
+              "jp": "さんじまで はたらかなくても いいです。",
+              "ro": "Sanji made hatarakanakute mo ii desu.",
+              "id": "Tidak perlu bekerja sampai jam tiga."
+            }
+          ]
+        },
+        {
+          "pattern": "KB を → は (objek jadi topik)",
+          "structure": "KB は KK",
+          "explanation": "Untuk menekankan suatu objek sebagai topik, objek tersebut dipindahkan ke awal kalimat dan partikel を diganti は. Hal ini lazim dipakai saat membandingkan atau membicarakan benda yang sudah diketahui.",
+          "examples": [
+            {
+              "jp": "ここに にもつを おかないで ください。",
+              "ro": "Koko ni nimotsu o okanaide kudasai.",
+              "id": "Tolong jangan menaruh barang di sini."
+            },
+            {
+              "jp": "にもつは ここに おかないで ください。",
+              "ro": "Nimotsu wa koko ni okanaide kudasai.",
+              "id": "Barang-barangnya jangan ditaruh di sini."
+            },
+            {
+              "jp": "しゃしんは ここで とっては いけません。",
+              "ro": "Shashin wa koko de totte wa ikemasen.",
+              "id": "Foto tidak boleh diambil di sini."
+            }
+          ]
+        },
+        {
+          "pattern": "KB (waktu) までに KK",
+          "structure": "batas waktu + までに + KK",
+          "explanation": "までに menunjukkan batas waktu akhir untuk menyelesaikan suatu tindakan: \"paling lambat ...\". Berbeda dengan まで yang berarti \"sampai (terus-menerus)\".",
+          "tip": "まで = sampai terus-menerus, までに = paling lambat pada saat itu.",
+          "examples": [
+            {
+              "jp": "ごじまでに しゅくだいを だして ください。",
+              "ro": "Goji made ni shukudai o dashite kudasai.",
+              "id": "Kumpulkan PR paling lambat jam lima."
+            },
+            {
+              "jp": "あしたまでに かえします。",
+              "ro": "Ashita made ni kaeshimasu.",
+              "id": "Saya akan mengembalikannya paling lambat besok."
+            },
+            {
+              "jp": "ろくじまでに うちへ かえらなければ なりません。",
+              "ro": "Rokuji made ni uchi e kaeranakereba narimasen.",
+              "id": "Saya harus pulang paling lambat jam enam."
             }
           ]
         }
@@ -998,50 +2529,114 @@
       "source_pages": "PDF hlm. 19, 101–105",
       "bunpou": [
         {
-          "pattern": "Kata kerja bentuk kamus",
-          "explanation": "Bentuk dasar kata kerja yang digunakan dalam pola kemampuan, hobi, dan keterangan sebelum tindakan lain.",
-          "tip": "Kenali perubahan bentuk kamus menurut kelompok kata kerja.",
+          "pattern": "Bentuk kamus",
+          "structure": "KK ます → KK kamus",
+          "explanation": "Bentuk kamus (じしょけい) adalah bentuk dasar kata kerja yang tertera di kamus. Gol. I: ubah bunyi い terakhir menjadi bunyi う (かきます → かく, のみます → のむ). Gol. II: buang ます, tambah る (たべます → たべる). Gol. III: します → する, きます → くる.",
           "examples": [
             {
               "jp": "にほんごを はなす。",
               "ro": "Nihongo o hanasu.",
               "id": "Berbicara bahasa Jepang."
+            },
+            {
+              "jp": "まいにち ほんを よむ。",
+              "ro": "Mainichi hon o yomu.",
+              "id": "Membaca buku setiap hari."
+            },
+            {
+              "jp": "あさ ごはんを たべる。",
+              "ro": "Asa gohan o taberu.",
+              "id": "Makan nasi di pagi hari."
             }
           ]
         },
         {
-          "pattern": "V bentuk kamus ことが できます",
-          "explanation": "Menyatakan kemampuan atau kemungkinan melakukan suatu kegiatan.",
-          "tip": "こと mengubah kegiatan menjadi sesuatu yang dapat dibicarakan sebagai kata benda.",
+          "pattern": "KKkamus ことが できます",
+          "structure": "KK kamus + ことが できます ／ KB が できます",
+          "explanation": "Menyatakan kemampuan atau kemungkinan: \"dapat ...\". KK kamus + こと mengubah kata kerja menjadi kata benda (kegiatan melakukan ...), lalu が できます. Untuk benda, KB が できます (bisa KB, misalnya ピアノが できます).",
+          "tip": "できます berarti \"bisa, mampu\" dan bentuk negatifnya できません.",
           "examples": [
             {
               "jp": "わたしは およぐことが できます。",
               "ro": "Watashi wa oyogu koto ga dekimasu.",
-              "id": "Saya bisa berenang."
+              "id": "Saya dapat berenang."
+            },
+            {
+              "jp": "ミラーさんは ひらがなを かくことが できます。",
+              "ro": "Miraa-san wa hiragana o kaku koto ga dekimasu.",
+              "id": "Miller dapat menulis hiragana."
+            },
+            {
+              "jp": "ここで くるまを とめることが できません。",
+              "ro": "Koko de kuruma o tomeru koto ga dekimasen.",
+              "id": "Tidak dapat memarkir mobil di sini."
             }
           ]
         },
         {
-          "pattern": "しゅみは V bentuk kamus ことです",
-          "explanation": "Menyatakan hobi dengan menyebutkan kegiatan yang dilakukan sebagai kesukaan.",
-          "tip": "Kegiatan dinyatakan dalam bentuk kamus + ことです.",
+          "pattern": "しゅみは KB／KKkamus ことです",
+          "structure": "わたしの しゅみは + KB／KK kamus こと + です",
+          "explanation": "Menyatakan hobi. Hobi bisa kata benda (しゅみは おんがくです) atau kegiatan (しゅみは えを かくことです). Kata tanyanya: しゅみは なんですか.",
           "examples": [
             {
-              "jp": "しゅみは えを かくことです。",
-              "ro": "Shumi wa e o kaku koto desu.",
-              "id": "Hobi saya menggambar."
+              "jp": "わたしの しゅみは えを かくことです。",
+              "ro": "Watashi no shumi wa e o kaku koto desu.",
+              "id": "Hobi saya melukis."
+            },
+            {
+              "jp": "しゅみは なんですか。",
+              "ro": "Shumi wa nan desu ka.",
+              "id": "Apa hobi Anda?"
+            },
+            {
+              "jp": "わたしの しゅみは おんがくです。",
+              "ro": "Watashi no shumi wa ongaku desu.",
+              "id": "Hobi saya musik."
             }
           ]
         },
         {
-          "pattern": "V bentuk kamus 前に",
-          "explanation": "Menyatakan bahwa suatu kegiatan dilakukan sebelum kegiatan lain atau sebelum waktu tertentu.",
-          "tip": "Kegiatan sebelum 前に memakai bentuk kamus.",
+          "pattern": "KKkamus まえに",
+          "structure": "Kegiatan2 の まえに、Kegiatan1",
+          "explanation": "まえに berarti \"sebelum\". Bentuk: KK1 kamus まえに KK2 (sebelum melakukan KK1, melakukan KK2), KB の まえに, atau durasi + まえに (misalnya さんぷん まえに). Tindakan di sebelah まえに terjadi belakangan.",
+          "tip": "Kalimat yang sebelum まえに selalu dalam bentuk kamus, tidak peduli lampau atau tidak.",
           "examples": [
             {
-              "jp": "ねるまえに はを みがきます。",
-              "ro": "Neru mae ni ha o migakimasu.",
-              "id": "Saya menggosok gigi sebelum tidur."
+              "jp": "ねるまえに、はを みがきます。",
+              "ro": "Nerumae ni, ha o migakimasu.",
+              "id": "Sebelum tidur saya menyikat gigi."
+            },
+            {
+              "jp": "しょくじの まえに、てを あらいます。",
+              "ro": "Shokuji no mae ni, te o araimasu.",
+              "id": "Sebelum makan saya mencuci tangan."
+            },
+            {
+              "jp": "さんぷんまえに、でかけました。",
+              "ro": "Sanpunmae ni, dekakemashita.",
+              "id": "Saya berangkat tiga menit sebelumnya."
+            }
+          ]
+        },
+        {
+          "pattern": "なかなか・ぜひ",
+          "structure": "なかなか + negatif ／ ぜひ + ～たいです",
+          "explanation": "なかなか dipakai bersama bentuk negatif untuk menyatakan \"tidak mudah/tidak kunjung\". ぜひ berarti \"sebaiknya, harus\" untuk menyatakan harapan kuat, biasanya bersama ～たいです atau ～てください.",
+          "examples": [
+            {
+              "jp": "なかなか じかんが ありません。",
+              "ro": "Nakanaka jikan ga arimasen.",
+              "id": "Saya hampir tidak punya waktu."
+            },
+            {
+              "jp": "ぜひ にほんへ いきたいです。",
+              "ro": "Zehi nihon e ikitai desu.",
+              "id": "Saya sangat ingin pergi ke Jepang."
+            },
+            {
+              "jp": "ぜひ あそびに きて ください。",
+              "ro": "Zehi asobi ni kite kudasai.",
+              "id": "Silakan sempatkan datang bermain."
             }
           ]
         }
@@ -1054,50 +2649,93 @@
       "source_pages": "PDF hlm. 19, 105–109",
       "bunpou": [
         {
-          "pattern": "Kata kerja bentuk た",
-          "explanation": "Bentuk lampau biasa kata kerja yang digunakan dalam pola pengalaman dan rangkaian kegiatan.",
-          "tip": "Bentuk た memiliki aturan perubahan yang sejajar dengan bentuk て.",
+          "pattern": "Bentuk た",
+          "structure": "KK ます → KK た",
+          "explanation": "Bentuk た adalah bentuk lampau biasa (tidak sopan). Cara membentuknya sama seperti bentuk て, namun diganti た atau だ: かって → かった, のんで → のんだ, いって → いった, たべて → たべた, して → した, きて → きた.",
+          "tip": "Ubah て menjadi た, で menjadi だ.",
           "examples": [
             {
               "jp": "きのう ともだちに あった。",
               "ro": "Kinou tomodachi ni atta.",
-              "id": "Kemarin bertemu teman."
+              "id": "Kemarin saya bertemu teman."
+            },
+            {
+              "jp": "ゆうべ ほんを よんだ。",
+              "ro": "Yuube hon o yon da.",
+              "id": "Semalam saya membaca buku."
+            },
+            {
+              "jp": "けさ なにも たべなかった。",
+              "ro": "Kesa nani mo tabenakatta.",
+              "id": "Pagi tadi saya tidak makan apa pun."
             }
           ]
         },
         {
-          "pattern": "Vた ことが あります",
-          "explanation": "Menyatakan pengalaman pernah melakukan sesuatu.",
-          "tip": "Gunakan bentuk た sebelum ことがあります.",
+          "pattern": "KKた ことが あります",
+          "structure": "KK た + ことが あります",
+          "explanation": "Menyatakan pengalaman: \"pernah ...\". Kata kerja dalam bentuk た diikuti ことが あります. Bentuk negatif: ことが ありません (belum pernah). Tidak dipakai untuk kegiatan rutin.",
+          "tip": "Pengalaman pernah, ありません berarti \"belum pernah\".",
           "examples": [
             {
-              "jp": "ふじさんに のぼったことが あります。",
-              "ro": "Fujisan ni nobotta koto ga arimasu.",
+              "jp": "ふじさんに のぼった ことが あります。",
+              "ro": "Fuji-san ni nobotta koto ga arimasu.",
               "id": "Saya pernah mendaki Gunung Fuji."
+            },
+            {
+              "jp": "すしを たべた ことが ありますか。",
+              "ro": "Sushi o tabeta koto ga arimasu ka.",
+              "id": "Apakah Anda pernah makan sushi?"
+            },
+            {
+              "jp": "いいえ、まだ たべた ことが ありません。",
+              "ro": "Iie, mada tabeta koto ga arimasen.",
+              "id": "Belum, saya belum pernah makan."
             }
           ]
         },
         {
-          "pattern": "Vたり、Vたり します",
-          "explanation": "Menyebutkan beberapa contoh kegiatan yang dilakukan, tanpa harus menjadi daftar lengkap atau urutan tetap.",
-          "tip": "Bentuk たり dapat diulang dan diakhiri します.",
+          "pattern": "KKたり、KKたり します",
+          "structure": "KK1 たり、KK2 たり します",
+          "explanation": "Menyebutkan beberapa contoh kegiatan yang dilakukan dengan urutan tidak tertentu: \"kadang ..., kadang ...\". Bentuk た diganti たり (たべたり, のんだり). Kalimat berakhir dengan します.",
+          "tip": "Berbeda dengan て, kegiatan pada ～たり tidak berurutan dan hanya contoh.",
           "examples": [
             {
-              "jp": "やすみのひは ほんを よんだり、おんがくを きいたり します。",
-              "ro": "Yasumi no hi wa hon o yondari, ongaku o kiitari shimasu.",
-              "id": "Saat libur saya melakukan hal seperti membaca buku dan mendengarkan musik."
+              "jp": "にちようびは ほんを よんだり、おんがくを きいたり します。",
+              "ro": "Nichiyoubi wa hon o yondari, ongaku o kiitari shimasu.",
+              "id": "Pada hari Minggu saya membaca buku, mendengarkan musik, dan semacamnya."
+            },
+            {
+              "jp": "やすみの ひは えいがを みたり、かいものを したり します。",
+              "ro": "Yasumi no hiha eiga o mitari, kaimono o shitari shimasu.",
+              "id": "Pada hari libur saya menonton film, berbelanja, dan semacamnya."
+            },
+            {
+              "jp": "あさ ジョギングを したり、さんぽを したり します。",
+              "ro": "Asa jogingu o shitari, sanpo o shitari shimasu.",
+              "id": "Pagi hari saya joging atau jalan-jalan."
             }
           ]
         },
         {
-          "pattern": "Kata sifat／kata benda + に なります",
-          "explanation": "Menyatakan perubahan keadaan atau menjadi sesuatu.",
-          "tip": "Kata sifat i berubah dengan menghilangkan い lalu menambahkan く; kata sifat na dan kata benda memakai に.",
+          "pattern": "KS／KB + なります",
+          "structure": "KS-i くなります ／ KS-na に なります ／ KB に なります",
+          "explanation": "Menyatakan perubahan keadaan: \"menjadi ...\". KS-i ganti い dengan く (さむい → さむく なります), KS-na dan KB tambah に (げんきに なります, いしゃに なります). Bentuk lampau: なりました.",
           "examples": [
             {
               "jp": "さむく なりました。",
               "ro": "Samuku narimashita.",
-              "id": "Cuaca menjadi dingin."
+              "id": "Menjadi dingin."
+            },
+            {
+              "jp": "おとうとは せが たかく なりました。",
+              "ro": "Otouto wa se ga takaku narimashita.",
+              "id": "Adik saya jadi tinggi."
+            },
+            {
+              "jp": "わたしは いしゃに なりたいです。",
+              "ro": "Watashi wa isha ni naritai desu.",
+              "id": "Saya ingin menjadi dokter."
             }
           ]
         }
@@ -1111,37 +2749,116 @@
       "bunpou": [
         {
           "pattern": "Bentuk biasa kata kerja",
-          "explanation": "Bentuk non-sopan kata kerja yang digunakan dalam percakapan akrab dan sebagai bagian dari pola tata bahasa.",
-          "tip": "Pelajari pasangan bentuk positif, negatif, lampau, dan negatif lampau.",
+          "structure": "KK ます → KK biasa",
+          "explanation": "Bentuk biasa (ふつうけい) adalah gaya bicara akrab kepada teman, keluarga, atau orang yang lebih muda. Bentuk positif sekarang: bentuk kamus (いく). Negatif sekarang: ない (いかない). Lampau: た (いった). Lampau negatif: なかった (いかなかった).",
+          "tip": "Kata kerja sopan ～ます ↔ biasa; ます → kamus, ません → ない, ました → た, ませんでした → なかった.",
           "examples": [
             {
               "jp": "あした いく。",
               "ro": "Ashita iku.",
               "id": "Besok pergi."
+            },
+            {
+              "jp": "きのう いかなかった。",
+              "ro": "Kinou ikanakatta.",
+              "id": "Kemarin tidak pergi."
+            },
+            {
+              "jp": "まいにち ほんを よむ。",
+              "ro": "Mainichi hon o yomu.",
+              "id": "Saya membaca buku setiap hari."
             }
           ]
         },
         {
-          "pattern": "Bentuk biasa kata sifat dan kata benda",
-          "explanation": "Kata sifat i, kata sifat na, dan kata benda memiliki bentuk biasa positif/negatif serta lampau.",
-          "tip": "Kata sifat na dan kata benda memakai だ pada bentuk positif nonlampau dalam kalimat biasa.",
+          "pattern": "Bentuk biasa KS-i",
+          "structure": "KS-i です → KS-i (tanpa です)",
+          "explanation": "KS-i dalam bentuk biasa cukup membuang です: たかいです → たかい. Negatif: たかくない. Lampau: たかかった. Lampau negatif: たかくなかった. Pengecualian いい → よくない／よかった.",
           "examples": [
             {
-              "jp": "このまちは しずかだ。",
+              "jp": "この りょうりは おいしい。",
+              "ro": "Kono ryouri wa oishii.",
+              "id": "Masakan ini enak."
+            },
+            {
+              "jp": "きのうは さむくなかった。",
+              "ro": "Kinou wa samukunakatta.",
+              "id": "Kemarin tidak dingin."
+            },
+            {
+              "jp": "この かばんは たかかった。",
+              "ro": "Kono kaban wa takakatta.",
+              "id": "Tas ini dulu mahal."
+            }
+          ]
+        },
+        {
+          "pattern": "Bentuk biasa KS-na dan KB",
+          "structure": "KB／KS-na です → KB／KS-na だ",
+          "explanation": "KS-na dan KB mengganti です menjadi だ. Negatif: じゃ ない. Lampau: だった. Lampau negatif: じゃ なかった. Dalam pertanyaan bentuk biasa, だ biasanya dihilangkan.",
+          "examples": [
+            {
+              "jp": "この まちは しずかだ。",
               "ro": "Kono machi wa shizuka da.",
               "id": "Kota ini tenang."
+            },
+            {
+              "jp": "あした やすみだ。",
+              "ro": "Ashita yasumi da.",
+              "id": "Besok libur."
+            },
+            {
+              "jp": "きのうは ひまじゃ なかった。",
+              "ro": "Kinou wa hima ja nakatta.",
+              "id": "Kemarin saya tidak senggang."
             }
           ]
         },
         {
           "pattern": "Percakapan bentuk biasa",
-          "explanation": "Bentuk biasa digunakan dalam percakapan dengan teman dekat atau keluarga, sesuai hubungan dan situasi.",
-          "tip": "Gunakan bentuk sopan dalam situasi formal atau ketika berbicara kepada orang yang perlu dihormati.",
+          "structure": "Pertanyaan: akhir naik ／ ね・よ",
+          "explanation": "Dalam percakapan biasa, pertanyaan dibuat dengan menaikkan nada suara, tanpa か. Partikel seperti を, が, は, dan へ sering dihilangkan. い pada ～ている sering dihilangkan menjadi ～てる.",
+          "notes": [
+            "Pertanyaan: コーヒー、のむ？ (Mau minum kopi?)",
+            "Ya = うん, tidak = ううん."
+          ],
           "examples": [
             {
               "jp": "きょう ひま？",
               "ro": "Kyou hima?",
               "id": "Hari ini senggang?"
+            },
+            {
+              "jp": "うん、ひま。",
+              "ro": "Un, hima.",
+              "id": "Ya, senggang."
+            },
+            {
+              "jp": "ううん、いそがしい。",
+              "ro": "Uun, isogashii.",
+              "id": "Tidak, sibuk."
+            }
+          ]
+        },
+        {
+          "pattern": "そうだね・ですね (tanggapan)",
+          "structure": "そうだね ／ そうですね",
+          "explanation": "Dipakai untuk menyetujui. そうだね (akrab) dan そうですね (sopan) berarti \"Betul juga ya\". Selain itu, ありがとう (terima kasih), ごめん (maaf), dan すごい (hebat) sering dipakai dalam percakapan akrab.",
+          "examples": [
+            {
+              "jp": "あつい ね。",
+              "ro": "Atsui ne.",
+              "id": "Panas ya."
+            },
+            {
+              "jp": "そうだね。",
+              "ro": "Sou da ne.",
+              "id": "Iya betul."
+            },
+            {
+              "jp": "ありがとう。",
+              "ro": "Arigatou.",
+              "id": "Terima kasih."
             }
           ]
         }
@@ -1154,50 +2871,139 @@
       "source_pages": "PDF hlm. 20, 113–117",
       "bunpou": [
         {
-          "pattern": "Bentuk biasa と 思います",
-          "explanation": "Menyampaikan pendapat atau perkiraan pembicara dengan menyertakan isi pikiran sebelum とおもいます.",
-          "tip": "Bagian sebelum と menggunakan bentuk biasa.",
+          "pattern": "Bentuk biasa と おもいます",
+          "structure": "kalimat bentuk biasa + と おもいます",
+          "explanation": "Menyatakan pendapat atau dugaan pembicara: \"Saya pikir bahwa ...\". Isi pikiran dalam bentuk biasa, lalu diikuti と おもいます. Kalau ditanyakan pendapat, memakai どう おもいますか.",
+          "tip": "KS-na dan KB memakai だ sebelum と: あしたは あめだと おもいます.",
+          "mistake": "Bentuk negatif untuk pendapat: ～と おもいません (saya tidak berpikir ...), bukan ～ないと おもいます saja.",
           "examples": [
             {
-              "jp": "あしたは あめが ふると おもいます。",
-              "ro": "Ashita wa ame ga furu to omoimasu.",
-              "id": "Saya pikir besok akan turun hujan."
+              "jp": "あした あめが ふると おもいます。",
+              "ro": "Ashita ame ga furu to omoimasu.",
+              "id": "Saya pikir besok akan hujan."
+            },
+            {
+              "jp": "ミラーさんは もう かえったと おもいます。",
+              "ro": "Miraa-san wa mou kaetta to omoimasu.",
+              "id": "Saya pikir Miller sudah pulang."
+            },
+            {
+              "jp": "にほんは ぶっかが たかいと おもいます。",
+              "ro": "Nihon wa bu ka ga takai to omoimasu.",
+              "id": "Saya pikir harga barang di Jepang mahal."
             }
           ]
         },
         {
-          "pattern": "Bentuk biasa と 言います",
-          "explanation": "Melaporkan atau mengutip ucapan seseorang.",
-          "tip": "Isi yang dikatakan ditempatkan sebelum と.",
+          "pattern": "Bentuk biasa と いいます",
+          "structure": "「kutipan」と いいます ／ kalimat biasa と いいます",
+          "explanation": "Mengutip ucapan seseorang: \"mengatakan bahwa ...\". Kutipan langsung memakai 「」 dan kutipan tidak langsung memakai bentuk biasa. Kata kerja: いいます (mengatakan).",
+          "tip": "Kutipan langsung memakai 「 」 dan tidak diubah bentuknya.",
           "examples": [
             {
               "jp": "せんせいは あした テストが あると いいました。",
               "ro": "Sensei wa ashita tesuto ga aru to iimashita.",
-              "id": "Guru berkata bahwa besok ada tes."
+              "id": "Guru bilang besok ada ujian."
+            },
+            {
+              "jp": "ミラーさんは「いただきます」と いいました。",
+              "ro": "Miraasanha\"itadakimasu\" to iimashita.",
+              "id": "Miller mengatakan \"itadakimasu\"."
+            },
+            {
+              "jp": "ともだちは らいげつ にほんへ いくと いいました。",
+              "ro": "Tomodachi wa raigetsu nihon e iku to iimashita.",
+              "id": "Teman saya bilang akan pergi ke Jepang bulan depan."
             }
           ]
         },
         {
-          "pattern": "～でしょう",
-          "explanation": "Menyatakan dugaan atau perkiraan dengan tingkat keyakinan tertentu.",
-          "tip": "Intonasi dan konteks membantu membedakan perkiraan dari pertanyaan konfirmasi.",
+          "pattern": "～でしょう？",
+          "structure": "Bentuk biasa + でしょう？",
+          "explanation": "Dengan nada naik, でしょう? dipakai untuk meminta persetujuan, \"..., kan?\". Dengan nada turun dipakai sebagai dugaan, \"mungkin ...\". KS-na dan KB memakai bentuk tanpa だ sebelum でしょう.",
           "examples": [
             {
+              "jp": "にほんごは むずかしいでしょう？",
+              "ro": "Nihongo wa muzukashiideshou?",
+              "id": "Bahasa Jepang sulit, kan?"
+            },
+            {
               "jp": "あしたは はれるでしょう。",
-              "ro": "Ashita wa hareru deshou.",
+              "ro": "Ashita wa harerudeshou.",
               "id": "Besok mungkin cerah."
+            },
+            {
+              "jp": "あの ひとは せんせいでしょう。",
+              "ro": "Ano hito wa senseideshou.",
+              "id": "Orang itu mungkin guru."
             }
           ]
         },
         {
-          "pattern": "N でも／Vないと",
-          "explanation": "でも dapat memberi contoh pilihan yang ringan; ないと menyatakan keharusan dalam percakapan.",
-          "tip": "Makna ditentukan oleh bentuk kalimat dan konteks pemakaiannya.",
+          "pattern": "KB (tempat) で KB が あります",
+          "structure": "tempat + で + kejadian + が あります",
+          "explanation": "Dipakai untuk menyatakan acara atau kejadian (festival, konser, pesta, rapat) di suatu tempat. Tempat memakai で (bukan に) karena あります di sini berarti \"diadakan\", dan KB yang menjadi subjek adalah acara.",
+          "tip": "に + あります = benda berada di. で + あります = acara diadakan di.",
+          "examples": [
+            {
+              "jp": "ひろばで コンサートが あります。",
+              "ro": "Hiroba de konsaato ga arimasu.",
+              "id": "Di alun-alun ada konser."
+            },
+            {
+              "jp": "ホテルで パーティーが あります。",
+              "ro": "Hoteru de paatii ga arimasu.",
+              "id": "Di hotel ada pesta."
+            },
+            {
+              "jp": "ここで おまつりが あります。",
+              "ro": "Koko de omatsuri ga arimasu.",
+              "id": "Di sini ada festival."
+            }
+          ]
+        },
+        {
+          "pattern": "KB でも KK",
+          "structure": "KB + でも + KK",
+          "explanation": "でも ditambahkan pada kata benda sebagai saran ringan, \"misalnya ... atau semacamnya\". Dipakai saat mengajak atau menyarankan: おちゃでも のみませんか (bagaimana kalau minum teh atau semacamnya?).",
           "examples": [
             {
               "jp": "おちゃでも のみませんか。",
-              "ro": "Ocha demo nomimasen ka.",
-              "id": "Bagaimana kalau minum teh atau semacamnya?"
+              "ro": "Ocha de mo nomimasen ka.",
+              "id": "Bagaimana kalau minum teh?"
+            },
+            {
+              "jp": "ビールでも のみましょう。",
+              "ro": "Biiru de mo nomimashou.",
+              "id": "Mari minum bir atau semacamnya."
+            },
+            {
+              "jp": "コーヒーでも どうですか。",
+              "ro": "Koohii de mo dou desu ka.",
+              "id": "Bagaimana kalau kopi?"
+            }
+          ]
+        },
+        {
+          "pattern": "KKない と…",
+          "structure": "KK ない + と、… (tidak boleh tidak)",
+          "explanation": "ない と dipakai dalam percakapan akrab untuk \"harus ...\" sebagai bentuk ringkas dari なければ なりません. Kalimat sering berakhir pada と tanpa penutup.",
+          "tip": "Percakapan akrab: もう かえらないと。 (Saya harus pulang.)",
+          "examples": [
+            {
+              "jp": "もう かえらないと。",
+              "ro": "Mou kaeranai to.",
+              "id": "Saya harus pulang sekarang."
+            },
+            {
+              "jp": "あした はやく おきないと。",
+              "ro": "Ashita hayaku okinai to.",
+              "id": "Besok saya harus bangun pagi."
+            },
+            {
+              "jp": "しゅくだいを しないと。",
+              "ro": "Shukudai o shinai to.",
+              "id": "Saya harus mengerjakan PR."
             }
           ]
         }
@@ -1210,38 +3016,92 @@
       "source_pages": "PDF hlm. 20, 117–121",
       "bunpou": [
         {
-          "pattern": "Anak kalimat + N",
-          "explanation": "Klausa dengan bentuk biasa dapat diletakkan sebelum kata benda untuk menerangkan atau membatasi kata benda tersebut.",
-          "tip": "Dalam bahasa Jepang, klausa penerang diletakkan sebelum kata benda yang diterangkan.",
+          "pattern": "Anak kalimat menerangkan KB",
+          "structure": "Anak kalimat (bentuk biasa) + KB",
+          "explanation": "Kalimat dalam bentuk biasa dapat diletakkan sebelum kata benda untuk menerangkannya, mirip \"yang ...\" dalam bahasa Indonesia. Kata kerja, KS-i, KS-na (dengan な), maupun KB (dengan の) boleh dipakai. Subjek dalam anak kalimat ditandai が.",
+          "tip": "Arti dibalik: \"KB yang (kalimat)\". Letakkan penerang di depan kata benda.",
+          "mistake": "Pada anak kalimat, subjek memakai が, bukan は.",
           "examples": [
             {
               "jp": "これは わたしが かった ほんです。",
               "ro": "Kore wa watashi ga katta hon desu.",
-              "id": "Ini buku yang saya beli."
+              "id": "Ini adalah buku yang saya beli."
+            },
+            {
+              "jp": "ミラーさんが つくった ケーキは おいしいです。",
+              "ro": "Miraa-san ga tsukutta keeki wa oishii desu.",
+              "id": "Kue yang dibuat Miller enak."
+            },
+            {
+              "jp": "あそこに いる ひとは わたしの せんせいです。",
+              "ro": "Asoko ni iru hito wa watashi no sensei desu.",
+              "id": "Orang yang ada di sana adalah guru saya."
             }
           ]
         },
         {
-          "pattern": "V bentuk kamus + 時間／約束／用事",
-          "explanation": "Kata kerja bentuk kamus dapat menerangkan kata benda yang berhubungan dengan waktu, janji, atau keperluan.",
-          "tip": "Klausa penerang ditempatkan langsung sebelum kata benda.",
+          "pattern": "Kalimat negatif／lampau sebagai penerang",
+          "structure": "Bentuk ない／た／なかった + KB",
+          "explanation": "Penerang dapat berbentuk negatif atau lampau. Misalnya きのう かった ほん (buku yang saya beli kemarin), たべない ひと (orang yang tidak makan). Dapat juga dipakai dengan kata tanya seperti どんな (seperti apa), misalnya どんな ひとですか。",
+          "examples": [
+            {
+              "jp": "きのう あった ひとは ミラーさんです。",
+              "ro": "Kinou atta hito wa miraa-san desu.",
+              "id": "Orang yang saya temui kemarin adalah Miller."
+            },
+            {
+              "jp": "にくを たべない ひとが います。",
+              "ro": "Niku o tabenai hito ga imasu.",
+              "id": "Ada orang yang tidak makan daging."
+            },
+            {
+              "jp": "どんな ひとが すきですか。",
+              "ro": "Donna hito ga suki desu ka.",
+              "id": "Anda suka orang yang seperti apa?"
+            }
+          ]
+        },
+        {
+          "pattern": "KKkamus じかん／やくそく／ようじ",
+          "structure": "KK kamus + じかん／やくそく／ようじ",
+          "explanation": "Kata kerja bentuk kamus dapat menerangkan kata benda tertentu seperti じかん (waktu), やくそく (janji), ようじ (urusan). Hasilnya: \"waktu/janji/urusan untuk melakukan ...\". Biasanya dipakai dengan あります／ありません.",
           "examples": [
             {
               "jp": "ともだちに あう じかんが ありません。",
               "ro": "Tomodachi ni au jikan ga arimasen.",
               "id": "Saya tidak punya waktu untuk bertemu teman."
+            },
+            {
+              "jp": "あした ともだちと あう やくそくが あります。",
+              "ro": "Ashita tomodachi to au yakusoku ga arimasu.",
+              "id": "Besok saya ada janji bertemu teman."
+            },
+            {
+              "jp": "ぎんこうへ いく ようじが あります。",
+              "ro": "Ginkou e iku youji ga arimasu.",
+              "id": "Saya ada urusan pergi ke bank."
             }
           ]
         },
         {
-          "pattern": "Vます-stem + 方",
-          "explanation": "方 setelah bentuk masu tanpa ます menyatakan cara melakukan suatu kegiatan.",
-          "tip": "Hilangkan ます dari bentuk masu, lalu tambahkan 方.",
+          "pattern": "KKますstem ましょうか (tawaran lanjut)",
+          "structure": "〜 しましょうか",
+          "explanation": "Pada bab ini pola ましょうか dipakai untuk menawarkan atau mengajukan pilihan \"Bagaimana kalau kita ...?\". Lawan bicara menjawab dengan ええ、そうしましょう (Ya, mari kita lakukan) atau すみません、ちょっと… (maaf, kurang bisa).",
           "examples": [
             {
-              "jp": "この つかいかたを おしえてください。",
-              "ro": "Kono tsukaikata o oshiete kudasai.",
-              "id": "Tolong ajarkan cara menggunakan ini."
+              "jp": "なにを たべましょうか。",
+              "ro": "Nani o tabemashou ka.",
+              "id": "Mau makan apa kita?"
+            },
+            {
+              "jp": "いっしょに いきましょうか。",
+              "ro": "Issho ni ikimashou ka.",
+              "id": "Bagaimana kalau kita pergi bersama?"
+            },
+            {
+              "jp": "ここで やすみましょうか。",
+              "ro": "Koko de yasumimashou ka.",
+              "id": "Bagaimana kalau kita istirahat di sini?"
             }
           ]
         }
@@ -1254,50 +3114,138 @@
       "source_pages": "PDF hlm. 20, 121–125",
       "bunpou": [
         {
-          "pattern": "V bentuk kamus／Vない／Vた とき",
-          "explanation": "とき menghubungkan tindakan atau keadaan dengan waktu ketika sesuatu terjadi.",
-          "tip": "Bentuk kata kerja sebelum とき memengaruhi apakah kejadian dipandang sebelum, sedang, atau sesudah tindakan utama.",
+          "pattern": "KKkamus／ない とき、～",
+          "structure": "KK kamus／ない + とき、 kalimat utama",
+          "explanation": "とき berarti \"ketika/saat\". Kalimat sebelum とき menerangkan waktunya. Bentuk kamus atau ない menyatakan hal yang belum selesai/berlangsung saat kalimat utama terjadi (saat akan melakukan). Contoh: にほんへ いくとき (ketika akan pergi ke Jepang).",
+          "tip": "KK kamus + とき = ketika (akan) melakukan.",
           "examples": [
             {
-              "jp": "にほんへ いくとき、パスポートを かくにんします。",
-              "ro": "Nihon e iku toki, pasupooto o kakunin shimasu.",
+              "jp": "にほんへ いく とき、パスポートを かくにんします。",
+              "ro": "Nihon e iku toki, pasupooto o kakuninshimasu.",
               "id": "Ketika akan pergi ke Jepang, saya memeriksa paspor."
+            },
+            {
+              "jp": "でかける とき、かぎを かけます。",
+              "ro": "Dekakeru toki, kagi o kakemasu.",
+              "id": "Ketika keluar rumah, saya mengunci pintu."
+            },
+            {
+              "jp": "わからない とき、せんせいに ききます。",
+              "ro": "Wakaranai toki, sensei ni kikimasu.",
+              "id": "Ketika tidak paham, saya bertanya kepada guru."
             }
           ]
         },
         {
-          "pattern": "Kata sifat／kata benda + とき",
-          "explanation": "Kata sifat dan kata benda dapat menerangkan keadaan atau waktu terjadinya sesuatu sebelum とき.",
-          "tip": "Perhatikan bentuk penghubung kata sifat na dan kata benda.",
+          "pattern": "KKた とき、～",
+          "structure": "KK た + とき、 kalimat utama",
+          "explanation": "Bentuk た + とき menyatakan \"ketika sudah melakukan\". Tindakan di sebelum とき sudah selesai saat kalimat utama terjadi. Contoh: にほんへ いった とき (ketika sudah pergi/ketika pernah pergi ke Jepang).",
+          "tip": "Kamus + とき = ketika akan, た + とき = ketika sudah.",
           "examples": [
             {
-              "jp": "ひまなとき、ほんを よみます。",
-              "ro": "Hima na toki, hon o yomimasu.",
-              "id": "Saat senggang, saya membaca buku."
+              "jp": "うちへ かえった とき、ははが いませんでした。",
+              "ro": "Uchi e kaetta toki, haha ga imasendeshita.",
+              "id": "Ketika saya pulang ke rumah, ibu tidak ada."
+            },
+            {
+              "jp": "ほんを かりた とき、なまえを かきました。",
+              "ro": "Hon o karita toki, namae o kakimashita.",
+              "id": "Ketika meminjam buku, saya menulis nama."
+            },
+            {
+              "jp": "にほんへ いった とき、きものを かいました。",
+              "ro": "Nihon e itta toki, kimono o kaimashita.",
+              "id": "Ketika pergi ke Jepang, saya membeli kimono."
             }
           ]
         },
         {
-          "pattern": "V bentuk kamus と、～",
-          "explanation": "と menghubungkan suatu kondisi atau tindakan dengan akibat yang terjadi secara wajar atau otomatis.",
-          "tip": "Pola ini cocok untuk petunjuk arah, mesin, dan hubungan sebab-akibat yang umum.",
+          "pattern": "KS／KB + とき",
+          "structure": "KS-i とき ／ KS-na な とき ／ KB の とき",
+          "explanation": "Kata sifat dan kata benda juga bisa menerangkan とき. KS-i langsung diikuti とき, KS-na memakai な, kata benda memakai の.",
           "examples": [
             {
-              "jp": "このボタンを おすと、ドアが あきます。",
+              "jp": "ひまな とき、ほんを よみます。",
+              "ro": "Himana toki, hon o yomimasu.",
+              "id": "Ketika senggang, saya membaca buku."
+            },
+            {
+              "jp": "わかい とき、よく およぎました。",
+              "ro": "Wakai toki, yoku oyogimashita.",
+              "id": "Ketika masih muda, saya sering berenang."
+            },
+            {
+              "jp": "あめの とき、うちに います。",
+              "ro": "Ame no toki, uchi ni imasu.",
+              "id": "Ketika hujan, saya berada di rumah."
+            }
+          ]
+        },
+        {
+          "pattern": "KKkamus と、～",
+          "structure": "KK kamus + と、 hasil",
+          "explanation": "と (kondisional) menyatakan akibat yang pasti atau terjadi secara alami setiap kali kondisi terpenuhi. Hal yang terjadi biasanya fakta, kebiasaan, atau petunjuk (cara memakai mesin). Tidak dipakai untuk permintaan atau ajakan di kalimat utama.",
+          "tip": "Maknanya: \"Jika/setiap kali ..., pasti ...\".",
+          "examples": [
+            {
+              "jp": "この ボタンを おすと、ドアが あきます。",
               "ro": "Kono botan o osu to, doa ga akimasu.",
               "id": "Jika tombol ini ditekan, pintu terbuka."
+            },
+            {
+              "jp": "みぎへ まがると、えきが あります。",
+              "ro": "Migi e magaru to, eki ga arimasu.",
+              "id": "Jika berbelok ke kanan, ada stasiun."
+            },
+            {
+              "jp": "はるに なると、さくらが さきます。",
+              "ro": "Haru ni naru to, sakura ga sakimasu.",
+              "id": "Jika musim semi tiba, bunga sakura mekar."
             }
           ]
         },
         {
-          "pattern": "N が／N を dengan kata kerja perpindahan",
-          "explanation": "Partikel が atau を dapat muncul pada pola yang melibatkan tempat, jalur, atau objek sesuai fungsi kata kerja.",
-          "tip": "Perhatikan apakah kata benda berfungsi sebagai subjek atau jalur yang dilewati.",
+          "pattern": "KB が KS",
+          "structure": "KB + が + KS (menerangkan fenomena)",
+          "explanation": "Menyatakan keadaan benda yang terlihat atau terasa, dengan subjek ditandai が. Dipakai untuk menjelaskan suatu keadaan yang tampak secara langsung, misalnya おとが おおきいです (suaranya keras).",
+          "examples": [
+            {
+              "jp": "おとが おおきいです。",
+              "ro": "Otoga ookii desu.",
+              "id": "Suaranya keras."
+            },
+            {
+              "jp": "この へやは ひろくて、まどが おおきいです。",
+              "ro": "Kono heya wa hirokute, mado ga ookii desu.",
+              "id": "Kamar ini luas dan jendelanya besar."
+            },
+            {
+              "jp": "ここは ひとが おおいです。",
+              "ro": "Koko wa hito ga ooi desu.",
+              "id": "Di sini orangnya banyak."
+            }
+          ]
+        },
+        {
+          "pattern": "KB を KK (gerak berpindah)",
+          "structure": "tempat／jalan + を + KK gerak",
+          "explanation": "Partikel を juga dipakai dengan kata kerja gerak untuk menandai tempat yang dilewati atau dilintasi, seperti さんぽします (berjalan-jalan), わたります (menyeberang), あるきます (berjalan), まがります (berbelok), でます (keluar dari). Pada pola ini を tidak menandai objek biasa tetapi jalur perpindahan.",
+          "tip": "Pola を + gerak: こうえんを さんぽします (berjalan-jalan di taman).",
           "examples": [
             {
               "jp": "こうえんを さんぽします。",
-              "ro": "Kouen o sanpo shimasu.",
-              "id": "Saya berjalan-jalan menyusuri taman."
+              "ro": "Kouen o sanposhimasu.",
+              "id": "Saya berjalan-jalan di taman."
+            },
+            {
+              "jp": "はしを わたります。",
+              "ro": "Hashi o watarimasu.",
+              "id": "Saya menyeberangi jembatan."
+            },
+            {
+              "jp": "さんばんめの かどを まがって ください。",
+              "ro": "Sanbanme no kado o magatte kudasai.",
+              "id": "Tolong belok di sudut ketiga."
             }
           ]
         }
@@ -1311,37 +3259,115 @@
       "bunpou": [
         {
           "pattern": "くれます",
-          "explanation": "Menyatakan bahwa seseorang memberikan sesuatu kepada pembicara atau pihak yang dekat dengan pembicara.",
-          "tip": "Sudut pandangnya berbeda dari あげます; penerima berada di pihak pembicara.",
+          "structure": "pemberi は わたしに KB を くれます",
+          "explanation": "くれます berarti \"memberi (kepada saya atau pihak kita)\". Arah pemberian menuju pembicara. Berbeda dengan あげます (memberi dari kita ke orang lain). Penerima biasanya わたし (saya) dan sering dihilangkan.",
+          "tip": "あげます (kita memberi), くれます (orang lain memberi kita), もらいます (kita menerima).",
           "examples": [
             {
               "jp": "ともだちが わたしに はなを くれました。",
               "ro": "Tomodachi ga watashi ni hana o kuremashita.",
               "id": "Teman memberi saya bunga."
+            },
+            {
+              "jp": "ははは わたしに セーターを くれました。",
+              "ro": "Hahaha watashi ni seetaa o kuremashita.",
+              "id": "Ibu memberi saya sweter."
+            },
+            {
+              "jp": "せんせいが ほんを くれました。",
+              "ro": "Sensei ga hon o kuremashita.",
+              "id": "Guru memberi saya buku."
             }
           ]
         },
         {
-          "pattern": "Vて あげます／もらいます／くれます",
-          "explanation": "Menyatakan tindakan bantuan atau kebaikan: melakukan untuk orang lain, menerima tindakan dari orang lain, atau orang lain melakukan untuk pihak pembicara.",
-          "tip": "Pilih bentuk berdasarkan siapa yang melakukan tindakan dan siapa yang menerima manfaat.",
+          "pattern": "KKて あげます",
+          "structure": "KK て + あげます",
+          "explanation": "Menyatakan \"melakukan sesuatu untuk orang lain\" (dari sisi pelaku). Pelaku adalah kita atau orang dekat kita. Penerima manfaat ditandai に. Jangan dipakai kepada orang yang lebih tinggi dengan nada menawarkan jasa.",
+          "tip": "Dengan orang yang dihormati lebih baik memakai ましょうか.",
+          "mistake": "～て あげます bisa terdengar sombong jika ditujukan kepada orang yang lebih tinggi statusnya.",
           "examples": [
             {
-              "jp": "ともだちが にほんごを おしえてくれました。",
+              "jp": "わたしは ともだちに にほんごを おしえて あげました。",
+              "ro": "Watashi wa tomodachi ni nihongo o oshiete agemashita.",
+              "id": "Saya mengajari teman bahasa Jepang."
+            },
+            {
+              "jp": "わたしは いもうとに ほんを よんで あげました。",
+              "ro": "Watashi wa imouto ni hon o yonde agemashita.",
+              "id": "Saya membacakan buku untuk adik perempuan."
+            },
+            {
+              "jp": "ともだちの にもつを もって あげました。",
+              "ro": "Tomodachi no nimotsu o motte agemashita.",
+              "id": "Saya membawakan barang teman."
+            }
+          ]
+        },
+        {
+          "pattern": "KKて もらいます",
+          "structure": "KK て + もらいます",
+          "explanation": "Menyatakan \"menerima bantuan dari orang lain\", yaitu seseorang melakukan sesuatu untuk kita. Pemberi bantuan ditandai に. Kalimat berpusat pada pihak penerima.",
+          "examples": [
+            {
+              "jp": "わたしは ともだちに にほんごを おしえて もらいました。",
+              "ro": "Watashi wa tomodachi ni nihongo o oshiete moraimashita.",
+              "id": "Saya diajari bahasa Jepang oleh teman."
+            },
+            {
+              "jp": "わたしは せんせいに しごとを てつだって もらいました。",
+              "ro": "Watashi wa sensei ni shigoto o tetsudatte moraimashita.",
+              "id": "Saya dibantu guru dalam pekerjaan."
+            },
+            {
+              "jp": "ともだちに くるまで おくって もらいました。",
+              "ro": "Tomodachi ni kuruma de okutte moraimashita.",
+              "id": "Saya diantar teman dengan mobil."
+            }
+          ]
+        },
+        {
+          "pattern": "KKて くれます",
+          "structure": "KK て + くれます",
+          "explanation": "Menyatakan \"melakukan sesuatu untuk saya (atau pihak kita)\". Mirip てもらいます, tetapi subjeknya adalah pelaku bantuan, ditandai が. Dipakai untuk rasa terima kasih.",
+          "tip": "Pelaku が ～て くれます, penerima は ～に ～て もらいます.",
+          "examples": [
+            {
+              "jp": "ともだちが にほんごを おしえて くれました。",
               "ro": "Tomodachi ga nihongo o oshiete kuremashita.",
               "id": "Teman mengajari saya bahasa Jepang."
+            },
+            {
+              "jp": "ははは わたしに セーターを おくって くれました。",
+              "ro": "Hahaha watashi ni seetaa o okutte kuremashita.",
+              "id": "Ibu mengirimkan sweter untuk saya."
+            },
+            {
+              "jp": "ミラーさんが えきまで むかえに きて くれました。",
+              "ro": "Miraa-san ga eki made mukae ni kite kuremashita.",
+              "id": "Miller menjemput saya ke stasiun."
             }
           ]
         },
         {
-          "pattern": "N1 は N2 が V",
-          "explanation": "Menyatakan tindakan yang dilakukan seseorang terhadap sesuatu dengan menonjolkan hubungan topik dan objek/unsur yang terlibat.",
-          "tip": "Perhatikan partikel yang menandai pelaku, topik, dan objek dalam kalimat.",
+          "pattern": "KB1 は KB2 が KK",
+          "structure": "KB1 + は + KB2 + が + KK",
+          "explanation": "Pola ini menonjolkan hubungan antara topik dan subjek. KB1 menjadi topik (bagian yang dibicarakan) sementara KB2 menjadi pelaku tindakan: \"Mengenai KB1, KB2 melakukan ...\". Biasa dipakai ketika membicarakan keluarga atau barang milik seseorang.",
           "examples": [
             {
-              "jp": "ははは わたしに セーターを おくってくれました。",
-              "ro": "Haha wa watashi ni seetaa o okutte kuremashita.",
-              "id": "Ibu mengirimkan sweter kepada saya."
+              "jp": "この ほんは ミラーさんが かきました。",
+              "ro": "Kono hon wa miraa-san ga kakimashita.",
+              "id": "Buku ini ditulis oleh Miller."
+            },
+            {
+              "jp": "あの ケーキは ははが つくりました。",
+              "ro": "Ano keeki wa haha ga tsukurimashita.",
+              "id": "Kue itu dibuat oleh ibu saya."
+            },
+            {
+              "jp": "この えは ともだちが かきました。",
+              "ro": "Kono e wa tomodachi ga kakimashita.",
+              "id": "Lukisan ini dilukis oleh teman saya."
             }
           ]
         }
@@ -1354,50 +3380,115 @@
       "source_pages": "PDF hlm. 21, 129–133",
       "bunpou": [
         {
-          "pattern": "Bentuk biasa lampau ら",
-          "explanation": "たら membentuk pengandaian atau kondisi 'jika/ketika' setelah suatu keadaan atau tindakan selesai/terjadi.",
-          "tip": "Bentuk lampau biasa diikuti ら.",
+          "pattern": "KKたら、～",
+          "structure": "KK た + ら、 kalimat utama",
+          "explanation": "Bentuk たら (bentuk た + ら) menyatakan \"jika/setelah ... terjadi\". Dipakai untuk pengandaian atau urutan: bila kondisi terpenuhi, hal berikutnya dilakukan atau terjadi. Kalimat utama bisa berupa ajakan, permintaan, atau perintah.",
+          "tip": "～たら = \"jika/begitu/setelah\".",
           "examples": [
             {
               "jp": "うちへ かえったら、でんわします。",
-              "ro": "Uchi e kaettara, denwa shimasu.",
-              "id": "Kalau sudah pulang ke rumah, saya akan menelepon."
+              "ro": "Uchi e kaettara, denwashimasu.",
+              "id": "Begitu sampai di rumah, saya akan menelepon."
+            },
+            {
+              "jp": "あした あめが ふったら、いきません。",
+              "ro": "Ashita ame ga futtara, ikimasen.",
+              "id": "Jika besok hujan, saya tidak pergi."
+            },
+            {
+              "jp": "くじに なったら、ねましょう。",
+              "ro": "Kuji ni nattara, nemashou.",
+              "id": "Jika sudah jam sembilan, mari tidur."
             }
           ]
         },
         {
-          "pattern": "Vたら／N・kata sifat + だったら",
-          "explanation": "たら dapat digunakan dengan kata kerja, kata sifat, dan kata benda untuk menyatakan kondisi.",
-          "tip": "Sesuaikan bentuk sebelum ら dengan jenis predikat.",
+          "pattern": "KS／KB + たら",
+          "structure": "KS-i かったら ／ KS-na だったら ／ KB だったら",
+          "explanation": "Dengan kata sifat dan kata benda, たら dibentuk dari bentuk lampau biasa: KS-i い → かったら, KS-na／KB → だったら. Contoh: やすかったら (jika murah), ひまだったら (jika senggang), あめだったら (jika hujan).",
           "examples": [
             {
               "jp": "やすかったら、かいます。",
               "ro": "Yasukattara, kaimasu.",
-              "id": "Kalau murah, saya akan membeli."
+              "id": "Jika murah, saya akan membelinya."
+            },
+            {
+              "jp": "ひまだったら、あそびに きて ください。",
+              "ro": "Himadattara, asobi ni kite kudasai.",
+              "id": "Jika senggang, silakan main ke sini."
+            },
+            {
+              "jp": "あめだったら、いきません。",
+              "ro": "Amedattara, ikimasen.",
+              "id": "Jika hujan, saya tidak pergi."
             }
           ]
         },
         {
-          "pattern": "Vて／Vないで、～",
-          "explanation": "Menyatakan cara atau keadaan ketika melakukan tindakan lain, termasuk melakukan sesuatu tanpa melakukan tindakan tertentu.",
-          "tip": "Pilih bentuk て atau ないで sesuai hubungan tindakan yang ingin disampaikan.",
+          "pattern": "KKても、～",
+          "structure": "KK て + も／ KS-i くても／ KS-na でも／ KB でも",
+          "explanation": "ても berarti \"walaupun/meskipun\". Pembentukannya: KK て → ても, KS-i い → くても, KS-na／KB → でも. Isi kalimat utama bertentangan dengan harapan yang biasa.",
+          "tip": "ても いいです (bab 15) juga memakai ても, tetapi artinya \"boleh\".",
           "examples": [
             {
-              "jp": "あさごはんを たべないで、でかけました。",
-              "ro": "Asagohan o tabenaide, dekakemashita.",
-              "id": "Saya pergi keluar tanpa sarapan."
+              "jp": "あめが ふっても、いきます。",
+              "ro": "Ame ga futte mo, ikimasu.",
+              "id": "Walaupun hujan, saya tetap pergi."
+            },
+            {
+              "jp": "たかくても、かいます。",
+              "ro": "Takakute mo, kaimasu.",
+              "id": "Walaupun mahal, saya akan membelinya."
+            },
+            {
+              "jp": "ひまでも、いきません。",
+              "ro": "Hima de mo, ikimasen.",
+              "id": "Walaupun senggang, saya tidak pergi."
             }
           ]
         },
         {
-          "pattern": "もし／Anak kalimat dan subjek",
-          "explanation": "もし memperjelas bahwa kalimat menyatakan pengandaian. Anak kalimat dapat memiliki subjek sendiri sesuai struktur kalimat.",
-          "tip": "Gunakan もし sebagai penegas kondisi, biasanya bersama bentuk pengandaian seperti たら.",
+          "pattern": "もし・いくら",
+          "structure": "もし ～たら、～ ／ いくら ～ても、～",
+          "explanation": "もし ditambahkan pada pola ～たら untuk menegaskan pengandaian: \"andaikan ...\". いくら ～ても berarti \"bagaimanapun/betapapun ...\", misalnya いくら たべても ふとりません (sebanyak apa pun makan tidak gemuk).",
           "examples": [
             {
               "jp": "もし あめが ふったら、うちに います。",
               "ro": "Moshi ame ga futtara, uchi ni imasu.",
-              "id": "Jika hujan turun, saya akan berada di rumah."
+              "id": "Seandainya hujan, saya akan di rumah."
+            },
+            {
+              "jp": "もし おかねが あったら、くるまを かいたいです。",
+              "ro": "Moshi okane ga attara, kuruma o kaitai desu.",
+              "id": "Seandainya punya uang, saya ingin membeli mobil."
+            },
+            {
+              "jp": "いくら たべても ふとりません。",
+              "ro": "Ikura tabete mo futorimasen.",
+              "id": "Sebanyak apa pun makan, saya tidak gemuk."
+            }
+          ]
+        },
+        {
+          "pattern": "Subjek dalam anak kalimat",
+          "structure": "anak kalimat の subjek は が",
+          "explanation": "Dalam anak kalimat yang diawali たら, とき, と, dan pola serupa, subjek anak kalimat biasanya ditandai が. Sementara subjek kalimat utama ditandai は. Aturan ini membantu menunjukkan pelaku tiap bagian kalimat.",
+          "tip": "Topik は kalimat utama, subjek が anak kalimat.",
+          "examples": [
+            {
+              "jp": "わたしは ミラーさんが きたら、でかけます。",
+              "ro": "Watashi wa miraa-san ga kitara, dekakemasu.",
+              "id": "Jika Miller datang, saya akan berangkat."
+            },
+            {
+              "jp": "ははは わたしが かえったら、ごはんを つくります。",
+              "ro": "Hahaha watashi ga kaettara, gohan o tsukurimasu.",
+              "id": "Ibu memasak makan malam jika saya pulang."
+            },
+            {
+              "jp": "あめが ふったら、わたしは うちに います。",
+              "ro": "Ame ga futtara, watashi wa uchi ni imasu.",
+              "id": "Jika hujan, saya berada di rumah."
             }
           ]
         }

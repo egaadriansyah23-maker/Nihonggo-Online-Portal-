@@ -100,6 +100,16 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:25px}
 .mn-video-title{font-weight:800;font-size:14px;margin-bottom:8px;color:#172554}
 .mn-video-frame{position:relative;width:100%;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#000}
 .mn-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mn-groups{margin-top:16px}
+.mn-groups-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.mn-group{margin-top:16px;padding-top:14px;border-top:2px dashed #dbe4f3}
+.mn-group-title{margin:0 0 8px;font-size:18px;font-weight:800;color:#1e3a8a}
+.mn-part-title{margin:14px 0 6px;font-size:15px;font-weight:800;color:#4f46e5;font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif}
+.mn-group-text{margin:0 0 8px;line-height:1.6}
+.mn-ex-label{font-weight:700;font-size:14px;margin:12px 0 6px}
+html[data-theme=dark] .mn-group{border-top-color:#24314d}
+html[data-theme=dark] .mn-group-title{color:#cfe0ff}
+html[data-theme=dark] .mn-part-title{color:#a5b4fc}
 .mn-ex-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
 .mn-ex{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .mn-ex li{position:relative;display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;padding:12px 14px;border:1px solid #e5eaf2;border-radius:14px;background:#fafcff}
@@ -510,6 +520,24 @@ function mnVideo(v) {
   if (!m) return `<div class="mn-video">${title}<a href="${escHtml(v.url)}" target="_blank" rel="noopener">Buka video</a></div>`;
   return `<div class="mn-video">${title}<div class="mn-video-frame"><iframe src="https://www.youtube.com/embed/${m[1]}" title="${escHtml(v.title || "Video")}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div>`;
 }
+function mnExItem(e) {
+  return `<li><div class="mn-jp" lang="ja">${escHtml(e.jp)}</div><div class="mn-ro">${escHtml(e.ro)}</div><div class="mn-id">${escHtml(e.id)}</div>
+        <button type="button" class="mn-read" data-t="${escHtml(e.jp)}" aria-label="Baca kalimat: ${escHtml(e.jp)}">🔊 Read Text</button></li>`;
+}
+function mnGroupBody(g) {
+  return `${g.text ? `<p class="mn-group-text">${escHtml(g.text)}</p>` : ""}
+    ${g.table ? mnTable(g.table) : ""}
+    ${g.video ? mnVideo(g.video) : ""}
+    ${g.examples && g.examples.length ? `<div class="mn-ex-label">Contoh kalimat</div><ol class="mn-ex">${g.examples.map(mnExItem).join("")}</ol>` : ""}`;
+}
+function mnGroups(groups) {
+  if (!groups || !groups.length) return "";
+  return `<div class="mn-groups"><div class="mn-groups-head"><b>Pembagian per kelompok KK</b><button type="button" class="mn-readall">🔊 Baca semua</button></div>${groups.map(g => `
+    <section class="mn-group"><h4 class="mn-group-title">${escHtml(g.title)}</h4>
+    ${mnGroupBody(g)}
+    ${(g.parts || []).map(p => `<h5 class="mn-part-title">${escHtml(p.title)}</h5>${mnGroupBody(p)}`).join("")}
+    </section>`).join("")}</div>`;
+}
 function closeMnMenu() {
   const m = $("mnNavMenu"), t = $("mnNavToggle");
   if (m) m.classList.add("hidden");
@@ -553,14 +581,13 @@ async function renderBab(n) {
       ${b.structure ? `<div class="mn-formula"><small>Rumus kalimat</small><code>${escHtml(b.structure)}</code></div>` : ""}
       <p class="mn-exp">${escHtml(b.explanation)}</p>
       ${b.notes && b.notes.length ? `<ul class="mn-notes">${b.notes.map(x => `<li>${escHtml(x)}</li>`).join("")}</ul>` : ""}
+      ${mnGroups(b.groups)}
       ${b.table ? mnTable(b.table) : ""}
       ${b.video ? mnVideo(b.video) : ""}
       ${b.tip ? `<div class="mn-tip"><b>💡 Tips:</b> ${escHtml(b.tip)}</div>` : ""}
       ${b.mistake ? `<div class="mn-warn"><b>⚠️ Hati-hati:</b> ${escHtml(b.mistake)}</div>` : ""}
-      <div class="mn-ex-head"><b>Contoh kalimat</b><button type="button" class="mn-readall" data-pat="${i}">🔊 Baca semua</button></div>
-      <ol class="mn-ex">${b.examples.map(e => `
-        <li><div class="mn-jp" lang="ja">${escHtml(e.jp)}</div><div class="mn-ro">${escHtml(e.ro)}</div><div class="mn-id">${escHtml(e.id)}</div>
-        <button type="button" class="mn-read" data-t="${escHtml(e.jp)}" aria-label="Baca kalimat: ${escHtml(e.jp)}">🔊 Read Text</button></li>`).join("")}</ol>
+      ${b.examples && b.examples.length ? `<div class="mn-ex-head"><b>Contoh kalimat</b><button type="button" class="mn-readall" data-pat="${i}">🔊 Baca semua</button></div>
+      <ol class="mn-ex">${b.examples.map(mnExItem).join("")}</ol>` : ""}
     </article>`).join("");
 }
 $("mnPrev").addEventListener("click", () => mnCurrent > 1 && openBab(mnCurrent - 1));

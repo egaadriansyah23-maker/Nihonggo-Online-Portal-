@@ -586,5 +586,26 @@ async function loadMyHistory() {
   window.sfx = name => { if (!on) return; const a = new Audio("audio/" + name + ".mp3"); a.volume = 0.6; a.play().catch(() => {}); };
 })();
 </script>
+
+<script>
+// Pengaman navigasi: pastikan tombol MATERI dan MINNA masuk ke panel materi, bukan panel SOAL.
+document.addEventListener("click", function(event) {
+  const materiButton = event.target.closest('.menu-choice[data-view="materials"]');
+  const minnaButton = event.target.closest('.menu-choice[data-view="minnaPanel"]');
+  if (materiButton) {
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    showPortalView("materialsPanel");
+    return;
+  }
+  if (minnaButton) {
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    if (typeof loadBunpou === "function") loadBunpou();
+    showPortalView("minnaPanel");
+  }
+}, true);
+</script>
+
 </body>
 </html>

@@ -407,9 +407,11 @@ async function leaderboardRows(tid) {
 async function showLeaderboard(tid) {
   const t = tournamentsCache.find(x => x.id === tid);
   const rows = await leaderboardRows(tid);
+  const emails = {};
+  await Promise.all(rows.map(async r => { try { const u = await getDoc(doc(db, "users", r.uid)); if (u.exists()) emails[r.uid] = u.data().email || ""; } catch (e) {} }));
   $("lbTitle").textContent = "Leaderboard · " + (t ? t.title : tid) + " (" + rows.length + " peserta)";
   $("lbRows").innerHTML = rows.length ? rows.map((r, i) => `<tr>
-      <td>${i + 1}</td><td>${safe(r.displayName || "Tanpa nama")}<div class="muted">${safe(r.email || "")}</div></td>
+      <td>${i + 1}</td><td>${safe(r.displayName || "Tanpa nama")}<div class="muted">${safe(emails[r.uid] || r.email || "")}</div></td>
       <td>${r.correct ?? "—"}</td><td>${r.wrong ?? "—"}</td><td>${r.empty ?? "—"}</td>
       <td><strong>${r.percentage ?? "—"}%</strong></td><td>${durText(r.durationSec)}</td></tr>`).join("")
     : '<tr><td colspan="7" class="muted">Belum ada peserta yang mengumpulkan.</td></tr>';

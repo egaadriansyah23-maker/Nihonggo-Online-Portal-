@@ -445,7 +445,7 @@ async function submit(auto) {
   $("pMsg").textContent = "Mengirim jawaban…";
   try {
     await setDoc(doc(db, "tournamentEntries", joinId(cur.id)), {
-      uid: me.uid, tid: cur.id, displayName: me.displayName || "", email: me.email || "", photoURL: me.photoURL || "",
+      uid: me.uid, tid: cur.id, displayName: me.displayName || "", photoURL: me.photoURL || "",
       correct, wrong, empty, percentage, totalQuestions: total, durationSec, perDeck, submittedAt: serverTimestamp()
     });
     await touchStreak(db, me);

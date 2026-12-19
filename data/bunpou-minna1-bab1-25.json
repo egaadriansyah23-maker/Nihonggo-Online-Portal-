@@ -197,7 +197,7 @@
           "examples": [
             {
               "jp": "はじめまして。ミラーです。",
-              "ro": "Hajimemashite.miraa desu.",
+              "ro": "Hajimemashite. miraa desu.",
               "id": "Perkenalkan, saya Miller."
             },
             {
@@ -285,7 +285,7 @@
             },
             {
               "jp": "いいえ、そうじゃ ありません。ノートです。",
-              "ro": "Iie, sou ja arimasen.nooto desu.",
+              "ro": "Iie, sou ja arimasen. nooto desu.",
               "id": "Bukan. Ini buku catatan."
             }
           ]
@@ -1301,7 +1301,7 @@
             },
             {
               "jp": "この へやは ひろいです。そして あかるいです。",
-              "ro": "Kono heya wa hiroidesu.soshite akarui desu.",
+              "ro": "Kono heya wa hiroi desu. soshite akarui desu.",
               "id": "Kamar ini luas. Dan juga terang."
             },
             {
@@ -1976,47 +1976,247 @@
       "source_pages": "PDF hlm. 18, 85–89",
       "bunpou": [
         {
-          "pattern": "Golongan kata kerja",
-          "structure": "Gol. I ／ Gol. II ／ Gol. III",
-          "explanation": "Kata kerja Jepang dibagi tiga golongan. Gol. I: ます-stem berakhir bunyi い (かきます, のみます). Gol. II: ます-stem berakhir bunyi え atau umumnya い (たべます, みます, おきます). Gol. III: します dan きます saja (berubah tidak beraturan).",
-          "tip": "Mengetahui golongan penting untuk membentuk bentuk て, ない, kamus, dan lain-lain.",
+          "pattern": "KK Kelompok 1",
+          "structure": "KK yang sebelum ます berakhir bunyi い (i)",
+          "explanation": "Kata kerja yang sebelum ます nya berakhiran vokal い (i) atau huruf い (i). Contoh: かきます → かき (ki), のみます → のみ (mi). Ini adalah kelompok terbesar. Mengetahui kelompok kata kerja penting untuk membentuk bentuk て, ない, kamus, dan た.",
+          "notes": [
+            "かきます (kakimasu) = menulis → kaki",
+            "のみます (nomimasu) = minum → nomi",
+            "いきます (ikimasu) = pergi → iki",
+            "はなします (hanashimasu) = berbicara → hanashi",
+            "あそびます (asobimasu) = bermain → asobi",
+            "まちます (machimasu) = menunggu → machi",
+            "かいます (kaimasu) = membeli → kai",
+            "かえります (kaerimasu) = pulang → kaeri",
+            "ききます, よみます, あいます, はたらきます, およぎます, もちます, つかいます, ならいます, のります, はいります, はしります"
+          ],
+          "tip": "Perhatikan kata kerja seperti かえります, はいります, はしります, きります, しります. Sebelum ます terdengar seperti \"e\", tetapi akhir ます-stem-nya tetap り (ri), jadi tetap Kelompok 1.",
           "examples": [
             {
               "jp": "まいにち にほんごを かきます。",
               "ro": "Mainichi nihongo o kakimasu.",
-              "id": "Setiap hari saya menulis bahasa Jepang (かきます = Gol. I)."
+              "id": "Setiap hari saya menulis bahasa Jepang. (かきます)"
             },
             {
-              "jp": "まいあさ パンを たべます。",
-              "ro": "Maiasa pan o tabemasu.",
-              "id": "Setiap pagi saya makan roti (たべます = Gol. II)."
+              "jp": "あさ コーヒーを のみます。",
+              "ro": "Asa koohii o nomimasu.",
+              "id": "Pagi hari saya minum kopi. (のみます)"
             },
+            {
+              "jp": "ともだちと にほんごで はなします。",
+              "ro": "Tomodachi to nihongo de hanashimasu.",
+              "id": "Saya berbicara dengan teman dalam bahasa Jepang. (はなします)"
+            },
+            {
+              "jp": "あした うちへ かえります。",
+              "ro": "Ashita uchi e kaerimasu.",
+              "id": "Besok saya pulang ke rumah. (かえります)"
+            }
+          ]
+        },
+        {
+          "pattern": "Pengecualian: berakhiran i tetapi Kelompok 2",
+          "structure": "KK yang ます-stem-nya berakhir い (i), tetapi termasuk Kelompok 2",
+          "explanation": "Kata kerja yang sebelum ます nya berakhiran vokal い (i) atau huruf い (i), tetapi tidak termasuk kelompok 1, melainkan kelompok 2. Kata kerja ini harus dihafalkan satu per satu. Cara pembentukannya mengikuti kelompok 2.",
+          "notes": [
+            "みます (mimasu) = melihat/menonton",
+            "います (imasu) = ada (makhluk hidup)",
+            "おきます (okimasu) = bangun",
+            "きます (kimasu, 着ます) = memakai pakaian (bukan きます 来ます yang berarti datang)",
+            "できます (dekimasu) = bisa/selesai",
+            "かります (karimasu) = meminjam",
+            "たります (tarimasu) = cukup",
+            "あびます (abimasu) = mandi (シャワーを あびます)",
+            "おります (orimasu) = turun (dari kendaraan)",
+            "にます (nimasu) = mirip",
+            "しんじます (shinjimasu) = percaya",
+            "おちます (ochimasu) = jatuh",
+            "すぎます (sugimasu) = melewati/lewat",
+            "あきます (akimasu) = bosan",
+            "のびます (nobimasu) = memanjang",
+            "とじます (tojimasu) = menutup (resmi)"
+          ],
+          "tip": "Daftar ini adalah yang paling sering muncul di level N5–N4, namun ada beberapa lagi di luar daftar. Hafalkan setiap kali bertemu kata kerja baru yang berakhir i.",
+          "mistake": "きます bisa berarti datang (来ます, Kelompok 3) atau memakai pakaian (着ます, Kelompok 2). Lihat konteks kalimatnya.",
+          "examples": [
+            {
+              "jp": "テレビを みます。",
+              "ro": "Terebi o mimasu.",
+              "id": "Saya menonton televisi. (みます)"
+            },
+            {
+              "jp": "まいあさ ろくじに おきます。",
+              "ro": "Maiasa rokuji ni okimasu.",
+              "id": "Setiap pagi saya bangun jam enam. (おきます)"
+            },
+            {
+              "jp": "ともだちに ほんを かります。",
+              "ro": "Tomodachi ni hon o karimasu.",
+              "id": "Saya meminjam buku dari teman. (かります)"
+            },
+            {
+              "jp": "ここで でんしゃを おります。",
+              "ro": "Koko de densha o orimasu.",
+              "id": "Saya turun dari kereta di sini. (おります)"
+            },
+            {
+              "jp": "あついですから、シャワーを あびます。",
+              "ro": "Atsui desu kara, shawaa o abimasu.",
+              "id": "Karena panas, saya mandi. (あびます)"
+            },
+            {
+              "jp": "にほんごが できます。",
+              "ro": "Nihongo ga dekimasu.",
+              "id": "Saya bisa bahasa Jepang. (できます)"
+            },
+            {
+              "jp": "おかねが たります。",
+              "ro": "Okane ga tarimasu.",
+              "id": "Uangnya cukup. (たります)"
+            },
+            {
+              "jp": "あたらしい ふくを きます。",
+              "ro": "Atarashii fuku o kimasu.",
+              "id": "Saya memakai baju baru. (きます = memakai)"
+            }
+          ]
+        },
+        {
+          "pattern": "KK Kelompok 2",
+          "structure": "KK yang sebelum ます berakhir bunyi え (e)",
+          "explanation": "Kata kerja yang sebelum ます nya berakhiran vokal え (e) atau huruf え (e). Contoh: たべます → たべ (be), ねます → ね (ne). Kata kerja pengecualian di atas juga termasuk kelompok 2.",
+          "notes": [
+            "たべます (tabemasu) = makan → tabe",
+            "ねます (nemasu) = tidur → ne",
+            "あけます (akemasu) = membuka → ake",
+            "しめます (shimemasu) = menutup → shime",
+            "おしえます (oshiemasu) = mengajar → oshie",
+            "あげます (agemasu) = memberi → age",
+            "かけます (kakemasu) = menelepon / memasang → kake",
+            "わすれます (wasuremasu) = lupa → wasure",
+            "でかけます (dekakemasu) = pergi keluar → dekake",
+            "つかれます (tsukaremasu) = lelah → tsukare",
+            "おぼえます, みせます, いれます, だします, はじめます, かんがえます, つけます, けします"
+          ],
+          "tip": "Pembentukan bentuk て Kelompok 2 paling gampang: buang ます, lalu tambahkan て (たべます → たべて).",
+          "examples": [
+            {
+              "jp": "あさごはんを たべます。",
+              "ro": "Asagohan o tabemasu.",
+              "id": "Saya makan sarapan. (たべます)"
+            },
+            {
+              "jp": "よる じゅうじに ねます。",
+              "ro": "Yoru juuji ni nemasu.",
+              "id": "Saya tidur jam sepuluh malam. (ねます)"
+            },
+            {
+              "jp": "まどを あけます。",
+              "ro": "Mado o akemasu.",
+              "id": "Saya membuka jendela. (あけます)"
+            },
+            {
+              "jp": "ともだちに にほんごを おしえます。",
+              "ro": "Tomodachi ni nihongo o oshiemasu.",
+              "id": "Saya mengajari teman bahasa Jepang. (おしえます)"
+            }
+          ]
+        },
+        {
+          "pattern": "KK Kelompok 3 (きます)",
+          "structure": "きます (来ます) dan semua kata kerja gabungan dengan きます",
+          "explanation": "きます (datang) dan semua kata kerja yang mengandung kata kerja きます (datang). Biasanya berupa KK bentuk て + きます, yang berarti \"melakukan sesuatu lalu datang\".",
+          "notes": [
+            "もってきます (mottekimasu) = membawa (datang)",
+            "つれてきます (tsurete kimasu) = mengajak/mengantar (orang) datang",
+            "かってきます (katte kimasu) = membeli lalu datang/kembali",
+            "とってきます (totte kimasu) = mengambil lalu datang",
+            "よんできます (yonde kimasu) = memanggil lalu datang",
+            "おくってきます, かえってきます, はしってきます"
+          ],
+          "tip": "Hanya きます yang berarti datang (来ます) yang masuk Kelompok 3. Jangan tertukar dengan きます yang berarti memakai pakaian (着ます, Kelompok 2).",
+          "examples": [
+            {
+              "jp": "あした ほんを もってきます。",
+              "ro": "Ashita hon o mottekimasu.",
+              "id": "Besok saya membawa buku (datang). (もってきます)"
+            },
+            {
+              "jp": "ともだちを うちへ つれてきます。",
+              "ro": "Tomodachi o uchi e tsuretekimasu.",
+              "id": "Saya mengajak teman ke rumah. (つれてきます)"
+            },
+            {
+              "jp": "スーパーで パンを かってきます。",
+              "ro": "Suupaa de pan o kattekimasu.",
+              "id": "Saya membeli roti di supermarket lalu kembali. (かってきます)"
+            },
+            {
+              "jp": "ミラーさんは あした きます。",
+              "ro": "Miraa-san wa ashita kimasu.",
+              "id": "Miller akan datang besok. (きます)"
+            }
+          ]
+        },
+        {
+          "pattern": "KK Kelompok 3 (します)",
+          "structure": "します (melakukan) dan KB + します",
+          "explanation": "します (melakukan). Biasanya berasal dari KB yang dijadikan KK, atau KB yang memiliki arti kegiatan, seperti べんきょうします dan かいものします. Jika します dihilangkan, artinya tetap sama: べんきょうします = belajar, べんきょう = belajar. Bisa juga ditulis dengan を: べんきょうを します.",
+          "notes": [
+            "べんきょうします = belajar (べんきょう = belajar)",
+            "かいものします = berbelanja (かいもの = belanja)",
+            "そうじします = membersihkan (そうじ = bersih-bersih)",
+            "せんたくします = mencuci pakaian (せんたく = cucian)",
+            "りょうりします = memasak (りょうり = masakan)",
+            "さんぽします = berjalan-jalan (さんぽ = jalan-jalan)",
+            "でんわします = menelepon (でんわ = telepon)",
+            "れんしゅうします = berlatih (れんしゅう = latihan)",
+            "けっこんします = menikah (けっこん = pernikahan)",
+            "コピーします = mengopi (コピー = salinan)"
+          ],
+          "tip": "Rumus: KB kegiatan + します = KK. Kata benda pada pola ini bisa berdiri sendiri sebagai nama kegiatannya.",
+          "examples": [
             {
               "jp": "まいにち べんきょうします。",
               "ro": "Mainichi benkyoushimasu.",
-              "id": "Setiap hari saya belajar (します = Gol. III)."
+              "id": "Setiap hari saya belajar. (べんきょうします)"
+            },
+            {
+              "jp": "にちようびに かいものします。",
+              "ro": "Nichiyoubi ni kaimonoshimasu.",
+              "id": "Pada hari Minggu saya berbelanja. (かいものします)"
+            },
+            {
+              "jp": "まいあさ こうえんを さんぽします。",
+              "ro": "Maiasa kouen o sanposhimasu.",
+              "id": "Setiap pagi saya berjalan-jalan di taman. (さんぽします)"
+            },
+            {
+              "jp": "きょうは にほんごの べんきょうを します。",
+              "ro": "Kyou wa nihongo no benkyou o shimasu.",
+              "id": "Hari ini saya belajar bahasa Jepang. (べんきょうを します)"
             }
           ]
         },
         {
           "pattern": "Cara membentuk bentuk て",
           "structure": "KK ます → KK て",
-          "explanation": "Bentuk て adalah dasar banyak pola. Aturan: Gol. I: い／ち／り → って (かいます → かって), に／び／み → んで (のみます → のんで), き → いて (かきます → かいて), ぎ → いで (およぎます → およいで), し → して (はなします → はなして). Gol. II: buang ます lalu tambah て (たべます → たべて). Gol. III: します → して, きます → きて. Pengecualian: いきます → いって.",
+          "explanation": "Bentuk て adalah dasar banyak pola. Aturan: Kelompok 1: い／ち／り → って (かいます → かって), に／び／み → んで (のみます → のんで), き → いて (かきます → かいて), ぎ → いで (およぎます → およいで), し → して (はなします → はなして). Kelompok 2: buang ます lalu tambah て (たべます → たべて). Kelompok 3: します → して, きます → きて. Pengecualian: いきます → いって.",
           "tip": "Hafalkan lagu pola: i-chi-ri → tte, ni-bi-mi → nde, ki → ite, gi → ide, shi → shite.",
           "examples": [
             {
               "jp": "かいます → かって。のみます → のんで。",
-              "ro": "Kaimasu  katte.nomimasu  nonde.",
+              "ro": "Kaimasu → katte. nomimasu → nonde.",
               "id": "Membeli → membeli (te-form). Minum → minum (te-form)."
             },
             {
               "jp": "たべます → たべて。みます → みて。",
-              "ro": "Tabemasu  tabete.mimasu  mite.",
+              "ro": "Tabemasu → tabete. mimasu → mite.",
               "id": "Makan → makan (te-form). Melihat → melihat (te-form)."
             },
             {
               "jp": "します → して。きます → きて。",
-              "ro": "Shimasu  shite.kimasu  kite.",
+              "ro": "Shimasu → shite. kimasu → kite.",
               "id": "Melakukan → te-form. Datang → te-form."
             }
           ]
@@ -2387,7 +2587,7 @@
         {
           "pattern": "Bentuk ない",
           "structure": "KK ます → KK ない",
-          "explanation": "Bentuk ない adalah bentuk negatif biasa (tidak sopan). Gol. I: ubah bunyi い terakhir menjadi bunyi あ lalu tambah ない (かきます → かかない, のみます → のまない; khusus かいます → かわない). Gol. II: buang ます lalu tambah ない (たべます → たべない). Gol. III: します → しない, きます → こない.",
+          "explanation": "Bentuk ない adalah bentuk negatif biasa (tidak sopan). Kelompok 1: ubah bunyi い terakhir menjadi bunyi あ lalu tambah ない (かきます → かかない, のみます → のまない; khusus かいます → かわない). Kelompok 2: buang ます lalu tambah ない (たべます → たべない). Kelompok 3: します → しない, きます → こない.",
           "tip": "ない dipakai sebagai dasar untuk pola ないで ください, なければ なりません, dan なくても いいです.",
           "examples": [
             {
@@ -2531,7 +2731,7 @@
         {
           "pattern": "Bentuk kamus",
           "structure": "KK ます → KK kamus",
-          "explanation": "Bentuk kamus (じしょけい) adalah bentuk dasar kata kerja yang tertera di kamus. Gol. I: ubah bunyi い terakhir menjadi bunyi う (かきます → かく, のみます → のむ). Gol. II: buang ます, tambah る (たべます → たべる). Gol. III: します → する, きます → くる.",
+          "explanation": "Bentuk kamus (じしょけい) adalah bentuk dasar kata kerja yang tertera di kamus. Kelompok 1: ubah bunyi い terakhir menjadi bunyi う (かきます → かく, のみます → のむ). Kelompok 2: buang ます, tambah る (たべます → たべる). Kelompok 3: します → する, きます → くる.",
           "examples": [
             {
               "jp": "にほんごを はなす。",

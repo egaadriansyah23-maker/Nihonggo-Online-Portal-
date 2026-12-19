@@ -2199,121 +2199,177 @@
           "structure": "KK ます → KK て",
           "explanation": "Bentuk て adalah dasar banyak pola. Cara membentuknya berbeda tiap jenis kata kerja. Lihat tabel di bawah: cari akhiran sebelum ます, lalu ganti sesuai aturannya.",
           "tip": "Hafalkan lagu pola: i-chi-ri → tte, ni-bi-mi → nde, ki → ite, gi → ide, shi → shite.",
-          "examples": [
+          "examples": [],
+          "groups": [
             {
-              "jp": "かいます → かって。のみます → のんで。",
-              "ro": "Kaimasu → katte. nomimasu → nonde.",
-              "id": "Membeli → membeli (te-form). Minum → minum (te-form)."
-            },
-            {
-              "jp": "たべます → たべて。みます → みて。",
-              "ro": "Tabemasu → tabete. mimasu → mite.",
-              "id": "Makan → makan (te-form). Melihat → melihat (te-form)."
-            },
-            {
-              "jp": "します → して。きます → きて。",
-              "ro": "Shimasu → shite. kimasu → kite.",
-              "id": "Melakukan → te-form. Datang → te-form."
-            }
-          ],
-          "table": {
-            "columns": [
-              "Akhiran sebelum ます",
-              "Menjadi",
-              "Contoh",
-              "Romaji"
-            ],
-            "rows": [
-              [
-                "い / ち / り",
-                "って",
-                "かいます → かって",
-                "kaimasu → katte"
-              ],
-              [
-                "い / ち / り",
-                "って",
-                "まちます → まって",
-                "machimasu → matte"
-              ],
-              [
-                "い / ち / り",
-                "って",
-                "とります → とって",
-                "torimasu → totte"
-              ],
-              [
-                "に / び / み",
-                "んで",
-                "しにます → しんで",
-                "shinimasu → shinde"
-              ],
-              [
-                "に / び / み",
-                "んで",
-                "あそびます → あそんで",
-                "asobimasu → asonde"
-              ],
-              [
-                "に / び / み",
-                "んで",
-                "のみます → のんで",
-                "nomimasu → nonde"
-              ],
-              [
-                "き",
-                "いて",
-                "かきます → かいて",
-                "kakimasu → kaite"
-              ],
-              [
-                "ぎ",
-                "いで",
-                "およぎます → およいで",
-                "oyogimasu → oyoide"
-              ],
-              [
-                "し",
-                "して",
-                "はなします → はなして",
-                "hanashimasu → hanashite"
-              ],
-              [
-                "(buang ます)",
-                "て",
-                "たべます → たべて",
-                "tabemasu → tabete"
-              ],
-              [
-                "(buang ます)",
-                "て",
-                "みます → みて",
-                "mimasu → mite"
-              ],
-              [
-                "します",
-                "して",
-                "します → して",
-                "shimasu → shite"
-              ],
-              [
-                "きます",
-                "きて",
-                "きます → きて",
-                "kimasu → kite"
-              ],
-              [
-                "いきます",
-                "いって",
-                "いきます → いって",
-                "ikimasu → itte"
+              "title": "Kelompok 1",
+              "text": "Lihat akhiran sebelum ます, lalu ganti sesuai tabel. Pengecualian: いきます → いって.",
+              "table": {
+                "columns": [
+                  "Akhiran sebelum ます",
+                  "Menjadi",
+                  "Contoh",
+                  "Romaji"
+                ],
+                "rows": [
+                  [
+                    "い / ち / り",
+                    "って",
+                    "かいます → かって",
+                    "kaimasu → katte"
+                  ],
+                  [
+                    "い / ち / り",
+                    "って",
+                    "まちます → まって",
+                    "machimasu → matte"
+                  ],
+                  [
+                    "い / ち / り",
+                    "って",
+                    "とります → とって",
+                    "torimasu → totte"
+                  ],
+                  [
+                    "に / び / み",
+                    "んで",
+                    "しにます → しんで",
+                    "shinimasu → shinde"
+                  ],
+                  [
+                    "に / び / み",
+                    "んで",
+                    "あそびます → あそんで",
+                    "asobimasu → asonde"
+                  ],
+                  [
+                    "に / び / み",
+                    "んで",
+                    "のみます → のんで",
+                    "nomimasu → nonde"
+                  ],
+                  [
+                    "き",
+                    "いて",
+                    "かきます → かいて",
+                    "kakimasu → kaite"
+                  ],
+                  [
+                    "ぎ",
+                    "いで",
+                    "およぎます → およいで",
+                    "oyogimasu → oyoide"
+                  ],
+                  [
+                    "し",
+                    "して",
+                    "はなします → はなして",
+                    "hanashimasu → hanashite"
+                  ],
+                  [
+                    "いきます",
+                    "いって",
+                    "いきます → いって",
+                    "ikimasu → itte"
+                  ]
+                ]
+              },
+              "video": {
+                "title": "Lagu bentuk て (い・ち・り → って)",
+                "url": "https://youtu.be/2ARid5LeHAw?si=eJIiVu8Qaag3nQXt"
+              },
+              "examples": [
+                {
+                  "jp": "かいます → かって。のみます → のんで。",
+                  "ro": "Kaimasu → katte. nomimasu → nonde.",
+                  "id": "Membeli → membeli (te-form). Minum → minum (te-form)."
+                }
               ]
-            ]
-          },
-          "video": {
-            "title": "Lagu bentuk て (い・ち・り → って)",
-            "url": "https://youtu.be/2ARid5LeHAw?si=eJIiVu8Qaag3nQXt"
-          }
+            },
+            {
+              "title": "Kelompok 2",
+              "text": "ます dihilangkan + て.",
+              "table": {
+                "columns": [
+                  "Akhiran sebelum ます",
+                  "Menjadi",
+                  "Contoh",
+                  "Romaji"
+                ],
+                "rows": [
+                  [
+                    "(buang ます)",
+                    "て",
+                    "たべます → たべて",
+                    "tabemasu → tabete"
+                  ],
+                  [
+                    "(buang ます)",
+                    "て",
+                    "みます → みて",
+                    "mimasu → mite"
+                  ]
+                ]
+              },
+              "examples": [
+                {
+                  "jp": "まどを あけて ください。",
+                  "ro": "Mado o akete kudasai.",
+                  "id": "Tolong buka jendela."
+                },
+                {
+                  "jp": "いま テレビを みて います。",
+                  "ro": "Ima terebi o mite imasu.",
+                  "id": "Sekarang saya sedang menonton televisi."
+                },
+                {
+                  "jp": "あさごはんを たべて、がっこうへ いきます。",
+                  "ro": "Asagohan o tabete, gakkou e ikimasu.",
+                  "id": "Saya makan sarapan lalu pergi ke sekolah."
+                }
+              ]
+            },
+            {
+              "title": "Kelompok 3",
+              "parts": [
+                {
+                  "title": "きます (kimasu) → きて (kite)",
+                  "examples": [
+                    {
+                      "jp": "ここへ きて ください。",
+                      "ro": "Koko e kite kudasai.",
+                      "id": "Tolong datang ke sini."
+                    },
+                    {
+                      "jp": "にほんへ きて、にほんごを べんきょうしました。",
+                      "ro": "Nihon e kite, nihongo o benkyoushimashita.",
+                      "id": "Saya datang ke Jepang lalu belajar bahasa Jepang."
+                    }
+                  ]
+                },
+                {
+                  "title": "します (shimasu) → して (shite)",
+                  "examples": [
+                    {
+                      "jp": "ここで べんきょうして ください。",
+                      "ro": "Koko de benkyoushite kudasai.",
+                      "id": "Tolong belajar di sini."
+                    },
+                    {
+                      "jp": "いま そうじして います。",
+                      "ro": "Ima soujishite imasu.",
+                      "id": "Sekarang saya sedang membersihkan."
+                    },
+                    {
+                      "jp": "かいものして、うちへ かえります。",
+                      "ro": "Kaimonoshite, uchi e kaerimasu.",
+                      "id": "Saya berbelanja lalu pulang ke rumah."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "pattern": "KKて ください",
@@ -2683,21 +2739,155 @@
           "structure": "KK ます → KK ない",
           "explanation": "Bentuk ない adalah bentuk negatif biasa (tidak sopan). Kelompok 1: ubah bunyi い terakhir menjadi bunyi あ lalu tambah ない (かきます → かかない, のみます → のまない; khusus かいます → かわない). Kelompok 2: buang ます lalu tambah ない (たべます → たべない). Kelompok 3: します → しない, きます → こない.",
           "tip": "ない dipakai sebagai dasar untuk pola ないで ください, なければ なりません, dan なくても いいです.",
-          "examples": [
+          "examples": [],
+          "groups": [
             {
-              "jp": "ここで はしらない。",
-              "ro": "Koko de hashiranai.",
-              "id": "Saya tidak berlari di sini."
+              "title": "Kelompok 1",
+              "text": "Ubah bunyi い terakhir ます-stem menjadi bunyi あ, lalu tambah ない. Khusus かいます → かわない.",
+              "table": {
+                "columns": [
+                  "Akhiran sebelum ます",
+                  "Menjadi",
+                  "Contoh",
+                  "Romaji"
+                ],
+                "rows": [
+                  [
+                    "い",
+                    "わ",
+                    "かいます → かわない",
+                    "kaimasu → kawanai"
+                  ],
+                  [
+                    "き",
+                    "か",
+                    "かきます → かかない",
+                    "kakimasu → kakanai"
+                  ],
+                  [
+                    "ぎ",
+                    "が",
+                    "およぎます → およがない",
+                    "oyogimasu → oyoganai"
+                  ],
+                  [
+                    "し",
+                    "さ",
+                    "はなします → はなさない",
+                    "hanashimasu → hanasanai"
+                  ],
+                  [
+                    "ち",
+                    "た",
+                    "まちます → またない",
+                    "machimasu → matanai"
+                  ],
+                  [
+                    "に",
+                    "な",
+                    "しにます → しなない",
+                    "shinimasu → shinanai"
+                  ],
+                  [
+                    "び",
+                    "ば",
+                    "あそびます → あそばない",
+                    "asobimasu → asobanai"
+                  ],
+                  [
+                    "み",
+                    "ま",
+                    "のみます → のまない",
+                    "nomimasu → nomanai"
+                  ],
+                  [
+                    "り",
+                    "ら",
+                    "かえります → かえらない",
+                    "kaerimasu → kaeranai"
+                  ]
+                ]
+              },
+              "examples": [
+                {
+                  "jp": "ここで はしらない。",
+                  "ro": "Koko de hashiranai.",
+                  "id": "Saya tidak berlari di sini."
+                },
+                {
+                  "jp": "あした がっこうへ いかない。",
+                  "ro": "Ashita gakkou e ikanai.",
+                  "id": "Besok saya tidak pergi ke sekolah."
+                },
+                {
+                  "jp": "おさけを のまない。",
+                  "ro": "Osake o nomanai.",
+                  "id": "Saya tidak minum minuman keras."
+                }
+              ]
             },
             {
-              "jp": "あした がっこうへ いかない。",
-              "ro": "Ashita gakkou e ikanai.",
-              "id": "Besok saya tidak pergi ke sekolah."
+              "title": "Kelompok 2",
+              "text": "ます dihilangkan + ない.",
+              "table": {
+                "columns": [
+                  "Akhiran sebelum ます",
+                  "Menjadi",
+                  "Contoh",
+                  "Romaji"
+                ],
+                "rows": [
+                  [
+                    "(buang ます)",
+                    "ない",
+                    "たべます → たべない",
+                    "tabemasu → tabenai"
+                  ],
+                  [
+                    "(buang ます)",
+                    "ない",
+                    "みます → みない",
+                    "mimasu → minai"
+                  ]
+                ]
+              },
+              "examples": [
+                {
+                  "jp": "にくを たべない。",
+                  "ro": "Niku o tabenai.",
+                  "id": "Saya tidak makan daging."
+                },
+                {
+                  "jp": "まいあさ テレビを みない。",
+                  "ro": "Maiasa terebi o minai.",
+                  "id": "Setiap pagi saya tidak menonton televisi."
+                }
+              ]
             },
             {
-              "jp": "にくを たべない。",
-              "ro": "Niku o tabenai.",
-              "id": "Saya tidak makan daging."
+              "title": "Kelompok 3",
+              "parts": [
+                {
+                  "title": "きます (kimasu) → こない (konai)",
+                  "examples": [
+                    {
+                      "jp": "ともだちは あした こない。",
+                      "ro": "Tomodachi wa ashita konai.",
+                      "id": "Teman saya tidak datang besok."
+                    }
+                  ]
+                },
+                {
+                  "title": "します (shimasu) → しない (shinai)",
+                  "examples": [
+                    {
+                      "jp": "きょうは なにも しない。",
+                      "ro": "Kyou wa nani mo shinai.",
+                      "id": "Hari ini saya tidak melakukan apa-apa."
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -2826,21 +3016,150 @@
           "pattern": "Bentuk kamus",
           "structure": "KK ます → KK kamus",
           "explanation": "Bentuk kamus (じしょけい) adalah bentuk dasar kata kerja yang tertera di kamus. Kelompok 1: ubah bunyi い terakhir menjadi bunyi う (かきます → かく, のみます → のむ). Kelompok 2: buang ます, tambah る (たべます → たべる). Kelompok 3: します → する, きます → くる.",
-          "examples": [
+          "examples": [],
+          "groups": [
             {
-              "jp": "にほんごを はなす。",
-              "ro": "Nihongo o hanasu.",
-              "id": "Berbicara bahasa Jepang."
+              "title": "Kelompok 1",
+              "text": "Ubah bunyi い terakhir ます-stem menjadi bunyi う.",
+              "table": {
+                "columns": [
+                  "Akhiran sebelum ます",
+                  "Menjadi",
+                  "Contoh",
+                  "Romaji"
+                ],
+                "rows": [
+                  [
+                    "い",
+                    "う",
+                    "かいます → かう",
+                    "kaimasu → kau"
+                  ],
+                  [
+                    "き",
+                    "く",
+                    "かきます → かく",
+                    "kakimasu → kaku"
+                  ],
+                  [
+                    "ぎ",
+                    "ぐ",
+                    "およぎます → およぐ",
+                    "oyogimasu → oyogu"
+                  ],
+                  [
+                    "し",
+                    "す",
+                    "はなします → はなす",
+                    "hanashimasu → hanasu"
+                  ],
+                  [
+                    "ち",
+                    "つ",
+                    "まちます → まつ",
+                    "machimasu → matsu"
+                  ],
+                  [
+                    "に",
+                    "ぬ",
+                    "しにます → しぬ",
+                    "shinimasu → shinu"
+                  ],
+                  [
+                    "び",
+                    "ぶ",
+                    "あそびます → あそぶ",
+                    "asobimasu → asobu"
+                  ],
+                  [
+                    "み",
+                    "む",
+                    "のみます → のむ",
+                    "nomimasu → nomu"
+                  ],
+                  [
+                    "り",
+                    "る",
+                    "かえります → かえる",
+                    "kaerimasu → kaeru"
+                  ]
+                ]
+              },
+              "examples": [
+                {
+                  "jp": "にほんごを はなす。",
+                  "ro": "Nihongo o hanasu.",
+                  "id": "Berbicara bahasa Jepang."
+                },
+                {
+                  "jp": "まいにち ほんを よむ。",
+                  "ro": "Mainichi hon o yomu.",
+                  "id": "Membaca buku setiap hari."
+                }
+              ]
             },
             {
-              "jp": "まいにち ほんを よむ。",
-              "ro": "Mainichi hon o yomu.",
-              "id": "Membaca buku setiap hari."
+              "title": "Kelompok 2",
+              "text": "ます dihilangkan + る.",
+              "table": {
+                "columns": [
+                  "Akhiran sebelum ます",
+                  "Menjadi",
+                  "Contoh",
+                  "Romaji"
+                ],
+                "rows": [
+                  [
+                    "(buang ます)",
+                    "る",
+                    "たべます → たべる",
+                    "tabemasu → taberu"
+                  ],
+                  [
+                    "(buang ます)",
+                    "る",
+                    "みます → みる",
+                    "mimasu → miru"
+                  ]
+                ]
+              },
+              "examples": [
+                {
+                  "jp": "あさ ごはんを たべる。",
+                  "ro": "Asa gohan o taberu.",
+                  "id": "Makan nasi di pagi hari."
+                },
+                {
+                  "jp": "まいにち テレビを みる。",
+                  "ro": "Mainichi terebi o miru.",
+                  "id": "Menonton televisi setiap hari."
+                }
+              ]
             },
             {
-              "jp": "あさ ごはんを たべる。",
-              "ro": "Asa gohan o taberu.",
-              "id": "Makan nasi di pagi hari."
+              "title": "Kelompok 3",
+              "parts": [
+                {
+                  "title": "きます (kimasu) → くる (kuru)",
+                  "examples": [
+                    {
+                      "jp": "あした がっこうへ くる。",
+                      "ro": "Ashita gakkou e kuru.",
+                      "id": "Besok datang ke sekolah."
+                    }
+                  ]
+                },
+                {
+                  "title": "します (shimasu) → する (suru)",
+                  "examples": [
+                    {
+                      "jp": "まいにち べんきょうする。",
+                      "ro": "Mainichi benkyou suru.",
+                      "id": "Belajar setiap hari."
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -2947,21 +3266,132 @@
           "structure": "KK ます → KK た",
           "explanation": "Bentuk た adalah bentuk lampau biasa (tidak sopan). Cara membentuknya sama seperti bentuk て, namun diganti た atau だ: かって → かった, のんで → のんだ, いって → いった, たべて → たべた, して → した, きて → きた.",
           "tip": "Ubah て menjadi た, で menjadi だ.",
-          "examples": [
+          "examples": [],
+          "groups": [
             {
-              "jp": "きのう ともだちに あった。",
-              "ro": "Kinou tomodachi ni atta.",
-              "id": "Kemarin saya bertemu teman."
+              "title": "Kelompok 1",
+              "text": "Caranya sama seperti bentuk て: て diganti た, で diganti だ. Pengecualian: いきます → いった.",
+              "table": {
+                "columns": [
+                  "Akhiran sebelum ます",
+                  "Menjadi",
+                  "Contoh",
+                  "Romaji"
+                ],
+                "rows": [
+                  [
+                    "い / ち / り",
+                    "った",
+                    "かいます → かった",
+                    "kaimasu → katta"
+                  ],
+                  [
+                    "に / び / み",
+                    "んだ",
+                    "のみます → のんだ",
+                    "nomimasu → nonda"
+                  ],
+                  [
+                    "き",
+                    "いた",
+                    "かきます → かいた",
+                    "kakimasu → kaita"
+                  ],
+                  [
+                    "ぎ",
+                    "いだ",
+                    "およぎます → およいだ",
+                    "oyogimasu → oyoida"
+                  ],
+                  [
+                    "し",
+                    "した",
+                    "はなします → はなした",
+                    "hanashimasu → hanashita"
+                  ],
+                  [
+                    "いきます",
+                    "いった",
+                    "いきます → いった",
+                    "ikimasu → itta"
+                  ]
+                ]
+              },
+              "examples": [
+                {
+                  "jp": "きのう ともだちに あった。",
+                  "ro": "Kinou tomodachi ni atta.",
+                  "id": "Kemarin saya bertemu teman."
+                },
+                {
+                  "jp": "ゆうべ ほんを よんだ。",
+                  "ro": "Yuube hon o yonda.",
+                  "id": "Semalam saya membaca buku."
+                }
+              ]
             },
             {
-              "jp": "ゆうべ ほんを よんだ。",
-              "ro": "Yuube hon o yon da.",
-              "id": "Semalam saya membaca buku."
+              "title": "Kelompok 2",
+              "text": "ます dihilangkan + た.",
+              "table": {
+                "columns": [
+                  "Akhiran sebelum ます",
+                  "Menjadi",
+                  "Contoh",
+                  "Romaji"
+                ],
+                "rows": [
+                  [
+                    "(buang ます)",
+                    "た",
+                    "たべます → たべた",
+                    "tabemasu → tabeta"
+                  ],
+                  [
+                    "(buang ます)",
+                    "た",
+                    "みます → みた",
+                    "mimasu → mita"
+                  ]
+                ]
+              },
+              "examples": [
+                {
+                  "jp": "けさ パンを たべた。",
+                  "ro": "Kesa pan o tabeta.",
+                  "id": "Pagi tadi saya makan roti."
+                },
+                {
+                  "jp": "けさ なにも たべなかった。",
+                  "ro": "Kesa nani mo tabenakatta.",
+                  "id": "Pagi tadi saya tidak makan apa pun."
+                }
+              ]
             },
             {
-              "jp": "けさ なにも たべなかった。",
-              "ro": "Kesa nani mo tabenakatta.",
-              "id": "Pagi tadi saya tidak makan apa pun."
+              "title": "Kelompok 3",
+              "parts": [
+                {
+                  "title": "きます (kimasu) → きた (kita)",
+                  "examples": [
+                    {
+                      "jp": "さっき ともだちが きた。",
+                      "ro": "Sakki tomodachi ga kita.",
+                      "id": "Tadi teman saya datang."
+                    }
+                  ]
+                },
+                {
+                  "title": "します (shimasu) → した (shita)",
+                  "examples": [
+                    {
+                      "jp": "きのう べんきょうした。",
+                      "ro": "Kinou benkyou shita.",
+                      "id": "Kemarin saya belajar."
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -3046,21 +3476,119 @@
           "structure": "KK ます → KK biasa",
           "explanation": "Bentuk biasa (ふつうけい) adalah gaya bicara akrab kepada teman, keluarga, atau orang yang lebih muda. Bentuk positif sekarang: bentuk kamus (いく). Negatif sekarang: ない (いかない). Lampau: た (いった). Lampau negatif: なかった (いかなかった).",
           "tip": "Kata kerja sopan ～ます ↔ biasa; ます → kamus, ません → ない, ました → た, ませんでした → なかった.",
-          "examples": [
+          "examples": [],
+          "groups": [
             {
-              "jp": "あした いく。",
-              "ro": "Ashita iku.",
-              "id": "Besok pergi."
+              "title": "Kelompok 1",
+              "text": "Ikuti aturan Kelompok 1 pada bentuk kamus, ない, dan た.",
+              "table": {
+                "columns": [
+                  "Bentuk ます",
+                  "Kamus / ない",
+                  "た / なかった",
+                  "Romaji"
+                ],
+                "rows": [
+                  [
+                    "かきます",
+                    "かく / かかない",
+                    "かいた / かかなかった",
+                    "kaku / kakanai / kaita / kakanakatta"
+                  ],
+                  [
+                    "のみます",
+                    "のむ / のまない",
+                    "のんだ / のまなかった",
+                    "nomu / nomanai / nonda / nomanakatta"
+                  ],
+                  [
+                    "いきます",
+                    "いく / いかない",
+                    "いった / いかなかった",
+                    "iku / ikanai / itta / ikanakatta"
+                  ]
+                ]
+              },
+              "examples": [
+                {
+                  "jp": "あした いく。",
+                  "ro": "Ashita iku.",
+                  "id": "Besok pergi."
+                },
+                {
+                  "jp": "きのう いかなかった。",
+                  "ro": "Kinou ikanakatta.",
+                  "id": "Kemarin tidak pergi."
+                },
+                {
+                  "jp": "まいにち ほんを よむ。",
+                  "ro": "Mainichi hon o yomu.",
+                  "id": "Saya membaca buku setiap hari."
+                }
+              ]
             },
             {
-              "jp": "きのう いかなかった。",
-              "ro": "Kinou ikanakatta.",
-              "id": "Kemarin tidak pergi."
+              "title": "Kelompok 2",
+              "text": "ます dihilangkan + る / ない / た / なかった.",
+              "table": {
+                "columns": [
+                  "Bentuk ます",
+                  "Kamus / ない",
+                  "た / なかった",
+                  "Romaji"
+                ],
+                "rows": [
+                  [
+                    "たべます",
+                    "たべる / たべない",
+                    "たべた / たべなかった",
+                    "taberu / tabenai / tabeta / tabenakatta"
+                  ],
+                  [
+                    "みます",
+                    "みる / みない",
+                    "みた / みなかった",
+                    "miru / minai / mita / minakatta"
+                  ]
+                ]
+              },
+              "examples": [
+                {
+                  "jp": "まいにち さかなを たべる。",
+                  "ro": "Mainichi sakana o taberu.",
+                  "id": "Saya makan ikan setiap hari."
+                },
+                {
+                  "jp": "きのう テレビを みなかった。",
+                  "ro": "Kinou terebi o minakatta.",
+                  "id": "Kemarin saya tidak menonton televisi."
+                }
+              ]
             },
             {
-              "jp": "まいにち ほんを よむ。",
-              "ro": "Mainichi hon o yomu.",
-              "id": "Saya membaca buku setiap hari."
+              "title": "Kelompok 3",
+              "parts": [
+                {
+                  "title": "きます (kimasu) → くる / こない / きた / こなかった",
+                  "examples": [
+                    {
+                      "jp": "きのう ともだちは こなかった。",
+                      "ro": "Kinou tomodachi wa konakatta.",
+                      "id": "Kemarin teman saya tidak datang."
+                    }
+                  ]
+                },
+                {
+                  "title": "します (shimasu) → する / しない / した / しなかった",
+                  "examples": [
+                    {
+                      "jp": "まいにち べんきょうする。",
+                      "ro": "Mainichi benkyou suru.",
+                      "id": "Saya belajar setiap hari."
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },

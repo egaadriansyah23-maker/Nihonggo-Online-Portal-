@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#172554">
 <title>Latihan · Nihonggo Online Portal</title>
+<script>(function(){try{var t=localStorage.getItem("theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){document.documentElement.setAttribute("data-theme","light")}})();</script>
 <style>
 :root{font-family:Inter,"Noto Sans JP",system-ui,-apple-system,"Segoe UI",sans-serif;color:#172033;background:#f4f7fb}
 *{box-sizing:border-box}body{margin:0}
@@ -109,10 +110,70 @@ body.exam-mode .wrap{margin-top:14px}
 @media(max-width:520px){.jinfo{grid-template-columns:1fr}}
 footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px}
 @media(max-width:520px){.modes{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* ---- Tema gelap/terang + sakura ---- */
+.theme-btn{width:40px;height:40px;padding:0;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#172554;border:1px solid #dbe3f0;font-size:18px;line-height:1;box-shadow:0 4px 14px #0003;flex:none}
+.top-r{display:flex;align-items:center;gap:12px}
+.top{flex-wrap:nowrap}.top strong{flex:1;min-width:0}.top-r{flex:none}
+#sakuraCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+body.exam-mode #sakuraCanvas{display:none}
+.panel{background:rgba(255,255,255,.92)}
+html[data-theme=dark]{color-scheme:dark;color:#e5edf9;background:#0b1220}
+html[data-theme=dark] .theme-btn{background:#1e2a48;border-color:#2f3f63;color:#fde68a}
+html[data-theme=dark] .top{background:#0f1a3d}
+html[data-theme=dark] .panel{background:rgba(17,26,46,.92);border-color:#24314d;box-shadow:none}
+html[data-theme=dark] .muted{color:#9fb0c9}
+html[data-theme=dark] .secondary{background:#1e2a48;color:#9db8ff}
+html[data-theme=dark] .q u{color:#93c5fd}
+html[data-theme=dark] .opt{background:#16213a;border-color:#2f3f63;color:#e5edf9}
+html[data-theme=dark] .opt.sel{border-color:#3b82f6;background:#172a52}
+html[data-theme=dark] footer{color:#7c8ba5}
+html[data-theme=dark] h2.sec,html[data-theme=dark] label.chk{color:#cbd5e6}
+html[data-theme=dark] .mode,html[data-theme=dark] .chip{background:#16213a;border-color:#2f3f63;color:#e5edf9}
+html[data-theme=dark] .mode p,html[data-theme=dark] .chip small,html[data-theme=dark] .meta,html[data-theme=dark] .legend,html[data-theme=dark] .stat span,html[data-theme=dark] .jhead span,html[data-theme=dark] .jinfo dt,html[data-theme=dark] .jscore>div>span,html[data-theme=dark] .jbig small,html[data-theme=dark] .jticks{color:#9fb0c9}
+html[data-theme=dark] .mode.sel{border-color:#3b82f6;background:#172a52}
+html[data-theme=dark] .chip.sel{border-color:#3b82f6;background:#172a52;color:#9db8ff}
+html[data-theme=dark] .rules{background:#141d33;border-color:#24314d;color:#cbd5e6}
+html[data-theme=dark] .resume,html[data-theme=dark] .note{background:#2a2210;border-color:#6b5316;color:#fcd34d}
+html[data-theme=dark] .bar,html[data-theme=dark] .ctrack{background:#24314d}
+html[data-theme=dark] .opt b{background:#24314d;color:#cbd5e6}
+html[data-theme=dark] .opt:not(:disabled):hover{border-color:#60a5fa;background:#172a52}
+html[data-theme=dark] .opt.correct{border-color:#16a34a;background:#0f2a22}
+html[data-theme=dark] .opt.correct b{background:#16a34a;color:#fff}
+html[data-theme=dark] .opt.wrong{border-color:#dc2626;background:#2a1215}
+html[data-theme=dark] .opt.wrong b{background:#dc2626;color:#fff}
+html[data-theme=dark] .opt.picked{border-color:#3b82f6;background:#172a52}
+html[data-theme=dark] .opt.picked b{background:#2563eb;color:#fff}
+html[data-theme=dark] .fb.ok{background:#0f2a22;border-color:#1f5a47}
+html[data-theme=dark] .fb.no{background:#2a1215;border-color:#6b2128}
+html[data-theme=dark] .fb .mean,html[data-theme=dark] .jbig{color:#e5edf9}
+html[data-theme=dark] .ebar{background:#0f1a3d}
+html[data-theme=dark] .eno{background:#1e3a8a}
+html[data-theme=dark] .gn{background:#16213a;border-color:#2f3f63;color:#e5edf9}
+html[data-theme=dark] .gn.done{background:#2563eb;border-color:#2563eb;color:#fff}
+html[data-theme=dark] .gn.flag{border-color:#f59e0b}
+html[data-theme=dark] .gn.cur{outline-color:#93c5fd}
+html[data-theme=dark] .legend i{border-color:#2f3f63}
+html[data-theme=dark] .legend .d{background:#2563eb;border-color:#2563eb}
+html[data-theme=dark] .legend .f{border-color:#f59e0b}
+html[data-theme=dark] .modal .box{background:#111a2e;color:#e5edf9}
+html[data-theme=dark] .modal p{color:#cbd5e6}
+html[data-theme=dark] .verdict.ok,html[data-theme=dark] .jlvl.ok{background:#0f2a22;color:#86efac}
+html[data-theme=dark] .verdict.no,html[data-theme=dark] .jlvl.no{background:#2a1215;color:#fca5a5}
+html[data-theme=dark] .stat,html[data-theme=dark] .chart{background:#141d33;border-color:#24314d}
+html[data-theme=dark] .wr,html[data-theme=dark] .jhead{border-color:#24314d}
+html[data-theme=dark] .wr .you{color:#f87171}
+html[data-theme=dark] .wr .right{color:#4ade80}
+html[data-theme=dark] .ctrack em,html[data-theme=dark] .jtrack em{background:#e5edf9}
+html[data-theme=dark] .jcard{background:#111a2e;border-color:#24314d}
+html[data-theme=dark] .jph{border-color:#2f3f63}
+html[data-theme=dark] .jini{background:#1e2a48;color:#9db8ff}
+html[data-theme=dark] .jtrack b{background:#e5edf9;border-color:#111a2e}
 </style>
 </head>
 <body>
-<header class="top"><strong>日本語 · Nihonggo Online Portal</strong><a id="backTop" href="index.html">← Menu</a></header>
+<canvas id="sakuraCanvas" aria-hidden="true"></canvas>
+<header class="top"><strong>日本語 · Nihonggo Online Portal</strong><span class="top-r"><a id="backTop" href="index.html">← Menu</a><button id="themeBtn" type="button" class="theme-btn" aria-label="Ganti tema">🌙</button></span></header>
 <main class="wrap">
 
 <section class="panel" id="loading"><div class="muted">Memuat soal…</div></section>
@@ -735,6 +796,90 @@ window.dispatchEvent(new Event("cloud-ready"));
   });
   document.addEventListener("click", tryPlay, { once: true });
   window.musikView = id => { window.musikActive = id !== "result"; if (window.musikActive) tryPlay(); else bgm.pause(); };
+})();
+</script>
+<script>
+(function(){
+  const root = document.documentElement, btn = document.getElementById("themeBtn");
+  if (!btn) return;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  function apply(t){
+    root.setAttribute("data-theme", t);
+    btn.textContent = t === "dark" ? "☀️" : "🌙";
+    btn.setAttribute("aria-label", t === "dark" ? "Ganti ke tema terang" : "Ganti ke tema gelap");
+    if (meta) meta.setAttribute("content", t === "dark" ? "#0b1220" : "#172554");
+  }
+  apply(root.getAttribute("data-theme") === "dark" ? "dark" : "light");
+  btn.addEventListener("click", () => {
+    const t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    apply(t);
+    try { localStorage.setItem("theme", t); } catch (e) {}
+  });
+})();
+</script>
+<script>
+// Bunga sakura berjatuhan (lapisan paling belakang)
+(function(){
+  const cv = document.getElementById("sakuraCanvas");
+  if (!cv || !cv.getContext) return;
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) { cv.style.display = "none"; return; }
+  const ctx = cv.getContext("2d");
+  const COLORS = ["#f9a8c0", "#ffb7c5", "#fbcfe8", "#f472b6", "#ffc9d9"];
+  let W = 0, H = 0, petals = [], raf = 0, last = 0, rt = 0;
+  function make(init) {
+    const s = 5 + Math.random() * 7;
+    return {
+      x: Math.random() * W, y: init ? Math.random() * H : -20 - Math.random() * 40,
+      s, vy: 22 + Math.random() * 32, vx: -6 + Math.random() * 14,
+      sway: 14 + Math.random() * 26, sf: 0.6 + Math.random() * 1.0, ph: Math.random() * 6.28,
+      rot: Math.random() * 6.28, vr: -0.9 + Math.random() * 1.8,
+      fl: 1.2 + Math.random() * 1.6, a: 0.55 + Math.random() * 0.35,
+      c: COLORS[(Math.random() * COLORS.length) | 0], t: Math.random() * 100
+    };
+  }
+  function size() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.round(Math.min(55, Math.max(16, W / 30)));
+    while (petals.length < n) petals.push(make(true));
+    petals.length = n;
+  }
+  function draw(p) {
+    const s = p.s, f = 0.35 + 0.65 * Math.abs(Math.cos(p.t * p.fl));
+    ctx.save();
+    ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.scale(f, 1);
+    ctx.globalAlpha = p.a; ctx.fillStyle = p.c;
+    ctx.beginPath();
+    ctx.moveTo(0, s * 0.75);
+    ctx.bezierCurveTo(-s * 1.0, s * 0.95, -s * 0.85, -s * 0.8, 0, -s);
+    ctx.bezierCurveTo(s * 0.85, -s * 0.8, s * 1.0, s * 0.95, 0, s * 0.75);
+    ctx.fill();
+    ctx.restore();
+  }
+  function frame(now) {
+    raf = requestAnimationFrame(frame);
+    const dt = Math.min(0.05, (now - (last || now)) / 1000); last = now;
+    ctx.clearRect(0, 0, W, H);
+    if (document.body.classList.contains("exam-mode")) return;
+    for (const p of petals) {
+      p.t += dt;
+      p.y += p.vy * dt;
+      p.x += (p.vx + Math.sin(p.t * p.sf + p.ph) * p.sway) * dt;
+      p.rot += p.vr * dt;
+      if (p.y > H + 24 || p.x < -40 || p.x > W + 40) Object.assign(p, make(false), { x: Math.random() * W });
+      draw(p);
+    }
+  }
+  function start() { if (!raf) { last = 0; raf = requestAnimationFrame(frame); } }
+  function stop() { if (raf) { cancelAnimationFrame(raf); raf = 0; } }
+  size(); start();
+  document.addEventListener("visibilitychange", () => document.hidden ? stop() : start());
+  window.addEventListener("resize", () => {
+    clearTimeout(rt);
+    rt = setTimeout(() => { if (window.innerWidth !== W || Math.abs(window.innerHeight - H) > 150) size(); }, 150);
+  });
 })();
 </script>
 </body>

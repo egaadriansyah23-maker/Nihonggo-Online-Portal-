@@ -59,6 +59,45 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:25px}
 .prank-tier{font-size:24px;font-weight:800}
 .pbar{height:10px;background:#e5eaf2;border-radius:99px;overflow:hidden;margin:10px 0 6px}
 .pbar i{display:block;height:100%;background:#2563eb}
+
+/* ---- Materi Minna no Nihongo ---- */
+.mn-legend{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.mn-chip{display:inline-flex;align-items:center;gap:6px;background:#eff6ff;color:#1e3a8a;border:1px solid #dbeafe;border-radius:12px;padding:7px 11px;font-size:13px;line-height:1.4}
+.mn-chip b{background:#2563eb;color:#fff;border-radius:8px;padding:2px 8px;font-size:12px;letter-spacing:.03em}
+.mn-sec{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:16px;margin:22px 0 10px}
+.mn-bab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:10px}
+.mn-bab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:76px;padding:10px 6px;border-radius:14px;border:1px solid #dbe3f0;background:linear-gradient(160deg,#fff,#f4f7ff);color:#172033;font:inherit;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.mn-bab b{font-size:22px;line-height:1;color:#4f46e5}.mn-bab small{font-size:10px;color:#64748b;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.mn-bab:hover{transform:translateY(-2px);box-shadow:0 8px 18px #4f46e522}
+.mn-bab:focus-visible,.mn-read:focus-visible,.mn-readall:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}
+.mn-bab.soon{cursor:not-allowed;background:#f8fafc;border-style:dashed;opacity:.75}.mn-bab.soon b{color:#94a3b8}.mn-bab.soon:hover{transform:none;box-shadow:none}
+.mn-nav{position:sticky;top:0;z-index:5;display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#fff;border:1px solid #e5eaf2;border-radius:14px;padding:10px;margin:14px 0;box-shadow:0 6px 18px #17255410}
+.mn-nav select{flex:1;min-width:150px;font:inherit;font-weight:700;padding:11px 12px;border-radius:12px;border:1px solid #cbd5e1;background:#fff;color:#172033}
+.mn-nav button:disabled,.mn-bottom button:disabled{opacity:.45;cursor:not-allowed}
+.mn-card{border:1px solid #e5eaf2;border-radius:18px;padding:18px;margin:16px 0;background:#fff;box-shadow:0 6px 20px #1725540a}
+.mn-card-head{display:flex;gap:12px;align-items:flex-start}
+.mn-num{flex:none;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#4f46e5;color:#fff;font-weight:800}
+.mn-card-head h3{margin:3px 0 0;font-size:19px;line-height:1.35;word-break:break-word}
+.mn-formula{margin:14px 0 10px;padding:12px 14px;border-radius:12px;background:#f1f5ff;border-left:5px solid #4f46e5}
+.mn-formula small{display:block;color:#64748b;font-weight:800;font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.mn-formula code{font-family:"Noto Sans JP",system-ui,sans-serif;font-size:17px;font-weight:700;color:#1e3a8a;word-break:break-word}
+.mn-exp{margin:8px 0;line-height:1.75;color:#273449}
+.mn-notes{margin:8px 0;padding-left:20px;line-height:1.7;color:#273449}
+.mn-tip,.mn-warn{margin:10px 0;padding:11px 13px;border-radius:12px;line-height:1.65;font-size:14px}
+.mn-tip{background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46}.mn-warn{background:#fffbeb;border:1px solid #fde68a;color:#92400e}
+.mn-ex-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
+.mn-ex{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mn-ex li{position:relative;display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;padding:12px 14px;border:1px solid #e5eaf2;border-radius:14px;background:#fafcff}
+.mn-ex li.playing{border-color:#2563eb;background:#eff6ff}
+.mn-jp{grid-column:1;font-size:20px;font-weight:700;line-height:1.5;color:#172033;font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif}
+.mn-ro{grid-column:1;font-size:14px;color:#4f46e5;font-style:italic;line-height:1.5}
+.mn-id{grid-column:1;font-size:14px;color:#475569;line-height:1.5}
+.mn-read{grid-column:2;grid-row:1/4;align-self:center;white-space:nowrap;background:#2563eb;color:#fff;padding:10px 14px;font-size:13px}
+.mn-readall{background:#eaf0ff;color:#1d4ed8;padding:8px 13px;font-size:13px}
+.mn-read.on,.mn-readall.on{background:#dc2626;color:#fff}
+.mn-bottom{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}
+.mn-toast{position:fixed;left:50%;bottom:70px;transform:translateX(-50%);background:#172554;color:#fff;padding:11px 16px;border-radius:12px;font-size:13px;z-index:60;max-width:90vw;box-shadow:0 8px 24px #0004}
+@media(max-width:520px){.mn-ex li{grid-template-columns:1fr}.mn-read{grid-column:1;grid-row:auto;justify-self:start;margin-top:6px}.mn-jp{font-size:19px}.mn-card{padding:15px}.mn-bab-grid{grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px}}
 </style>
 </head>
 <body>
@@ -118,10 +157,37 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:25px}
 <section class="panel hidden" id="materialsPanel">
   <div class="row"><div><h2>Materi N5–N4</h2><div class="muted">Pilih sumber belajar bahasa Jepang.</div></div><button class="secondary back-level">← Kembali</button></div>
   <div class="menu-grid">
-    <article class="menu-card disabled" style="--accent:#4f46e5"><div class="jp">みんなの日本語</div><h3>MINNA NO NIHONGO</h3><p>Materi pembelajaran bahasa Jepang</p><span class="coming">SEGERA HADIR</span></article>
+    <button class="menu-card menu-choice" data-view="mnMateri" style="--accent:#4f46e5"><div class="jp">みんなの日本語</div><h3>MINNA NO NIHONGO</h3><p>Tata bahasa (bunpou) Bab 1–25 lengkap dengan contoh dan suara</p><span class="start">Buka Materi</span></button>
     <article class="menu-card disabled" style="--accent:#059669"><div class="jp">いろどり</div><h3>IRODORI</h3><p>Bahasa Jepang untuk kehidupan sehari-hari</p><span class="coming">SEGERA HADIR</span></article>
     <article class="menu-card disabled wide" style="--accent:#d97706"><div class="jp">みどりの日本語</div><h3>MIDORI NO NIHONGO</h3><p>Sumber materi pembelajaran bahasa Jepang</p><span class="coming">SEGERA HADIR</span></article>
   </div>
+</section>
+<section class="panel hidden" id="mnMateriPanel">
+  <div class="row"><div><h2>Minna no Nihonggo · Materi</h2><div class="muted">Pilih bab untuk belajar tata bahasa (bunpou). Bab 26–50 segera hadir.</div></div><button class="secondary back-level">← Kembali</button></div>
+  <div class="mn-legend" aria-label="Singkatan yang dipakai">
+    <span class="mn-chip"><b>KB</b> Kata Benda</span>
+    <span class="mn-chip"><b>KS</b> Kata Sifat (KS-i · KS-na)</span>
+    <span class="mn-chip"><b>KK</b> Kata Kerja</span>
+  </div>
+  <h3 class="mn-sec">Bab 1–25 <span class="pill">Tersedia</span></h3>
+  <div class="mn-bab-grid" id="mnBabOpen"></div>
+  <h3 class="mn-sec">Bab 26–50 <span class="coming">SEGERA HADIR</span></h3>
+  <div class="mn-bab-grid" id="mnBabSoon"></div>
+</section>
+<section class="panel hidden" id="mnBunpouPanel">
+  <div class="row"><div><span class="pill" id="mnBabPill">Bab</span><h2 id="mnBabTitle" style="margin-top:8px">Memuat…</h2><div class="muted" id="mnBabSource"></div></div><button class="secondary back-level">← Daftar Bab</button></div>
+  <div class="mn-nav">
+    <button class="secondary" id="mnPrev" type="button">← Sebelumnya</button>
+    <select id="mnSelect" aria-label="Pilih bab"></select>
+    <button class="secondary" id="mnNext" type="button">Berikutnya →</button>
+  </div>
+  <div class="mn-legend">
+    <span class="mn-chip"><b>KB</b> Kata Benda</span>
+    <span class="mn-chip"><b>KS</b> Kata Sifat (KS-i · KS-na)</span>
+    <span class="mn-chip"><b>KK</b> Kata Kerja</span>
+  </div>
+  <div id="mnBunpouBody"><div class="muted">Memuat materi…</div></div>
+  <div class="mn-bottom"><button class="secondary" id="mnPrev2" type="button">← Sebelumnya</button><button class="primary" id="mnNext2" type="button">Berikutnya →</button></div>
 </section>
 <section class="panel hidden" id="questionsPanel">
   <div class="row"><div><h2>Latihan Soal N5–N4</h2><div class="muted">Pilih jenis latihan yang ingin dikerjakan.</div></div><button class="secondary back-level">← Kembali</button></div>
@@ -277,7 +343,7 @@ onAuthStateChanged(auth, async user => {
   }
 });
 
-const viewIds = ["coursePanel", "levelPanel", "materialsPanel", "questionsPanel", "kanjiPanel", "kotobaPanel", "mnPanel"];
+const viewIds = ["coursePanel", "levelPanel", "materialsPanel", "questionsPanel", "kanjiPanel", "kotobaPanel", "mnPanel", "mnMateriPanel", "mnBunpouPanel"];
 // Panel induk, dipakai tombol "Kembali" pada menu bertingkat.
 const parentOf = {
   levelPanel: "coursePanel",
@@ -285,7 +351,9 @@ const parentOf = {
   questionsPanel: "levelPanel",
   kanjiPanel: "questionsPanel",
   kotobaPanel: "questionsPanel",
-  mnPanel: "kotobaPanel"
+  mnPanel: "kotobaPanel",
+  mnMateriPanel: "materialsPanel",
+  mnBunpouPanel: "mnMateriPanel"
 };
 function showPortalView(id) {
   viewIds.forEach(viewId => $(viewId).classList.toggle("hidden", viewId !== id));
@@ -294,6 +362,8 @@ function showPortalView(id) {
   document.querySelectorAll(".home-only").forEach(el => el.classList.toggle("hidden", !home));
   // Simpan posisi menu agar tombol back browser dari latihan.html kembali ke menu yang sama.
   try { history.replaceState(null, "", id === "coursePanel" ? location.pathname + location.search : "#" + id); } catch (e) {}
+  if (id === "mnBunpouPanel") ensureBunpou();
+  else if (window.speechSynthesis) speechSynthesis.cancel();
 }
 function currentView() {
   return viewIds.find(viewId => !$(viewId).classList.contains("hidden")) || "coursePanel";
@@ -303,7 +373,7 @@ function restoreView() {
   showPortalView(viewIds.includes(id) ? id : "coursePanel");
 }
 document.querySelector('[data-level="n5n4"]').addEventListener("click", () => showPortalView("levelPanel"));
-const viewByChoice = { materials: "materialsPanel", questions: "questionsPanel", kanjiPanel: "kanjiPanel", kotobaPanel: "kotobaPanel", mn: "mnPanel" };
+const viewByChoice = { materials: "materialsPanel", questions: "questionsPanel", kanjiPanel: "kanjiPanel", kotobaPanel: "kotobaPanel", mn: "mnPanel", mnMateri: "mnMateriPanel" };
 document.querySelectorAll(".menu-choice").forEach(button => {
   button.addEventListener("click", () => {
     const target = viewByChoice[button.dataset.view];
@@ -314,6 +384,158 @@ document.querySelectorAll(".back-level").forEach(button => button.addEventListen
   showPortalView(parentOf[currentView()] || "coursePanel");
 }));
 
+
+
+// ---- Materi Minna no Nihongo: Bunpou Bab 1–25 ----
+const MN_JSON = "data/bunpou-minna1-bab1-25.json";
+const MN_JSON_ALT = "bunpou-minna1-bab1-25.json";
+const MN_TOTAL = 50, MN_READY = 25;
+let mnData = null, mnLoading = null, mnCurrent = null;
+
+(function buildBabGrid() {
+  const open = $("mnBabOpen"), soon = $("mnBabSoon"), sel = $("mnSelect");
+  for (let n = 1; n <= MN_TOTAL; n++) {
+    const ready = n <= MN_READY;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "mn-bab" + (ready ? "" : " soon");
+    b.innerHTML = ready ? `<b>${n}</b><small>Bab</small>` : `<b>${n}</b><small>Segera hadir</small>`;
+    if (ready) b.addEventListener("click", () => openBab(n));
+    else { b.disabled = true; b.setAttribute("aria-label", "Bab " + n + " segera hadir"); }
+    (ready ? open : soon).appendChild(b);
+    const o = document.createElement("option");
+    o.value = n; o.textContent = ready ? "Bab " + n : "Bab " + n + " — segera hadir";
+    o.disabled = !ready;
+    sel.appendChild(o);
+  }
+})();
+
+function loadMnData() {
+  if (mnData) return Promise.resolve(mnData);
+  if (!mnLoading) mnLoading = fetch(MN_JSON).then(r => {
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    return r;
+  }).catch(() => fetch(MN_JSON_ALT).then(r => {
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    return r;
+  })).then(r => r.json()).then(d => (mnData = d)).catch(e => { mnLoading = null; throw e; });
+  return mnLoading;
+}
+function openBab(n) {
+  try { sessionStorage.setItem("mnBab", String(n)); } catch (e) {}
+  showPortalView("mnBunpouPanel");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+function ensureBunpou() {
+  let n = 0;
+  try { n = parseInt(sessionStorage.getItem("mnBab"), 10); } catch (e) {}
+  if (!(n >= 1 && n <= MN_READY)) { showPortalView("mnMateriPanel"); return; }
+  renderBab(n);
+}
+async function renderBab(n) {
+  const body = $("mnBunpouBody");
+  mnCurrent = n;
+  $("mnSelect").value = n;
+  [["mnPrev", n > 1], ["mnPrev2", n > 1]].forEach(([id, ok]) => $(id).disabled = !ok);
+  const last = n >= MN_READY;
+  [$("mnNext"), $("mnNext2")].forEach(b => { b.disabled = last; b.textContent = last ? "Bab 26 segera hadir" : "Berikutnya →"; });
+  $("mnBabPill").textContent = "Bab " + n + " dari " + MN_TOTAL;
+  $("mnBabTitle").textContent = "Memuat…";
+  body.innerHTML = '<div class="muted">Memuat materi…</div>';
+  let data;
+  try { data = await loadMnData(); }
+  catch (e) {
+    console.error(e);
+    $("mnBabTitle").textContent = "Materi belum bisa dimuat";
+    body.innerHTML = '<div class="mn-warn">File <b>' + escHtml(MN_JSON) + '</b> tidak ditemukan. Letakkan file itu di folder data (sejajar dengan index.html), lalu muat ulang halaman. Jika membuka lewat file:// di peramban, jalankan lewat server atau GitHub Pages.</div>';
+    return;
+  }
+  if (mnCurrent !== n) return;
+  const lesson = data.lessons.find(l => l.chapter === n);
+  if (!lesson) { body.innerHTML = '<div class="muted">Bab ini belum tersedia.</div>'; return; }
+  $("mnBabTitle").textContent = "Bab " + n + " · " + lesson.title;
+  $("mnBabSource").textContent = lesson.bunpou.length + " pola tata bahasa" + (lesson.source_pages ? " · Referensi: " + lesson.source_pages : "");
+  body.innerHTML = lesson.bunpou.map((b, i) => `
+    <article class="mn-card">
+      <div class="mn-card-head"><span class="mn-num">${i + 1}</span><h3>${escHtml(b.pattern)}</h3></div>
+      ${b.structure ? `<div class="mn-formula"><small>Rumus kalimat</small><code>${escHtml(b.structure)}</code></div>` : ""}
+      <p class="mn-exp">${escHtml(b.explanation)}</p>
+      ${b.notes && b.notes.length ? `<ul class="mn-notes">${b.notes.map(x => `<li>${escHtml(x)}</li>`).join("")}</ul>` : ""}
+      ${b.tip ? `<div class="mn-tip"><b>💡 Tips:</b> ${escHtml(b.tip)}</div>` : ""}
+      ${b.mistake ? `<div class="mn-warn"><b>⚠️ Hati-hati:</b> ${escHtml(b.mistake)}</div>` : ""}
+      <div class="mn-ex-head"><b>Contoh kalimat</b><button type="button" class="mn-readall" data-pat="${i}">🔊 Baca semua</button></div>
+      <ol class="mn-ex">${b.examples.map(e => `
+        <li><div class="mn-jp" lang="ja">${escHtml(e.jp)}</div><div class="mn-ro">${escHtml(e.ro)}</div><div class="mn-id">${escHtml(e.id)}</div>
+        <button type="button" class="mn-read" data-t="${escHtml(e.jp)}" aria-label="Baca kalimat: ${escHtml(e.jp)}">🔊 Read Text</button></li>`).join("")}</ol>
+    </article>`).join("");
+}
+$("mnPrev").addEventListener("click", () => mnCurrent > 1 && openBab(mnCurrent - 1));
+$("mnPrev2").addEventListener("click", () => { mnCurrent > 1 && openBab(mnCurrent - 1); });
+$("mnNext").addEventListener("click", () => mnCurrent < MN_READY && openBab(mnCurrent + 1));
+$("mnNext2").addEventListener("click", () => { mnCurrent < MN_READY && openBab(mnCurrent + 1); });
+$("mnSelect").addEventListener("change", e => {
+  const n = parseInt(e.target.value, 10);
+  if (n >= 1 && n <= MN_READY) openBab(n); else e.target.value = mnCurrent;
+});
+
+// ---- Text-to-speech bahasa Jepang (tombol Read Text) ----
+let jaVoice = null, mnPlayBtn = null, mnQueueToken = 0, mnToastTimer = null;
+function pickJaVoice() {
+  if (!window.speechSynthesis) return;
+  const vs = speechSynthesis.getVoices();
+  jaVoice = vs.find(v => /^ja[-_]JP$/i.test(v.lang)) || vs.find(v => /^ja/i.test(v.lang)) || null;
+}
+if (window.speechSynthesis) { pickJaVoice(); speechSynthesis.addEventListener("voiceschanged", pickJaVoice); }
+function mnToast(msg) {
+  let t = document.getElementById("mnToast");
+  if (!t) { t = document.createElement("div"); t.id = "mnToast"; t.className = "mn-toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+  t.textContent = msg; t.classList.remove("hidden");
+  clearTimeout(mnToastTimer); mnToastTimer = setTimeout(() => t.classList.add("hidden"), 3500);
+}
+function stopSpeech() {
+  mnQueueToken++;
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  document.querySelectorAll(".mn-read.on,.mn-readall.on").forEach(b => { b.classList.remove("on"); b.textContent = b.classList.contains("mn-readall") ? "🔊 Baca semua" : "🔊 Read Text"; });
+  document.querySelectorAll(".mn-ex li.playing").forEach(li => li.classList.remove("playing"));
+  mnPlayBtn = null;
+}
+function speakOne(text, li) {
+  return new Promise(resolve => {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "ja-JP"; u.rate = 0.85;
+    if (jaVoice) u.voice = jaVoice;
+    u.onstart = () => li && li.classList.add("playing");
+    u.onend = u.onerror = () => { li && li.classList.remove("playing"); resolve(); };
+    speechSynthesis.speak(u);
+  });
+}
+function speechReady() {
+  if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { mnToast("Peramban ini belum mendukung suara. Coba Chrome, Edge, atau Safari."); return false; }
+  pickJaVoice();
+  if (!jaVoice && speechSynthesis.getVoices().length) mnToast("Suara bahasa Jepang belum terpasang di perangkat ini, jadi pelafalan mungkin kurang tepat.");
+  return true;
+}
+document.getElementById("mnBunpouBody").addEventListener("click", async ev => {
+  const one = ev.target.closest(".mn-read"), all = ev.target.closest(".mn-readall");
+  if (!one && !all) return;
+  const btn = one || all;
+  if (btn.classList.contains("on")) { stopSpeech(); return; }
+  if (!speechReady()) return;
+  stopSpeech();
+  const token = mnQueueToken;
+  btn.classList.add("on"); btn.textContent = "⏹ Berhenti"; mnPlayBtn = btn;
+  if (one) {
+    await speakOne(one.dataset.t, one.closest("li"));
+  } else {
+    const items = [...btn.closest(".mn-card").querySelectorAll(".mn-ex li")];
+    for (const li of items) {
+      if (token !== mnQueueToken) return;
+      await speakOne(li.querySelector(".mn-read").dataset.t, li);
+    }
+  }
+  if (token === mnQueueToken) stopSpeech();
+});
+window.addEventListener("pagehide", stopSpeech);
 
 // ---- Profil, rank, dan riwayat di beranda ----
 const TIERS_RANK = ["Genin","Chunin","Jonin","ANBU","Kage"];

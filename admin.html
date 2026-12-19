@@ -132,6 +132,18 @@ html[data-theme=dark] .theme-btn{background:#1e2a48;border-color:#2f3f63;color:#
       <div id="cmEmpty" class="empty hidden">Belum ada tantangan clan.</div>
     </section>
     <section class="panel">
+      <h2>Bersihkan email lama</h2>
+      <p class="muted">Menghapus field email dari hasil turnamen dan clan yang tersimpan sebelum perubahan privasi. Data lain tidak disentuh dan aman dijalankan berulang.</p>
+      <div class="row"><button id="cleanBtn" class="secondary">Hapus email dari hasil lama</button><span id="cleanMsg" class="muted"></span></div>
+    </section>
+    <section class="panel">
+      <h2>Hapus data</h2>
+      <p class="muted">Room turnamen yang sudah selesai atau tidak jadi bisa dihapus lewat tombol <b>Hapus</b> di daftar room (data gabung, hasil, progres, dan pilihan team room itu ikut terhapus). Room yang sudah selesai tapi poinnya belum diterapkan tidak bisa dihapus.</p>
+      <div class="row"><button id="roomBulkBtn" class="secondary">Hapus semua room yang sudah selesai</button><span id="roomMsg" class="muted"></span></div>
+      <p class="muted" style="margin-top:16px">Riwayat latihan &amp; ujian semua peserta. Progres terakhir, rank, dan hasil turnamen tidak ikut terhapus.</p>
+      <div class="row"><button id="histBtn" class="secondary">Hapus semua riwayat latihan &amp; ujian</button><span id="histMsg" class="muted"></span></div>
+    </section>
+    <section class="panel">
       <h2>Rank per kuartal</h2>
       <p class="muted">Urut dari tingkat tertinggi, lalu poin, lalu jumlah simulasi lulus. Periode 3 bulan. Hanya simulasi ujian yang dihitung.</p>
       <div class="row"><label style="font-size:13px;font-weight:700;color:#4b5568">Kuartal <input id="rankMonth" placeholder="2026-Q4" style="padding:9px;border:1px solid var(--line);border-radius:10px"></label><button id="rankLoad" class="secondary">Tampilkan</button></div>
@@ -156,7 +168,7 @@ html[data-theme=dark] .theme-btn{background:#1e2a48;border-color:#2f3f63;color:#
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
 import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
-import { getFirestore, doc, getDoc, setDoc, updateDoc, collection, getDocs, addDoc, query, where, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+import { getFirestore, doc, getDoc, setDoc, updateDoc, collection, getDocs, addDoc, query, where, serverTimestamp, deleteField, deleteDoc, writeBatch } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyDruw4KDXPsVOfgKycSNhgruRWD4DB-lew",
@@ -391,12 +403,14 @@ async function renderTournaments() {
     const st = now < t.startAtMs ? "Lobi" : now <= t.endAtMs ? "Berlangsung" : "Selesai";
     const sets = (t.sets || []).map(x => x.deckTitle + " " + x.ids.length).join(" · ");
     const canApply = now > t.endAtMs && !t.settled;
+    const canDel = t.settled || now < t.startAtMs || (now > t.endAtMs && (info[t.id]?.entries ?? 0) === 0);
     return `<tr><td><strong>${safe(t.title)}</strong><div class="muted">${safe(sets)}</div></td>
       <td>${t.totalQuestions}</td><td>${safe(new Date(t.startAtMs).toLocaleString("id-ID"))}</td>
       <td><span class="pill ${st === "Selesai" ? "green" : "orange"}">${st}</span></td>
       <td>${info[t.id]?.joins ?? 0}</td><td>${info[t.id]?.entries ?? 0}</td>
       <td><button class="secondary" data-lb="${safe(t.id)}">Leaderboard</button> <button class="secondary" data-prog="${safe(t.id)}">Progres</button>
-        ${t.settled ? ' <span class="pill green">Sudah diterapkan</span>' : canApply ? ` <button data-apply="${safe(t.id)}">Terapkan poin & bonus</button>` : ""}</td></tr>`;
+        ${t.settled ? ' <span class="pill green">Sudah diterapkan</span>' : canApply ? ` <button data-apply="${safe(t.id)}">Terapkan poin & bonus</button>` : ""}
+        ${canDel ? ` <button class="secondary" data-del="${safe(t.id)}">Hapus</button>` : ""}</td></tr>`;
   }).join("");
   $("tEmpty").classList.toggle("hidden", tournamentsCache.length !== 0);
 }
@@ -529,10 +543,107 @@ $("cmRows").addEventListener("click", e => {
   if (b) showProgress({ progCol: "clanMatchProgress", joinCol: "clanMatchJoins", id: b.dataset.cprog, title: b.dataset.title });
 });
 $("tCreate").addEventListener("click", createTournament);
+async function cleanEmailsFromEntries() {
+  const btn = $("cleanBtn"), msg = $("cleanMsg");
+  if (!confirm("Hapus field email dari semua hasil turnamen dan clan yang lama? Tindakan ini tidak bisa dibatalkan.")) return;
+  btn.disabled = true; msg.textContent = "Memindai…";
+  let scanned = 0, cleaned = 0, failed = 0;
+  try {
+    for (const col of ["tournamentEntries", "clanMatchEntries"]) {
+      const snap = await getDocs(collection(db, col));
+      for (const d of snap.docs) {
+        scanned++;
+        if (!("email" in d.data())) continue;
+        try { await updateDoc(d.ref, { email: deleteField() }); cleaned++; }
+        catch (e) { failed++; console.error("Gagal membersihkan", col, d.id, e); }
+        msg.textContent = "Memproses… " + cleaned + " dibersihkan";
+      }
+    }
+    msg.textContent = "Selesai: " + scanned + " dokumen diperiksa, " + cleaned + " dibersihkan" + (failed ? ", " + failed + " gagal (lihat console)" : "") + ".";
+  } catch (e) { console.error(e); msg.textContent = "Gagal (" + (e.code || e.message) + ")."; }
+  finally { btn.disabled = false; }
+}
+$("cleanBtn").addEventListener("click", cleanEmailsFromEntries);
+
+/* ---------- hapus data ---------- */
+async function deleteInBatches(refs) {
+  for (let i = 0; i < refs.length; i += 400) {
+    const b = writeBatch(db);
+    refs.slice(i, i + 400).forEach(r => b.delete(r));
+    await b.commit();
+  }
+  return refs.length;
+}
+// alasan room tidak boleh dihapus ("" = boleh), dicek ulang ke server
+async function roomBlockReason(t) {
+  if (t.settled) return "";
+  const now = Date.now();
+  if (now < t.startAtMs) return "";
+  if (now <= t.endAtMs) return "Room sedang berlangsung.";
+  const e = await getDocs(query(collection(db, "tournamentEntries"), where("tid", "==", t.id)));
+  return e.size ? "Ada hasil peserta yang poinnya belum diterapkan." : "";
+}
+async function deleteRoomData(tid) {
+  let n = 0;
+  for (const col of ["tournamentJoins", "tournamentEntries", "tournamentProgress", "tournamentTeams"]) {
+    const snap = await getDocs(query(collection(db, col), where("tid", "==", tid)));
+    n += await deleteInBatches(snap.docs.map(d => d.ref));
+  }
+  await deleteDoc(doc(db, "tournaments", tid));
+  return n;
+}
+async function deleteRoom(tid) {
+  const t = tournamentsCache.find(x => x.id === tid); if (!t) return;
+  const msg = $("tMsg");
+  if (!confirm('Hapus room "' + t.title + '" beserta data gabung, hasil, progres, dan pilihan team-nya? Tindakan ini tidak bisa dibatalkan.')) return;
+  msg.textContent = "Menghapus room…";
+  try {
+    const why = await roomBlockReason(t);
+    if (why) { msg.textContent = "Tidak dihapus: " + why; return; }
+    const n = await deleteRoomData(tid);
+    msg.textContent = "Room dihapus (" + n + " data terkait ikut dihapus).";
+    await renderTournaments();
+  } catch (e) { console.error(e); msg.textContent = "Gagal menghapus (" + (e.code || e.message) + ")."; }
+}
+async function deleteFinishedRooms() {
+  const msg = $("roomMsg"), btn = $("roomBulkBtn");
+  const now = Date.now();
+  const list = tournamentsCache.filter(t => t.settled || now > t.endAtMs);
+  if (!list.length) { msg.textContent = "Tidak ada room yang sudah selesai."; return; }
+  if (!confirm("Hapus " + list.length + " room yang sudah selesai beserta data pesertanya? Room yang poinnya belum diterapkan akan dilewati. Tindakan ini tidak bisa dibatalkan.")) return;
+  btn.disabled = true; msg.textContent = "Menghapus…";
+  let done = 0, skipped = 0;
+  try {
+    for (const t of list) {
+      if (await roomBlockReason(t)) { skipped++; continue; }
+      await deleteRoomData(t.id); done++;
+      msg.textContent = "Menghapus… " + done + " room";
+    }
+    msg.textContent = done + " room dihapus" + (skipped ? ", " + skipped + " dilewati (poin belum diterapkan)" : "") + ".";
+    await renderTournaments();
+  } catch (e) { console.error(e); msg.textContent = "Gagal (" + (e.code || e.message) + "). " + done + " room sudah terhapus."; }
+  finally { btn.disabled = false; }
+}
+async function deleteAllHistory() {
+  const msg = $("histMsg"), btn = $("histBtn");
+  if (!confirm("Hapus SEMUA riwayat latihan & ujian milik semua peserta? Tindakan ini tidak bisa dibatalkan.")) return;
+  if ((prompt("Ketik HAPUS (huruf besar) untuk melanjutkan:") || "").trim() !== "HAPUS") { msg.textContent = "Dibatalkan."; return; }
+  btn.disabled = true; msg.textContent = "Menghapus…";
+  try {
+    const snap = await getDocs(collection(db, "attemptHistory"));
+    const n = await deleteInBatches(snap.docs.map(d => d.ref));
+    msg.textContent = n + " riwayat dihapus.";
+    await loadData();
+  } catch (e) { console.error(e); msg.textContent = "Gagal (" + (e.code || e.message) + ")."; }
+  finally { btn.disabled = false; }
+}
+$("roomBulkBtn").addEventListener("click", deleteFinishedRooms);
+$("histBtn").addEventListener("click", deleteAllHistory);
 $("tRows").addEventListener("click", e => {
   const lb = e.target.closest("button[data-lb]"); if (lb) return showLeaderboard(lb.dataset.lb);
   const pr = e.target.closest("button[data-prog]");
   if (pr) { const t = tournamentsCache.find(x => x.id === pr.dataset.prog); return showProgress({ progCol: "tournamentProgress", joinCol: "tournamentJoins", id: pr.dataset.prog, title: t ? t.title : pr.dataset.prog }); }
+  const dl = e.target.closest("button[data-del]"); if (dl) return deleteRoom(dl.dataset.del);
   const ap = e.target.closest("button[data-apply]"); if (ap && confirm("Terapkan poin dan bonus juara untuk room ini? Tindakan ini hanya bisa dilakukan sekali.")) applyRoom(ap.dataset.apply);
 });
 addSetRow("bab-1", 15); addSetRow("moji-goi-n5", 15);

@@ -1,0 +1,1398 @@
+{
+  "schemaVersion": 1,
+  "course": "Minna no Nihongo I",
+  "module": "bunpou",
+  "level": "JLPT N5",
+  "description": "Ringkasan materi tata bahasa Pelajaran 1–25. Penjelasan dan contoh ditulis ulang secara ringkas untuk pembelajaran digital.",
+  "source": {
+    "title": "Minna no Nihongo I - Terjemahan dan Keterangan Tata Bahasa (Edisi 2)",
+    "scope": "Pelajaran 1–25",
+    "note": "Gunakan sebagai materi pendamping; bukan salinan halaman buku."
+  },
+  "lessons": [
+    {
+      "chapter": 1,
+      "title": "Perkenalan dan Identitas",
+      "level": "N5",
+      "source_pages": "PDF hlm. 14–15, 32–35",
+      "bunpou": [
+        {
+          "pattern": "N1 は N2 です",
+          "explanation": "Menyatakan identitas, pekerjaan, asal, atau status seseorang/benda secara sopan. は menandai topik dan dibaca wa.",
+          "tip": "Susunan dasarnya topik + keterangan + です.",
+          "examples": [
+            {
+              "jp": "わたしは がくせいです。",
+              "ro": "Watashi wa gakusei desu.",
+              "id": "Saya adalah pelajar."
+            },
+            {
+              "jp": "あのひとは せんせいです。",
+              "ro": "Ano hito wa sensei desu.",
+              "id": "Orang itu adalah guru."
+            }
+          ]
+        },
+        {
+          "pattern": "N1 は N2 じゃありません",
+          "explanation": "Bentuk negatif sopan untuk menyatakan bahwa topik bukan sesuatu atau bukan seseorang.",
+          "tip": "じゃありません mengikuti kata benda; bentuk yang lebih formal adalah ではありません.",
+          "examples": [
+            {
+              "jp": "わたしは いしゃじゃありません。",
+              "ro": "Watashi wa isha ja arimasen.",
+              "id": "Saya bukan dokter."
+            }
+          ]
+        },
+        {
+          "pattern": "N1 は N2 ですか",
+          "explanation": "Membuat pertanyaan ya/tidak dengan menambahkan か di akhir kalimat.",
+          "tip": "Jawaban dapat diawali はい atau いいえ, lalu ulangi informasi yang diperlukan.",
+          "examples": [
+            {
+              "jp": "あなたは インドネシアじんですか。",
+              "ro": "Anata wa Indoneshia-jin desu ka.",
+              "id": "Apakah Anda orang Indonesia?"
+            }
+          ]
+        },
+        {
+          "pattern": "N1 の N2 / N1 も N2",
+          "explanation": "の menghubungkan kata benda untuk menunjukkan hubungan atau afiliasi. も berarti juga dan dapat menggantikan は.",
+          "tip": "N1 menerangkan N2; も digunakan ketika informasi kedua sejalan dengan informasi sebelumnya.",
+          "examples": [
+            {
+              "jp": "わたしは がっこうの せんせいです。",
+              "ro": "Watashi wa gakkou no sensei desu.",
+              "id": "Saya guru di sekolah."
+            },
+            {
+              "jp": "たなかさんも せんせいです。",
+              "ro": "Tanaka-san mo sensei desu.",
+              "id": "Tanaka juga guru."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "Kata Tunjuk Benda dan Kepemilikan",
+      "level": "N5",
+      "source_pages": "PDF hlm. 15, 39–41",
+      "bunpou": [
+        {
+          "pattern": "これ・それ・あれ は N です",
+          "explanation": "Kata tunjuk benda yang berdiri sendiri: これ dekat pembicara, それ dekat lawan bicara, あれ jauh dari keduanya.",
+          "tip": "Kata tunjuk ini tidak langsung diikuti kata benda.",
+          "examples": [
+            {
+              "jp": "これは じしょです。",
+              "ro": "Kore wa jisho desu.",
+              "id": "Ini kamus."
+            }
+          ]
+        },
+        {
+          "pattern": "この・その・あの N",
+          "explanation": "Menunjuk benda tertentu dan harus diikuti kata benda. この dekat pembicara, その dekat lawan bicara, あの jauh dari keduanya.",
+          "tip": "Jangan gunakan この・その・あの tanpa kata benda sesudahnya.",
+          "examples": [
+            {
+              "jp": "このほんは おもしろいです。",
+              "ro": "Kono hon wa omoshiroi desu.",
+              "id": "Buku ini menarik."
+            }
+          ]
+        },
+        {
+          "pattern": "N1 の N2 / N1 も N2",
+          "explanation": "の dapat menyatakan pemilik atau hubungan antarkata benda. も menyatakan 'juga'.",
+          "tip": "Jika kata benda yang dimaksud sudah jelas, N2 kadang dapat tidak disebutkan.",
+          "examples": [
+            {
+              "jp": "これは わたしの かばんです。",
+              "ro": "Kore wa watashi no kaban desu.",
+              "id": "Ini tas saya."
+            }
+          ]
+        },
+        {
+          "pattern": "N は いくらですか / N は だれのですか",
+          "explanation": "Pola tanya untuk menanyakan harga atau pemilik suatu benda.",
+          "tip": "Gunakan kata tanya yang sesuai: いくら untuk harga dan だれ untuk orang/pemilik.",
+          "examples": [
+            {
+              "jp": "このノートは いくらですか。",
+              "ro": "Kono nooto wa ikura desu ka.",
+              "id": "Buku catatan ini berapa harganya?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "Tempat dan Letak",
+      "level": "N5",
+      "source_pages": "PDF hlm. 15, 42–45",
+      "bunpou": [
+        {
+          "pattern": "ここ・そこ・あそこ は N です",
+          "explanation": "Menunjukkan lokasi: ここ dekat pembicara, そこ dekat lawan bicara, dan あそこ jauh dari keduanya.",
+          "tip": "Bentuk sopannya adalah こちら・そちら・あちら.",
+          "examples": [
+            {
+              "jp": "ここは きょうしつです。",
+              "ro": "Koko wa kyoushitsu desu.",
+              "id": "Di sini ruang kelas."
+            }
+          ]
+        },
+        {
+          "pattern": "N は tempat です",
+          "explanation": "Menyatakan lokasi keberadaan suatu benda, orang, atau ruangan.",
+          "tip": "Tempat diletakkan sebelum です.",
+          "examples": [
+            {
+              "jp": "トイレは あそこです。",
+              "ro": "Toire wa asoko desu.",
+              "id": "Toilet ada di sana."
+            }
+          ]
+        },
+        {
+          "pattern": "N は どこ／どちらですか",
+          "explanation": "Menanyakan lokasi atau arah. どちら merupakan pilihan yang lebih sopan daripada どこ dalam konteks tertentu.",
+          "tip": "Jawab dengan nama tempat atau kata tunjuk lokasi.",
+          "examples": [
+            {
+              "jp": "じむしょは どこですか。",
+              "ro": "Jimusho wa doko desu ka.",
+              "id": "Kantor ada di mana?"
+            }
+          ]
+        },
+        {
+          "pattern": "N1 の N2",
+          "explanation": "Menghubungkan nama negara, perusahaan, atau tempat dengan benda/produk yang berasal darinya atau menjadi bagiannya.",
+          "tip": "Urutan bahasa Jepang menempatkan keterangan sebelum kata benda utama.",
+          "examples": [
+            {
+              "jp": "これは にほんの くるまです。",
+              "ro": "Kore wa Nihon no kuruma desu.",
+              "id": "Ini mobil buatan Jepang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "Waktu dan Kegiatan Sehari-hari",
+      "level": "N5",
+      "source_pages": "PDF hlm. 15, 45–49",
+      "bunpou": [
+        {
+          "pattern": "いま ～じ ～ふんです",
+          "explanation": "Menyatakan waktu sekarang menggunakan jam dan menit.",
+          "tip": "Perhatikan pelafalan khusus beberapa angka pada jam dan menit.",
+          "examples": [
+            {
+              "jp": "いま しちじはんです。",
+              "ro": "Ima shichiji han desu.",
+              "id": "Sekarang pukul setengah delapan."
+            }
+          ]
+        },
+        {
+          "pattern": "Vます・Vません・Vました・Vませんでした",
+          "explanation": "Perubahan bentuk sopan kata kerja untuk menyatakan kegiatan sekarang/kebiasaan, negatif, lampau, dan negatif lampau.",
+          "tip": "Pilih bentuk berdasarkan waktu dan apakah kegiatan dilakukan atau tidak.",
+          "examples": [
+            {
+              "jp": "まいにち はたらきます。",
+              "ro": "Mainichi hatarakimasu.",
+              "id": "Saya bekerja setiap hari."
+            },
+            {
+              "jp": "きのう はたらきませんでした。",
+              "ro": "Kinou hatarakimasen deshita.",
+              "id": "Kemarin saya tidak bekerja."
+            }
+          ]
+        },
+        {
+          "pattern": "Waktu に Vます",
+          "explanation": "に menandai waktu tertentu ketika suatu kegiatan dilakukan.",
+          "tip": "に biasanya dipakai bersama waktu yang jelas, seperti jam atau tanggal tertentu.",
+          "examples": [
+            {
+              "jp": "ろくじに おきます。",
+              "ro": "Rokuji ni okimasu.",
+              "id": "Saya bangun pukul enam."
+            }
+          ]
+        },
+        {
+          "pattern": "N から N まで / N と N",
+          "explanation": "から dan まで menyatakan awal dan akhir rentang. と menghubungkan kata benda dalam daftar.",
+          "tip": "Rentang waktu dapat menggunakan から saja, まで saja, atau keduanya.",
+          "examples": [
+            {
+              "jp": "くじから ごじまで はたらきます。",
+              "ro": "Kuji kara goji made hatarakimasu.",
+              "id": "Saya bekerja dari pukul sembilan sampai pukul lima."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "Pergi, Datang, dan Pulang",
+      "level": "N5",
+      "source_pages": "PDF hlm. 15, 49–53",
+      "bunpou": [
+        {
+          "pattern": "Tempat へ 行きます・来ます・帰ります",
+          "explanation": "へ menandai arah atau tujuan perpindahan ketika pergi, datang, atau pulang.",
+          "tip": "へ dibaca e sebagai partikel arah.",
+          "examples": [
+            {
+              "jp": "あした がっこうへ いきます。",
+              "ro": "Ashita gakkou e ikimasu.",
+              "id": "Besok saya pergi ke sekolah."
+            }
+          ]
+        },
+        {
+          "pattern": "Kendaraan で 行きます",
+          "explanation": "で menunjukkan alat atau kendaraan yang digunakan untuk berpindah.",
+          "tip": "Untuk berjalan kaki, gunakan ungkapan あるいて tanpa で.",
+          "examples": [
+            {
+              "jp": "でんしゃで かいしゃへ いきます。",
+              "ro": "Densha de kaisha e ikimasu.",
+              "id": "Saya pergi ke kantor naik kereta."
+            }
+          ]
+        },
+        {
+          "pattern": "Orang と Vます",
+          "explanation": "と menunjukkan orang yang melakukan kegiatan bersama.",
+          "tip": "Bedakan と (bersama) dari で (alat atau tempat kegiatan).",
+          "examples": [
+            {
+              "jp": "ともだちと えいがを みます。",
+              "ro": "Tomodachi to eiga o mimasu.",
+              "id": "Saya menonton film bersama teman."
+            }
+          ]
+        },
+        {
+          "pattern": "いつ Vますか",
+          "explanation": "いつ digunakan untuk menanyakan kapan suatu kegiatan dilakukan.",
+          "tip": "Jawaban dapat berupa hari, tanggal, atau keterangan waktu.",
+          "examples": [
+            {
+              "jp": "いつ にほんへ いきますか。",
+              "ro": "Itsu Nihon e ikimasu ka.",
+              "id": "Kapan pergi ke Jepang?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "Objek dan Ajakan",
+      "level": "N5",
+      "source_pages": "PDF hlm. 16, 53–57",
+      "bunpou": [
+        {
+          "pattern": "N を Vます",
+          "explanation": "を menandai objek langsung yang dikenai tindakan kata kerja transitif.",
+          "tip": "を dibaca o sebagai partikel.",
+          "examples": [
+            {
+              "jp": "みずを のみます。",
+              "ro": "Mizu o nomimasu.",
+              "id": "Saya minum air."
+            }
+          ]
+        },
+        {
+          "pattern": "Tempat で Vます",
+          "explanation": "で menandai tempat berlangsungnya suatu kegiatan atau tindakan.",
+          "tip": "Bedakan に untuk titik keberadaan/tujuan tertentu dan で untuk lokasi aktivitas.",
+          "examples": [
+            {
+              "jp": "としょかんで べんきょうします。",
+              "ro": "Toshokan de benkyou shimasu.",
+              "id": "Saya belajar di perpustakaan."
+            }
+          ]
+        },
+        {
+          "pattern": "Vませんか",
+          "explanation": "Bentuk ajakan sopan untuk mengundang lawan bicara melakukan sesuatu bersama.",
+          "tip": "Biasanya dijawab dengan menerima atau menolak ajakan secara sopan.",
+          "examples": [
+            {
+              "jp": "いっしょに ひるごはんを たべませんか。",
+              "ro": "Issho ni hirugohan o tabemasen ka.",
+              "id": "Maukah makan siang bersama?"
+            }
+          ]
+        },
+        {
+          "pattern": "Vましょう",
+          "explanation": "Menyatakan ajakan atau usulan untuk melakukan kegiatan bersama.",
+          "tip": "Gunakan setelah bentuk masu dengan mengganti ます menjadi ましょう.",
+          "examples": [
+            {
+              "jp": "いっしょに かえりましょう。",
+              "ro": "Issho ni kaerimashou.",
+              "id": "Mari pulang bersama."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "Alat, Memberi, dan Menerima",
+      "level": "N5",
+      "source_pages": "PDF hlm. 16, 57–61",
+      "bunpou": [
+        {
+          "pattern": "Alat で Vます",
+          "explanation": "で menunjukkan alat atau bahasa yang dipakai untuk melakukan suatu tindakan.",
+          "tip": "Kata benda alat/bahasa ditempatkan sebelum で.",
+          "examples": [
+            {
+              "jp": "はしで ごはんを たべます。",
+              "ro": "Hashi de gohan o tabemasu.",
+              "id": "Saya makan nasi dengan sumpit."
+            }
+          ]
+        },
+        {
+          "pattern": "Orang に N を あげます",
+          "explanation": "Menyatakan pemberian sesuatu kepada orang lain; に menandai penerima.",
+          "tip": "Perhatikan sudut pandang pemberi dan penerima saat memilih kata kerja memberi/menerima.",
+          "examples": [
+            {
+              "jp": "ともだちに はなを あげます。",
+              "ro": "Tomodachi ni hana o agemasu.",
+              "id": "Saya memberi bunga kepada teman."
+            }
+          ]
+        },
+        {
+          "pattern": "Orang に／から N を もらいます",
+          "explanation": "Menyatakan menerima sesuatu dari seseorang.",
+          "tip": "に atau から dapat menandai sumber/pemberi sesuai konteks.",
+          "examples": [
+            {
+              "jp": "せんせいに ほんを もらいました。",
+              "ro": "Sensei ni hon o moraimashita.",
+              "id": "Saya menerima buku dari guru."
+            }
+          ]
+        },
+        {
+          "pattern": "もう Vました",
+          "explanation": "もう digunakan untuk menyatakan bahwa suatu kegiatan sudah selesai dilakukan.",
+          "tip": "Jawaban negatif yang umum untuk pertanyaan apakah sudah dilakukan adalah まだです.",
+          "examples": [
+            {
+              "jp": "もう しゅくだいを しました。",
+              "ro": "Mou shukudai o shimashita.",
+              "id": "Saya sudah mengerjakan PR."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "Kata Sifat",
+      "level": "N5",
+      "source_pages": "PDF hlm. 16, 61–65",
+      "bunpou": [
+        {
+          "pattern": "N は な-adj です／い-adj です",
+          "explanation": "Kata sifat na dan i digunakan sebagai predikat untuk menjelaskan keadaan atau sifat topik.",
+          "tip": "Kata sifat i umumnya berakhir dengan い; kata sifat na memerlukan な saat menerangkan kata benda.",
+          "examples": [
+            {
+              "jp": "このまちは しずかです。",
+              "ro": "Kono machi wa shizuka desu.",
+              "id": "Kota ini tenang."
+            },
+            {
+              "jp": "このほんは おもしろいです。",
+              "ro": "Kono hon wa omoshiroi desu.",
+              "id": "Buku ini menarik."
+            }
+          ]
+        },
+        {
+          "pattern": "な-adj な N／い-adj N",
+          "explanation": "Kata sifat menerangkan kata benda. な-adj memakai な sebelum kata benda, sedangkan い-adj langsung diikuti kata benda.",
+          "tip": "Jangan menambahkan な setelah kata sifat i.",
+          "examples": [
+            {
+              "jp": "しずかな へやです。",
+              "ro": "Shizuka na heya desu.",
+              "id": "Ini kamar yang tenang."
+            }
+          ]
+        },
+        {
+          "pattern": "N は どうですか／どんな N ですか",
+          "explanation": "どうですか menanyakan kesan atau keadaan; どんな menanyakan jenis atau sifat suatu benda/orang.",
+          "tip": "どう berdiri sebagai kata tanya predikat, sedangkan どんな harus diikuti kata benda.",
+          "examples": [
+            {
+              "jp": "にほんのせいかつは どうですか。",
+              "ro": "Nihon no seikatsu wa dou desu ka.",
+              "id": "Bagaimana kehidupan di Jepang?"
+            }
+          ]
+        },
+        {
+          "pattern": "とても／あまり",
+          "explanation": "とても memperkuat makna 'sangat'. あまり lazim dipakai bersama bentuk negatif untuk menyatakan 'tidak terlalu'.",
+          "tip": "Perhatikan bentuk positif atau negatif yang mengikuti kata keterangan.",
+          "examples": [
+            {
+              "jp": "このへやは あまり ひろくないです。",
+              "ro": "Kono heya wa amari hirokunai desu.",
+              "id": "Kamar ini tidak terlalu luas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "Kesukaan, Kemampuan, dan Alasan",
+      "level": "N5",
+      "source_pages": "PDF hlm. 17, 65–69",
+      "bunpou": [
+        {
+          "pattern": "N が 好きです／嫌いです／上手です／下手です",
+          "explanation": "Menyatakan kesukaan, ketidaksukaan, kemahiran, atau ketidakmairan. Hal yang dinilai ditandai が.",
+          "tip": "Pola ini berbeda dari pola objek biasa yang menggunakan を.",
+          "examples": [
+            {
+              "jp": "わたしは おんがくが すきです。",
+              "ro": "Watashi wa ongaku ga suki desu.",
+              "id": "Saya suka musik."
+            }
+          ]
+        },
+        {
+          "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+          "explanation": "Kata keterangan ini menyatakan tingkat atau jumlah: sering/baik, kira-kira, banyak, sedikit, tidak terlalu, dan sama sekali tidak.",
+          "tip": "あまり dan 全然 biasanya dipasangkan dengan predikat negatif.",
+          "examples": [
+            {
+              "jp": "わたしは にほんごが すこし わかります。",
+              "ro": "Watashi wa nihongo ga sukoshi wakarimasu.",
+              "id": "Saya sedikit mengerti bahasa Jepang."
+            }
+          ]
+        },
+        {
+          "pattern": "～から、～",
+          "explanation": "から menghubungkan alasan dengan akibat atau keputusan yang dinyatakan sesudahnya.",
+          "tip": "Letakkan alasan sebelum から.",
+          "examples": [
+            {
+              "jp": "あした やすみですから、うちに います。",
+              "ro": "Ashita yasumi desu kara, uchi ni imasu.",
+              "id": "Karena besok libur, saya berada di rumah."
+            }
+          ]
+        },
+        {
+          "pattern": "どうして～か",
+          "explanation": "どうして digunakan untuk menanyakan alasan; jawaban dapat menggunakan から.",
+          "tip": "Sertakan alasan secara langsung dan tambahkan から bila diperlukan.",
+          "examples": [
+            {
+              "jp": "どうして はやく かえりますか。",
+              "ro": "Doushite hayaku kaerimasu ka.",
+              "id": "Mengapa pulang lebih awal?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "Keberadaan dan Posisi",
+      "level": "N5",
+      "source_pages": "PDF hlm. 17, 69–73",
+      "bunpou": [
+        {
+          "pattern": "N が あります／います",
+          "explanation": "あります menyatakan keberadaan benda atau tumbuhan; います menyatakan keberadaan manusia dan hewan.",
+          "tip": "Pilih kata kerja berdasarkan jenis hal yang keberadaannya dinyatakan.",
+          "examples": [
+            {
+              "jp": "つくえのうえに ほんが あります。",
+              "ro": "Tsukue no ue ni hon ga arimasu.",
+              "id": "Ada buku di atas meja."
+            }
+          ]
+        },
+        {
+          "pattern": "Tempat に N が あります／います",
+          "explanation": "Menunjukkan bahwa sesuatu atau seseorang berada di suatu tempat.",
+          "tip": "Tempat ditandai に dan hal yang ada ditandai が.",
+          "examples": [
+            {
+              "jp": "へやに ねこが います。",
+              "ro": "Heya ni neko ga imasu.",
+              "id": "Ada kucing di kamar."
+            }
+          ]
+        },
+        {
+          "pattern": "N は tempat に あります／います",
+          "explanation": "Menjadikan benda atau orang sebagai topik, lalu menyebutkan lokasinya.",
+          "tip": "Pola ini menekankan lokasi benda/orang yang sudah diketahui.",
+          "examples": [
+            {
+              "jp": "ぎんこうは えきのまえに あります。",
+              "ro": "Ginkou wa eki no mae ni arimasu.",
+              "id": "Bank berada di depan stasiun."
+            }
+          ]
+        },
+        {
+          "pattern": "N1 や N2 など",
+          "explanation": "や menyebut beberapa contoh dari kelompok yang lebih luas; など memberi makna 'dan sebagainya'.",
+          "tip": "Berbeda dari と yang cenderung menyebut daftar secara lengkap.",
+          "examples": [
+            {
+              "jp": "つくえのうえに ほんや ペンなどが あります。",
+              "ro": "Tsukue no ue ni hon ya pen nado ga arimasu.",
+              "id": "Di atas meja ada buku, pena, dan sebagainya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "Kata Bantu Bilangan dan Frekuensi",
+      "level": "N5",
+      "source_pages": "PDF hlm. 17, 73–77",
+      "bunpou": [
+        {
+          "pattern": "Bilangan + kata bantu bilangan",
+          "explanation": "Kata bantu bilangan dipilih sesuai jenis benda, orang, benda panjang, benda kecil, dan sebagainya.",
+          "tip": "Hafalkan pasangan bilangan dan kata bantu yang sering dipakai dalam konteks sehari-hari.",
+          "examples": [
+            {
+              "jp": "りんごを みっつ かいました。",
+              "ro": "Ringo o mittsu kaimashita.",
+              "id": "Saya membeli tiga apel."
+            }
+          ]
+        },
+        {
+          "pattern": "Durasi + Vます",
+          "explanation": "Menyatakan lama berlangsungnya suatu kegiatan; durasi umumnya tidak memerlukan に.",
+          "tip": "Bedakan durasi (にじかん) dengan waktu mulai tertentu (くじに).",
+          "examples": [
+            {
+              "jp": "まいにち にじかん べんきょうします。",
+              "ro": "Mainichi nijikan benkyou shimasu.",
+              "id": "Saya belajar dua jam setiap hari."
+            }
+          ]
+        },
+        {
+          "pattern": "Frekuensi に ～回 Vます",
+          "explanation": "Menyatakan berapa kali kegiatan dilakukan dalam rentang waktu tertentu.",
+          "tip": "Letakkan frekuensi sebelum kata kerja.",
+          "examples": [
+            {
+              "jp": "いっしゅうかんに さんかい はしります。",
+              "ro": "Isshuukan ni sankai hashirimasu.",
+              "id": "Saya berlari tiga kali seminggu."
+            }
+          ]
+        },
+        {
+          "pattern": "だけ",
+          "explanation": "だけ membatasi jumlah atau pilihan dengan arti 'hanya'.",
+          "tip": "Letakkan だけ setelah unsur yang dibatasi.",
+          "examples": [
+            {
+              "jp": "みずだけ のみます。",
+              "ro": "Mizu dake nomimasu.",
+              "id": "Saya hanya minum air."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "Bentuk Lampau Kata Sifat dan Perbandingan",
+      "level": "N5",
+      "source_pages": "PDF hlm. 17–18, 77–81",
+      "bunpou": [
+        {
+          "pattern": "Kata sifat / kata benda bentuk lampau",
+          "explanation": "Mengubah predikat kata sifat dan kata benda menjadi bentuk lampau positif atau negatif.",
+          "tip": "Perubahan bentuk kata sifat i berbeda dari kata sifat na dan kata benda.",
+          "examples": [
+            {
+              "jp": "きのうは さむかったです。",
+              "ro": "Kinou wa samukatta desu.",
+              "id": "Kemarin dingin."
+            }
+          ]
+        },
+        {
+          "pattern": "N1 は N2 より ～です",
+          "explanation": "Membandingkan dua hal dengan menyatakan bahwa N1 lebih memiliki sifat tertentu daripada N2.",
+          "tip": "より diletakkan setelah pembanding.",
+          "examples": [
+            {
+              "jp": "でんしゃは バスより はやいです。",
+              "ro": "Densha wa basu yori hayai desu.",
+              "id": "Kereta lebih cepat daripada bus."
+            }
+          ]
+        },
+        {
+          "pattern": "N1 と N2 と どちらが ～ですか",
+          "explanation": "Menanyakan mana di antara dua hal yang lebih memiliki sifat tertentu.",
+          "tip": "Jawaban dapat memakai N のほうが ～です.",
+          "examples": [
+            {
+              "jp": "コーヒーと おちゃと どちらが すきですか。",
+              "ro": "Koohii to ocha to dochira ga suki desu ka.",
+              "id": "Antara kopi dan teh, mana yang lebih disukai?"
+            }
+          ]
+        },
+        {
+          "pattern": "N の中で いちばん ～です",
+          "explanation": "Menyatakan sesuatu yang paling menonjol dalam suatu kelompok.",
+          "tip": "Sebutkan kelompok dengan の中で sebelum いちばん.",
+          "examples": [
+            {
+              "jp": "くだもののなかで りんごが いちばん すきです。",
+              "ro": "Kudamono no naka de ringo ga ichiban suki desu.",
+              "id": "Di antara buah-buahan, saya paling suka apel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "title": "Keinginan dan Tujuan Pergi",
+      "level": "N5",
+      "source_pages": "PDF hlm. 18, 81–85",
+      "bunpou": [
+        {
+          "pattern": "N が ほしいです",
+          "explanation": "Menyatakan keinginan untuk memiliki suatu benda.",
+          "tip": "Benda yang diinginkan ditandai が.",
+          "examples": [
+            {
+              "jp": "あたらしい じてんしゃが ほしいです。",
+              "ro": "Atarashii jitensha ga hoshii desu.",
+              "id": "Saya ingin sepeda baru."
+            }
+          ]
+        },
+        {
+          "pattern": "Vます-stem + たいです",
+          "explanation": "Menyatakan keinginan pembicara untuk melakukan suatu kegiatan.",
+          "tip": "Hilangkan ます dari bentuk masu, lalu tambahkan たいです.",
+          "examples": [
+            {
+              "jp": "にほんへ いきたいです。",
+              "ro": "Nihon e ikitai desu.",
+              "id": "Saya ingin pergi ke Jepang."
+            }
+          ]
+        },
+        {
+          "pattern": "Tempat へ Vます-stem に 行きます／来ます",
+          "explanation": "Menyatakan tujuan pergi atau datang untuk melakukan suatu kegiatan.",
+          "tip": "Bagian sebelum に menjelaskan tujuan kegiatan, bukan alat transportasi.",
+          "examples": [
+            {
+              "jp": "ほんを かいに みせへ いきます。",
+              "ro": "Hon o kai ni mise e ikimasu.",
+              "id": "Saya pergi ke toko untuk membeli buku."
+            }
+          ]
+        },
+        {
+          "pattern": "どこか／なにか",
+          "explanation": "どこか berarti suatu tempat dan なにか berarti sesuatu ketika tempat atau benda tidak ditentukan secara khusus.",
+          "tip": "Digunakan saat menyatakan atau menanyakan sesuatu yang belum spesifik.",
+          "examples": [
+            {
+              "jp": "どこかへ いきたいです。",
+              "ro": "Dokoka e ikitai desu.",
+              "id": "Saya ingin pergi ke suatu tempat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "title": "Bentuk Te dan Permintaan",
+      "level": "N5",
+      "source_pages": "PDF hlm. 18, 85–89",
+      "bunpou": [
+        {
+          "pattern": "Kata kerja bentuk て",
+          "explanation": "Bentuk sambung kata kerja yang menjadi dasar beberapa pola perintah, permintaan, dan keadaan.",
+          "tip": "Perubahan ke bentuk て bergantung pada kelompok kata kerja dan bunyi akhir.",
+          "examples": [
+            {
+              "jp": "まいにち にほんごを べんきょうして、はたらきます。",
+              "ro": "Mainichi nihongo o benkyou shite, hatarakimasu.",
+              "id": "Setiap hari saya belajar bahasa Jepang lalu bekerja."
+            }
+          ]
+        },
+        {
+          "pattern": "Vて ください",
+          "explanation": "Permintaan atau instruksi sopan agar lawan bicara melakukan sesuatu.",
+          "tip": "Gunakan bentuk て sebelum ください.",
+          "examples": [
+            {
+              "jp": "ここに なまえを かいてください。",
+              "ro": "Koko ni namae o kaite kudasai.",
+              "id": "Tolong tulis nama di sini."
+            }
+          ]
+        },
+        {
+          "pattern": "Vています",
+          "explanation": "Dapat menyatakan kegiatan yang sedang berlangsung atau keadaan yang berlanjut, sesuai jenis kata kerja dan konteks.",
+          "tip": "Tentukan apakah maknanya sedang melakukan atau keadaan hasil yang masih berlaku.",
+          "examples": [
+            {
+              "jp": "いま ほんを よんでいます。",
+              "ro": "Ima hon o yonde imasu.",
+              "id": "Sekarang saya sedang membaca buku."
+            }
+          ]
+        },
+        {
+          "pattern": "Vましょうか",
+          "explanation": "Menawarkan bantuan atau mengusulkan tindakan yang akan dilakukan pembicara.",
+          "tip": "Perhatikan konteks agar jelas bahwa kalimat tersebut merupakan tawaran.",
+          "examples": [
+            {
+              "jp": "にもつを もちましょうか。",
+              "ro": "Nimotsu o mochimashou ka.",
+              "id": "Bolehkah saya bawakan barangnya?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "title": "Izin, Larangan, dan Keadaan",
+      "level": "N5",
+      "source_pages": "PDF hlm. 18, 89–93",
+      "bunpou": [
+        {
+          "pattern": "Vても いいです",
+          "explanation": "Meminta atau menyatakan izin untuk melakukan sesuatu.",
+          "tip": "Untuk bertanya, gunakan intonasi tanya atau tambahkan か.",
+          "examples": [
+            {
+              "jp": "ここで しゃしんを とっても いいですか。",
+              "ro": "Koko de shashin o totte mo ii desu ka.",
+              "id": "Apakah boleh mengambil foto di sini?"
+            }
+          ]
+        },
+        {
+          "pattern": "Vては いけません",
+          "explanation": "Menyatakan larangan melakukan suatu tindakan.",
+          "tip": "Gunakan untuk aturan atau larangan yang berlaku pada situasi tertentu.",
+          "examples": [
+            {
+              "jp": "ここで たばこを すっては いけません。",
+              "ro": "Koko de tabako o sutte wa ikemasen.",
+              "id": "Tidak boleh merokok di sini."
+            }
+          ]
+        },
+        {
+          "pattern": "Vています (keadaan berlanjut)",
+          "explanation": "Menyatakan keadaan atau hasil tindakan yang masih berlangsung pada saat berbicara.",
+          "tip": "Makna pola ini bergantung pada kata kerja yang digunakan.",
+          "examples": [
+            {
+              "jp": "けっこんしています。",
+              "ro": "Kekkon shite imasu.",
+              "id": "Sudah menikah."
+            }
+          ]
+        },
+        {
+          "pattern": "N に N が あります／います",
+          "explanation": "Menyebutkan sesuatu yang berada atau tersedia pada suatu tempat/posisi tertentu.",
+          "tip": "Partikel に menandai tempat atau posisi keberadaan.",
+          "examples": [
+            {
+              "jp": "つくえのしたに ねこが います。",
+              "ro": "Tsukue no shita ni neko ga imasu.",
+              "id": "Ada kucing di bawah meja."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": "Menghubungkan Kegiatan dan Sifat",
+      "level": "N5",
+      "source_pages": "PDF hlm. 18, 93–97",
+      "bunpou": [
+        {
+          "pattern": "Vて、Vて、～",
+          "explanation": "Menghubungkan beberapa kegiatan dalam satu rangkaian kalimat.",
+          "tip": "Urutan bentuk て mengikuti urutan kegiatan yang diceritakan.",
+          "examples": [
+            {
+              "jp": "あさ おきて、シャワーを あびて、あさごはんを たべます。",
+              "ro": "Asa okite, shawaa o abite, asagohan o tabemasu.",
+              "id": "Pagi bangun, mandi, lalu sarapan."
+            }
+          ]
+        },
+        {
+          "pattern": "Vてから、～",
+          "explanation": "Menyatakan bahwa tindakan berikutnya dilakukan setelah tindakan pertama selesai.",
+          "tip": "から menegaskan urutan waktu setelah kegiatan pertama.",
+          "examples": [
+            {
+              "jp": "しごとが おわってから、うちへ かえります。",
+              "ro": "Shigoto ga owatte kara, uchi e kaerimasu.",
+              "id": "Setelah pekerjaan selesai, saya pulang."
+            }
+          ]
+        },
+        {
+          "pattern": "N は N が adj",
+          "explanation": "Menyatakan sifat atau bagian dari suatu topik dengan menandai unsur yang dijelaskan memakai が.",
+          "tip": "Topik utama memakai は, sedangkan bagian atau karakteristik yang dijelaskan memakai が.",
+          "examples": [
+            {
+              "jp": "ぞうは はなが ながいです。",
+              "ro": "Zou wa hana ga nagai desu.",
+              "id": "Gajah memiliki belalai yang panjang."
+            }
+          ]
+        },
+        {
+          "pattern": "どうやって／どれ",
+          "explanation": "どうやって menanyakan cara; どれ menanyakan pilihan benda dari beberapa pilihan.",
+          "tip": "Pilih kata tanya sesuai informasi yang ingin diketahui.",
+          "examples": [
+            {
+              "jp": "えきまで どうやって いきますか。",
+              "ro": "Eki made douyatte ikimasu ka.",
+              "id": "Bagaimana cara pergi sampai stasiun?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "title": "Bentuk Nai: Kewajiban dan Larangan",
+      "level": "N5",
+      "source_pages": "PDF hlm. 19, 97–101",
+      "bunpou": [
+        {
+          "pattern": "Kata kerja bentuk ない",
+          "explanation": "Bentuk negatif biasa kata kerja yang menjadi dasar beberapa pola pada pelajaran ini.",
+          "tip": "Perubahan bentuk nai berbeda menurut kelompok kata kerja.",
+          "examples": [
+            {
+              "jp": "きょうは はたらかない。",
+              "ro": "Kyou wa hatarakanai.",
+              "id": "Hari ini tidak bekerja."
+            }
+          ]
+        },
+        {
+          "pattern": "Vないで ください",
+          "explanation": "Permintaan sopan agar lawan bicara tidak melakukan suatu tindakan.",
+          "tip": "Gunakan bentuk nai tanpa い, lalu tambahkan でください.",
+          "examples": [
+            {
+              "jp": "ここで はしらないで ください。",
+              "ro": "Koko de hashiranaide kudasai.",
+              "id": "Tolong jangan berlari di sini."
+            }
+          ]
+        },
+        {
+          "pattern": "Vなければ なりません",
+          "explanation": "Menyatakan kewajiban atau keharusan melakukan sesuatu.",
+          "tip": "Bentuk ini menunjukkan bahwa tindakan perlu dilakukan.",
+          "examples": [
+            {
+              "jp": "まいにち くすりを のまなければ なりません。",
+              "ro": "Mainichi kusuri o nomanakereba narimasen.",
+              "id": "Saya harus minum obat setiap hari."
+            }
+          ]
+        },
+        {
+          "pattern": "Vなくても いいです／N までに",
+          "explanation": "なくてもいい menyatakan bahwa sesuatu tidak wajib dilakukan. までに menunjukkan batas waktu penyelesaian.",
+          "tip": "Bedakan まで (sampai) dengan までに (paling lambat sebelum/batas waktu).",
+          "examples": [
+            {
+              "jp": "あしたは こなくても いいです。",
+              "ro": "Ashita wa konakute mo ii desu.",
+              "id": "Besok tidak perlu datang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "title": "Bentuk Kamus dan Kemampuan",
+      "level": "N5",
+      "source_pages": "PDF hlm. 19, 101–105",
+      "bunpou": [
+        {
+          "pattern": "Kata kerja bentuk kamus",
+          "explanation": "Bentuk dasar kata kerja yang digunakan dalam pola kemampuan, hobi, dan keterangan sebelum tindakan lain.",
+          "tip": "Kenali perubahan bentuk kamus menurut kelompok kata kerja.",
+          "examples": [
+            {
+              "jp": "にほんごを はなす。",
+              "ro": "Nihongo o hanasu.",
+              "id": "Berbicara bahasa Jepang."
+            }
+          ]
+        },
+        {
+          "pattern": "V bentuk kamus ことが できます",
+          "explanation": "Menyatakan kemampuan atau kemungkinan melakukan suatu kegiatan.",
+          "tip": "こと mengubah kegiatan menjadi sesuatu yang dapat dibicarakan sebagai kata benda.",
+          "examples": [
+            {
+              "jp": "わたしは およぐことが できます。",
+              "ro": "Watashi wa oyogu koto ga dekimasu.",
+              "id": "Saya bisa berenang."
+            }
+          ]
+        },
+        {
+          "pattern": "しゅみは V bentuk kamus ことです",
+          "explanation": "Menyatakan hobi dengan menyebutkan kegiatan yang dilakukan sebagai kesukaan.",
+          "tip": "Kegiatan dinyatakan dalam bentuk kamus + ことです.",
+          "examples": [
+            {
+              "jp": "しゅみは えを かくことです。",
+              "ro": "Shumi wa e o kaku koto desu.",
+              "id": "Hobi saya menggambar."
+            }
+          ]
+        },
+        {
+          "pattern": "V bentuk kamus 前に",
+          "explanation": "Menyatakan bahwa suatu kegiatan dilakukan sebelum kegiatan lain atau sebelum waktu tertentu.",
+          "tip": "Kegiatan sebelum 前に memakai bentuk kamus.",
+          "examples": [
+            {
+              "jp": "ねるまえに はを みがきます。",
+              "ro": "Neru mae ni ha o migakimasu.",
+              "id": "Saya menggosok gigi sebelum tidur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 19,
+      "title": "Pengalaman dan Perubahan",
+      "level": "N5",
+      "source_pages": "PDF hlm. 19, 105–109",
+      "bunpou": [
+        {
+          "pattern": "Kata kerja bentuk た",
+          "explanation": "Bentuk lampau biasa kata kerja yang digunakan dalam pola pengalaman dan rangkaian kegiatan.",
+          "tip": "Bentuk た memiliki aturan perubahan yang sejajar dengan bentuk て.",
+          "examples": [
+            {
+              "jp": "きのう ともだちに あった。",
+              "ro": "Kinou tomodachi ni atta.",
+              "id": "Kemarin bertemu teman."
+            }
+          ]
+        },
+        {
+          "pattern": "Vた ことが あります",
+          "explanation": "Menyatakan pengalaman pernah melakukan sesuatu.",
+          "tip": "Gunakan bentuk た sebelum ことがあります.",
+          "examples": [
+            {
+              "jp": "ふじさんに のぼったことが あります。",
+              "ro": "Fujisan ni nobotta koto ga arimasu.",
+              "id": "Saya pernah mendaki Gunung Fuji."
+            }
+          ]
+        },
+        {
+          "pattern": "Vたり、Vたり します",
+          "explanation": "Menyebutkan beberapa contoh kegiatan yang dilakukan, tanpa harus menjadi daftar lengkap atau urutan tetap.",
+          "tip": "Bentuk たり dapat diulang dan diakhiri します.",
+          "examples": [
+            {
+              "jp": "やすみのひは ほんを よんだり、おんがくを きいたり します。",
+              "ro": "Yasumi no hi wa hon o yondari, ongaku o kiitari shimasu.",
+              "id": "Saat libur saya melakukan hal seperti membaca buku dan mendengarkan musik."
+            }
+          ]
+        },
+        {
+          "pattern": "Kata sifat／kata benda + に なります",
+          "explanation": "Menyatakan perubahan keadaan atau menjadi sesuatu.",
+          "tip": "Kata sifat i berubah dengan menghilangkan い lalu menambahkan く; kata sifat na dan kata benda memakai に.",
+          "examples": [
+            {
+              "jp": "さむく なりました。",
+              "ro": "Samuku narimashita.",
+              "id": "Cuaca menjadi dingin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 20,
+      "title": "Bentuk Biasa",
+      "level": "N5",
+      "source_pages": "PDF hlm. 19, 109–113",
+      "bunpou": [
+        {
+          "pattern": "Bentuk biasa kata kerja",
+          "explanation": "Bentuk non-sopan kata kerja yang digunakan dalam percakapan akrab dan sebagai bagian dari pola tata bahasa.",
+          "tip": "Pelajari pasangan bentuk positif, negatif, lampau, dan negatif lampau.",
+          "examples": [
+            {
+              "jp": "あした いく。",
+              "ro": "Ashita iku.",
+              "id": "Besok pergi."
+            }
+          ]
+        },
+        {
+          "pattern": "Bentuk biasa kata sifat dan kata benda",
+          "explanation": "Kata sifat i, kata sifat na, dan kata benda memiliki bentuk biasa positif/negatif serta lampau.",
+          "tip": "Kata sifat na dan kata benda memakai だ pada bentuk positif nonlampau dalam kalimat biasa.",
+          "examples": [
+            {
+              "jp": "このまちは しずかだ。",
+              "ro": "Kono machi wa shizuka da.",
+              "id": "Kota ini tenang."
+            }
+          ]
+        },
+        {
+          "pattern": "Percakapan bentuk biasa",
+          "explanation": "Bentuk biasa digunakan dalam percakapan dengan teman dekat atau keluarga, sesuai hubungan dan situasi.",
+          "tip": "Gunakan bentuk sopan dalam situasi formal atau ketika berbicara kepada orang yang perlu dihormati.",
+          "examples": [
+            {
+              "jp": "きょう ひま？",
+              "ro": "Kyou hima?",
+              "id": "Hari ini senggang?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "title": "Pendapat dan Kutipan",
+      "level": "N5",
+      "source_pages": "PDF hlm. 20, 113–117",
+      "bunpou": [
+        {
+          "pattern": "Bentuk biasa と 思います",
+          "explanation": "Menyampaikan pendapat atau perkiraan pembicara dengan menyertakan isi pikiran sebelum とおもいます.",
+          "tip": "Bagian sebelum と menggunakan bentuk biasa.",
+          "examples": [
+            {
+              "jp": "あしたは あめが ふると おもいます。",
+              "ro": "Ashita wa ame ga furu to omoimasu.",
+              "id": "Saya pikir besok akan turun hujan."
+            }
+          ]
+        },
+        {
+          "pattern": "Bentuk biasa と 言います",
+          "explanation": "Melaporkan atau mengutip ucapan seseorang.",
+          "tip": "Isi yang dikatakan ditempatkan sebelum と.",
+          "examples": [
+            {
+              "jp": "せんせいは あした テストが あると いいました。",
+              "ro": "Sensei wa ashita tesuto ga aru to iimashita.",
+              "id": "Guru berkata bahwa besok ada tes."
+            }
+          ]
+        },
+        {
+          "pattern": "～でしょう",
+          "explanation": "Menyatakan dugaan atau perkiraan dengan tingkat keyakinan tertentu.",
+          "tip": "Intonasi dan konteks membantu membedakan perkiraan dari pertanyaan konfirmasi.",
+          "examples": [
+            {
+              "jp": "あしたは はれるでしょう。",
+              "ro": "Ashita wa hareru deshou.",
+              "id": "Besok mungkin cerah."
+            }
+          ]
+        },
+        {
+          "pattern": "N でも／Vないと",
+          "explanation": "でも dapat memberi contoh pilihan yang ringan; ないと menyatakan keharusan dalam percakapan.",
+          "tip": "Makna ditentukan oleh bentuk kalimat dan konteks pemakaiannya.",
+          "examples": [
+            {
+              "jp": "おちゃでも のみませんか。",
+              "ro": "Ocha demo nomimasen ka.",
+              "id": "Bagaimana kalau minum teh atau semacamnya?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "title": "Anak Kalimat dan Penerang Kata Benda",
+      "level": "N5",
+      "source_pages": "PDF hlm. 20, 117–121",
+      "bunpou": [
+        {
+          "pattern": "Anak kalimat + N",
+          "explanation": "Klausa dengan bentuk biasa dapat diletakkan sebelum kata benda untuk menerangkan atau membatasi kata benda tersebut.",
+          "tip": "Dalam bahasa Jepang, klausa penerang diletakkan sebelum kata benda yang diterangkan.",
+          "examples": [
+            {
+              "jp": "これは わたしが かった ほんです。",
+              "ro": "Kore wa watashi ga katta hon desu.",
+              "id": "Ini buku yang saya beli."
+            }
+          ]
+        },
+        {
+          "pattern": "V bentuk kamus + 時間／約束／用事",
+          "explanation": "Kata kerja bentuk kamus dapat menerangkan kata benda yang berhubungan dengan waktu, janji, atau keperluan.",
+          "tip": "Klausa penerang ditempatkan langsung sebelum kata benda.",
+          "examples": [
+            {
+              "jp": "ともだちに あう じかんが ありません。",
+              "ro": "Tomodachi ni au jikan ga arimasen.",
+              "id": "Saya tidak punya waktu untuk bertemu teman."
+            }
+          ]
+        },
+        {
+          "pattern": "Vます-stem + 方",
+          "explanation": "方 setelah bentuk masu tanpa ます menyatakan cara melakukan suatu kegiatan.",
+          "tip": "Hilangkan ます dari bentuk masu, lalu tambahkan 方.",
+          "examples": [
+            {
+              "jp": "この つかいかたを おしえてください。",
+              "ro": "Kono tsukaikata o oshiete kudasai.",
+              "id": "Tolong ajarkan cara menggunakan ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 23,
+      "title": "Ketika dan Urutan Kejadian",
+      "level": "N5",
+      "source_pages": "PDF hlm. 20, 121–125",
+      "bunpou": [
+        {
+          "pattern": "V bentuk kamus／Vない／Vた とき",
+          "explanation": "とき menghubungkan tindakan atau keadaan dengan waktu ketika sesuatu terjadi.",
+          "tip": "Bentuk kata kerja sebelum とき memengaruhi apakah kejadian dipandang sebelum, sedang, atau sesudah tindakan utama.",
+          "examples": [
+            {
+              "jp": "にほんへ いくとき、パスポートを かくにんします。",
+              "ro": "Nihon e iku toki, pasupooto o kakunin shimasu.",
+              "id": "Ketika akan pergi ke Jepang, saya memeriksa paspor."
+            }
+          ]
+        },
+        {
+          "pattern": "Kata sifat／kata benda + とき",
+          "explanation": "Kata sifat dan kata benda dapat menerangkan keadaan atau waktu terjadinya sesuatu sebelum とき.",
+          "tip": "Perhatikan bentuk penghubung kata sifat na dan kata benda.",
+          "examples": [
+            {
+              "jp": "ひまなとき、ほんを よみます。",
+              "ro": "Hima na toki, hon o yomimasu.",
+              "id": "Saat senggang, saya membaca buku."
+            }
+          ]
+        },
+        {
+          "pattern": "V bentuk kamus と、～",
+          "explanation": "と menghubungkan suatu kondisi atau tindakan dengan akibat yang terjadi secara wajar atau otomatis.",
+          "tip": "Pola ini cocok untuk petunjuk arah, mesin, dan hubungan sebab-akibat yang umum.",
+          "examples": [
+            {
+              "jp": "このボタンを おすと、ドアが あきます。",
+              "ro": "Kono botan o osu to, doa ga akimasu.",
+              "id": "Jika tombol ini ditekan, pintu terbuka."
+            }
+          ]
+        },
+        {
+          "pattern": "N が／N を dengan kata kerja perpindahan",
+          "explanation": "Partikel が atau を dapat muncul pada pola yang melibatkan tempat, jalur, atau objek sesuai fungsi kata kerja.",
+          "tip": "Perhatikan apakah kata benda berfungsi sebagai subjek atau jalur yang dilewati.",
+          "examples": [
+            {
+              "jp": "こうえんを さんぽします。",
+              "ro": "Kouen o sanpo shimasu.",
+              "id": "Saya berjalan-jalan menyusuri taman."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 24,
+      "title": "Memberi dan Menerima Bantuan",
+      "level": "N5",
+      "source_pages": "PDF hlm. 21, 125–129",
+      "bunpou": [
+        {
+          "pattern": "くれます",
+          "explanation": "Menyatakan bahwa seseorang memberikan sesuatu kepada pembicara atau pihak yang dekat dengan pembicara.",
+          "tip": "Sudut pandangnya berbeda dari あげます; penerima berada di pihak pembicara.",
+          "examples": [
+            {
+              "jp": "ともだちが わたしに はなを くれました。",
+              "ro": "Tomodachi ga watashi ni hana o kuremashita.",
+              "id": "Teman memberi saya bunga."
+            }
+          ]
+        },
+        {
+          "pattern": "Vて あげます／もらいます／くれます",
+          "explanation": "Menyatakan tindakan bantuan atau kebaikan: melakukan untuk orang lain, menerima tindakan dari orang lain, atau orang lain melakukan untuk pihak pembicara.",
+          "tip": "Pilih bentuk berdasarkan siapa yang melakukan tindakan dan siapa yang menerima manfaat.",
+          "examples": [
+            {
+              "jp": "ともだちが にほんごを おしえてくれました。",
+              "ro": "Tomodachi ga nihongo o oshiete kuremashita.",
+              "id": "Teman mengajari saya bahasa Jepang."
+            }
+          ]
+        },
+        {
+          "pattern": "N1 は N2 が V",
+          "explanation": "Menyatakan tindakan yang dilakukan seseorang terhadap sesuatu dengan menonjolkan hubungan topik dan objek/unsur yang terlibat.",
+          "tip": "Perhatikan partikel yang menandai pelaku, topik, dan objek dalam kalimat.",
+          "examples": [
+            {
+              "jp": "ははは わたしに セーターを おくってくれました。",
+              "ro": "Haha wa watashi ni seetaa o okutte kuremashita.",
+              "id": "Ibu mengirimkan sweter kepada saya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "title": "Kondisi dan Pengandaian",
+      "level": "N5",
+      "source_pages": "PDF hlm. 21, 129–133",
+      "bunpou": [
+        {
+          "pattern": "Bentuk biasa lampau ら",
+          "explanation": "たら membentuk pengandaian atau kondisi 'jika/ketika' setelah suatu keadaan atau tindakan selesai/terjadi.",
+          "tip": "Bentuk lampau biasa diikuti ら.",
+          "examples": [
+            {
+              "jp": "うちへ かえったら、でんわします。",
+              "ro": "Uchi e kaettara, denwa shimasu.",
+              "id": "Kalau sudah pulang ke rumah, saya akan menelepon."
+            }
+          ]
+        },
+        {
+          "pattern": "Vたら／N・kata sifat + だったら",
+          "explanation": "たら dapat digunakan dengan kata kerja, kata sifat, dan kata benda untuk menyatakan kondisi.",
+          "tip": "Sesuaikan bentuk sebelum ら dengan jenis predikat.",
+          "examples": [
+            {
+              "jp": "やすかったら、かいます。",
+              "ro": "Yasukattara, kaimasu.",
+              "id": "Kalau murah, saya akan membeli."
+            }
+          ]
+        },
+        {
+          "pattern": "Vて／Vないで、～",
+          "explanation": "Menyatakan cara atau keadaan ketika melakukan tindakan lain, termasuk melakukan sesuatu tanpa melakukan tindakan tertentu.",
+          "tip": "Pilih bentuk て atau ないで sesuai hubungan tindakan yang ingin disampaikan.",
+          "examples": [
+            {
+              "jp": "あさごはんを たべないで、でかけました。",
+              "ro": "Asagohan o tabenaide, dekakemashita.",
+              "id": "Saya pergi keluar tanpa sarapan."
+            }
+          ]
+        },
+        {
+          "pattern": "もし／Anak kalimat dan subjek",
+          "explanation": "もし memperjelas bahwa kalimat menyatakan pengandaian. Anak kalimat dapat memiliki subjek sendiri sesuai struktur kalimat.",
+          "tip": "Gunakan もし sebagai penegas kondisi, biasanya bersama bentuk pengandaian seperti たら.",
+          "examples": [
+            {
+              "jp": "もし あめが ふったら、うちに います。",
+              "ro": "Moshi ame ga futtara, uchi ni imasu.",
+              "id": "Jika hujan turun, saya akan berada di rumah."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

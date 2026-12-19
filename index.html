@@ -85,6 +85,17 @@ footer{text-align:center;color:#94a3b8;font-size:12px;padding:25px}
 .mn-notes{margin:8px 0;padding-left:20px;line-height:1.7;color:#273449}
 .mn-tip,.mn-warn{margin:10px 0;padding:11px 13px;border-radius:12px;line-height:1.65;font-size:14px}
 .mn-tip{background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46}.mn-warn{background:#fffbeb;border:1px solid #fde68a;color:#92400e}
+.mn-table-wrap{overflow-x:auto;margin:14px 0;border:1px solid #dbe4f3;border-radius:14px;background:#fff}
+.mn-table{width:100%;border-collapse:collapse;font-size:15px;min-width:420px}
+.mn-table th{background:#eaf0ff;color:#1e3a8a;text-align:left;padding:10px 12px;font-size:13px;white-space:nowrap}
+.mn-table td{padding:10px 12px;border-top:1px solid #e5eaf2;vertical-align:top;line-height:1.5}
+.mn-table td:nth-child(1),.mn-table td:nth-child(2),.mn-table td:nth-child(3){font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;font-weight:700}
+.mn-table td:last-child{color:#4f46e5;font-style:italic;font-weight:400}
+.mn-table tbody tr:nth-child(even){background:#fafcff}
+.mn-video{margin:14px 0}
+.mn-video-title{font-weight:800;font-size:14px;margin-bottom:8px;color:#172554}
+.mn-video-frame{position:relative;width:100%;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#000}
+.mn-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .mn-ex-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
 .mn-ex{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .mn-ex li{position:relative;display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;padding:12px 14px;border:1px solid #e5eaf2;border-radius:14px;background:#fafcff}
@@ -432,6 +443,17 @@ function ensureBunpou() {
   if (!(n >= 1 && n <= MN_READY)) { showPortalView("mnMateriPanel"); return; }
   renderBab(n);
 }
+function mnTable(t) {
+  if (!t || !t.columns || !t.rows) return "";
+  return `<div class="mn-table-wrap"><table class="mn-table"><thead><tr>${t.columns.map(c => `<th>${escHtml(c)}</th>`).join("")}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${escHtml(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+function mnVideo(v) {
+  if (!v || !v.url) return "";
+  const m = String(v.url).match(/(?:youtu\.be\/|[?&]v=|embed\/)([A-Za-z0-9_-]{11})/);
+  const title = v.title ? `<div class="mn-video-title">🎵 ${escHtml(v.title)}</div>` : "";
+  if (!m) return `<div class="mn-video">${title}<a href="${escHtml(v.url)}" target="_blank" rel="noopener">Buka video</a></div>`;
+  return `<div class="mn-video">${title}<div class="mn-video-frame"><iframe src="https://www.youtube.com/embed/${m[1]}" title="${escHtml(v.title || "Video")}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div>`;
+}
 async function renderBab(n) {
   const body = $("mnBunpouBody");
   mnCurrent = n;
@@ -461,6 +483,8 @@ async function renderBab(n) {
       ${b.structure ? `<div class="mn-formula"><small>Rumus kalimat</small><code>${escHtml(b.structure)}</code></div>` : ""}
       <p class="mn-exp">${escHtml(b.explanation)}</p>
       ${b.notes && b.notes.length ? `<ul class="mn-notes">${b.notes.map(x => `<li>${escHtml(x)}</li>`).join("")}</ul>` : ""}
+      ${b.table ? mnTable(b.table) : ""}
+      ${b.video ? mnVideo(b.video) : ""}
       ${b.tip ? `<div class="mn-tip"><b>💡 Tips:</b> ${escHtml(b.tip)}</div>` : ""}
       ${b.mistake ? `<div class="mn-warn"><b>⚠️ Hati-hati:</b> ${escHtml(b.mistake)}</div>` : ""}
       <div class="mn-ex-head"><b>Contoh kalimat</b><button type="button" class="mn-readall" data-pat="${i}">🔊 Baca semua</button></div>

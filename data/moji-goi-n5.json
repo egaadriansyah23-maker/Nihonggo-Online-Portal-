@@ -9,7 +9,7 @@
     {
       "id": 1,
       "mondai": "Mondai 1",
-      "question": "あしたは 雨ですか。",
+      "question": "あしたは <u>雨</u>ですか。",
       "options": [
         "ゆき",
         "はれ",
@@ -23,7 +23,7 @@
     {
       "id": 2,
       "mondai": "Mondai 1",
-      "question": "きょうしつで 書いてください。",
+      "question": "きょうしつで <u>書いて</u>ください。",
       "options": [
         "かいて",
         "きいて",
@@ -37,7 +37,7 @@
     {
       "id": 3,
       "mondai": "Mondai 1",
-      "question": "しゃしんは はこの 中に あります。",
+      "question": "しゃしんは はこの <u>中</u>に あります。",
       "options": [
         "そば",
         "そと",
@@ -51,7 +51,7 @@
     {
       "id": 4,
       "mondai": "Mondai 1",
-      "question": "この いすは 小さいです。",
+      "question": "この いすは <u>小さい</u>です。",
       "options": [
         "ちいさい",
         "ちさい",
@@ -65,7 +65,7 @@
     {
       "id": 5,
       "mondai": "Mondai 1",
-      "question": "あしたは 火よう日です。",
+      "question": "あしたは <u>火よう日</u>です。",
       "options": [
         "どようび",
         "すいようび",
@@ -79,7 +79,7 @@
     {
       "id": 6,
       "mondai": "Mondai 1",
-      "question": "きれいな 空ですね。",
+      "question": "きれいな <u>空</u>ですね。",
       "options": [
         "いえ",
         "うみ",
@@ -93,7 +93,7 @@
     {
       "id": 7,
       "mondai": "Mondai 1",
-      "question": "せいとは 百人 います。",
+      "question": "せいとは <u>百人</u> います。",
       "options": [
         "ひゃくにん",
         "びゃくにん",
@@ -107,7 +107,7 @@
     {
       "id": 8,
       "mondai": "Mondai 1",
-      "question": "魚が たくさん いますよ。",
+      "question": "<u>魚</u>が たくさん いますよ。",
       "options": [
         "ねこ",
         "とり",
@@ -121,7 +121,7 @@
     {
       "id": 9,
       "mondai": "Mondai 1",
-      "question": "パンを 半分 ともだちに あげました。",
+      "question": "パンを <u>半分</u> ともだちに あげました。",
       "options": [
         "はんふん",
         "はんぶん",
@@ -135,7 +135,7 @@
     {
       "id": 10,
       "mondai": "Mondai 1",
-      "question": "ぎんこうと スーパーの 間に ほそい みちが あります。",
+      "question": "ぎんこうと スーパーの <u>間</u>に ほそい みちが あります。",
       "options": [
         "あいた",
         "となり",
@@ -149,7 +149,7 @@
     {
       "id": 11,
       "mondai": "Mondai 1",
-      "question": "たまごを 三つ とって ください。",
+      "question": "たまごを <u>三つ</u> とって ください。",
       "options": [
         "いつつ",
         "みっつ",
@@ -163,14 +163,14 @@
     {
       "id": 12,
       "mondai": "Mondai 1",
-      "question": "きょうは 天気が いいですね。",
+      "question": "きょうは <u>天気</u>が いいですね。",
       "options": [
         "けんき",
-        "げんき",
+        "てんき",
         "でんき",
-        "てんき"
+        "げんき"
       ],
-      "answer": 3,
+      "answer": 1,
       "meaning": "",
       "explanation": "天気 の読み方は「てんき」です。"
     }

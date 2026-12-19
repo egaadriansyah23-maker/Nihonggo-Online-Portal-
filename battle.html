@@ -155,6 +155,22 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
+/* ---------- streak harian (hari berganti pukul 00.00 WIB) ---------- */
+async function touchStreak(db, user) {
+  try {
+    const today = Math.floor((Date.now() + 25200000) / 86400000);
+    const ref = doc(db, "streaks", user.uid);
+    const snap = await getDoc(ref);
+    const d = snap.exists() ? snap.data() : null;
+    if (d && d.lastDay === today) return d;
+    const current = d && d.lastDay === today - 1 ? d.current + 1 : 1;
+    const best = Math.max(current, d ? d.best : 0);
+    const next = { uid: user.uid, current, best, lastDay: today, updatedAt: serverTimestamp() };
+    await setDoc(ref, next);
+    return next;
+  } catch (e) { console.warn("Streak belum tercatat:", e); return null; }
+}
+
 const provider = new GoogleAuthProvider();
 provider.setCustomParameters({ prompt: "select_account" });
 
@@ -422,6 +438,7 @@ async function showResult() {
   $("rMe").innerHTML = avatar(me_) + `<div><b>${esc(me_.name)}</b></div><div class="muted">${my} benar</div>`;
   $("rOpp").innerHTML = avatar(op) + `<div><b>${esc(op.name)}</b></div><div class="muted">${opp} benar</div>`;
   $("rNote").textContent = B.forfeitBy ? (B.forfeitBy === me.uid ? "Kamu keluar di tengah battle, dihitung kalah." : "Lawan keluar di tengah battle, kamu dihitung menang.") : "";
+  await touchStreak(db, me);
   // poin rank: diterapkan sekali per pemain
   const settledRef = doc(db, "battles", code, "settled", me.uid);
   if (!(await getDoc(settledRef)).exists()) {

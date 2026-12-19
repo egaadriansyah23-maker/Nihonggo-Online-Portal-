@@ -118,6 +118,18 @@ html[data-theme=dark] .theme-btn{background:#1e2a48;border-color:#2f3f63;color:#
       <div id="lbWrap" class="hidden" style="margin-top:18px"><h3 id="lbTitle" style="font-size:15px"></h3>
         <div class="table-wrap"><table style="min-width:560px"><thead><tr><th>#</th><th>Peserta</th><th>Benar</th><th>Salah</th><th>Kosong</th><th>Nilai</th><th>Waktu</th></tr></thead><tbody id="lbRows"></tbody></table></div>
       </div>
+      <div id="progWrap" class="hidden" style="margin-top:18px">
+        <div class="row" style="justify-content:space-between"><h3 id="progTitle" style="font-size:15px;margin:0"></h3><button class="secondary" id="progClose">Tutup</button></div>
+        <div class="muted" id="progSum" style="margin:6px 0"></div>
+        <div class="table-wrap"><table style="min-width:640px"><thead><tr><th>Peserta</th><th>Team</th><th>Terjawab</th><th>Status</th><th>Aktif terakhir</th></tr></thead><tbody id="progRows"></tbody></table></div>
+        <div class="muted" style="font-size:12px;margin-top:6px">Diperbarui otomatis setiap 10 detik. Progres dikirim peserta setiap ±15 detik.</div>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Clan vs Clan</h2>
+      <p class="muted">Tantangan yang dibuat owner clan. Klik Progres untuk melihat siapa yang sedang mengerjakan.</p>
+      <div class="table-wrap"><table style="min-width:820px"><thead><tr><th>Judul</th><th>Soal</th><th>Mulai</th><th>Status</th><th>Gabung</th><th>Selesai</th><th>Aksi</th></tr></thead><tbody id="cmRows"></tbody></table></div>
+      <div id="cmEmpty" class="empty hidden">Belum ada tantangan clan.</div>
     </section>
     <section class="panel">
       <h2>Rank per kuartal</h2>
@@ -301,7 +313,11 @@ const DECK_LIST = [
   ["moji-goi-n5","Moji Goi N5"],["moji-goi-n4","Moji Goi N4"],
   ["soal-kanji-n5","Soal Kanji N5 (ankideck)"],["soal-kanji-n4","Soal Kanji N4 (ankideck)"]
 ];
+// Deck Minna no Nihongo Kotoba Bab 1–50 (file data/mn-bab-N.json)
+for (let n = 1; n <= 50; n++) DECK_LIST.push(["mn-bab-" + n, "Minna no Nihongo Bab " + n + " (Kotoba)"]);
 const DECK_W = { "moji-goi-n5":1,"soal-kanji-n5":1,"moji-goi-n4":1.5,"soal-kanji-n4":1.5,"bab-1":1,"bab-2":1 };
+// Bobot poin deck MN: Bab 1–25 (N5) = 1, Bab 26–50 (N4) = 1.5
+for (let n = 1; n <= 50; n++) DECK_W["mn-bab-" + n] = n <= 25 ? 1 : 1.5;
 const TIERS_T = ["Genin","Chunin","Jonin","ANBU","Kage"];
 const BONUS = [50, 30, 20], MIN_PLAYERS = 5, MIN_SOAL = 30;
 const deckOptions = sel => DECK_LIST.map(([v,l]) => `<option value="${v}" ${v===sel?"selected":""}>${safe(l)}</option>`).join("");
@@ -379,7 +395,7 @@ async function renderTournaments() {
       <td>${t.totalQuestions}</td><td>${safe(new Date(t.startAtMs).toLocaleString("id-ID"))}</td>
       <td><span class="pill ${st === "Selesai" ? "green" : "orange"}">${st}</span></td>
       <td>${info[t.id]?.joins ?? 0}</td><td>${info[t.id]?.entries ?? 0}</td>
-      <td><button class="secondary" data-lb="${safe(t.id)}">Leaderboard</button>
+      <td><button class="secondary" data-lb="${safe(t.id)}">Leaderboard</button> <button class="secondary" data-prog="${safe(t.id)}">Progres</button>
         ${t.settled ? ' <span class="pill green">Sudah diterapkan</span>' : canApply ? ` <button data-apply="${safe(t.id)}">Terapkan poin & bonus</button>` : ""}</td></tr>`;
   }).join("");
   $("tEmpty").classList.toggle("hidden", tournamentsCache.length !== 0);
@@ -417,6 +433,14 @@ async function applyRoom(tid) {
   if (!t || t.settled) return;
   const rows = await leaderboardRows(tid);
   const winners = rows.length >= MIN_PLAYERS ? rows.slice(0, 3) : [];
+  // lencana juara 1-3 (hanya jika peserta minimal MIN_PLAYERS)
+  for (let i = 0; i < winners.length; i++) {
+    const bref = doc(db, "badges", winners[i].uid);
+    const bs = await getDoc(bref);
+    const champ = bs.exists() ? (bs.data().champ || []) : [];
+    if (!champ.some(c => c.tid === tid)) champ.push({ tid, title: t.title, place: i + 1, endAtMs: t.endAtMs });
+    await setDoc(bref, { uid: winners[i].uid, champ, updatedAt: serverTimestamp() }, { merge: true });
+  }
   const roomQ = quarterOf(t.endAtMs);
   const nowQ = quarterOf(Date.now());
   const sameQuarter = roomQ.year === nowQ.year && roomQ.quarter === nowQ.quarter;
@@ -447,9 +471,66 @@ async function applyRoom(tid) {
     + (winners.length ? "" : " Bonus juara tidak diberikan (kurang dari " + MIN_PLAYERS + " peserta).");
   await renderTournaments();
 }
+/* ---- progres langsung (turnamen dan clan vs clan) ---- */
+let progCtx = null, progTick = null;
+const agoText = ms => { const s = Math.max(0, Math.round((Date.now() - ms) / 1000)); return s < 60 ? s + " dtk lalu" : Math.round(s / 60) + " mnt lalu"; };
+async function loadProgress() {
+  if (!progCtx) return;
+  const c = progCtx;
+  try {
+    const [pg, jn] = await Promise.all([
+      getDocs(query(collection(db, c.progCol), where("tid", "==", c.id))),
+      getDocs(query(collection(db, c.joinCol), where("tid", "==", c.id)))]);
+    const prog = new Map(pg.docs.map(d => [d.data().uid, d.data()]));
+    const rows = jn.docs.map(d => d.data()).map(j => {
+      const p = prog.get(j.uid), at = p && p.updatedAt && p.updatedAt.toMillis ? p.updatedAt.toMillis() : 0;
+      const state = !p ? "Belum mulai" : p.status === "submitted" ? "Sudah kumpul" : (Date.now() - at > 45000 ? "Tidak aktif?" : "Mengerjakan");
+      return { name: j.displayName || "Peserta", team: p ? p.teamName : "", p, at, state };
+    }).sort((a, b) => ((b.p ? b.p.answered : -1) - (a.p ? a.p.answered : -1)));
+    const n = s => rows.filter(r => r.state === s).length;
+    $("progSum").textContent = "Gabung " + rows.length + " · Mengerjakan " + n("Mengerjakan") + " · Sudah kumpul " + n("Sudah kumpul") + " · Belum mulai " + n("Belum mulai") + (n("Tidak aktif?") ? " · Tidak aktif " + n("Tidak aktif?") : "");
+    $("progRows").innerHTML = rows.length ? rows.map(r => `<tr><td>${safe(r.name)}</td><td>${safe(r.team || "—")}</td>
+      <td>${r.p ? r.p.answered + " / " + r.p.total + ' <progress max="' + r.p.total + '" value="' + r.p.answered + '" style="width:80px;vertical-align:middle"></progress>' : "—"}</td>
+      <td>${safe(r.state)}</td><td>${r.at ? agoText(r.at) : "—"}</td></tr>`).join("")
+      : '<tr><td colspan="5" class="muted">Belum ada peserta yang gabung.</td></tr>';
+  } catch (e) { console.error(e); $("progSum").textContent = "Gagal memuat progres (" + (e.code || e.message) + ")."; }
+}
+function showProgress(ctx) {
+  progCtx = ctx; $("progTitle").textContent = "Progres langsung · " + ctx.title;
+  $("progWrap").classList.remove("hidden"); clearInterval(progTick);
+  loadProgress(); progTick = setInterval(loadProgress, 10000);
+  $("progWrap").scrollIntoView({ behavior: "smooth" });
+}
+$("progClose").addEventListener("click", () => { clearInterval(progTick); progCtx = null; $("progWrap").classList.add("hidden"); });
+async function renderClanMatches() {
+  const snap = await getDocs(collection(db, "clanMatches"));
+  const list = snap.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => b.startAtMs - a.startAtMs);
+  const now = Date.now(), info = {};
+  await Promise.all(list.map(async t => {
+    const [j, e] = await Promise.all([
+      getDocs(query(collection(db, "clanMatchJoins"), where("tid", "==", t.id))),
+      getDocs(query(collection(db, "clanMatchEntries"), where("tid", "==", t.id)))]);
+    info[t.id] = { joins: j.size, entries: e.size };
+  }));
+  $("cmRows").innerHTML = list.map(t => {
+    const st = t.status === "open" ? "Menunggu lawan" : now < t.startAtMs ? "Lobi" : now <= t.endAtMs ? "Berlangsung" : "Selesai";
+    return `<tr><td><strong>${safe(t.title)}</strong><div class="muted">${safe((t.sets || []).map(x => x.deckTitle + " " + x.ids.length).join(" · "))} · kode ${safe(t.id)}</div></td>
+      <td>${t.totalQuestions}</td><td>${safe(new Date(t.startAtMs).toLocaleString("id-ID"))}</td>
+      <td><span class="pill ${st === "Selesai" ? "green" : "orange"}">${st}</span></td>
+      <td>${info[t.id]?.joins ?? 0}</td><td>${info[t.id]?.entries ?? 0}</td>
+      <td><button class="secondary" data-cprog="${safe(t.id)}" data-title="${safe(t.title)}">Progres</button></td></tr>`;
+  }).join("");
+  $("cmEmpty").classList.toggle("hidden", list.length !== 0);
+}
+$("cmRows").addEventListener("click", e => {
+  const b = e.target.closest("button[data-cprog]");
+  if (b) showProgress({ progCol: "clanMatchProgress", joinCol: "clanMatchJoins", id: b.dataset.cprog, title: b.dataset.title });
+});
 $("tCreate").addEventListener("click", createTournament);
 $("tRows").addEventListener("click", e => {
   const lb = e.target.closest("button[data-lb]"); if (lb) return showLeaderboard(lb.dataset.lb);
+  const pr = e.target.closest("button[data-prog]");
+  if (pr) { const t = tournamentsCache.find(x => x.id === pr.dataset.prog); return showProgress({ progCol: "tournamentProgress", joinCol: "tournamentJoins", id: pr.dataset.prog, title: t ? t.title : pr.dataset.prog }); }
   const ap = e.target.closest("button[data-apply]"); if (ap && confirm("Terapkan poin dan bonus juara untuk room ini? Tindakan ini hanya bisa dilakukan sekali.")) applyRoom(ap.dataset.apply);
 });
 addSetRow("bab-1", 15); addSetRow("moji-goi-n5", 15);
@@ -668,6 +749,7 @@ onAuthStateChanged(auth, user => {
   $("adminIdentity").textContent = user.displayName || "Administrator";
   loadData();
   renderTournaments();
+  renderClanMatches();
   showRank();
   loadParticipants();
 });

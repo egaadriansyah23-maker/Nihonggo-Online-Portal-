@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clan vs Clan · Nihonggo Online Portal</title>
+<script>(function(){try{var t=localStorage.getItem("theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){document.documentElement.setAttribute("data-theme","light")}})();</script>
+<style>
+:root{font-family:Inter,"Noto Sans JP",system-ui,-apple-system,"Segoe UI",sans-serif;color:#172033;background:#f4f7fb}
+*{box-sizing:border-box}body{margin:0}
+.top{background:#172554;color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.top strong{font-size:16px}.top a{color:#dbeafe;text-decoration:none;font-weight:700;font-size:14px}
+.wrap{max-width:760px;margin:22px auto;padding:0 14px}
+.panel{background:#fff;border:1px solid #e5eaf2;border-radius:18px;padding:22px;margin-bottom:16px}
+h1{font-size:24px;margin:0 0 6px}h2{font-size:19px;margin:0 0 10px}
+.muted{color:#64748b;font-size:14px;line-height:1.6}.hidden{display:none!important}
+button,.btn{border:0;border-radius:12px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+button:disabled{opacity:.45;cursor:not-allowed}
+.primary{background:#2563eb;color:#fff}.secondary{background:#eaf0ff;color:#1d4ed8}.danger{background:#dc2626;color:#fff}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.card{border:1px solid #dbe3f0;border-radius:14px;padding:16px;margin-bottom:12px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.pill{display:inline-block;padding:4px 10px;border-radius:99px;font-size:12px;font-weight:800}
+.p-lobi{background:#fef3c7;color:#92400e}.p-live{background:#dcfce7;color:#166534}.p-done{background:#e5e7eb;color:#374151}
+.big{font-size:44px;font-weight:800;color:#172554;font-variant-numeric:tabular-nums;margin:6px 0}
+.timer{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;color:#172554}
+.q{font-size:clamp(19px,5vw,24px);font-weight:700;line-height:1.7;white-space:pre-line;margin:8px 0 16px}
+.q u{text-decoration-thickness:2px;text-underline-offset:5px;color:#1d4ed8}
+.opt{width:100%;text-align:left;background:#fff;border:2px solid #dbe3f0;color:#172033;font-size:16px;padding:13px 15px;margin-bottom:9px;border-radius:12px}
+.opt.sel{border-color:#2563eb;background:#eff6ff}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:10px 8px;border-top:1px solid #e5eaf2;text-align:left}
+th{font-size:12px;color:#64748b;text-transform:uppercase}
+.me{background:#f0f9ff}.rank{font-weight:800;color:#172554}
+.av{width:32px;height:32px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:6px}
+
+/* ---- Tema gelap/terang + sakura ---- */
+.theme-btn{width:40px;height:40px;padding:0;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#172554;border:1px solid #dbe3f0;font-size:18px;line-height:1;box-shadow:0 4px 14px #0003;flex:none}
+.top-r{display:flex;align-items:center;gap:12px}
+.top{flex-wrap:nowrap}.top strong{flex:1;min-width:0}.top-r{flex:none}
+#sakuraCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+body.exam-mode #sakuraCanvas{display:none}
+.panel{background:rgba(255,255,255,.92)}
+html[data-theme=dark]{color-scheme:dark;color:#e5edf9;background:#0b1220}
+html[data-theme=dark] .theme-btn{background:#1e2a48;border-color:#2f3f63;color:#fde68a}
+html[data-theme=dark] .top{background:#0f1a3d}
+html[data-theme=dark] .panel{background:rgba(17,26,46,.92);border-color:#24314d;box-shadow:none}
+html[data-theme=dark] .muted{color:#9fb0c9}
+html[data-theme=dark] .secondary{background:#1e2a48;color:#9db8ff}
+html[data-theme=dark] .q u{color:#93c5fd}
+html[data-theme=dark] .opt{background:#16213a;border-color:#2f3f63;color:#e5edf9}
+html[data-theme=dark] .opt.sel{border-color:#3b82f6;background:#172a52}
+html[data-theme=dark] footer{color:#7c8ba5}
+html[data-theme=dark] .card{border-color:#2f3f63}
+html[data-theme=dark] .p-lobi{background:#3a2e0e;color:#fcd34d}
+html[data-theme=dark] .p-live{background:#0f2a22;color:#86efac}
+html[data-theme=dark] .p-done{background:#1e2a48;color:#cbd5e1}
+html[data-theme=dark] .big,html[data-theme=dark] .timer,html[data-theme=dark] .rank{color:#e5edf9}
+html[data-theme=dark] th{color:#9fb0c9}
+html[data-theme=dark] th,html[data-theme=dark] td{border-top-color:#24314d}
+html[data-theme=dark] .me{background:#16294a}
+</style>
+</head>
+<body>
+<canvas id="sakuraCanvas" aria-hidden="true"></canvas>
+<header class="top"><strong>Clan vs Clan · Nihonggo Online Portal</strong><span class="top-r"><a href="index.html">← Menu</a><button id="themeBtn" type="button" class="theme-btn" aria-label="Ganti tema">🌙</button></span></header>
+<main class="wrap">
+
+<section class="panel" id="loading"><div class="muted">Memuat…</div></section>
+
+<section class="panel hidden" id="login">
+  <h2>Masuk untuk ikut Clan vs Clan</h2>
+  <p class="muted">Setiap peserta memakai akun Google sendiri. Hanya anggota dua clan yang bertanding yang bisa ikut.</p>
+  <div class="row"><button class="primary" id="loginBtn">Masuk dengan Google</button></div>
+  <div class="muted" id="loginMsg" style="margin-top:10px"></div>
+</section>
+
+<!-- daftar room -->
+<section class="panel hidden" id="list">
+  <h1>Clan vs Clan</h1>
+  <div class="muted" id="who"></div>
+  <div id="clanBox" class="card" style="display:block;margin:12px 0"></div>
+  <div id="createBox" class="card hidden" style="display:block;margin:12px 0">
+    <b>Buat tantangan clan</b>
+    <label style="display:block;margin-top:8px">Deck<select id="cDeck" style="padding:10px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;width:100%"></select></label>
+    <label style="display:block;margin-top:8px">Jumlah soal (10–60)<input id="cCount" type="number" min="10" max="60" value="20" style="padding:10px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;width:100%"></label>
+    <label style="display:block;margin-top:8px">Durasi (menit, 5–60)<input id="cDur" type="number" min="5" max="60" value="15" style="padding:10px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;width:100%"></label>
+    <label style="display:block;margin-top:8px">Waktu mulai<input id="cStart" type="datetime-local" style="padding:10px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;width:100%"></label>
+    <div class="row"><button class="primary" id="cCreate">Buat tantangan</button></div>
+    <div class="muted" id="cMsg" style="margin-top:8px"></div>
+  </div>
+  <div class="row"><button class="secondary" id="refreshBtn">Muat ulang daftar</button></div>
+  <div id="cards" style="margin-top:16px"></div>
+  <div class="muted hidden" id="noTour">Belum ada tantangan clan. Owner clan bisa membuat tantangan baru.</div>
+</section>
+
+<!-- lobi -->
+<section class="panel hidden" id="lobby">
+  <h2 id="lTitle"></h2>
+  <div class="muted" id="lInfo"></div>
+  <div class="muted" style="margin-top:12px">Mulai dalam</div>
+  <div class="big" id="lCount">--:--</div>
+  <div id="lState" class="muted"></div>
+  <div class="row"><button class="primary" id="joinBtn">Gabung room</button><button class="danger hidden" id="leaveBtn">Keluar dari room</button></div>
+  <div class="row"><button class="primary hidden" id="acceptBtn">⚔️ Terima tantangan</button></div>
+  <div class="row"><button class="secondary" id="shareBtn">🔗 Bagikan link undangan</button></div>
+  <div class="muted" id="shareMsg"></div>
+  <h3 style="font-size:15px;margin:20px 0 8px">Peserta yang sudah gabung (<span id="lN">0</span>)</h3>
+  <div id="lPlayers" class="muted"></div>
+  <div class="row"><button class="secondary" id="lBack">← Kembali ke daftar</button></div>
+</section>
+
+<!-- mengerjakan -->
+<section class="panel hidden" id="play">
+  <div class="row" style="justify-content:space-between">
+    <div><b id="pTitle"></b><div class="muted" id="pProg"></div></div>
+    <div class="timer" id="pTimer">--:--</div>
+  </div>
+  <div class="muted" id="pDeck" style="margin-top:6px"></div>
+  <div class="q" id="pQ" style="margin-top:12px"></div>
+  <div id="pOpts"></div>
+  <div class="row">
+    <button class="secondary" id="pPrev">← Sebelumnya</button>
+    <button class="secondary" id="pNext">Berikutnya →</button>
+    <button class="danger" id="pSubmit">Kumpulkan</button>
+  </div>
+  <div class="muted" id="pMsg" style="margin-top:10px"></div>
+</section>
+
+<!-- hasil + leaderboard -->
+<section class="panel hidden" id="result">
+  <h2 id="rTitle"></h2>
+  <div class="muted" id="rInfo"></div>
+  <div id="rMine" style="margin-top:12px"></div>
+  <h2 style="margin-top:22px">Leaderboard</h2>
+  <div class="muted" id="lbNote"></div>
+  <div style="overflow-x:auto"><table id="lbTable" class="hidden"><thead><tr><th>#</th><th>Peserta</th><th>Benar</th><th>Nilai</th><th>Waktu</th></tr></thead><tbody id="lbRows"></tbody></table></div>
+  <div id="teamLb" style="margin-top:22px"></div>
+  <div class="row"><button class="secondary" id="rBack">← Kembali ke daftar</button></div>
+</section>
+
+</main>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
+import { getFirestore, collection, doc, getDoc, getDocs, setDoc, updateDoc, deleteDoc, query, where, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDruw4KDXPsVOfgKycSNhgruRWD4DB-lew",
+  authDomain: "portal-ujian-nihonggo-online.firebaseapp.com",
+  projectId: "portal-ujian-nihonggo-online",
+  storageBucket: "portal-ujian-nihonggo-online.firebasestorage.app",
+  messagingSenderId: "600508555091",
+  appId: "1:600508555091:web:207090faef4d1e12538ba6"
+};
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+/* ---------- streak harian (hari berganti pukul 00.00 WIB) ---------- */
+async function touchStreak(db, user) {
+  try {
+    const today = Math.floor((Date.now() + 25200000) / 86400000);
+    const ref = doc(db, "streaks", user.uid);
+    const snap = await getDoc(ref);
+    const d = snap.exists() ? snap.data() : null;
+    if (d && d.lastDay === today) return d;
+    const current = d && d.lastDay === today - 1 ? d.current + 1 : 1;
+    const best = Math.max(current, d ? d.best : 0);
+    const next = { uid: user.uid, current, best, lastDay: today, updatedAt: serverTimestamp() };
+    await setDoc(ref, next);
+    return next;
+  } catch (e) { console.warn("Streak belum tercatat:", e); return null; }
+}
+
+const provider = new GoogleAuthProvider();
+provider.setCustomParameters({ prompt: "select_account" });
+
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtQ = s => esc(s).replace(/\[([^\]]+)\]/g, "<u>$1</u>");
+const LETTERS = ["A","B","C","D"];
+
+let me = null, rooms = {}, joined = new Set(), cur = null, qs = [], ans = [], idx = 0, tick = null;
+
+function show(id) {
+  ["loading","login","list","lobby","play","result"].forEach(x => $(x).classList.toggle("hidden", x !== id));
+  window.musikView && window.musikView(id);
+  window.scrollTo(0, 0);
+}
+function fmt(sec) {
+  sec = Math.max(0, Math.floor(sec));
+  const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60, p = n => String(n).padStart(2, "0");
+  return h ? h + ":" + p(m) + ":" + p(s) : p(m) + ":" + p(s);
+}
+function phase(t, now = Date.now()) { return now < t.startAtMs ? "lobi" : now <= t.endAtMs ? "live" : "done"; }
+const PHASE_TXT = { lobi: ["Lobi dibuka", "p-lobi"], live: ["Berlangsung", "p-live"], done: ["Selesai", "p-done"] };
+const joinId = tid => me.uid + "_" + tid;
+const doneKey = tid => "clan-done:" + me.uid + ":" + tid;
+const ansKey = tid => "clan-ans:" + me.uid + ":" + tid;
+const setsOf = t => t.sets || [];
+const deckTitles = t => setsOf(t).map(s => s.deckTitle + " " + s.ids.length).join(" · ");
+
+/* ---------- daftar room ---------- */
+async function loadList() {
+  show("loading");
+  const [rs, js] = await Promise.all([
+    getDocs(collection(db, "clanMatches")),
+    getDocs(query(collection(db, "clanMatchJoins"), where("uid", "==", me.uid)))
+  ]);
+  rooms = {};
+  rs.docs.forEach(d => { rooms[d.id] = { id: d.id, ...d.data() }; });
+  joined = new Set(js.docs.map(d => d.data().tid));
+  const list = Object.values(rooms).filter(t => t.endAtMs > Date.now() - 3 * 86400000).sort((a, b) => a.startAtMs - b.startAtMs);
+  $("cards").innerHTML = list.map(t => {
+    const open = t.status === "open";
+    const [label, cls] = open ? (phase(t) === "lobi" ? ["Menunggu lawan", "p-lobi"] : ["Kedaluwarsa", "p-done"]) : PHASE_TXT[phase(t)];
+    const tag = joined.has(t.id) ? '<span class="pill p-live">Sudah gabung</span>' : "";
+    return `<div class="card">
+      <div><b>${esc(t.title)}</b><div class="muted">${esc(deckTitles(t))} · ${t.totalQuestions} soal · ${Math.round(t.durationSec / 60)} menit</div>
+      <div class="muted">Mulai ${new Date(t.startAtMs).toLocaleString("id-ID")}${open ? " · Kode " + esc(t.id) : ""}</div></div>
+      <div><span class="pill ${cls}">${label}</span> ${tag} <button class="secondary" data-share="${esc(t.id)}" aria-label="Bagikan link">🔗</button> <button class="primary" data-id="${esc(t.id)}">Buka</button></div></div>`;
+  }).join("");
+  $("noTour").classList.toggle("hidden", list.length !== 0);
+  $("who").textContent = "Masuk sebagai " + (me.displayName || me.email || "peserta");
+  await loadClanBox();
+  show("list");
+}
+$("cards").addEventListener("click", async e => {
+  const s = e.target.closest("button[data-share]");
+  if (s) { const r = rooms[s.dataset.share]; const res = await shareInvite(s.dataset.share, r ? r.title : "Turnamen"); if (res === "copied") alert("Link undangan disalin."); return; }
+  const b = e.target.closest("button[data-id]"); if (b) openRoom(b.dataset.id);
+});
+$("refreshBtn").addEventListener("click", loadList);
+
+
+/* ---------- clan saya, buat dan terima tantangan ---------- */
+let myClan = null;
+const DECKS = [["bab-1","Soal Kanji N5–N4 (bab 1)"],["bab-2","Latihan Penggunaan Kotoba (bab 2)"],["moji-goi-n5","Moji Goi N5"],["moji-goi-n4","Moji Goi N4"],["soal-kanji-n5","Soal Kanji N5 (ankideck)"],["soal-kanji-n4","Soal Kanji N4 (ankideck)"]];
+for (let n = 1; n <= 50; n++) DECKS.push(["mn-bab-" + n, "Minna no Nihongo Bab " + n + " (Kotoba)"]);
+$("cDeck").innerHTML = DECKS.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("");
+const CODE_CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+const newCode = () => Array.from({ length: 6 }, () => CODE_CHARS[Math.floor(Math.random() * CODE_CHARS.length)]).join("");
+async function loadClanBox() {
+  myClan = null;
+  const tm = await getDoc(doc(db, "teamMembers", me.uid));
+  if (tm.exists()) {
+    const t = await getDoc(doc(db, "teams", tm.data().teamId));
+    if (t.exists()) myClan = { id: t.id, name: t.data().name, isOwner: t.data().ownerUid === me.uid };
+  }
+  $("createBox").classList.add("hidden");
+  $("clanBox").innerHTML = myClan
+    ? `<div class="muted">Clan kamu</div><div style="font-size:20px;font-weight:800">${esc(myClan.name)} <span class="muted" style="font-size:14px;font-weight:500">· ${myClan.isOwner ? "Owner" : "Anggota"}</span></div>
+       ${myClan.isOwner ? '<div class="row"><button class="primary" id="openCreate">⚔️ Tantang clan lain</button></div><div class="muted" style="margin-top:6px">Owner clan lawan menerima tantangan lewat kode atau link.</div>'
+        : '<div class="muted" style="margin-top:6px">Hanya owner clan yang bisa membuat atau menerima tantangan. Anggota ikut bertanding lewat lobi.</div>'}`
+    : '<div class="muted">Kamu belum punya clan. Buat atau gabung clan di Profil (tombol ← Menu), lalu kembali ke sini.</div>';
+  const b = $("openCreate");
+  if (b) b.addEventListener("click", () => {
+    const d = new Date(Date.now() + 3600000); d.setMinutes(0, 0, 0);
+    $("cStart").value = new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
+    $("createBox").classList.remove("hidden");
+  });
+}
+$("cCreate").addEventListener("click", async () => {
+  const msg = $("cMsg"); msg.textContent = "";
+  try {
+    if (!myClan || !myClan.isOwner) return msg.textContent = "Hanya owner clan yang bisa membuat tantangan.";
+    const count = Number($("cCount").value), dur = Number($("cDur").value), start = new Date($("cStart").value).getTime();
+    if (!(count >= 10 && count <= 60)) return msg.textContent = "Jumlah soal 10 sampai 60.";
+    if (!(dur >= 5 && dur <= 60)) return msg.textContent = "Durasi 5 sampai 60 menit.";
+    if (!(start > Date.now() + 600000)) return msg.textContent = "Waktu mulai minimal 10 menit dari sekarang.";
+    if (start > Date.now() + 7 * 86400000) return msg.textContent = "Waktu mulai maksimal 7 hari ke depan.";
+    $("cCreate").disabled = true; msg.textContent = "Membuat tantangan…";
+    const deckId = $("cDeck").value;
+    const r = await fetch("data/" + deckId + ".json", { cache: "no-cache" });
+    const qsAll = r.ok ? ((await r.json()).questions || []) : [];
+    if (qsAll.length < 10) throw new Error("file soal " + deckId + " tidak ditemukan atau kurang dari 10 soal");
+    const ids = [...qsAll].sort(() => Math.random() - 0.5).slice(0, Math.min(count, qsAll.length)).map(q => q.id);
+    const label = (DECKS.find(d => d[0] === deckId) || [deckId, deckId])[1];
+    for (let i = 0; i < 5; i++) {
+      const code = newCode();
+      try {
+        await setDoc(doc(db, "clanMatches", code), {
+          code, title: myClan.name + " vs ?", clanAId: myClan.id, clanAName: myClan.name, clanBId: "", clanBName: "",
+          ownerUid: me.uid, status: "open", sets: [{ deckId, deckTitle: label, weight: 1, ids }],
+          totalQuestions: ids.length, durationSec: dur * 60, startAtMs: start, endAtMs: start + dur * 60000, createdAt: serverTimestamp() });
+        $("cCreate").disabled = false;
+        await loadList();
+        return openRoom(code);
+      } catch (err) { if (i === 4) throw err; }
+    }
+  } catch (e) { console.error(e); $("cCreate").disabled = false; msg.textContent = "Gagal (" + (e.code || e.message) + ")."; }
+});
+$("acceptBtn").addEventListener("click", async () => {
+  try {
+    $("acceptBtn").disabled = true;
+    const title = cur.clanAName + " vs " + myClan.name;
+    await updateDoc(doc(db, "clanMatches", cur.id), { clanBId: myClan.id, clanBName: myClan.name, status: "accepted", title });
+    cur = { ...cur, clanBId: myClan.id, clanBName: myClan.name, status: "accepted", title }; rooms[cur.id] = cur;
+    $("lTitle").textContent = title; await refreshLobby();
+  } catch (e) { console.error(e); $("lState").textContent = "Gagal menerima (" + (e.code || e.message) + ")."; }
+  $("acceptBtn").disabled = false;
+});
+
+
+/* ---------- progres langsung (dilihat admin) ---------- */
+const PROG_COL = "clanMatchProgress";
+let progTimer = null, progTeam = "", lastProg = 0;
+async function resolveProgTeam() { progTeam = (myClan && myClan.name) || ""; }
+async function pushProgress(status) {
+  try {
+    lastProg = Date.now();
+    await setDoc(doc(db, PROG_COL, me.uid + "_" + cur.id), {
+      uid: me.uid, tid: cur.id, displayName: me.displayName || "", teamName: progTeam,
+      answered: ans.filter(a => a !== null).length, total: qs.length, status, updatedAt: serverTimestamp() });
+  } catch (e) { console.warn("Progres belum terkirim:", e); }
+}
+function startProgress() {
+  stopProgress();
+  resolveProgTeam().then(() => pushProgress("playing"));
+  progTimer = setInterval(() => pushProgress("playing"), 15000);
+}
+function stopProgress() { clearInterval(progTimer); progTimer = null; }
+
+/* ---------- link undangan ---------- */
+let pendingRoom = new URLSearchParams(location.search).get("room");
+const inviteUrl = tid => location.origin + location.pathname + "?room=" + encodeURIComponent(tid);
+async function shareInvite(tid, title) {
+  const url = inviteUrl(tid);
+  if (navigator.share) {
+    try { await navigator.share({ title: title, text: "Ikut turnamen \"" + title + "\" di Nihonggo Online Portal:", url }); return "shared"; }
+    catch (e) { if (e && e.name === "AbortError") return "cancel"; }
+  }
+  try { await navigator.clipboard.writeText(url); return "copied"; } catch (e) {}
+  window.prompt("Salin link undangan:", url);
+  return "prompt";
+}
+function openPending() {
+  if (!pendingRoom) return;
+  const id = pendingRoom; pendingRoom = null;
+  if (rooms[id]) openRoom(id);
+  else $("who").textContent += " · Room dari link undangan tidak ditemukan.";
+}
+$("shareBtn").addEventListener("click", async () => {
+  const res = await shareInvite(cur.id, cur.title);
+  $("shareMsg").textContent = res === "copied" ? "Link undangan disalin. Kirim ke temanmu." : "";
+});
+
+/* ---------- buka room ---------- */
+async function openRoom(tid) {
+  stopTimer();
+  cur = rooms[tid];
+  if (!cur) return;
+  if (cur.status === "open" && phase(cur) !== "lobi") { alert("Tantangan ini kedaluwarsa karena tidak ada clan lawan."); return loadList(); }
+  const mine = await getDoc(doc(db, "clanMatchEntries", joinId(tid)));
+  if (mine.exists() || localStorage.getItem(doneKey(tid))) return showResult(mine.exists() ? mine.data() : null);
+  const p = phase(cur);
+  if (p === "done") return showResult(null);
+  if (p === "lobi") return showLobby();
+  if (joined.has(tid)) return startPlay();
+  alert("Room sudah berjalan dan kamu belum gabung. Gabung dilakukan di lobi sebelum waktu mulai.");
+  loadList();
+}
+
+/* ---------- lobi ---------- */
+async function showLobby() {
+  $("lTitle").textContent = cur.title;
+  $("shareMsg").textContent = "";
+  $("lInfo").textContent = deckTitles(cur) + " · " + cur.totalQuestions + " soal · " + Math.round(cur.durationSec / 60) + " menit";
+  await refreshLobby();
+  show("lobby");
+  stopTimer();
+  tick = setInterval(() => {
+    const left = (cur.startAtMs - Date.now()) / 1000;
+    $("lCount").textContent = fmt(left);
+    if (left <= 0) {
+      stopTimer();
+      if (joined.has(cur.id)) startPlay();
+      else { $("lState").textContent = "Lobi sudah ditutup. Kamu belum gabung."; $("joinBtn").disabled = true; $("leaveBtn").classList.add("hidden"); }
+    }
+  }, 500);
+}
+async function refreshLobby() {
+  const snap = await getDocs(query(collection(db, "clanMatchJoins"), where("tid", "==", cur.id)));
+  const players = snap.docs.map(d => d.data());
+  $("lN").textContent = players.length;
+  $("lPlayers").innerHTML = players.length ? players.map(p =>
+    `<div style="margin:6px 0">${p.photoURL ? `<img class="av" src="${esc(p.photoURL)}" alt="" referrerpolicy="no-referrer">` : ""}${esc(p.displayName || "Peserta")}</div>`).join("")
+    : "Belum ada yang gabung.";
+  const isIn = joined.has(cur.id);
+  const lobi = phase(cur) === "lobi";
+  const mineId = myClan && myClan.id;
+  const eligible = cur.status === "accepted" && mineId && (mineId === cur.clanAId || mineId === cur.clanBId);
+  const canAccept = cur.status === "open" && lobi && myClan && myClan.isOwner && myClan.id !== cur.clanAId;
+  $("acceptBtn").classList.toggle("hidden", !canAccept);
+  $("joinBtn").classList.toggle("hidden", isIn);
+  $("joinBtn").disabled = !(lobi && eligible);
+  $("leaveBtn").classList.toggle("hidden", !isIn);
+  $("lState").textContent = isIn ? "✓ Kamu sudah gabung. Tetap di halaman ini sampai waktu mulai."
+    : cur.status === "open" ? (canAccept ? "Clan " + cur.clanAName + " menantang. Terima sebagai clan " + myClan.name + "." : "Menunggu clan lawan menerima tantangan (kode " + cur.id + ").")
+    : !mineId ? "Kamu belum punya clan. Buat atau gabung clan di Profil."
+    : !eligible ? "Match ini bukan untuk clanmu."
+    : lobi ? "Gabung sekarang agar bisa ikut." : "Lobi sudah ditutup.";
+}
+$("joinBtn").addEventListener("click", async () => {
+  try {
+    await setDoc(doc(db, "clanMatchJoins", joinId(cur.id)), { uid: me.uid, tid: cur.id, teamId: myClan.id, displayName: me.displayName || "", photoURL: me.photoURL || "", joinedAt: serverTimestamp() });
+    joined.add(cur.id); await refreshLobby();
+  } catch (e) { console.error(e); $("lState").textContent = "Gagal gabung (" + (e.code || e.message) + ")."; }
+});
+$("leaveBtn").addEventListener("click", async () => {
+  try {
+    await deleteDoc(doc(db, "clanMatchJoins", joinId(cur.id)));
+    joined.delete(cur.id); await refreshLobby();
+  } catch (e) { console.error(e); $("lState").textContent = "Gagal keluar (" + (e.code || e.message) + ")."; }
+});
+$("lBack").addEventListener("click", () => { stopTimer(); loadList(); });
+
+/* ---------- mengerjakan ---------- */
+async function startPlay() {
+  stopTimer();
+  // soal dari setiap deck, sesuai urutan komposisi room
+  const built = [];
+  for (const set of setsOf(cur)) {
+    const deck = await (await fetch("data/" + set.deckId + ".json", { cache: "no-cache" })).json();
+    const byId = new Map((deck.questions || []).map(q => [String(q.id), q]));
+    for (const id of set.ids) {
+      const q = byId.get(String(id));
+      if (!q) { alert("Soal tidak lengkap di file " + set.deckId + ". Hubungi admin."); return loadList(); }
+      built.push({ ...q, deckId: set.deckId });
+    }
+  }
+  qs = built;
+  try { ans = JSON.parse(localStorage.getItem(ansKey(cur.id)) || "null") || Array(qs.length).fill(null); }
+  catch (e) { ans = Array(qs.length).fill(null); }
+  if (!Array.isArray(ans) || ans.length !== qs.length) ans = Array(qs.length).fill(null);
+  idx = Math.max(0, ans.findIndex(a => a === null));
+  $("pTitle").textContent = cur.title;
+  $("pSubmit").disabled = false; $("pMsg").textContent = "";
+  renderQ(); show("play");
+  startProgress();
+  tick = setInterval(() => {
+    const left = (cur.endAtMs - Date.now()) / 1000;
+    $("pTimer").textContent = fmt(left);
+    if (left <= 0) submit(true);
+  }, 250);
+}
+function renderQ() {
+  const q = qs[idx];
+  $("pProg").textContent = "Soal " + (idx + 1) + " / " + qs.length + " · terjawab " + ans.filter(a => a !== null).length;
+  $("pDeck").textContent = "Deck: " + ((setsOf(cur).find(s => s.deckId === q.deckId) || {}).deckTitle || q.deckId);
+  $("pQ").innerHTML = fmtQ(q.question);
+  $("pOpts").innerHTML = q.options.map((o, i) =>
+    `<button class="opt ${ans[idx] === i ? "sel" : ""}" data-i="${i}"><b>${LETTERS[i]}.</b> ${esc(o)}</button>`).join("");
+  $("pPrev").disabled = idx === 0;
+  $("pNext").disabled = idx === qs.length - 1;
+}
+$("pOpts").addEventListener("click", e => {
+  const b = e.target.closest(".opt"); if (!b) return;
+  const i = +b.dataset.i; ans[idx] = ans[idx] === i ? null : i;
+  localStorage.setItem(ansKey(cur.id), JSON.stringify(ans));
+  renderQ();
+  if (Date.now() - lastProg > 8000) pushProgress("playing");
+});
+$("pPrev").addEventListener("click", () => { if (idx > 0) { idx--; renderQ(); } });
+$("pNext").addEventListener("click", () => { if (idx < qs.length - 1) { idx++; renderQ(); } });
+$("pSubmit").addEventListener("click", () => {
+  const blank = ans.filter(a => a === null).length;
+  if (confirm(blank ? blank + " soal belum dijawab. Tetap kumpulkan?" : "Kumpulkan jawaban sekarang?")) submit(false);
+});
+
+async function submit(auto) {
+  if (!cur || $("pSubmit").disabled) return;
+  $("pSubmit").disabled = true;
+  stopTimer();
+  let correct = 0, wrong = 0, empty = 0;
+  const perDeck = {};
+  qs.forEach((q, i) => {
+    perDeck[q.deckId] = perDeck[q.deckId] || 0;
+    if (ans[i] === null) empty++;
+    else if (ans[i] === q.answer) { correct++; perDeck[q.deckId]++; }
+    else wrong++;
+  });
+  const total = qs.length, percentage = Math.round(correct / total * 100);
+  const durationSec = Math.round((Math.min(Date.now(), cur.endAtMs) - cur.startAtMs) / 1000);
+  $("pMsg").textContent = "Mengirim jawaban…";
+  try {
+    await setDoc(doc(db, "clanMatchEntries", joinId(cur.id)), {
+      uid: me.uid, tid: cur.id, displayName: me.displayName || "", email: me.email || "", photoURL: me.photoURL || "",
+      correct, wrong, empty, percentage, totalQuestions: total, durationSec, perDeck, submittedAt: serverTimestamp()
+    });
+    await touchStreak(db, me);
+    stopProgress(); await pushProgress("submitted");
+    localStorage.setItem(doneKey(cur.id), "1");
+    localStorage.removeItem(ansKey(cur.id));
+    const mine = await getDoc(doc(db, "clanMatchEntries", joinId(cur.id)));
+    showResult(mine.exists() ? mine.data() : null);
+  } catch (e) {
+    console.error(e);
+    $("pSubmit").disabled = false;
+    $("pMsg").textContent = "Gagal mengirim (" + (e.code || e.message) + "). Jawabanmu masih tersimpan di perangkat ini. Coba kumpulkan lagi.";
+    tick = setInterval(() => { $("pTimer").textContent = fmt((cur.endAtMs - Date.now()) / 1000); }, 250);
+  }
+}
+
+/* ---------- hasil dan leaderboard ---------- */
+async function showResult(mine) {
+  stopTimer();
+  const t = cur, p = phase(t);
+  $("rTitle").textContent = t.title;
+  $("rInfo").textContent = deckTitles(t) + " · " + t.totalQuestions + " soal";
+  let estimasi = "";
+  if (mine && mine.perDeck) {
+    const pts = setsOf(t).reduce((a, s) => a + Math.round((mine.perDeck[s.deckId] || 0) * (s.weight ?? 1)), 0);
+    estimasi = " · Perkiraan poin rank: " + pts + " (diterapkan admin setelah room selesai)";
+  }
+  $("rMine").innerHTML = mine
+    ? `<div class="card"><div><b>Hasilmu</b><div class="muted">Benar ${mine.correct} · Salah ${mine.wrong} · Kosong ${mine.empty}${estimasi}</div></div>
+       <div class="big" style="margin:0">${mine.percentage}%</div></div>`
+    : `<div class="muted">Kamu tidak mengumpulkan jawaban di room ini.</div>`;
+  if (p !== "done") {
+    $("lbNote").textContent = "Leaderboard tampil setelah room selesai, pada " + new Date(t.endAtMs).toLocaleString("id-ID") + ".";
+    $("lbTable").classList.add("hidden");
+    $("teamLb").innerHTML = "";
+  } else {
+    $("lbNote").textContent = "";
+    const snap = await getDocs(query(collection(db, "clanMatchEntries"), where("tid", "==", t.id)));
+    const rows = snap.docs.map(d => d.data()).sort((a, b) => (b.percentage - a.percentage) || (a.durationSec - b.durationSec));
+    $("lbRows").innerHTML = rows.length ? rows.map((r, i) => `<tr class="${r.uid === me.uid ? "me" : ""}">
+        <td class="rank">${i + 1}</td><td>${esc(r.displayName || "Peserta")}</td>
+        <td>${r.correct} / ${r.totalQuestions}</td><td><b>${r.percentage}%</b></td><td>${fmt(r.durationSec)}</td></tr>`).join("")
+      : `<tr><td colspan="5" class="muted">Belum ada peserta yang mengumpulkan.</td></tr>`;
+    $("lbTable").classList.remove("hidden");
+    await renderTeamBoard(rows);
+  }
+  show("result");
+}
+async function renderTeamBoard(rows) {
+  const box = $("teamLb"), t = cur;
+  try {
+    if (t.status !== "accepted") { box.innerHTML = '<div class="muted">Tidak ada clan lawan, match tidak berlangsung.</div>'; return; }
+    const js = await getDocs(query(collection(db, "clanMatchJoins"), where("tid", "==", t.id)));
+    const teamOf = new Map(js.docs.map(d => [d.data().uid, d.data().teamId]));
+    const side = id => {
+      const rs = rows.filter(r => teamOf.get(r.uid) === id);
+      return { n: rs.length, joined: js.docs.filter(d => d.data().teamId === id).length,
+               avg: rs.length ? Math.round(rs.reduce((a, r) => a + r.percentage, 0) / rs.length) : 0,
+               correct: rs.reduce((a, r) => a + r.correct, 0) };
+    };
+    const A = side(t.clanAId), B = side(t.clanBId);
+    let verdict;
+    if (!A.n && !B.n) verdict = "Belum ada anggota yang mengumpulkan jawaban.";
+    else if (A.avg !== B.avg) verdict = "🏆 Pemenang: " + (A.avg > B.avg ? t.clanAName : t.clanBName);
+    else if (A.correct !== B.correct) verdict = "🏆 Pemenang: " + (A.correct > B.correct ? t.clanAName : t.clanBName) + " (nilai sama, jumlah benar lebih banyak)";
+    else verdict = "Seri.";
+    const row = (n, s) => `<tr><td><b>${esc(n)}</b></td><td>${s.n} / ${s.joined}</td><td><b>${s.avg}%</b></td><td>${s.correct}</td></tr>`;
+    box.innerHTML = `<h2>Hasil Clan vs Clan</h2>
+      <div style="font-size:20px;font-weight:800;margin:6px 0">${verdict}</div>
+      <div class="muted">Skor clan = rata-rata nilai anggota yang mengumpulkan jawaban.</div>
+      <div style="overflow-x:auto"><table><thead><tr><th>Clan</th><th>Mengumpulkan / gabung</th><th>Rata-rata</th><th>Total benar</th></tr></thead>
+      <tbody>${row(t.clanAName, A)}${row(t.clanBName, B)}</tbody></table></div>`;
+  } catch (e) { console.warn("Hasil clan gagal dimuat:", e); box.innerHTML = ""; }
+}
+$("rBack").addEventListener("click", () => { stopTimer(); loadList(); });
+function stopTimer() { clearInterval(tick); tick = null; stopProgress(); }
+
+/* ---------- login ---------- */
+$("loginBtn").addEventListener("click", async () => {
+  try { $("loginMsg").textContent = "Membuka pilihan akun Google…"; await signInWithPopup(auth, provider); }
+  catch (e) { $("loginMsg").textContent = "Login belum berhasil: " + (e.code || e.message || "error"); }
+});
+onAuthStateChanged(auth, user => {
+  if (!user) { me = null; show("login"); return; }
+  me = { uid: user.uid, displayName: user.displayName, email: user.email, photoURL: user.photoURL };
+  loadList().then(openPending);
+});
+</script>
+<button id="musikBtn" type="button" class="musik-btn">🔊 Musik</button>
+<style>.musik-btn{position:fixed;right:14px;bottom:14px;z-index:50;border:0;border-radius:99px;padding:10px 16px;background:#172554;color:#fff;font-weight:700;box-shadow:0 6px 18px #0003;cursor:pointer;font:inherit}</style>
+<script>
+(function(){
+  const bgm = new Audio("audio/turnamen.mp3"); bgm.loop = true; bgm.volume = 0.35;
+  const btn = document.getElementById("musikBtn");
+  let on = localStorage.getItem("musik-on") !== "0";
+  const label = () => btn.textContent = on ? "🔊 Musik on" : "🔇 Musik off";
+  label();
+  const tryPlay = () => { if (on && window.musikActive !== false) bgm.play().catch(() => {}); };
+  btn.addEventListener("click", () => {
+    on = !on; localStorage.setItem("musik-on", on ? "1" : "0");
+    if (on) tryPlay(); else bgm.pause();
+    label();
+  });
+  // Browser baru mengizinkan musik setelah ada klik pertama dari pengguna
+  document.addEventListener("click", tryPlay, { once: true });
+  window.musikView = id => { window.musikActive = id !== "result"; if (window.musikActive) tryPlay(); else bgm.pause(); };
+  window.sfx = name => { if (!on) return; const a = new Audio("audio/" + name + ".mp3"); a.volume = 0.6; a.play().catch(() => {}); };
+})();
+</script>
+<script>
+(function(){
+  const root = document.documentElement, btn = document.getElementById("themeBtn");
+  if (!btn) return;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  function apply(t){
+    root.setAttribute("data-theme", t);
+    btn.textContent = t === "dark" ? "☀️" : "🌙";
+    btn.setAttribute("aria-label", t === "dark" ? "Ganti ke tema terang" : "Ganti ke tema gelap");
+    if (meta) meta.setAttribute("content", t === "dark" ? "#0b1220" : "#172554");
+  }
+  apply(root.getAttribute("data-theme") === "dark" ? "dark" : "light");
+  btn.addEventListener("click", () => {
+    const t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    apply(t);
+    try { localStorage.setItem("theme", t); } catch (e) {}
+  });
+})();
+</script>
+<script>
+// Bunga sakura berjatuhan (lapisan paling belakang)
+(function(){
+  const cv = document.getElementById("sakuraCanvas");
+  if (!cv || !cv.getContext) return;
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) { cv.style.display = "none"; return; }
+  const ctx = cv.getContext("2d");
+  const COLORS = ["#f9a8c0", "#ffb7c5", "#fbcfe8", "#f472b6", "#ffc9d9"];
+  let W = 0, H = 0, petals = [], raf = 0, last = 0, rt = 0;
+  function make(init) {
+    const s = 5 + Math.random() * 7;
+    return {
+      x: Math.random() * W, y: init ? Math.random() * H : -20 - Math.random() * 40,
+      s, vy: 22 + Math.random() * 32, vx: -6 + Math.random() * 14,
+      sway: 14 + Math.random() * 26, sf: 0.6 + Math.random() * 1.0, ph: Math.random() * 6.28,
+      rot: Math.random() * 6.28, vr: -0.9 + Math.random() * 1.8,
+      fl: 1.2 + Math.random() * 1.6, a: 0.55 + Math.random() * 0.35,
+      c: COLORS[(Math.random() * COLORS.length) | 0], t: Math.random() * 100
+    };
+  }
+  function size() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.round(Math.min(55, Math.max(16, W / 30)));
+    while (petals.length < n) petals.push(make(true));
+    petals.length = n;
+  }
+  function draw(p) {
+    const s = p.s, f = 0.35 + 0.65 * Math.abs(Math.cos(p.t * p.fl));
+    ctx.save();
+    ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.scale(f, 1);
+    ctx.globalAlpha = p.a; ctx.fillStyle = p.c;
+    ctx.beginPath();
+    ctx.moveTo(0, s * 0.75);
+    ctx.bezierCurveTo(-s * 1.0, s * 0.95, -s * 0.85, -s * 0.8, 0, -s);
+    ctx.bezierCurveTo(s * 0.85, -s * 0.8, s * 1.0, s * 0.95, 0, s * 0.75);
+    ctx.fill();
+    ctx.restore();
+  }
+  function frame(now) {
+    raf = requestAnimationFrame(frame);
+    const dt = Math.min(0.05, (now - (last || now)) / 1000); last = now;
+    ctx.clearRect(0, 0, W, H);
+    if (document.body.classList.contains("exam-mode")) return;
+    for (const p of petals) {
+      p.t += dt;
+      p.y += p.vy * dt;
+      p.x += (p.vx + Math.sin(p.t * p.sf + p.ph) * p.sway) * dt;
+      p.rot += p.vr * dt;
+      if (p.y > H + 24 || p.x < -40 || p.x > W + 40) Object.assign(p, make(false), { x: Math.random() * W });
+      draw(p);
+    }
+  }
+  function start() { if (!raf) { last = 0; raf = requestAnimationFrame(frame); } }
+  function stop() { if (raf) { cancelAnimationFrame(raf); raf = 0; } }
+  size(); start();
+  document.addEventListener("visibilitychange", () => document.hidden ? stop() : start());
+  window.addEventListener("resize", () => {
+    clearTimeout(rt);
+    rt = setTimeout(() => { if (window.innerWidth !== W || Math.abs(window.innerHeight - H) > 150) size(); }, 150);
+  });
+})();
+</script>
+</body>
+</html>

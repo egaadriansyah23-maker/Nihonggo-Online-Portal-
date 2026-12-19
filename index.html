@@ -199,6 +199,7 @@ html[data-theme=dark] .mn-id{color:#9fb0c9}
     <button class="secondary" id="logoutBtn">Keluar</button>
   </div>
   <div id="pRank" class="prank"><div class="muted">Memuat rank…</div></div>
+  <div id="pExtra" class="prank" style="margin-top:12px"></div>
 </section>
 <section class="panel hidden home-only" id="myHistoryPanel">
   <h2>Riwayat Saya</h2>
@@ -209,6 +210,7 @@ html[data-theme=dark] .mn-id{color:#9fb0c9}
   <h2>Mode Permainan</h2>
   <div class="menu-grid">
     <a class="menu-card" href="turnamen.html" style="--accent:#db2777"><div class="jp">大会</div><h3>TURNAMEN</h3><p>Kerjakan soal bersama peserta lain dan lihat leaderboard</p><span class="start">Buka Turnamen</span></a>
+    <a class="menu-card" href="clan.html" style="--accent:#7c3aed"><div class="jp">戦</div><h3>CLAN VS CLAN</h3><p>Tantang clan lain. Rata-rata nilai anggota menentukan pemenang</p><span class="start">Buka Clan</span></a>
     <a class="menu-card" href="battle.html" style="--accent:#dc2626"><div class="jp">対戦</div><h3>VS BATTLE</h3><p>Lawan teman 1 lawan 1 dengan kode room, soal sama dan waktu sama</p><span class="start">Buka Battle</span></a>
   </div>
 </section>
@@ -356,7 +358,7 @@ html[data-theme=dark] .mn-id{color:#9fb0c9}
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
 import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
-import { getFirestore, doc, getDoc, setDoc, serverTimestamp, collection, query, where, getDocs } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+import { getFirestore, doc, getDoc, setDoc, deleteDoc, serverTimestamp, collection, query, where, getDocs } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
 const firebaseConfig = {
   apiKey: "AIzaSyDruw4KDXPsVOfgKycSNhgruRWD4DB-lew",
   authDomain: "portal-ujian-nihonggo-online.firebaseapp.com",
@@ -723,8 +725,88 @@ async function loadProfile() {
     console.error(e);
     $("pRank").innerHTML = '<div class="muted" style="color:#b42318">Rank belum bisa dimuat (' + escHtml(e.code || e.message || "error") + ').</div>';
   }
+  loadExtras();
   loadMyHistory();
 }
+
+/* ---------- streak, lencana, dan team ---------- */
+const TEAM_CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+const teamCode = () => Array.from({ length: 6 }, () => TEAM_CHARS[Math.floor(Math.random() * TEAM_CHARS.length)]).join("");
+const BOX_IN = "padding:10px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;min-width:0;flex:1";
+async function loadExtras(msg) {
+  const u = auth.currentUser, box = $("pExtra");
+  if (!u || !box) return;
+  if (!msg) box.innerHTML = '<div class="muted">Memuat streak, lencana, dan team…</div>';
+  try {
+    const [st, bd, tm] = await Promise.all([
+      getDoc(doc(db, "streaks", u.uid)), getDoc(doc(db, "badges", u.uid)), getDoc(doc(db, "teamMembers", u.uid))]);
+    const today = Math.floor((Date.now() + 25200000) / 86400000);
+    const s = st.exists() ? st.data() : null;
+    const cur = s && s.lastDay >= today - 1 ? s.current : 0;
+    const best = s ? s.best : 0;
+    const items = [];
+    (bd.exists() ? (bd.data().champ || []) : []).slice().sort((a, b) => (b.endAtMs || 0) - (a.endAtMs || 0))
+      .forEach(c => items.push((["🥇", "🥈", "🥉"][c.place - 1] || "🏅") + " Juara " + c.place + " · " + escHtml(c.title)));
+    [[100, "🔥 Streak 100 hari"], [30, "🔥 Streak 30 hari"], [7, "🔥 Streak 7 hari"]].forEach(([n, l]) => { if (best >= n) items.push(l); });
+    let team = null;
+    if (tm.exists()) { const t = await getDoc(doc(db, "teams", tm.data().teamId)); if (t.exists()) team = t.data(); }
+    const pill = t => `<span style="display:inline-block;padding:6px 12px;margin:4px 6px 0 0;border-radius:99px;background:#fef3c7;color:#78350f;font-weight:700;font-size:14px">${t}</span>`;
+    box.innerHTML = `
+      <div><div class="muted">Streak harian</div>
+        <div style="font-size:26px;font-weight:800">🔥 ${cur} hari <span class="muted" style="font-size:14px;font-weight:500">· terbaik ${best} hari</span></div>
+        <div class="muted" style="font-size:13px">${cur > 0 && s.lastDay < today ? "Selesaikan satu latihan, battle, atau turnamen hari ini agar streak tidak putus." : "Selesaikan satu latihan, battle, atau turnamen setiap hari (reset pukul 00.00 WIB)."}</div></div>
+      <div style="margin-top:14px"><div class="muted">Lencana</div>${items.length ? items.map(pill).join("") : '<div class="muted" style="font-size:14px">Belum ada lencana. Raih streak 7 hari atau juara turnamen.</div>'}</div>
+      <div style="margin-top:14px"><div class="muted">Team</div>
+      ${team ? `<div style="font-size:18px;font-weight:800">${escHtml(team.name)}</div>
+        <div class="muted" style="font-size:14px">Kode team: <b>${escHtml(team.code)}</b> · bagikan kode ini agar teman bisa gabung</div>
+        <div class="row" style="margin-top:8px"><button type="button" class="secondary" data-act="leave">Keluar dari team</button></div>`
+      : `<div class="row" style="gap:8px;flex-wrap:wrap;margin-top:6px"><input id="tmName" maxlength="30" placeholder="Nama team baru" style="${BOX_IN}"><button type="button" class="secondary" data-act="create">Buat team</button></div>
+        <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:8px"><input id="tmCode" maxlength="6" placeholder="Kode team (6 karakter)" style="${BOX_IN};text-transform:uppercase"><button type="button" class="secondary" data-act="join">Gabung</button></div>`}
+      <div class="muted" id="tmMsg" style="margin-top:8px">${escHtml(msg || "")}</div></div>`;
+  } catch (e) {
+    console.error(e);
+    box.innerHTML = '<div class="muted" style="color:#b42318">Streak dan team belum bisa dimuat (' + escHtml(e.code || e.message || "error") + ').</div>';
+  }
+}
+async function joinTeam(code) {
+  const u = auth.currentUser;
+  const t = await getDoc(doc(db, "teams", code));
+  if (!t.exists()) return "Kode team tidak ditemukan.";
+  await setDoc(doc(db, "teamMembers", u.uid), { uid: u.uid, teamId: code, teamName: t.data().name,
+    displayName: u.displayName || "", photoURL: u.photoURL || "", joinedAt: serverTimestamp() });
+  return "Kamu sudah masuk team " + t.data().name + ".";
+}
+$("pExtra").addEventListener("click", async e => {
+  const b = e.target.closest("button[data-act]"); if (!b) return;
+  const u = auth.currentUser; if (!u) return;
+  b.disabled = true;
+  try {
+    if (b.dataset.act === "leave") {
+      if (!confirm("Keluar dari team?")) { b.disabled = false; return; }
+      await deleteDoc(doc(db, "teamMembers", u.uid));
+      return loadExtras("Kamu sudah keluar dari team.");
+    }
+    if (b.dataset.act === "join") {
+      const code = $("tmCode").value.trim().toUpperCase();
+      if (!/^[A-Z0-9]{6}$/.test(code)) { b.disabled = false; return $("tmMsg").textContent = "Kode team terdiri dari 6 huruf atau angka."; }
+      return loadExtras(await joinTeam(code));
+    }
+    if (b.dataset.act === "create") {
+      const name = $("tmName").value.trim();
+      if (name.length < 2) { b.disabled = false; return $("tmMsg").textContent = "Nama team minimal 2 karakter."; }
+      for (let i = 0; i < 5; i++) {
+        const code = teamCode();
+        try {
+          await setDoc(doc(db, "teams", code), { code, name, ownerUid: u.uid, ownerName: u.displayName || "", createdAt: serverTimestamp() });
+          return loadExtras(await joinTeam(code));
+        } catch (err) { if (i === 4) throw err; }
+      }
+    }
+  } catch (err) {
+    console.error(err); b.disabled = false;
+    $("tmMsg").textContent = "Gagal (" + (err.code || err.message) + ").";
+  }
+});
 
 async function loadMyHistory() {
   const u = auth.currentUser, box = $("myHistory");

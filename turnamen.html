@@ -90,6 +90,19 @@ html[data-theme=dark] .me{background:#16294a}
   <div class="big" id="lCount">--:--</div>
   <div id="lState" class="muted"></div>
   <div class="row"><button class="primary" id="joinBtn">Gabung room</button><button class="danger hidden" id="leaveBtn">Keluar dari room</button></div>
+  <div class="row"><button class="secondary" id="shareBtn">🔗 Bagikan link undangan</button></div>
+  <div class="muted" id="shareMsg"></div>
+  <div id="tTeamBox" style="margin-top:16px">
+    <div class="muted">Team untuk room ini</div>
+    <div id="tTeamNow" style="font-weight:700;margin:4px 0"></div>
+    <div class="row" style="gap:8px;flex-wrap:wrap">
+      <select id="tTeamSel" style="padding:10px;border:1px solid #cbd5e1;border-radius:10px;font:inherit">
+        <option value="clan">Pakai clan saya</option><option value="none">Tanpa team</option><option value="code">Team lain (kode)</option></select>
+      <input id="tTeamCode" class="hidden" maxlength="6" placeholder="Kode team" style="padding:10px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;width:130px;text-transform:uppercase">
+      <button class="secondary" id="tTeamSave">Simpan</button>
+    </div>
+    <div class="muted" id="tTeamMsg" style="margin-top:6px"></div>
+  </div>
   <h3 style="font-size:15px;margin:20px 0 8px">Peserta yang sudah gabung (<span id="lN">0</span>)</h3>
   <div id="lPlayers" class="muted"></div>
   <div class="row"><button class="secondary" id="lBack">← Kembali ke daftar</button></div>
@@ -120,6 +133,7 @@ html[data-theme=dark] .me{background:#16294a}
   <h2 style="margin-top:22px">Leaderboard</h2>
   <div class="muted" id="lbNote"></div>
   <div style="overflow-x:auto"><table id="lbTable" class="hidden"><thead><tr><th>#</th><th>Peserta</th><th>Benar</th><th>Nilai</th><th>Waktu</th></tr></thead><tbody id="lbRows"></tbody></table></div>
+  <div id="teamLb" style="margin-top:22px"></div>
   <div class="row"><button class="secondary" id="rBack">← Kembali ke daftar</button></div>
 </section>
 
@@ -141,6 +155,22 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
+/* ---------- streak harian (hari berganti pukul 00.00 WIB) ---------- */
+async function touchStreak(db, user) {
+  try {
+    const today = Math.floor((Date.now() + 25200000) / 86400000);
+    const ref = doc(db, "streaks", user.uid);
+    const snap = await getDoc(ref);
+    const d = snap.exists() ? snap.data() : null;
+    if (d && d.lastDay === today) return d;
+    const current = d && d.lastDay === today - 1 ? d.current + 1 : 1;
+    const best = Math.max(current, d ? d.best : 0);
+    const next = { uid: user.uid, current, best, lastDay: today, updatedAt: serverTimestamp() };
+    await setDoc(ref, next);
+    return next;
+  } catch (e) { console.warn("Streak belum tercatat:", e); return null; }
+}
+
 const provider = new GoogleAuthProvider();
 provider.setCustomParameters({ prompt: "select_account" });
 
@@ -186,14 +216,102 @@ async function loadList() {
     return `<div class="card">
       <div><b>${esc(t.title)}</b><div class="muted">${esc(deckTitles(t))} · ${t.totalQuestions} soal · ${Math.round(t.durationSec / 60)} menit</div>
       <div class="muted">Mulai ${new Date(t.startAtMs).toLocaleString("id-ID")}</div></div>
-      <div><span class="pill ${cls}">${label}</span> ${tag} <button class="primary" data-id="${esc(t.id)}">Buka</button></div></div>`;
+      <div><span class="pill ${cls}">${label}</span> ${tag} <button class="secondary" data-share="${esc(t.id)}" aria-label="Bagikan link undangan">🔗</button> <button class="primary" data-id="${esc(t.id)}">Buka</button></div></div>`;
   }).join("");
   $("noTour").classList.toggle("hidden", list.length !== 0);
   $("who").textContent = "Masuk sebagai " + (me.displayName || me.email || "peserta");
   show("list");
 }
-$("cards").addEventListener("click", e => { const b = e.target.closest("button[data-id]"); if (b) openRoom(b.dataset.id); });
+$("cards").addEventListener("click", async e => {
+  const s = e.target.closest("button[data-share]");
+  if (s) { const r = rooms[s.dataset.share]; const res = await shareInvite(s.dataset.share, r ? r.title : "Turnamen"); if (res === "copied") alert("Link undangan disalin."); return; }
+  const b = e.target.closest("button[data-id]"); if (b) openRoom(b.dataset.id);
+});
 $("refreshBtn").addEventListener("click", loadList);
+
+
+/* ---------- team khusus room ini (menimpa clan hanya untuk turnamen ini) ---------- */
+const teamKey = tid => me.uid + "_" + tid;
+async function loadTeamChoice() {
+  try {
+    const [tm, ov] = await Promise.all([getDoc(doc(db, "teamMembers", me.uid)), getDoc(doc(db, "tournamentTeams", teamKey(cur.id)))]);
+    const clan = tm.exists() ? tm.data() : null;
+    $("tTeamNow").textContent = ov.exists()
+      ? (ov.data().teamId ? "Team: " + ov.data().teamName + " (khusus room ini)" : "Tanpa team untuk room ini")
+      : (clan ? "Clan saya: " + clan.teamName : "Kamu belum punya clan (buat di Profil). Bisa pilih team lain lewat kode.");
+    const open = phase(cur) === "lobi";
+    ["tTeamSel", "tTeamCode", "tTeamSave"].forEach(id => $(id).disabled = !open);
+    $("tTeamBox").classList.toggle("hidden", false);
+  } catch (e) { console.warn(e); $("tTeamBox").classList.add("hidden"); }
+}
+$("tTeamSel").addEventListener("change", () => $("tTeamCode").classList.toggle("hidden", $("tTeamSel").value !== "code"));
+$("tTeamSave").addEventListener("click", async () => {
+  const msg = $("tTeamMsg"); msg.textContent = "";
+  try {
+    const ref = doc(db, "tournamentTeams", teamKey(cur.id)), v = $("tTeamSel").value;
+    if (v === "clan") { await deleteDoc(ref); }
+    else if (v === "none") { await setDoc(ref, { uid: me.uid, tid: cur.id, teamId: "", teamName: "", at: serverTimestamp() }); }
+    else {
+      const code = $("tTeamCode").value.trim().toUpperCase();
+      if (!/^[A-Z0-9]{6}$/.test(code)) return msg.textContent = "Kode team terdiri dari 6 huruf atau angka.";
+      const t = await getDoc(doc(db, "teams", code));
+      if (!t.exists()) return msg.textContent = "Kode team tidak ditemukan.";
+      await setDoc(ref, { uid: me.uid, tid: cur.id, teamId: code, teamName: t.data().name, at: serverTimestamp() });
+    }
+    msg.textContent = "Tersimpan."; await loadTeamChoice();
+  } catch (e) { console.error(e); msg.textContent = "Gagal (" + (e.code || e.message) + ")."; }
+});
+
+
+/* ---------- progres langsung (dilihat admin) ---------- */
+const PROG_COL = "tournamentProgress";
+let progTimer = null, progTeam = "", lastProg = 0;
+async function resolveProgTeam() {
+  progTeam = "";
+  try {
+    const ov = await getDoc(doc(db, "tournamentTeams", me.uid + "_" + cur.id));
+    if (ov.exists()) progTeam = ov.data().teamName || "";
+    else { const tm = await getDoc(doc(db, "teamMembers", me.uid)); if (tm.exists()) progTeam = tm.data().teamName || ""; }
+  } catch (e) {}
+}
+async function pushProgress(status) {
+  try {
+    lastProg = Date.now();
+    await setDoc(doc(db, PROG_COL, me.uid + "_" + cur.id), {
+      uid: me.uid, tid: cur.id, displayName: me.displayName || "", teamName: progTeam,
+      answered: ans.filter(a => a !== null).length, total: qs.length, status, updatedAt: serverTimestamp() });
+  } catch (e) { console.warn("Progres belum terkirim:", e); }
+}
+function startProgress() {
+  stopProgress();
+  resolveProgTeam().then(() => pushProgress("playing"));
+  progTimer = setInterval(() => pushProgress("playing"), 15000);
+}
+function stopProgress() { clearInterval(progTimer); progTimer = null; }
+
+/* ---------- link undangan ---------- */
+let pendingRoom = new URLSearchParams(location.search).get("room");
+const inviteUrl = tid => location.origin + location.pathname + "?room=" + encodeURIComponent(tid);
+async function shareInvite(tid, title) {
+  const url = inviteUrl(tid);
+  if (navigator.share) {
+    try { await navigator.share({ title: title, text: "Ikut turnamen \"" + title + "\" di Nihonggo Online Portal:", url }); return "shared"; }
+    catch (e) { if (e && e.name === "AbortError") return "cancel"; }
+  }
+  try { await navigator.clipboard.writeText(url); return "copied"; } catch (e) {}
+  window.prompt("Salin link undangan:", url);
+  return "prompt";
+}
+function openPending() {
+  if (!pendingRoom) return;
+  const id = pendingRoom; pendingRoom = null;
+  if (rooms[id]) openRoom(id);
+  else $("who").textContent += " · Room dari link undangan tidak ditemukan.";
+}
+$("shareBtn").addEventListener("click", async () => {
+  const res = await shareInvite(cur.id, cur.title);
+  $("shareMsg").textContent = res === "copied" ? "Link undangan disalin. Kirim ke temanmu." : "";
+});
 
 /* ---------- buka room ---------- */
 async function openRoom(tid) {
@@ -213,6 +331,7 @@ async function openRoom(tid) {
 /* ---------- lobi ---------- */
 async function showLobby() {
   $("lTitle").textContent = cur.title;
+  $("shareMsg").textContent = "";
   $("lInfo").textContent = deckTitles(cur) + " · " + cur.totalQuestions + " soal · " + Math.round(cur.durationSec / 60) + " menit";
   await refreshLobby();
   show("lobby");
@@ -240,6 +359,7 @@ async function refreshLobby() {
   $("joinBtn").disabled = !open;
   $("leaveBtn").classList.toggle("hidden", !isIn);
   $("lState").textContent = isIn ? "✓ Kamu sudah gabung. Tetap di halaman ini sampai waktu mulai." : (open ? "Gabung sekarang agar bisa ikut." : "Lobi sudah ditutup.");
+  await loadTeamChoice();
 }
 $("joinBtn").addEventListener("click", async () => {
   try {
@@ -277,6 +397,7 @@ async function startPlay() {
   $("pTitle").textContent = cur.title;
   $("pSubmit").disabled = false; $("pMsg").textContent = "";
   renderQ(); show("play");
+  startProgress();
   tick = setInterval(() => {
     const left = (cur.endAtMs - Date.now()) / 1000;
     $("pTimer").textContent = fmt(left);
@@ -298,6 +419,7 @@ $("pOpts").addEventListener("click", e => {
   const i = +b.dataset.i; ans[idx] = ans[idx] === i ? null : i;
   localStorage.setItem(ansKey(cur.id), JSON.stringify(ans));
   renderQ();
+  if (Date.now() - lastProg > 8000) pushProgress("playing");
 });
 $("pPrev").addEventListener("click", () => { if (idx > 0) { idx--; renderQ(); } });
 $("pNext").addEventListener("click", () => { if (idx < qs.length - 1) { idx++; renderQ(); } });
@@ -326,6 +448,8 @@ async function submit(auto) {
       uid: me.uid, tid: cur.id, displayName: me.displayName || "", email: me.email || "", photoURL: me.photoURL || "",
       correct, wrong, empty, percentage, totalQuestions: total, durationSec, perDeck, submittedAt: serverTimestamp()
     });
+    await touchStreak(db, me);
+    stopProgress(); await pushProgress("submitted");
     localStorage.setItem(doneKey(cur.id), "1");
     localStorage.removeItem(ansKey(cur.id));
     const mine = await getDoc(doc(db, "tournamentEntries", joinId(cur.id)));
@@ -356,6 +480,7 @@ async function showResult(mine) {
   if (p !== "done") {
     $("lbNote").textContent = "Leaderboard tampil setelah room selesai, pada " + new Date(t.endAtMs).toLocaleString("id-ID") + ".";
     $("lbTable").classList.add("hidden");
+    $("teamLb").innerHTML = "";
   } else {
     $("lbNote").textContent = "";
     const snap = await getDocs(query(collection(db, "tournamentEntries"), where("tid", "==", t.id)));
@@ -365,11 +490,34 @@ async function showResult(mine) {
         <td>${r.correct} / ${r.totalQuestions}</td><td><b>${r.percentage}%</b></td><td>${fmt(r.durationSec)}</td></tr>`).join("")
       : `<tr><td colspan="5" class="muted">Belum ada peserta yang mengumpulkan.</td></tr>`;
     $("lbTable").classList.remove("hidden");
+    await renderTeamBoard(rows);
   }
   show("result");
 }
+async function renderTeamBoard(rows) {
+  const box = $("teamLb");
+  try {
+    const snap = await getDocs(collection(db, "teamMembers"));
+    const teamOf = new Map(snap.docs.map(d => [d.data().uid, d.data()]));
+    const ovSnap = await getDocs(query(collection(db, "tournamentTeams"), where("tid", "==", cur.id)));
+    ovSnap.docs.forEach(d => { const o = d.data(); if (o.teamId) teamOf.set(o.uid, { uid: o.uid, teamId: o.teamId, teamName: o.teamName }); else teamOf.delete(o.uid); });
+    const g = new Map();
+    rows.forEach(r => {
+      const m = teamOf.get(r.uid); if (!m) return;
+      if (!g.has(m.teamId)) g.set(m.teamId, { name: m.teamName, n: 0, sum: 0, correct: 0 });
+      const x = g.get(m.teamId); x.n++; x.sum += r.percentage; x.correct += r.correct;
+    });
+    const teams = [...g.values()].filter(x => x.n >= 2).map(x => ({ ...x, avg: Math.round(x.sum / x.n) }))
+      .sort((a, b) => (b.avg - a.avg) || (b.correct - a.correct));
+    box.innerHTML = `<h2>Leaderboard Team</h2>
+      <div class="muted">Skor team = rata-rata nilai anggota yang ikut (memakai team pilihan di room ini, atau clan). Team dihitung jika minimal 2 anggotanya mengumpulkan jawaban.</div>
+      ${teams.length ? `<div style="overflow-x:auto"><table><thead><tr><th>#</th><th>Team</th><th>Anggota ikut</th><th>Rata-rata</th></tr></thead><tbody>${
+        teams.map((t, i) => `<tr><td class="rank">${i + 1}</td><td>${esc(t.name)}</td><td>${t.n}</td><td><b>${t.avg}%</b></td></tr>`).join("")}</tbody></table></div>`
+        : `<div class="muted" style="margin-top:8px">Belum ada team yang memenuhi syarat di room ini.</div>`}`;
+  } catch (e) { console.warn("Leaderboard team gagal dimuat:", e); box.innerHTML = ""; }
+}
 $("rBack").addEventListener("click", () => { stopTimer(); loadList(); });
-function stopTimer() { clearInterval(tick); tick = null; }
+function stopTimer() { clearInterval(tick); tick = null; stopProgress(); }
 
 /* ---------- login ---------- */
 $("loginBtn").addEventListener("click", async () => {
@@ -379,7 +527,7 @@ $("loginBtn").addEventListener("click", async () => {
 onAuthStateChanged(auth, user => {
   if (!user) { me = null; show("login"); return; }
   me = { uid: user.uid, displayName: user.displayName, email: user.email, photoURL: user.photoURL };
-  loadList();
+  loadList().then(openPending);
 });
 </script>
 <button id="musikBtn" type="button" class="musik-btn">🔊 Musik</button>

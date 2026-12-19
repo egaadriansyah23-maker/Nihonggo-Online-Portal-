@@ -2127,12 +2127,8 @@
           "structure": "きます (来ます) dan semua kata kerja gabungan dengan きます",
           "explanation": "きます (datang) dan semua kata kerja yang mengandung kata kerja きます (datang). Biasanya berupa KK bentuk て + きます, yang berarti \"melakukan sesuatu lalu datang\".",
           "notes": [
-            "もってきます (mottekimasu) = membawa (datang)",
-            "つれてきます (tsurete kimasu) = mengajak/mengantar (orang) datang",
-            "かってきます (katte kimasu) = membeli lalu datang/kembali",
-            "とってきます (totte kimasu) = mengambil lalu datang",
-            "よんできます (yonde kimasu) = memanggil lalu datang",
-            "おくってきます, かえってきます, はしってきます"
+            "もってきます (mottekimasu) = membawa (benda) datang",
+            "つれてきます (tsuretekimasu) = mengajak/mengantar (orang) datang"
           ],
           "tip": "Hanya きます yang berarti datang (来ます) yang masuk Kelompok 3. Jangan tertukar dengan きます yang berarti memakai pakaian (着ます, Kelompok 2).",
           "examples": [
@@ -2142,19 +2138,19 @@
               "id": "Besok saya membawa buku (datang). (もってきます)"
             },
             {
+              "jp": "かさを もってきます。",
+              "ro": "Kasa o mottekimasu.",
+              "id": "Saya membawa payung (datang). (もってきます)"
+            },
+            {
               "jp": "ともだちを うちへ つれてきます。",
               "ro": "Tomodachi o uchi e tsuretekimasu.",
               "id": "Saya mengajak teman ke rumah. (つれてきます)"
             },
             {
-              "jp": "スーパーで パンを かってきます。",
-              "ro": "Suupaa de pan o kattekimasu.",
-              "id": "Saya membeli roti di supermarket lalu kembali. (かってきます)"
-            },
-            {
-              "jp": "ミラーさんは あした きます。",
-              "ro": "Miraa-san wa ashita kimasu.",
-              "id": "Miller akan datang besok. (きます)"
+              "jp": "かぞくを にほんへ つれてきます。",
+              "ro": "Kazoku o nihon e tsuretekimasu.",
+              "id": "Saya mengajak keluarga datang ke Jepang. (つれてきます)"
             }
           ]
         },
@@ -2201,7 +2197,7 @@
         {
           "pattern": "Cara membentuk bentuk て",
           "structure": "KK ます → KK て",
-          "explanation": "Bentuk て adalah dasar banyak pola. Aturan: Kelompok 1: い／ち／り → って (かいます → かって), に／び／み → んで (のみます → のんで), き → いて (かきます → かいて), ぎ → いで (およぎます → およいで), し → して (はなします → はなして). Kelompok 2: buang ます lalu tambah て (たべます → たべて). Kelompok 3: します → して, きます → きて. Pengecualian: いきます → いって.",
+          "explanation": "Bentuk て adalah dasar banyak pola. Cara membentuknya berbeda tiap jenis kata kerja. Lihat tabel di bawah: cari akhiran sebelum ます, lalu ganti sesuai aturannya.",
           "tip": "Hafalkan lagu pola: i-chi-ri → tte, ni-bi-mi → nde, ki → ite, gi → ide, shi → shite.",
           "examples": [
             {
@@ -2219,7 +2215,105 @@
               "ro": "Shimasu → shite. kimasu → kite.",
               "id": "Melakukan → te-form. Datang → te-form."
             }
-          ]
+          ],
+          "table": {
+            "columns": [
+              "Akhiran sebelum ます",
+              "Menjadi",
+              "Contoh",
+              "Romaji"
+            ],
+            "rows": [
+              [
+                "い / ち / り",
+                "って",
+                "かいます → かって",
+                "kaimasu → katte"
+              ],
+              [
+                "い / ち / り",
+                "って",
+                "まちます → まって",
+                "machimasu → matte"
+              ],
+              [
+                "い / ち / り",
+                "って",
+                "とります → とって",
+                "torimasu → totte"
+              ],
+              [
+                "に / び / み",
+                "んで",
+                "しにます → しんで",
+                "shinimasu → shinde"
+              ],
+              [
+                "に / び / み",
+                "んで",
+                "あそびます → あそんで",
+                "asobimasu → asonde"
+              ],
+              [
+                "に / び / み",
+                "んで",
+                "のみます → のんで",
+                "nomimasu → nonde"
+              ],
+              [
+                "き",
+                "いて",
+                "かきます → かいて",
+                "kakimasu → kaite"
+              ],
+              [
+                "ぎ",
+                "いで",
+                "およぎます → およいで",
+                "oyogimasu → oyoide"
+              ],
+              [
+                "し",
+                "して",
+                "はなします → はなして",
+                "hanashimasu → hanashite"
+              ],
+              [
+                "(buang ます)",
+                "て",
+                "たべます → たべて",
+                "tabemasu → tabete"
+              ],
+              [
+                "(buang ます)",
+                "て",
+                "みます → みて",
+                "mimasu → mite"
+              ],
+              [
+                "します",
+                "して",
+                "します → して",
+                "shimasu → shite"
+              ],
+              [
+                "きます",
+                "きて",
+                "きます → きて",
+                "kimasu → kite"
+              ],
+              [
+                "いきます",
+                "いって",
+                "いきます → いって",
+                "ikimasu → itte"
+              ]
+            ]
+          },
+          "video": {
+            "title": "Lagu bentuk て (い・ち・り → って)",
+            "url": "https://youtu.be/2ARid5LeHAw?si=eJIiVu8Qaag3nQXt"
+          }
         },
         {
           "pattern": "KKて ください",

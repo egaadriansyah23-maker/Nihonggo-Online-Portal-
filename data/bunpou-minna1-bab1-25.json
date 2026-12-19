@@ -10,7 +10,7 @@
     "KS-i": "Kata Sifat i (berakhir い), contoh: たかい, おおきい",
     "KS-na": "Kata Sifat na (diikuti な sebelum kata benda), contoh: しずか, きれい",
     "KK": "Kata Kerja (doushi), contoh: たべます, いきます",
-    "ますstem": "Bentuk kata kerja tanpa ます, contoh: たべます → たべ"
+    "ます": "Bentuk kata kerja tanpa ます, contoh: たべます → たべ"
   },
   "source": {
     "title": "Minna no Nihongo I - Terjemahan dan Keterangan Tata Bahasa (Edisi 2)",

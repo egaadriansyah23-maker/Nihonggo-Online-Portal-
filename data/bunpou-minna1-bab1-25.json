@@ -17,7 +17,7 @@
       "source_pages": "PDF hlm. 14–15, 32–35",
       "bunpou": [
         {
-          "pattern": "N1 は N2 です",
+          "pattern": "KB1 は KB2 です",
           "explanation": "Menyatakan identitas, pekerjaan, asal, atau status seseorang/benda secara sopan. は menandai topik dan dibaca wa.",
           "tip": "Susunan dasarnya topik + keterangan + です.",
           "examples": [
@@ -34,7 +34,7 @@
           ]
         },
         {
-          "pattern": "N1 は N2 じゃありません",
+          "pattern": "KB1 は KB2 じゃありません",
           "explanation": "Bentuk negatif sopan untuk menyatakan bahwa topik bukan sesuatu atau bukan seseorang.",
           "tip": "じゃありません mengikuti kata benda; bentuk yang lebih formal adalah ではありません.",
           "examples": [
@@ -46,7 +46,7 @@
           ]
         },
         {
-          "pattern": "N1 は N2 ですか",
+          "pattern": "KB1 は KB2 ですか",
           "explanation": "Membuat pertanyaan ya/tidak dengan menambahkan か di akhir kalimat.",
           "tip": "Jawaban dapat diawali はい atau いいえ, lalu ulangi informasi yang diperlukan.",
           "examples": [
@@ -58,9 +58,9 @@
           ]
         },
         {
-          "pattern": "N1 の N2 / N1 も N2",
+          "pattern": "KB1 の KB2 / KB1 も N2",
           "explanation": "の menghubungkan kata benda untuk menunjukkan hubungan atau afiliasi. も berarti juga dan dapat menggantikan は.",
-          "tip": "N1 menerangkan N2; も digunakan ketika informasi kedua sejalan dengan informasi sebelumnya.",
+          "tip": "KB1 menerangkan KB2; も digunakan ketika informasi kedua sejalan dengan informasi sebelumnya.",
           "examples": [
             {
               "jp": "わたしは がっこうの せんせいです。",
@@ -83,9 +83,9 @@
       "source_pages": "PDF hlm. 15, 39–41",
       "bunpou": [
         {
-          "pattern": "これ・それ・あれ は N です",
+          "pattern": "これ・それ・あれ は KB/KS です",
           "explanation": "Kata tunjuk benda yang berdiri sendiri: これ dekat pembicara, それ dekat lawan bicara, あれ jauh dari keduanya.",
-          "tip": "Kata tunjuk ini tidak langsung diikuti kata benda.",
+          "tip": "Kata tunjuk ini tidak langsung diikuti kata benda tetapi langsung bertemu partikel.",
           "examples": [
             {
               "jp": "これは じしょです。",
@@ -95,7 +95,7 @@
           ]
         },
         {
-          "pattern": "この・その・あの N",
+          "pattern": "この・その・あの KB1 は KB/KS です",
           "explanation": "Menunjuk benda tertentu dan harus diikuti kata benda. この dekat pembicara, その dekat lawan bicara, あの jauh dari keduanya.",
           "tip": "Jangan gunakan この・その・あの tanpa kata benda sesudahnya.",
           "examples": [
@@ -107,7 +107,7 @@
           ]
         },
         {
-          "pattern": "N1 の N2 / N1 も N2",
+          "pattern": "KB1 の KB2 / KB1 も KB2",
           "explanation": "の dapat menyatakan pemilik atau hubungan antarkata benda. も menyatakan 'juga'.",
           "tip": "Jika kata benda yang dimaksud sudah jelas, N2 kadang dapat tidak disebutkan.",
           "examples": [
@@ -119,7 +119,7 @@
           ]
         },
         {
-          "pattern": "N は いくらですか / N は だれのですか",
+          "pattern": "KB は いくらですか / KB は だれのですか",
           "explanation": "Pola tanya untuk menanyakan harga atau pemilik suatu benda.",
           "tip": "Gunakan kata tanya yang sesuai: いくら untuk harga dan だれ untuk orang/pemilik.",
           "examples": [
@@ -139,7 +139,7 @@
       "source_pages": "PDF hlm. 15, 42–45",
       "bunpou": [
         {
-          "pattern": "ここ・そこ・あそこ は N です",
+          "pattern": "ここ・そこ・あそこ は KB です",
           "explanation": "Menunjukkan lokasi: ここ dekat pembicara, そこ dekat lawan bicara, dan あそこ jauh dari keduanya.",
           "tip": "Bentuk sopannya adalah こちら・そちら・あちら.",
           "examples": [
@@ -151,7 +151,7 @@
           ]
         },
         {
-          "pattern": "N は tempat です",
+          "pattern": "KB は KB(tempat) です",
           "explanation": "Menyatakan lokasi keberadaan suatu benda, orang, atau ruangan.",
           "tip": "Tempat diletakkan sebelum です.",
           "examples": [
@@ -163,7 +163,7 @@
           ]
         },
         {
-          "pattern": "N は どこ／どちらですか",
+          "pattern": "KB は どこ／どちらですか",
           "explanation": "Menanyakan lokasi atau arah. どちら merupakan pilihan yang lebih sopan daripada どこ dalam konteks tertentu.",
           "tip": "Jawab dengan nama tempat atau kata tunjuk lokasi.",
           "examples": [
@@ -175,7 +175,7 @@
           ]
         },
         {
-          "pattern": "N1 の N2",
+          "pattern": "KB1 の KB2",
           "explanation": "Menghubungkan nama negara, perusahaan, atau tempat dengan benda/produk yang berasal darinya atau menjadi bagiannya.",
           "tip": "Urutan bahasa Jepang menempatkan keterangan sebelum kata benda utama.",
           "examples": [
@@ -207,7 +207,7 @@
           ]
         },
         {
-          "pattern": "Vます・Vません・Vました・Vませんでした",
+          "pattern": "KKVます(+)・KKVません(-)・KKVました( + LAMPAU )・KKVませんでした( - LAMPAU )",
           "explanation": "Perubahan bentuk sopan kata kerja untuk menyatakan kegiatan sekarang/kebiasaan, negatif, lampau, dan negatif lampau.",
           "tip": "Pilih bentuk berdasarkan waktu dan apakah kegiatan dilakukan atau tidak.",
           "examples": [
@@ -224,7 +224,7 @@
           ]
         },
         {
-          "pattern": "Waktu に Vます",
+          "pattern": "Waktu に KKます",
           "explanation": "に menandai waktu tertentu ketika suatu kegiatan dilakukan.",
           "tip": "に biasanya dipakai bersama waktu yang jelas, seperti jam atau tanggal tertentu.",
           "examples": [
@@ -236,8 +236,8 @@
           ]
         },
         {
-          "pattern": "N から N まで / N と N",
-          "explanation": "から dan まで menyatakan awal dan akhir rentang. と menghubungkan kata benda dalam daftar.",
+          "pattern": "KB から KB まで / KB と KB",
+          "explanation": "(から:DARI) dan (まで:SAMPAI) menyatakan awal dan akhir rentang. (と:DAN) menghubungkan kata benda dalam daftar.",
           "tip": "Rentang waktu dapat menggunakan から saja, まで saja, atau keduanya.",
           "examples": [
             {
@@ -256,8 +256,8 @@
       "source_pages": "PDF hlm. 15, 49–53",
       "bunpou": [
         {
-          "pattern": "Tempat へ 行きます・来ます・帰ります",
-          "explanation": "へ menandai arah atau tujuan perpindahan ketika pergi, datang, atau pulang.",
+          "pattern": "KB(Tempat) へ 行きます・来ます・帰ります",
+          "explanation": "(へ:KE) menandai arah atau tujuan perpindahan ketika pergi, datang, atau pulang.",
           "tip": "へ dibaca e sebagai partikel arah.",
           "examples": [
             {
@@ -269,13 +269,13 @@
         },
         {
           "pattern": "Kendaraan で 行きます",
-          "explanation": "で menunjukkan alat atau kendaraan yang digunakan untuk berpindah.",
+          "explanation": "(で:MENGGUNAKAN) menunjukkan alat atau kendaraan yang digunakan untuk berpindah.",
           "tip": "Untuk berjalan kaki, gunakan ungkapan あるいて tanpa で.",
           "examples": [
             {
               "jp": "でんしゃで かいしゃへ いきます。",
               "ro": "Densha de kaisha e ikimasu.",
-              "id": "Saya pergi ke kantor naik kereta."
+              "id": "Saya pergi ke kantor menggunakan kereta."
             }
           ]
         },
@@ -292,8 +292,8 @@
           ]
         },
         {
-          "pattern": "いつ Vますか",
-          "explanation": "いつ digunakan untuk menanyakan kapan suatu kegiatan dilakukan.",
+          "pattern": "いつ KKますか",
+          "explanation": "(いつ:KAPAN) digunakan untuk menanyakan kapan suatu kegiatan dilakukan.",
           "tip": "Jawaban dapat berupa hari, tanggal, atau keterangan waktu.",
           "examples": [
             {
@@ -312,7 +312,7 @@
       "source_pages": "PDF hlm. 16, 53–57",
       "bunpou": [
         {
-          "pattern": "N を Vます",
+          "pattern": "KB を KKます",
           "explanation": "を menandai objek langsung yang dikenai tindakan kata kerja transitif.",
           "tip": "を dibaca o sebagai partikel.",
           "examples": [
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "pattern": "Tempat で Vます",
-          "explanation": "で menandai tempat berlangsungnya suatu kegiatan atau tindakan.",
+          "pattern": "KB(Tempat) で KKます",
+          "explanation": "(で:DI) menandai tempat berlangsungnya suatu kegiatan atau tindakan.",
           "tip": "Bedakan に untuk titik keberadaan/tujuan tertentu dan で untuk lokasi aktivitas.",
           "examples": [
             {
@@ -336,8 +336,8 @@
           ]
         },
         {
-          "pattern": "Vませんか",
-          "explanation": "Bentuk ajakan sopan untuk mengundang lawan bicara melakukan sesuatu bersama.",
+          "pattern": "KKませんか",
+          "explanation": "Bentuk penawaran sopan untuk mengundang lawan bicara melakukan sesuatu bersama.",
           "tip": "Biasanya dijawab dengan menerima atau menolak ajakan secara sopan.",
           "examples": [
             {
@@ -348,7 +348,7 @@
           ]
         },
         {
-          "pattern": "Vましょう",
+          "pattern": "KKましょう",
           "explanation": "Menyatakan ajakan atau usulan untuk melakukan kegiatan bersama.",
           "tip": "Gunakan setelah bentuk masu dengan mengganti ます menjadi ましょう.",
           "examples": [
@@ -368,7 +368,7 @@
       "source_pages": "PDF hlm. 16, 57–61",
       "bunpou": [
         {
-          "pattern": "Alat で Vます",
+          "pattern": "KB(Alat) で KKます",
           "explanation": "で menunjukkan alat atau bahasa yang dipakai untuk melakukan suatu tindakan.",
           "tip": "Kata benda alat/bahasa ditempatkan sebelum で.",
           "examples": [
@@ -380,7 +380,7 @@
           ]
         },
         {
-          "pattern": "Orang に N を あげます",
+          "pattern": "KB(Penerima) に KB(Barangnya) を あげます",
           "explanation": "Menyatakan pemberian sesuatu kepada orang lain; に menandai penerima.",
           "tip": "Perhatikan sudut pandang pemberi dan penerima saat memilih kata kerja memberi/menerima.",
           "examples": [
@@ -392,7 +392,7 @@
           ]
         },
         {
-          "pattern": "Orang に／から N を もらいます",
+          "pattern": "KB(Pemberi) に／から KB(Barangnya) を もらいます",
           "explanation": "Menyatakan menerima sesuatu dari seseorang.",
           "tip": "に atau から dapat menandai sumber/pemberi sesuai konteks.",
           "examples": [
@@ -404,7 +404,7 @@
           ]
         },
         {
-          "pattern": "もう Vました",
+          "pattern": "もう KKました",
           "explanation": "もう digunakan untuk menyatakan bahwa suatu kegiatan sudah selesai dilakukan.",
           "tip": "Jawaban negatif yang umum untuk pertanyaan apakah sudah dilakukan adalah まだです.",
           "examples": [
@@ -424,9 +424,9 @@
       "source_pages": "PDF hlm. 16, 61–65",
       "bunpou": [
         {
-          "pattern": "N は な-adj です／い-adj です",
+          "pattern": "KB は KSな／KSい です",
           "explanation": "Kata sifat na dan i digunakan sebagai predikat untuk menjelaskan keadaan atau sifat topik.",
-          "tip": "Kata sifat i umumnya berakhir dengan い; kata sifat na memerlukan な saat menerangkan kata benda.",
+          "tip": "Kata sifat i umumnya berakhir dengan い kecuali (きれい、すき、きらい), kata sifat na memerlukan な saat menerangkan kata benda.",
           "examples": [
             {
               "jp": "このまちは しずかです。",
@@ -441,8 +441,8 @@
           ]
         },
         {
-          "pattern": "な-adj な N／い-adj N",
-          "explanation": "Kata sifat menerangkan kata benda. な-adj memakai な sebelum kata benda, sedangkan い-adj langsung diikuti kata benda.",
+          "pattern": "KSな/い KB",
+          "explanation": "Kata sifat menerangkan kata benda. KSな memakai な sebelum kata benda, KSい juga sama い nya tidak dihilangkan atau tetap ada.",
           "tip": "Jangan menambahkan な setelah kata sifat i.",
           "examples": [
             {
@@ -453,7 +453,7 @@
           ]
         },
         {
-          "pattern": "N は どうですか／どんな N ですか",
+          "pattern": "KB は どうですか／どんな KB ですか",
           "explanation": "どうですか menanyakan kesan atau keadaan; どんな menanyakan jenis atau sifat suatu benda/orang.",
           "tip": "どう berdiri sebagai kata tanya predikat, sedangkan どんな harus diikuti kata benda.",
           "examples": [
@@ -485,7 +485,7 @@
       "source_pages": "PDF hlm. 17, 65–69",
       "bunpou": [
         {
-          "pattern": "N が 好きです／嫌いです／上手です／下手です",
+          "pattern": "KB が すききです／きらいです／じょうずです／へたです",
           "explanation": "Menyatakan kesukaan, ketidaksukaan, kemahiran, atau ketidakmairan. Hal yang dinilai ditandai が.",
           "tip": "Pola ini berbeda dari pola objek biasa yang menggunakan を.",
           "examples": [
@@ -497,9 +497,9 @@
           ]
         },
         {
-          "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+          "pattern": "よく／だいたい／たくさん／すこし／あまり／ぜんぜん",
           "explanation": "Kata keterangan ini menyatakan tingkat atau jumlah: sering/baik, kira-kira, banyak, sedikit, tidak terlalu, dan sama sekali tidak.",
-          "tip": "あまり dan 全然 biasanya dipasangkan dengan predikat negatif.",
+          "tip": "あまり dan ぜんぜん biasanya dipasangkan dengan predikat negatif.",
           "examples": [
             {
               "jp": "わたしは にほんごが すこし わかります。",
@@ -509,9 +509,9 @@
           ]
         },
         {
-          "pattern": "～から、～",
+          "pattern": "~から、～",
           "explanation": "から menghubungkan alasan dengan akibat atau keputusan yang dinyatakan sesudahnya.",
-          "tip": "Letakkan alasan sebelum から.",
+          "tip": "Letakkan alasan sebelum から/diakhir kalimat yang menyatakan alasan.",
           "examples": [
             {
               "jp": "あした やすみですから、うちに います。",
@@ -541,7 +541,7 @@
       "source_pages": "PDF hlm. 17, 69–73",
       "bunpou": [
         {
-          "pattern": "N が あります／います",
+          "pattern": "KB が あります／います",
           "explanation": "あります menyatakan keberadaan benda atau tumbuhan; います menyatakan keberadaan manusia dan hewan.",
           "tip": "Pilih kata kerja berdasarkan jenis hal yang keberadaannya dinyatakan.",
           "examples": [
@@ -553,7 +553,7 @@
           ]
         },
         {
-          "pattern": "Tempat に N が あります／います",
+          "pattern": "KB(Tempat) に KB(objek) が あります／います",
           "explanation": "Menunjukkan bahwa sesuatu atau seseorang berada di suatu tempat.",
           "tip": "Tempat ditandai に dan hal yang ada ditandai が.",
           "examples": [
@@ -565,7 +565,7 @@
           ]
         },
         {
-          "pattern": "N は tempat に あります／います",
+          "pattern": "KB(objek) は KB(tempat) に あります／います",
           "explanation": "Menjadikan benda atau orang sebagai topik, lalu menyebutkan lokasinya.",
           "tip": "Pola ini menekankan lokasi benda/orang yang sudah diketahui.",
           "examples": [
@@ -577,8 +577,8 @@
           ]
         },
         {
-          "pattern": "N1 や N2 など",
-          "explanation": "や menyebut beberapa contoh dari kelompok yang lebih luas; など memberi makna 'dan sebagainya'.",
+          "pattern": "KB1 や KB2 など",
+          "explanation": "や menyebut beberapa contoh dari kelompok yang lebih luas; など memberi makna 'dan sebagainya/dan lain-lain'.",
           "tip": "Berbeda dari と yang cenderung menyebut daftar secara lengkap.",
           "examples": [
             {
@@ -609,7 +609,7 @@
           ]
         },
         {
-          "pattern": "Durasi + Vます",
+          "pattern": "Durasi + KKます",
           "explanation": "Menyatakan lama berlangsungnya suatu kegiatan; durasi umumnya tidak memerlukan に.",
           "tip": "Bedakan durasi (にじかん) dengan waktu mulai tertentu (くじに).",
           "examples": [
@@ -621,7 +621,7 @@
           ]
         },
         {
-          "pattern": "Frekuensi に ～回 Vます",
+          "pattern": "Jangka Waktu に ～Frekuensi(かい”回”） KKます",
           "explanation": "Menyatakan berapa kali kegiatan dilakukan dalam rentang waktu tertentu.",
           "tip": "Letakkan frekuensi sebelum kata kerja.",
           "examples": [
@@ -665,7 +665,7 @@
           ]
         },
         {
-          "pattern": "N1 は N2 より ～です",
+          "pattern": "KB1 は KB2 より KS です",
           "explanation": "Membandingkan dua hal dengan menyatakan bahwa N1 lebih memiliki sifat tertentu daripada N2.",
           "tip": "より diletakkan setelah pembanding.",
           "examples": [
@@ -677,7 +677,7 @@
           ]
         },
         {
-          "pattern": "N1 と N2 と どちらが ～ですか",
+          "pattern": "KB1 と KB2 と どちらが KS ですか",
           "explanation": "Menanyakan mana di antara dua hal yang lebih memiliki sifat tertentu.",
           "tip": "Jawaban dapat memakai N のほうが ～です.",
           "examples": [
@@ -689,8 +689,8 @@
           ]
         },
         {
-          "pattern": "N の中で いちばん ～です",
-          "explanation": "Menyatakan sesuatu yang paling menonjol dalam suatu kelompok.",
+          "pattern": "KB の なか(opsional) で いちばん KS です",
+          "explanation": "Menyatakan sesuatu yang paling menonjol dalam suatu kelompok/kategori.",
           "tip": "Sebutkan kelompok dengan の中で sebelum いちばん.",
           "examples": [
             {
@@ -709,7 +709,7 @@
       "source_pages": "PDF hlm. 18, 81–85",
       "bunpou": [
         {
-          "pattern": "N が ほしいです",
+          "pattern": "KB が ほしいです",
           "explanation": "Menyatakan keinginan untuk memiliki suatu benda.",
           "tip": "Benda yang diinginkan ditandai が.",
           "examples": [
@@ -721,7 +721,7 @@
           ]
         },
         {
-          "pattern": "Vます-stem + たいです",
+          "pattern": "KKます => ます nya dihilangkan + たいです",
           "explanation": "Menyatakan keinginan pembicara untuk melakukan suatu kegiatan.",
           "tip": "Hilangkan ます dari bentuk masu, lalu tambahkan たいです.",
           "examples": [
@@ -733,26 +733,35 @@
           ]
         },
         {
-          "pattern": "Tempat へ Vます-stem に 行きます／来ます",
-          "explanation": "Menyatakan tujuan pergi atau datang untuk melakukan suatu kegiatan.",
+          "pattern": "KB(Tempat) へ　KB(Objek) を KKます(ます nya dihilangkan) に いきます／きます／かえります",
+          "explanation": "Menyatakan tujuan pergi, datang atau pulang untuk melakukan suatu kegiatan.",
           "tip": "Bagian sebelum に menjelaskan tujuan kegiatan, bukan alat transportasi.",
           "examples": [
             {
-              "jp": "ほんを かいに みせへ いきます。",
+              "jp": "みせ　へ　ほん　を かいにいきます。",
               "ro": "Hon o kai ni mise e ikimasu.",
               "id": "Saya pergi ke toko untuk membeli buku."
             }
           ]
         },
         {
-          "pattern": "どこか／なにか",
-          "explanation": "どこか berarti suatu tempat dan なにか berarti sesuatu ketika tempat atau benda tidak ditentukan secara khusus.",
+          "pattern": "どこか／なにか／だれか／いつか",
+          "explanation": "どこか berarti suatu tempat , なにか berarti sesuatu , だれか berarti seseorang , いつか berarti suatu saat/kapan-kapan. ketika tempat , benda atau waktu tidak ditentukan secara khusus.",
           "tip": "Digunakan saat menyatakan atau menanyakan sesuatu yang belum spesifik.",
           "examples": [
             {
-              "jp": "どこかへ いきたいです。",
-              "ro": "Dokoka e ikitai desu.",
-              "id": "Saya ingin pergi ke suatu tempat."
+              "jp": "あした　やすみ　ですから　どこかへ いきたいです。",
+              "ro": "Ashita yasumi desukara Dokoka e ikitai desu.",
+              "id": "Besok karena libur ingin pergi ke suatu tempat."
+              "jp": "おなか　が　すきましたから　なにか　を たべたいです。",
+              "ro": "Onaka ga sukimashitakara Nanika o tabetai desu.",
+              "id": "Karena Perut Sudah Lapar ingin makan sesuatu."
+              "jp": "きょうしつ　に　だれか　います。",
+              "ro": "Kyoushitsu ni dareka imasu.",
+              "id": "Dikelas ada seseorang."
+              "jp": "いつか　にほん　へ いきたいです。",
+              "ro": "Itsuka Nihon e ikitai desu.",
+              "id": "Suatu saat ingin pergi ke Jepang."
             }
           ]
         }
@@ -777,7 +786,7 @@
           ]
         },
         {
-          "pattern": "Vて ください",
+          "pattern": "KKて ください",
           "explanation": "Permintaan atau instruksi sopan agar lawan bicara melakukan sesuatu.",
           "tip": "Gunakan bentuk て sebelum ください.",
           "examples": [

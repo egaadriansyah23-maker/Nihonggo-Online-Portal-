@@ -1,0 +1,178 @@
+{
+ "id": "choukai-bab-8",
+ "title": "Choukai Tasuku 25 · Bab 8",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b08-t1-1",
+   "question": "Tugas 1 (CD A-32) · 寮の生活はどうですか\n1) エド · 食べ物",
+   "options": [
+    "おいしいです",
+    "あまりおいしくないです"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b08-t1.webp",
+   "audio": "audio/bab-08/tugas-1.mp3",
+   "track": "A-32",
+   "chapter": 8,
+   "explanation": "Kunci: あまりおいしくないです"
+  },
+  {
+   "id": "b08-t1-2",
+   "question": "Tugas 1 (CD A-32) · 寮の生活はどうですか\n1) エド · 友達",
+   "options": [
+    "親切です",
+    "親切じゃありません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b08-t1.webp",
+   "audio": "audio/bab-08/tugas-1.mp3",
+   "track": "A-32",
+   "chapter": 8,
+   "explanation": "Kunci: 親切です"
+  },
+  {
+   "id": "b08-t1-3",
+   "question": "Tugas 1 (CD A-32) · 寮の生活はどうですか\n1) エド · perasaan",
+   "options": [
+    "a. 😊 (senang)",
+    "b. ☹ (tidak senang)"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b08-t1.webp",
+   "audio": "audio/bab-08/tugas-1.mp3",
+   "track": "A-32",
+   "chapter": 8,
+   "explanation": "Kunci: b. ☹ (tidak senang)"
+  },
+  {
+   "id": "b08-t1-4",
+   "question": "Tugas 1 (CD A-32) · 寮の生活はどうですか\n2) リン · 部屋/トイレ",
+   "options": [
+    "新しいです",
+    "新しくないです"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b08-t1.webp",
+   "audio": "audio/bab-08/tugas-1.mp3",
+   "track": "A-32",
+   "chapter": 8,
+   "explanation": "Kunci: 新しくないです"
+  },
+  {
+   "id": "b08-t1-5",
+   "question": "Tugas 1 (CD A-32) · 寮の生活はどうですか\n2) リン · perasaan",
+   "options": [
+    "a. 😊 (senang)",
+    "b. ☹ (tidak senang)"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b08-t1.webp",
+   "audio": "audio/bab-08/tugas-1.mp3",
+   "track": "A-32",
+   "chapter": 8,
+   "explanation": "Kunci: b. ☹ (tidak senang)"
+  },
+  {
+   "id": "b08-t2-1",
+   "question": "Tugas 2 (CD A-33) · グプタさんは日本人のうちへ行きました。何を話しましたか\n(1) インドのアグラは…町です",
+   "options": [
+    "大きい",
+    "にぎやかな"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b08-t2.webp",
+   "audio": "audio/bab-08/tugas-2.mp3",
+   "track": "A-33",
+   "chapter": 8,
+   "explanation": "Kunci: にぎやかな"
+  },
+  {
+   "id": "b08-t2-2",
+   "question": "Tugas 2 (CD A-33) · グプタさんは日本人のうちへ行きました。何を話しましたか\n(2) IMCは…会社です",
+   "options": [
+    "有名な",
+    "いい"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b08-t2.webp",
+   "audio": "audio/bab-08/tugas-2.mp3",
+   "track": "A-33",
+   "chapter": 8,
+   "explanation": "Kunci: いい"
+  },
+  {
+   "id": "b08-t2-3",
+   "question": "Tugas 2 (CD A-33) · グプタさんは日本人のうちへ行きました。何を話しましたか\n(3) うちは神戸です。…うちです",
+   "options": [
+    "すてきな",
+    "古い"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b08-t2.webp",
+   "audio": "audio/bab-08/tugas-2.mp3",
+   "track": "A-33",
+   "chapter": 8,
+   "explanation": "Kunci: 古い"
+  },
+  {
+   "id": "b08-t2-4",
+   "question": "Tugas 2 (CD A-33) · グプタさんは日本人のうちへ行きました。何を話しましたか\n(4) 日本語の先生は…人です",
+   "options": [
+    "おもしろい",
+    "ハンサムな"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b08-t2.webp",
+   "audio": "audio/bab-08/tugas-2.mp3",
+   "track": "A-33",
+   "chapter": 8,
+   "explanation": "Kunci: おもしろい"
+  },
+  {
+   "id": "b08-t3-1",
+   "question": "Tugas 3 (CD A-34) · どれを買いましたか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b08-t3.webp",
+   "audio": "audio/bab-08/tugas-3.mp3",
+   "track": "A-34",
+   "chapter": 8,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b08-t3-2",
+   "question": "Tugas 3 (CD A-34) · どれを買いましたか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b08-t3.webp",
+   "audio": "audio/bab-08/tugas-3.mp3",
+   "track": "A-34",
+   "chapter": 8,
+   "explanation": "Kunci: Gambar c"
+  },
+  {
+   "id": "b08-t3-3",
+   "question": "Tugas 3 (CD A-34) · どれを買いましたか\n3) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b08-t3.webp",
+   "audio": "audio/bab-08/tugas-3.mp3",
+   "track": "A-34",
+   "chapter": 8,
+   "explanation": "Kunci: Gambar b"
+  }
+ ]
+}

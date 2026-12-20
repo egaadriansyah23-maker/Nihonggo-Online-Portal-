@@ -1,0 +1,204 @@
+{
+ "id": "choukai-bab-2",
+ "title": "Choukai Tasuku 25 · Bab 2",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b02-t1-1",
+   "question": "Tugas 1 (CD A-6) · 「これ」「それ」「あれ」は何ですか\n1) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b02-t1.webp",
+   "track": "A-6",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-1.mp3",
+   "explanation": "Kunci: Gambar c"
+  },
+  {
+   "id": "b02-t1-2",
+   "question": "Tugas 1 (CD A-6) · 「これ」「それ」「あれ」は何ですか\n2) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b02-t1.webp",
+   "track": "A-6",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-1.mp3",
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b02-t1-3",
+   "question": "Tugas 1 (CD A-6) · 「これ」「それ」「あれ」は何ですか\n3) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b02-t1.webp",
+   "track": "A-6",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-1.mp3",
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b02-t2-1",
+   "question": "Tugas 2 (CD A-7) · a ですか、b ですか\n1) Nama pada kartu nama yang benar?",
+   "options": [
+    "ひふみでんき",
+    "いちにっさんでんき"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b02-t2.webp",
+   "track": "A-7",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-2.mp3",
+   "explanation": "Kunci: ひふみでんき"
+  },
+  {
+   "id": "b02-t2-2",
+   "question": "Tugas 2 (CD A-7) · a ですか、b ですか\n2) Angka yang disebut?",
+   "options": [
+    "1",
+    "7"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b02-t2.webp",
+   "track": "A-7",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-2.mp3",
+   "explanation": "Kunci: 1"
+  },
+  {
+   "id": "b02-t2-3",
+   "question": "Tugas 2 (CD A-7) · a ですか、b ですか\n3) Alat tulis yang disebut?",
+   "options": [
+    "ボールペン",
+    "シャープペンシル"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b02-t2.webp",
+   "track": "A-7",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-2.mp3",
+   "explanation": "Kunci: シャープペンシル"
+  },
+  {
+   "id": "b02-t3-1",
+   "question": "Tugas 3 (CD A-8) · それは何ですか\n1) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b02-t3.webp",
+   "track": "A-8",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-3.mp3",
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b02-t3-2",
+   "question": "Tugas 3 (CD A-8) · それは何ですか\n2) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b02-t3.webp",
+   "track": "A-8",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-3.mp3",
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b02-t3-3",
+   "question": "Tugas 3 (CD A-8) · それは何ですか\n3) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b02-t3.webp",
+   "track": "A-8",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-3.mp3",
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b02-t4-1",
+   "question": "Tugas 4 (CD A-9) · だれのですか\n1) Barang nomor 1) milik siapa?",
+   "options": [
+    "エド",
+    "リン",
+    "ジャン",
+    "タワポン",
+    "先生"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b02-t4.webp",
+   "track": "A-9",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-4.mp3",
+   "explanation": "Kunci: ジャン"
+  },
+  {
+   "id": "b02-t4-2",
+   "question": "Tugas 4 (CD A-9) · だれのですか\n2) Barang nomor 2) milik siapa?",
+   "options": [
+    "エド",
+    "リン",
+    "ジャン",
+    "タワポン",
+    "先生"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b02-t4.webp",
+   "track": "A-9",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-4.mp3",
+   "explanation": "Kunci: エド"
+  },
+  {
+   "id": "b02-t4-3",
+   "question": "Tugas 4 (CD A-9) · だれのですか\n3) Barang nomor 3) milik siapa?",
+   "options": [
+    "エド",
+    "リン",
+    "ジャン",
+    "タワポン",
+    "先生"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b02-t4.webp",
+   "track": "A-9",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-4.mp3",
+   "explanation": "Kunci: タワポン"
+  },
+  {
+   "id": "b02-t4-4",
+   "question": "Tugas 4 (CD A-9) · だれのですか\n4) Barang nomor 4) milik siapa?",
+   "options": [
+    "エド",
+    "リン",
+    "ジャン",
+    "タワポン",
+    "先生"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b02-t4.webp",
+   "track": "A-9",
+   "chapter": 2,
+   "audio": "audio/bab-02/tugas-4.mp3",
+   "explanation": "Kunci: 先生"
+  }
+ ]
+}

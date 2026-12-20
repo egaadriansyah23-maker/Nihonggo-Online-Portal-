@@ -1,0 +1,245 @@
+{
+ "id": "choukai-bab-15",
+ "title": "Choukai Tasuku 25 · Bab 15",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b15-t1-1",
+   "question": "Tugas 1 (CD B-5) · ミラーさんは散歩に行きました。途中で何をしましたか\n(1) Apakah dilakukan?",
+   "options": [
+    "○ しました",
+    "× しませんでした"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b15-t1.webp",
+   "audio": "audio/bab-15/tugas-1.mp3",
+   "track": "B-5",
+   "chapter": 15,
+   "explanation": "Kunci: × しませんでした"
+  },
+  {
+   "id": "b15-t1-2",
+   "question": "Tugas 1 (CD B-5) · ミラーさんは散歩に行きました。途中で何をしましたか\n(2) Apakah dilakukan?",
+   "options": [
+    "○ しました",
+    "× しませんでした"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b15-t1.webp",
+   "audio": "audio/bab-15/tugas-1.mp3",
+   "track": "B-5",
+   "chapter": 15,
+   "explanation": "Kunci: ○ しました"
+  },
+  {
+   "id": "b15-t1-3",
+   "question": "Tugas 1 (CD B-5) · ミラーさんは散歩に行きました。途中で何をしましたか\n(3) Apakah dilakukan?",
+   "options": [
+    "○ しました",
+    "× しませんでした"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b15-t1.webp",
+   "audio": "audio/bab-15/tugas-1.mp3",
+   "track": "B-5",
+   "chapter": 15,
+   "explanation": "Kunci: × しませんでした"
+  },
+  {
+   "id": "b15-t1-4",
+   "question": "Tugas 1 (CD B-5) · ミラーさんは散歩に行きました。途中で何をしましたか\n(4) Apakah dilakukan?",
+   "options": [
+    "○ しました",
+    "× しませんでした"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b15-t1.webp",
+   "audio": "audio/bab-15/tugas-1.mp3",
+   "track": "B-5",
+   "chapter": 15,
+   "explanation": "Kunci: ○ しました"
+  },
+  {
+   "id": "b15-t2-1",
+   "question": "Tugas 2 (CD B-6) · 今から試験です。学生はしてもいいですか\n1) ① Boleh?",
+   "options": [
+    "○ いいです",
+    "× いけません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b15-t2.webp",
+   "audio": "audio/bab-15/tugas-2.mp3",
+   "track": "B-6",
+   "chapter": 15,
+   "explanation": "Kunci: × いけません"
+  },
+  {
+   "id": "b15-t2-2",
+   "question": "Tugas 2 (CD B-6) · 今から試験です。学生はしてもいいですか\n1) ② Boleh?",
+   "options": [
+    "○ いいです",
+    "× いけません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b15-t2.webp",
+   "audio": "audio/bab-15/tugas-2.mp3",
+   "track": "B-6",
+   "chapter": 15,
+   "explanation": "Kunci: × いけません"
+  },
+  {
+   "id": "b15-t2-3",
+   "question": "Tugas 2 (CD B-6) · 今から試験です。学生はしてもいいですか\n2) ① Boleh?",
+   "options": [
+    "○ いいです",
+    "× いけません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b15-t2.webp",
+   "audio": "audio/bab-15/tugas-2.mp3",
+   "track": "B-6",
+   "chapter": 15,
+   "explanation": "Kunci: × いけません"
+  },
+  {
+   "id": "b15-t2-4",
+   "question": "Tugas 2 (CD B-6) · 今から試験です。学生はしてもいいですか\n2) ② Boleh?",
+   "options": [
+    "○ いいです",
+    "× いけません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b15-t2.webp",
+   "audio": "audio/bab-15/tugas-2.mp3",
+   "track": "B-6",
+   "chapter": 15,
+   "explanation": "Kunci: ○ いいです"
+  },
+  {
+   "id": "b15-t3-1",
+   "question": "Tugas 3 (CD B-7) · 山田さんに質問します。それからどうしますか\n1) Kapan?",
+   "options": [
+    "きょう",
+    "日曜日"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b15-t3.webp",
+   "audio": "audio/bab-15/tugas-3.mp3",
+   "track": "B-7",
+   "chapter": 15,
+   "explanation": "Kunci: きょう"
+  },
+  {
+   "id": "b15-t3-2",
+   "question": "Tugas 3 (CD B-7) · 山田さんに質問します。それからどうしますか\n1) Ke mana?",
+   "options": [
+    "ことぶきデンタル",
+    "げんき病院"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b15-t3.webp",
+   "audio": "audio/bab-15/tugas-3.mp3",
+   "track": "B-7",
+   "chapter": 15,
+   "explanation": "Kunci: げんき病院"
+  },
+  {
+   "id": "b15-t3-3",
+   "question": "Tugas 3 (CD B-7) · 山田さんに質問します。それからどうしますか\n2) Di mana?",
+   "options": [
+    "デパート",
+    "ドーモショップ"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b15-t3.webp",
+   "audio": "audio/bab-15/tugas-3.mp3",
+   "track": "B-7",
+   "chapter": 15,
+   "explanation": "Kunci: ドーモショップ"
+  },
+  {
+   "id": "b15-t3-4",
+   "question": "Tugas 3 (CD B-7) · 山田さんに質問します。それからどうしますか\n2) Beli apa?",
+   "options": [
+    "カメラ",
+    "携帯電話"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b15-t3.webp",
+   "audio": "audio/bab-15/tugas-3.mp3",
+   "track": "B-7",
+   "chapter": 15,
+   "explanation": "Kunci: 携帯電話"
+  },
+  {
+   "id": "b15-t4-1",
+   "question": "Tugas 4 (CD B-8) · ミラーさんはパーティーに行きました。どんな人ですか\n① 結婚",
+   "options": [
+    "している",
+    "していない"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b15-t4.webp",
+   "audio": "audio/bab-15/tugas-4.mp3",
+   "track": "B-8",
+   "chapter": 15,
+   "explanation": "Kunci: していない"
+  },
+  {
+   "id": "b15-t4-2",
+   "question": "Tugas 4 (CD B-8) · ミラーさんはパーティーに行きました。どんな人ですか\n② 兄弟",
+   "options": [
+    "お兄さん",
+    "お姉さん"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b15-t4.webp",
+   "audio": "audio/bab-15/tugas-4.mp3",
+   "track": "B-8",
+   "chapter": 15,
+   "explanation": "Kunci: お兄さん"
+  },
+  {
+   "id": "b15-t4-3",
+   "question": "Tugas 4 (CD B-8) · ミラーさんはパーティーに行きました。どんな人ですか\n③ 兄弟の仕事",
+   "options": [
+    "先生",
+    "学生"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b15-t4.webp",
+   "audio": "audio/bab-15/tugas-4.mp3",
+   "track": "B-8",
+   "chapter": 15,
+   "explanation": "Kunci: 先生"
+  },
+  {
+   "id": "b15-t4-4",
+   "question": "Tugas 4 (CD B-8) · ミラーさんはパーティーに行きました。どんな人ですか\n④ 生活",
+   "options": [
+    "両親と住んでいます",
+    "兄弟と住んでいます"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b15-t4.webp",
+   "audio": "audio/bab-15/tugas-4.mp3",
+   "track": "B-8",
+   "chapter": 15,
+   "explanation": "Kunci: 兄弟と住んでいます"
+  },
+  {
+   "id": "b15-t4-5",
+   "question": "Tugas 4 (CD B-8) · ミラーさんはパーティーに行きました。どんな人ですか\n⑤ 携帯電話",
+   "options": [
+    "あります",
+    "ありません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b15-t4.webp",
+   "audio": "audio/bab-15/tugas-4.mp3",
+   "track": "B-8",
+   "chapter": 15,
+   "explanation": "Kunci: あります"
+  }
+ ]
+}

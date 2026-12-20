@@ -1,0 +1,191 @@
+{
+ "id": "choukai-bab-12",
+ "title": "Choukai Tasuku 25 · Bab 12",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b12-t1-1",
+   "question": "Tugas 1 (CD A-47) · キムさんの1週間はどうでしたか\n1) 火曜日:ダンスは…",
+   "options": [
+    "忙しかったです",
+    "つまらなかったです",
+    "難しかったです",
+    "楽しかったです"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b12-t1.webp",
+   "audio": "audio/bab-12/tugas-1.mp3",
+   "track": "A-47",
+   "chapter": 12,
+   "explanation": "Kunci: 楽しかったです"
+  },
+  {
+   "id": "b12-t1-2",
+   "question": "Tugas 1 (CD A-47) · キムさんの1週間はどうでしたか\n2) 水曜日:お祭りは…",
+   "options": [
+    "静かでした",
+    "暇でした",
+    "きれいでした",
+    "にぎやかでした"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b12-t1.webp",
+   "audio": "audio/bab-12/tugas-1.mp3",
+   "track": "A-47",
+   "chapter": 12,
+   "explanation": "Kunci: にぎやかでした"
+  },
+  {
+   "id": "b12-t1-3",
+   "question": "Tugas 1 (CD A-47) · キムさんの1週間はどうでしたか\n3) 木曜日:映画は…",
+   "options": [
+    "難しかったです",
+    "おもしろくなかったです",
+    "楽しかったです",
+    "おもしろかったです"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b12-t1.webp",
+   "audio": "audio/bab-12/tugas-1.mp3",
+   "track": "A-47",
+   "chapter": 12,
+   "explanation": "Kunci: おもしろくなかったです"
+  },
+  {
+   "id": "b12-t1-4",
+   "question": "Tugas 1 (CD A-47) · キムさんの1週間はどうでしたか\n4) 金曜日:仕事は…",
+   "options": [
+    "忙しかったです",
+    "暇でした",
+    "難しかったです",
+    "にぎやかでした"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b12-t1.webp",
+   "audio": "audio/bab-12/tugas-1.mp3",
+   "track": "A-47",
+   "chapter": 12,
+   "explanation": "Kunci: 暇でした"
+  },
+  {
+   "id": "b12-t2-1",
+   "question": "Tugas 2 (CD A-48) · どちらのスーパーで買いますか\n1) りんご",
+   "options": [
+    "わかばスーパー",
+    "まるやスーパー"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b12-t2.webp",
+   "audio": "audio/bab-12/tugas-2.mp3",
+   "track": "A-48",
+   "chapter": 12,
+   "explanation": "Kunci: わかばスーパー"
+  },
+  {
+   "id": "b12-t2-2",
+   "question": "Tugas 2 (CD A-48) · どちらのスーパーで買いますか\n2) 肉",
+   "options": [
+    "わかばスーパー",
+    "まるやスーパー"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b12-t2.webp",
+   "audio": "audio/bab-12/tugas-2.mp3",
+   "track": "A-48",
+   "chapter": 12,
+   "explanation": "Kunci: まるやスーパー"
+  },
+  {
+   "id": "b12-t2-3",
+   "question": "Tugas 2 (CD A-48) · どちらのスーパーで買いますか\n3) 牛乳",
+   "options": [
+    "わかばスーパー",
+    "まるやスーパー"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b12-t2.webp",
+   "audio": "audio/bab-12/tugas-2.mp3",
+   "track": "A-48",
+   "chapter": 12,
+   "explanation": "Kunci: まるやスーパー"
+  },
+  {
+   "id": "b12-t3-1",
+   "question": "Tugas 3 (CD A-49) · クイズの答えはどれですか\n1) Jawaban kuis?",
+   "options": [
+    "a. 野球",
+    "b. サッカー",
+    "c. 相撲"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b12-t3.webp",
+   "audio": "audio/bab-12/tugas-3.mp3",
+   "track": "A-49",
+   "chapter": 12,
+   "explanation": "Kunci: a. 野球"
+  },
+  {
+   "id": "b12-t3-2",
+   "question": "Tugas 3 (CD A-49) · クイズの答えはどれですか\n2) Jawaban kuis?",
+   "options": [
+    "a. 4月",
+    "b. 6月",
+    "c. 9月"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b12-t3.webp",
+   "audio": "audio/bab-12/tugas-3.mp3",
+   "track": "A-49",
+   "chapter": 12,
+   "explanation": "Kunci: c. 9月"
+  },
+  {
+   "id": "b12-t4-1",
+   "question": "Tugas 4 (CD A-50) · 佐野さんの答えはどうでしたか\n1) いちばんきれいな所",
+   "options": [
+    "インドネシア",
+    "ベトナム",
+    "タイ",
+    "中国"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b12-t4.webp",
+   "audio": "audio/bab-12/tugas-4.mp3",
+   "track": "A-50",
+   "chapter": 12,
+   "explanation": "Kunci: ベトナム"
+  },
+  {
+   "id": "b12-t4-2",
+   "question": "Tugas 4 (CD A-50) · 佐野さんの答えはどうでしたか\n2) いちばんおいしい料理",
+   "options": [
+    "タイの料理",
+    "中国の料理",
+    "ベトナムの料理",
+    "韓国の料理"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b12-t4.webp",
+   "audio": "audio/bab-12/tugas-4.mp3",
+   "track": "A-50",
+   "chapter": 12,
+   "explanation": "Kunci: 韓国の料理"
+  },
+  {
+   "id": "b12-t4-3",
+   "question": "Tugas 4 (CD A-50) · 佐野さんの答えはどうでしたか\n3) いちばんおもしろいもの",
+   "options": [
+    "韓国のダンス",
+    "タイのダンス",
+    "ベトナムのダンス",
+    "インドネシアのダンス"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b12-t4.webp",
+   "audio": "audio/bab-12/tugas-4.mp3",
+   "track": "A-50",
+   "chapter": 12,
+   "explanation": "Kunci: インドネシアのダンス"
+  }
+ ]
+}

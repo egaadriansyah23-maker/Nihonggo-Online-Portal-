@@ -1,0 +1,241 @@
+{
+ "id": "choukai-bab-18",
+ "title": "Choukai Tasuku 25 · Bab 18",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b18-t1-1",
+   "question": "Tugas 1 (CD B-18) · 犬は何ができますか\n1) Anjing ini bisa apa? (huruf)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b18-t1.webp",
+   "audio": "audio/bab-18/tugas-1.mp3",
+   "track": "B-18",
+   "chapter": 18,
+   "explanation": "Kunci: c"
+  },
+  {
+   "id": "b18-t1-2",
+   "question": "Tugas 1 (CD B-18) · 犬は何ができますか\n2) Anjing ini bisa apa? (huruf)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b18-t1.webp",
+   "audio": "audio/bab-18/tugas-1.mp3",
+   "track": "B-18",
+   "chapter": 18,
+   "explanation": "Kunci: e"
+  },
+  {
+   "id": "b18-t1-3",
+   "question": "Tugas 1 (CD B-18) · 犬は何ができますか\n3) Anjing ini bisa apa? (huruf)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b18-t1.webp",
+   "audio": "audio/bab-18/tugas-1.mp3",
+   "track": "B-18",
+   "chapter": 18,
+   "explanation": "Kunci: a"
+  },
+  {
+   "id": "b18-t2-1",
+   "question": "Tugas 2 (CD B-19) · できますか、できませんか\n1)",
+   "options": [
+    "○ できます",
+    "× できません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b18-t2.webp",
+   "audio": "audio/bab-18/tugas-2.mp3",
+   "track": "B-19",
+   "chapter": 18,
+   "explanation": "Kunci: ○ できます"
+  },
+  {
+   "id": "b18-t2-2",
+   "question": "Tugas 2 (CD B-19) · できますか、できませんか\n2)",
+   "options": [
+    "○ できます",
+    "× できません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b18-t2.webp",
+   "audio": "audio/bab-18/tugas-2.mp3",
+   "track": "B-19",
+   "chapter": 18,
+   "explanation": "Kunci: × できません"
+  },
+  {
+   "id": "b18-t2-3",
+   "question": "Tugas 2 (CD B-19) · できますか、できませんか\n3)",
+   "options": [
+    "○ できます",
+    "× できません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b18-t2.webp",
+   "audio": "audio/bab-18/tugas-2.mp3",
+   "track": "B-19",
+   "chapter": 18,
+   "explanation": "Kunci: ○ できます"
+  },
+  {
+   "id": "b18-t3-1",
+   "question": "Tugas 3 (CD B-20) · 友達に誕生日のプレゼントをあげます。趣味は何ですか。何をあげますか\n1) 趣味は?",
+   "options": [
+    "ワインを集めること",
+    "絵を描くこと",
+    "切手を集めること",
+    "お酒を飲むこと"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b18-t3.webp",
+   "audio": "audio/bab-18/tugas-3.mp3",
+   "track": "B-20",
+   "chapter": 18,
+   "explanation": "Kunci: ワインを集めること"
+  },
+  {
+   "id": "b18-t3-2",
+   "question": "Tugas 3 (CD B-20) · 友達に誕生日のプレゼントをあげます。趣味は何ですか。何をあげますか\n1) Hadiah? (huruf)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b18-t3.webp",
+   "audio": "audio/bab-18/tugas-3.mp3",
+   "track": "B-20",
+   "chapter": 18,
+   "explanation": "Kunci: e"
+  },
+  {
+   "id": "b18-t3-3",
+   "question": "Tugas 3 (CD B-20) · 友達に誕生日のプレゼントをあげます。趣味は何ですか。何をあげますか\n2) 趣味は?",
+   "options": [
+    "音楽を聞くこと",
+    "歌を歌うこと",
+    "映画を見ること",
+    "本を読むこと"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b18-t3.webp",
+   "audio": "audio/bab-18/tugas-3.mp3",
+   "track": "B-20",
+   "chapter": 18,
+   "explanation": "Kunci: 音楽を聞くこと"
+  },
+  {
+   "id": "b18-t3-4",
+   "question": "Tugas 3 (CD B-20) · 友達に誕生日のプレゼントをあげます。趣味は何ですか。何をあげますか\n2) Hadiah? (huruf)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b18-t3.webp",
+   "audio": "audio/bab-18/tugas-3.mp3",
+   "track": "B-20",
+   "chapter": 18,
+   "explanation": "Kunci: b"
+  },
+  {
+   "id": "b18-t3-5",
+   "question": "Tugas 3 (CD B-20) · 友達に誕生日のプレゼントをあげます。趣味は何ですか。何をあげますか\n3) 趣味は?",
+   "options": [
+    "写真",
+    "旅行",
+    "料理",
+    "スポーツ"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b18-t3.webp",
+   "audio": "audio/bab-18/tugas-3.mp3",
+   "track": "B-20",
+   "chapter": 18,
+   "explanation": "Kunci: 料理"
+  },
+  {
+   "id": "b18-t3-6",
+   "question": "Tugas 3 (CD B-20) · 友達に誕生日のプレゼントをあげます。趣味は何ですか。何をあげますか\n3) Hadiah? (huruf)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b18-t3.webp",
+   "audio": "audio/bab-18/tugas-3.mp3",
+   "track": "B-20",
+   "chapter": 18,
+   "explanation": "Kunci: d"
+  },
+  {
+   "id": "b18-t4-1",
+   "question": "Tugas 4 (CD B-21) · どちらが先ですか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b18-t4.webp",
+   "audio": "audio/bab-18/tugas-4.mp3",
+   "track": "B-21",
+   "chapter": 18,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b18-t4-2",
+   "question": "Tugas 4 (CD B-21) · どちらが先ですか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b18-t4.webp",
+   "audio": "audio/bab-18/tugas-4.mp3",
+   "track": "B-21",
+   "chapter": 18,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b18-t4-3",
+   "question": "Tugas 4 (CD B-21) · どちらが先ですか\n3) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b18-t4.webp",
+   "audio": "audio/bab-18/tugas-4.mp3",
+   "track": "B-21",
+   "chapter": 18,
+   "explanation": "Kunci: Gambar a"
+  }
+ ]
+}

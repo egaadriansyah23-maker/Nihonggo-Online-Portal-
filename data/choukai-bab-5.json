@@ -1,0 +1,319 @@
+{
+ "id": "choukai-bab-5",
+ "title": "Choukai Tasuku 25 · Bab 5",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b05-t1-1",
+   "question": "Tugas 1 (CD A-19) · どこへ行きましたか\n(1) エドさん pergi ke mana?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b05-t1.webp",
+   "track": "A-19",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-1.mp3",
+   "explanation": "Kunci: e"
+  },
+  {
+   "id": "b05-t1-2",
+   "question": "Tugas 1 (CD A-19) · どこへ行きましたか\n(2) リンさん pergi ke mana?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b05-t1.webp",
+   "track": "A-19",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-1.mp3",
+   "explanation": "Kunci: b"
+  },
+  {
+   "id": "b05-t1-3",
+   "question": "Tugas 1 (CD A-19) · どこへ行きましたか\n(3) 先生 pergi ke mana?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b05-t1.webp",
+   "track": "A-19",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-1.mp3",
+   "explanation": "Kunci: d"
+  },
+  {
+   "id": "b05-t2-1",
+   "question": "Tugas 2 (CD A-20) · 学生は何で行きますか(lihat diagram)\n① Naik apa?",
+   "options": [
+    "a. 飛行機",
+    "b. バス",
+    "c. 新幹線",
+    "d. 電車",
+    "e. 船",
+    "f. 歩いて"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b05-t2.webp",
+   "track": "A-20",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-2.mp3",
+   "explanation": "Kunci: c. 新幹線"
+  },
+  {
+   "id": "b05-t2-2",
+   "question": "Tugas 2 (CD A-20) · 学生は何で行きますか(lihat diagram)\n② Naik apa?",
+   "options": [
+    "a. 飛行機",
+    "b. バス",
+    "c. 新幹線",
+    "d. 電車",
+    "e. 船",
+    "f. 歩いて"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b05-t2.webp",
+   "track": "A-20",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-2.mp3",
+   "explanation": "Kunci: e. 船"
+  },
+  {
+   "id": "b05-t2-3",
+   "question": "Tugas 2 (CD A-20) · 学生は何で行きますか(lihat diagram)\n③ Naik apa?",
+   "options": [
+    "a. 飛行機",
+    "b. バス",
+    "c. 新幹線",
+    "d. 電車",
+    "e. 船",
+    "f. 歩いて"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b05-t2.webp",
+   "track": "A-20",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-2.mp3",
+   "explanation": "Kunci: a. 飛行機"
+  },
+  {
+   "id": "b05-t2-4",
+   "question": "Tugas 2 (CD A-20) · 学生は何で行きますか(lihat diagram)\n④ Naik apa?",
+   "options": [
+    "a. 飛行機",
+    "b. バス",
+    "c. 新幹線",
+    "d. 電車",
+    "e. 船",
+    "f. 歩いて"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b05-t2.webp",
+   "track": "A-20",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-2.mp3",
+   "explanation": "Kunci: b. バス"
+  },
+  {
+   "id": "b05-t3-1",
+   "question": "Tugas 3 (CD A-21) · いつ行きますか\n1) Kapan? Tanggal yang disebut?",
+   "options": [
+    "6日",
+    "16日",
+    "5日",
+    "8日"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b05-t3.webp",
+   "track": "A-21",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-3.mp3",
+   "explanation": "Kunci: 6日"
+  },
+  {
+   "id": "b05-t3-2",
+   "question": "Tugas 3 (CD A-21) · いつ行きますか\n1) Pergi ke mana?",
+   "options": [
+    "a. 京都",
+    "b. 図書館",
+    "c. 病院",
+    "d. 美術館"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b05-t3.webp",
+   "track": "A-21",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-3.mp3",
+   "explanation": "Kunci: b. 図書館"
+  },
+  {
+   "id": "b05-t3-3",
+   "question": "Tugas 3 (CD A-21) · いつ行きますか\n2) Kapan? Tanggal yang disebut?",
+   "options": [
+    "4日",
+    "14日",
+    "24日",
+    "10日"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b05-t3.webp",
+   "track": "A-21",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-3.mp3",
+   "explanation": "Kunci: 14日"
+  },
+  {
+   "id": "b05-t3-4",
+   "question": "Tugas 3 (CD A-21) · いつ行きますか\n2) Pergi ke mana?",
+   "options": [
+    "a. 京都",
+    "b. 図書館",
+    "c. 病院",
+    "d. 美術館"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b05-t3.webp",
+   "track": "A-21",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-3.mp3",
+   "explanation": "Kunci: c. 病院"
+  },
+  {
+   "id": "b05-t3-5",
+   "question": "Tugas 3 (CD A-21) · いつ行きますか\n3) Kapan? Tanggal yang disebut?",
+   "options": [
+    "26日",
+    "16日",
+    "28日",
+    "6日"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b05-t3.webp",
+   "track": "A-21",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-3.mp3",
+   "explanation": "Kunci: 26日"
+  },
+  {
+   "id": "b05-t3-6",
+   "question": "Tugas 3 (CD A-21) · いつ行きますか\n3) Pergi ke mana?",
+   "options": [
+    "a. 京都",
+    "b. 図書館",
+    "c. 病院",
+    "d. 美術館"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b05-t3.webp",
+   "track": "A-21",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-3.mp3",
+   "explanation": "Kunci: d. 美術館"
+  },
+  {
+   "id": "b05-t4-1",
+   "question": "Tugas 4 (CD A-22) · ミラーさんの生活はどんな生活ですか\n1) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b05-t4.webp",
+   "track": "A-22",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-4.mp3",
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b05-t4-2",
+   "question": "Tugas 4 (CD A-22) · ミラーさんの生活はどんな生活ですか\n2) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b05-t4.webp",
+   "track": "A-22",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-4.mp3",
+   "explanation": "Kunci: Gambar c"
+  },
+  {
+   "id": "b05-t4-3",
+   "question": "Tugas 4 (CD A-22) · ミラーさんの生活はどんな生活ですか\n3) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b05-t4.webp",
+   "track": "A-22",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-4.mp3",
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b05-t5-1",
+   "question": "Tugas 5 (CD A-23) · 誕生日はいつですか\n1) 津田梅子 (つだ うめこ) lahir tanggal berapa?",
+   "options": [
+    "12/8",
+    "8/12",
+    "12/18",
+    "2/8"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b05-t5.webp",
+   "track": "A-23",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-5.mp3",
+   "explanation": "Kunci: 12/8"
+  },
+  {
+   "id": "b05-t5-2",
+   "question": "Tugas 5 (CD A-23) · 誕生日はいつですか\n2) 小沢征爾 (おざわ せいじ) lahir tanggal berapa?",
+   "options": [
+    "1/9",
+    "9/1",
+    "9/11",
+    "19/1"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b05-t5.webp",
+   "track": "A-23",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-5.mp3",
+   "explanation": "Kunci: 9/1"
+  },
+  {
+   "id": "b05-t5-3",
+   "question": "Tugas 5 (CD A-23) · 誕生日はいつですか\n3) ジョン・レノン lahir tanggal berapa?",
+   "options": [
+    "9/10",
+    "10/19",
+    "10/9",
+    "1/9"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b05-t5.webp",
+   "track": "A-23",
+   "chapter": 5,
+   "audio": "audio/bab-05/tugas-5.mp3",
+   "explanation": "Kunci: 10/9"
+  }
+ ]
+}

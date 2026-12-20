@@ -1,0 +1,339 @@
+{
+ "id": "choukai-bab-3",
+ "title": "Choukai Tasuku 25 · Bab 3",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b03-t1-1",
+   "question": "Tugas 1 (CD A-10) · 「ここ」「そこ」「あそこ」はaですか、bですか\n1) ① Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b03-t1.webp",
+   "track": "A-10",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-1.mp3",
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b03-t1-2",
+   "question": "Tugas 1 (CD A-10) · 「ここ」「そこ」「あそこ」はaですか、bですか\n1) ② Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b03-t1.webp",
+   "track": "A-10",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-1.mp3",
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b03-t1-3",
+   "question": "Tugas 1 (CD A-10) · 「ここ」「そこ」「あそこ」はaですか、bですか\n2) ① Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b03-t1.webp",
+   "track": "A-10",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-1.mp3",
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b03-t1-4",
+   "question": "Tugas 1 (CD A-10) · 「ここ」「そこ」「あそこ」はaですか、bですか\n2) ② Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b03-t1.webp",
+   "track": "A-10",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-1.mp3",
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b03-t1-5",
+   "question": "Tugas 1 (CD A-10) · 「ここ」「そこ」「あそこ」はaですか、bですか\n3) ① Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b03-t1.webp",
+   "track": "A-10",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-1.mp3",
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b03-t1-6",
+   "question": "Tugas 1 (CD A-10) · 「ここ」「そこ」「あそこ」はaですか、bですか\n3) ② Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b03-t1.webp",
+   "track": "A-10",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-1.mp3",
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b03-t2-1",
+   "question": "Tugas 2 (CD A-11) · どこですか\n1) 教室 (ruang kelas) ada di mana? Pilih huruf pada denah.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 5,
+   "image": "images/choukai/b03-t2.webp",
+   "track": "A-11",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-2.mp3",
+   "explanation": "Kunci: f"
+  },
+  {
+   "id": "b03-t2-2",
+   "question": "Tugas 2 (CD A-11) · どこですか\n2) タワポンさん ada di mana? Pilih huruf pada denah.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 7,
+   "image": "images/choukai/b03-t2.webp",
+   "track": "A-11",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-2.mp3",
+   "explanation": "Kunci: h"
+  },
+  {
+   "id": "b03-t2-3",
+   "question": "Tugas 2 (CD A-11) · どこですか\n3) 小林先生 ada di mana? Pilih huruf pada denah.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b03-t2.webp",
+   "track": "A-11",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-2.mp3",
+   "explanation": "Kunci: c"
+  },
+  {
+   "id": "b03-t3-1",
+   "question": "Tugas 3 (CD A-12) · aですか、bですか\n1) ケリーさん · asal negara?",
+   "options": [
+    "アメリカ",
+    "オーストラリア"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b03-t3.webp",
+   "track": "A-12",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-3.mp3",
+   "explanation": "Kunci: オーストラリア"
+  },
+  {
+   "id": "b03-t3-2",
+   "question": "Tugas 3 (CD A-12) · aですか、bですか\n1) ケリーさん · pekerjaannya?",
+   "options": [
+    "日本語の教師",
+    "英語の教師"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b03-t3.webp",
+   "track": "A-12",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-3.mp3",
+   "explanation": "Kunci: 英語の教師"
+  },
+  {
+   "id": "b03-t3-3",
+   "question": "Tugas 3 (CD A-12) · aですか、bですか\n2) パクさん · asal negara?",
+   "options": [
+    "韓国",
+    "中国"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b03-t3.webp",
+   "track": "A-12",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-3.mp3",
+   "explanation": "Kunci: 韓国"
+  },
+  {
+   "id": "b03-t3-4",
+   "question": "Tugas 3 (CD A-12) · aですか、bですか\n2) パクさん · perusahaannya?",
+   "options": [
+    "コンピューターの会社",
+    "自動車の会社"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b03-t3.webp",
+   "track": "A-12",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-3.mp3",
+   "explanation": "Kunci: コンピューターの会社"
+  },
+  {
+   "id": "b03-t4-1",
+   "question": "Tugas 4 (CD A-13) · いくらですか。どこの国ですか\n1) Harga barang nomor 1)?",
+   "options": [
+    "2,800円",
+    "2,080円",
+    "28,000円",
+    "280円"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b03-t4.webp",
+   "track": "A-13",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-4.mp3",
+   "explanation": "Kunci: 2,800円"
+  },
+  {
+   "id": "b03-t4-2",
+   "question": "Tugas 4 (CD A-13) · いくらですか。どこの国ですか\n1) Barang nomor 1) dari negara mana? (lihat peta)",
+   "options": [
+    "a. 日本",
+    "b. 韓国",
+    "c. 中国",
+    "d. インドネシア",
+    "e. インド"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b03-t4.webp",
+   "track": "A-13",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-4.mp3",
+   "explanation": "Kunci: e. インド"
+  },
+  {
+   "id": "b03-t4-3",
+   "question": "Tugas 4 (CD A-13) · いくらですか。どこの国ですか\n2) Harga barang nomor 2)?",
+   "options": [
+    "89,000円",
+    "98,000円",
+    "9,800円",
+    "90,800円"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b03-t4.webp",
+   "track": "A-13",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-4.mp3",
+   "explanation": "Kunci: 98,000円"
+  },
+  {
+   "id": "b03-t4-4",
+   "question": "Tugas 4 (CD A-13) · いくらですか。どこの国ですか\n2) Barang nomor 2) dari negara mana? (lihat peta)",
+   "options": [
+    "a. 日本",
+    "b. 韓国",
+    "c. 中国",
+    "d. インドネシア",
+    "e. インド"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b03-t4.webp",
+   "track": "A-13",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-4.mp3",
+   "explanation": "Kunci: b. 韓国"
+  },
+  {
+   "id": "b03-t4-5",
+   "question": "Tugas 4 (CD A-13) · いくらですか。どこの国ですか\n3) このカメラ · harganya?",
+   "options": [
+    "65,000円",
+    "5,600円",
+    "56,000円",
+    "50,600円"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b03-t4.webp",
+   "track": "A-13",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-4.mp3",
+   "explanation": "Kunci: 56,000円"
+  },
+  {
+   "id": "b03-t4-6",
+   "question": "Tugas 4 (CD A-13) · いくらですか。どこの国ですか\n3) このカメラ · dari negara mana? (lihat peta)",
+   "options": [
+    "a. 日本",
+    "b. 韓国",
+    "c. 中国",
+    "d. インドネシア",
+    "e. インド"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b03-t4.webp",
+   "track": "A-13",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-4.mp3",
+   "explanation": "Kunci: a. 日本"
+  },
+  {
+   "id": "b03-t4-7",
+   "question": "Tugas 4 (CD A-13) · いくらですか。どこの国ですか\n3) あのカメラ · harganya?",
+   "options": [
+    "15,800円",
+    "18,500円",
+    "8,500円",
+    "18,050円"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b03-t4.webp",
+   "track": "A-13",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-4.mp3",
+   "explanation": "Kunci: 18,500円"
+  },
+  {
+   "id": "b03-t4-8",
+   "question": "Tugas 4 (CD A-13) · いくらですか。どこの国ですか\n3) あのカメラ · dari negara mana? (lihat peta)",
+   "options": [
+    "a. 日本",
+    "b. 韓国",
+    "c. 中国",
+    "d. インドネシア",
+    "e. インド"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b03-t4.webp",
+   "track": "A-13",
+   "chapter": 3,
+   "audio": "audio/bab-03/tugas-4.mp3",
+   "explanation": "Kunci: c. 中国"
+  }
+ ]
+}

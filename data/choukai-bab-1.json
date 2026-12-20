@@ -1,0 +1,181 @@
+{
+ "id": "choukai-bab-1",
+ "title": "Choukai Tasuku 25 · Bab 1",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b01-t1-1",
+   "question": "Tugas 1 (CD A-2) · Apakah nama yang disebut a atau b?\n1) Dengarkan audio. Nama yang disebut?",
+   "options": [
+    "さの",
+    "さろ"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b01-t1.webp",
+   "track": "A-2",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-1.mp3",
+   "explanation": "Kunci: さの"
+  },
+  {
+   "id": "b01-t1-2",
+   "question": "Tugas 1 (CD A-2) · Apakah nama yang disebut a atau b?\n2) Dengarkan audio. Nama yang disebut?",
+   "options": [
+    "すずき",
+    "つづき"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b01-t1.webp",
+   "track": "A-2",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-1.mp3",
+   "explanation": "Kunci: つづき"
+  },
+  {
+   "id": "b01-t1-3",
+   "question": "Tugas 1 (CD A-2) · Apakah nama yang disebut a atau b?\n3) Dengarkan audio. Nama yang disebut?",
+   "options": [
+    "こどう",
+    "ごとう"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b01-t1.webp",
+   "track": "A-2",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-1.mp3",
+   "explanation": "Kunci: ごとう"
+  },
+  {
+   "id": "b01-t2-1",
+   "question": "Tugas 2 (CD A-3) · Negara a atau b?\n1) センさん berasal dari negara mana?",
+   "options": [
+    "インド",
+    "インドネシア"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b01-t2.webp",
+   "track": "A-3",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-2.mp3",
+   "explanation": "Kunci: インド"
+  },
+  {
+   "id": "b01-t2-2",
+   "question": "Tugas 2 (CD A-3) · Negara a atau b?\n2) ジャンさんの国は?",
+   "options": [
+    "ブラジル",
+    "フランス"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b01-t2.webp",
+   "track": "A-3",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-2.mp3",
+   "explanation": "Kunci: フランス"
+  },
+  {
+   "id": "b01-t2-3",
+   "question": "Tugas 2 (CD A-3) · Negara a atau b?\n3) コールさんの国は?",
+   "options": [
+    "インド",
+    "ドイツ"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b01-t2.webp",
+   "track": "A-3",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-2.mp3",
+   "explanation": "Kunci: ドイツ"
+  },
+  {
+   "id": "b01-t3-1",
+   "question": "Tugas 3 (CD A-4) · Pekerjaan perempuan itu a atau b?\n1) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b01-t3.webp",
+   "track": "A-4",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-3.mp3",
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b01-t3-2",
+   "question": "Tugas 3 (CD A-4) · Pekerjaan perempuan itu a atau b?\n2) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b01-t3.webp",
+   "track": "A-4",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-3.mp3",
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b01-t3-3",
+   "question": "Tugas 3 (CD A-4) · Pekerjaan perempuan itu a atau b?\n3) Pilih gambar yang sesuai dengan audio.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b01-t3.webp",
+   "track": "A-4",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-3.mp3",
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b01-t4-1",
+   "question": "Tugas 4 (CD A-5) · Berapa umurnya?\n1) 益田さん (ますださん) berumur berapa tahun?",
+   "options": [
+    "71",
+    "17",
+    "70",
+    "61"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b01-t4.webp",
+   "track": "A-5",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-4.mp3",
+   "explanation": "Kunci: 71"
+  },
+  {
+   "id": "b01-t4-2",
+   "question": "Tugas 4 (CD A-5) · Berapa umurnya?\n2) なな子さん berumur berapa tahun?",
+   "options": [
+    "8",
+    "18",
+    "80",
+    "7"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b01-t4.webp",
+   "track": "A-5",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-4.mp3",
+   "explanation": "Kunci: 8"
+  },
+  {
+   "id": "b01-t4-3",
+   "question": "Tugas 4 (CD A-5) · Berapa umurnya?\n3) ケリーさん berumur berapa tahun?",
+   "options": [
+    "26",
+    "62",
+    "36",
+    "16"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b01-t4.webp",
+   "track": "A-5",
+   "chapter": 1,
+   "audio": "audio/bab-01/tugas-4.mp3",
+   "explanation": "Kunci: 26"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "id": "choukai-bab-17",
+ "title": "Choukai Tasuku 25 · Bab 17",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b17-t1-1",
+   "question": "Tugas 1 (CD B-14) · 学生は旅行に行きます。何をしてはいけませんか\n1) a · Apakah dilarang?",
+   "options": [
+    "○ 〜てもいいです",
+    "× 〜てはいけません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b17-t1.webp",
+   "audio": "audio/bab-17/tugas-1.mp3",
+   "track": "B-14",
+   "chapter": 17,
+   "explanation": "Kunci: × 〜てはいけません"
+  },
+  {
+   "id": "b17-t1-2",
+   "question": "Tugas 1 (CD B-14) · 学生は旅行に行きます。何をしてはいけませんか\n1) b · Apakah dilarang?",
+   "options": [
+    "○ 〜てもいいです",
+    "× 〜てはいけません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b17-t1.webp",
+   "audio": "audio/bab-17/tugas-1.mp3",
+   "track": "B-14",
+   "chapter": 17,
+   "explanation": "Kunci: × 〜てはいけません"
+  },
+  {
+   "id": "b17-t1-3",
+   "question": "Tugas 1 (CD B-14) · 学生は旅行に行きます。何をしてはいけませんか\n1) c · Apakah dilarang?",
+   "options": [
+    "○ 〜てもいいです",
+    "× 〜てはいけません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b17-t1.webp",
+   "audio": "audio/bab-17/tugas-1.mp3",
+   "track": "B-14",
+   "chapter": 17,
+   "explanation": "Kunci: ○ 〜てもいいです"
+  },
+  {
+   "id": "b17-t1-4",
+   "question": "Tugas 1 (CD B-14) · 学生は旅行に行きます。何をしてはいけませんか\n2) a · Apakah dilarang?",
+   "options": [
+    "○ 〜てもいいです",
+    "× 〜てはいけません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b17-t1.webp",
+   "audio": "audio/bab-17/tugas-1.mp3",
+   "track": "B-14",
+   "chapter": 17,
+   "explanation": "Kunci: × 〜てはいけません"
+  },
+  {
+   "id": "b17-t1-5",
+   "question": "Tugas 1 (CD B-14) · 学生は旅行に行きます。何をしてはいけませんか\n2) b · Apakah dilarang?",
+   "options": [
+    "○ 〜てもいいです",
+    "× 〜てはいけません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b17-t1.webp",
+   "audio": "audio/bab-17/tugas-1.mp3",
+   "track": "B-14",
+   "chapter": 17,
+   "explanation": "Kunci: ○ 〜てもいいです"
+  },
+  {
+   "id": "b17-t1-6",
+   "question": "Tugas 1 (CD B-14) · 学生は旅行に行きます。何をしてはいけませんか\n2) c · Apakah dilarang?",
+   "options": [
+    "○ 〜てもいいです",
+    "× 〜てはいけません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b17-t1.webp",
+   "audio": "audio/bab-17/tugas-1.mp3",
+   "track": "B-14",
+   "chapter": 17,
+   "explanation": "Kunci: × 〜てはいけません"
+  },
+  {
+   "id": "b17-t1-7",
+   "question": "Tugas 1 (CD B-14) · 学生は旅行に行きます。何をしてはいけませんか\n3) a · Apakah dilarang?",
+   "options": [
+    "○ 〜てもいいです",
+    "× 〜てはいけません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b17-t1.webp",
+   "audio": "audio/bab-17/tugas-1.mp3",
+   "track": "B-14",
+   "chapter": 17,
+   "explanation": "Kunci: ○ 〜てもいいです"
+  },
+  {
+   "id": "b17-t1-8",
+   "question": "Tugas 1 (CD B-14) · 学生は旅行に行きます。何をしてはいけませんか\n3) b · Apakah dilarang?",
+   "options": [
+    "○ 〜てもいいです",
+    "× 〜てはいけません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b17-t1.webp",
+   "audio": "audio/bab-17/tugas-1.mp3",
+   "track": "B-14",
+   "chapter": 17,
+   "explanation": "Kunci: × 〜てはいけません"
+  },
+  {
+   "id": "b17-t1-9",
+   "question": "Tugas 1 (CD B-14) · 学生は旅行に行きます。何をしてはいけませんか\n3) c · Apakah dilarang?",
+   "options": [
+    "○ 〜てもいいです",
+    "× 〜てはいけません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b17-t1.webp",
+   "audio": "audio/bab-17/tugas-1.mp3",
+   "track": "B-14",
+   "chapter": 17,
+   "explanation": "Kunci: × 〜てはいけません"
+  },
+  {
+   "id": "b17-t2-1",
+   "question": "Tugas 2 (CD B-15) · 女の人は何と言いますか\n1) Apa yang dikatakan perempuan itu?",
+   "options": [
+    "a",
+    "b",
+    "c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b17-t2.webp",
+   "audio": "audio/bab-17/tugas-2.mp3",
+   "track": "B-15",
+   "chapter": 17,
+   "explanation": "Kunci: b"
+  },
+  {
+   "id": "b17-t2-2",
+   "question": "Tugas 2 (CD B-15) · 女の人は何と言いますか\n2) Apa yang dikatakan perempuan itu?",
+   "options": [
+    "a",
+    "b",
+    "c"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b17-t2.webp",
+   "audio": "audio/bab-17/tugas-2.mp3",
+   "track": "B-15",
+   "chapter": 17,
+   "explanation": "Kunci: c"
+  },
+  {
+   "id": "b17-t2-3",
+   "question": "Tugas 2 (CD B-15) · 女の人は何と言いますか\n3) Apa yang dikatakan perempuan itu?",
+   "options": [
+    "a",
+    "b",
+    "c"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b17-t2.webp",
+   "audio": "audio/bab-17/tugas-2.mp3",
+   "track": "B-15",
+   "chapter": 17,
+   "explanation": "Kunci: a"
+  },
+  {
+   "id": "b17-t3-1",
+   "question": "Tugas 3 (CD B-16) · サントスさんはどうして行きませんか\n1) Alasan? (huruf)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b17-t3.webp",
+   "audio": "audio/bab-17/tugas-3.mp3",
+   "track": "B-16",
+   "chapter": 17,
+   "explanation": "Kunci: b"
+  },
+  {
+   "id": "b17-t3-2",
+   "question": "Tugas 3 (CD B-16) · サントスさんはどうして行きませんか\n2) Alasan? (huruf)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b17-t3.webp",
+   "audio": "audio/bab-17/tugas-3.mp3",
+   "track": "B-16",
+   "chapter": 17,
+   "explanation": "Kunci: d"
+  },
+  {
+   "id": "b17-t4-1",
+   "question": "Tugas 4 (CD B-17) · サントスさんは病院へ行きました。何をしなければなりませんか\n1)",
+   "options": [
+    "下着",
+    "上のシャツ"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b17-t4.webp",
+   "audio": "audio/bab-17/tugas-4.mp3",
+   "track": "B-17",
+   "chapter": 17,
+   "explanation": "Kunci: 上のシャツ"
+  },
+  {
+   "id": "b17-t4-2",
+   "question": "Tugas 4 (CD B-17) · サントスさんは病院へ行きました。何をしなければなりませんか\n2)",
+   "options": [
+    "白い",
+    "赤い"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b17-t4.webp",
+   "audio": "audio/bab-17/tugas-4.mp3",
+   "track": "B-17",
+   "chapter": 17,
+   "explanation": "Kunci: 赤い"
+  },
+  {
+   "id": "b17-t4-3",
+   "question": "Tugas 4 (CD B-17) · サントスさんは病院へ行きました。何をしなければなりませんか\n3) 来週",
+   "options": [
+    "来ます",
+    "来ません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b17-t4.webp",
+   "audio": "audio/bab-17/tugas-4.mp3",
+   "track": "B-17",
+   "chapter": 17,
+   "explanation": "Kunci: 来ます"
+  },
+  {
+   "id": "b17-t4-4",
+   "question": "Tugas 4 (CD B-17) · サントスさんは病院へ行きました。何をしなければなりませんか\n3) 持って来ます:",
+   "options": [
+    "今月",
+    "来月"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b17-t4.webp",
+   "audio": "audio/bab-17/tugas-4.mp3",
+   "track": "B-17",
+   "chapter": 17,
+   "explanation": "Kunci: 来月"
+  }
+ ]
+}

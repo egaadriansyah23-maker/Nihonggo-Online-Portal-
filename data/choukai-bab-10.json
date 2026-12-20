@@ -1,0 +1,281 @@
+{
+ "id": "choukai-bab-10",
+ "title": "Choukai Tasuku 25 · Bab 10",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b10-t1-1",
+   "question": "Tugas 1 (CD A-39) · 図書館へ行きました。図書館にありますか、ありませんか\n1) 喫茶店",
+   "options": [
+    "○ あります",
+    "× ありません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b10-t1.webp",
+   "audio": "audio/bab-10/tugas-1.mp3",
+   "track": "A-39",
+   "chapter": 10,
+   "explanation": "Kunci: × ありません"
+  },
+  {
+   "id": "b10-t1-2",
+   "question": "Tugas 1 (CD A-39) · 図書館へ行きました。図書館にありますか、ありませんか\n1) 飲み物",
+   "options": [
+    "○ あります",
+    "× ありません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b10-t1.webp",
+   "audio": "audio/bab-10/tugas-1.mp3",
+   "track": "A-39",
+   "chapter": 10,
+   "explanation": "Kunci: ○ あります"
+  },
+  {
+   "id": "b10-t1-3",
+   "question": "Tugas 1 (CD A-39) · 図書館へ行きました。図書館にありますか、ありませんか\n1) 飲み物は何階?",
+   "options": [
+    "3階",
+    "2階",
+    "1階",
+    "地下"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b10-t1.webp",
+   "audio": "audio/bab-10/tugas-1.mp3",
+   "track": "A-39",
+   "chapter": 10,
+   "explanation": "Kunci: 地下"
+  },
+  {
+   "id": "b10-t1-4",
+   "question": "Tugas 1 (CD A-39) · 図書館へ行きました。図書館にありますか、ありませんか\n2) ビデオ",
+   "options": [
+    "○ あります",
+    "× ありません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b10-t1.webp",
+   "audio": "audio/bab-10/tugas-1.mp3",
+   "track": "A-39",
+   "chapter": 10,
+   "explanation": "Kunci: ○ あります"
+  },
+  {
+   "id": "b10-t1-5",
+   "question": "Tugas 1 (CD A-39) · 図書館へ行きました。図書館にありますか、ありませんか\n2) CD",
+   "options": [
+    "○ あります",
+    "× ありません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b10-t1.webp",
+   "audio": "audio/bab-10/tugas-1.mp3",
+   "track": "A-39",
+   "chapter": 10,
+   "explanation": "Kunci: ○ あります"
+  },
+  {
+   "id": "b10-t1-6",
+   "question": "Tugas 1 (CD A-39) · 図書館へ行きました。図書館にありますか、ありませんか\n2) 何階?",
+   "options": [
+    "3階",
+    "2階",
+    "1階",
+    "地下"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b10-t1.webp",
+   "audio": "audio/bab-10/tugas-1.mp3",
+   "track": "A-39",
+   "chapter": 10,
+   "explanation": "Kunci: 2階"
+  },
+  {
+   "id": "b10-t2-1",
+   "question": "Tugas 2 (CD A-40) · 何がありますか。何がいますか\n1) Letakkan pada peta: huruf?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b10-t2.webp",
+   "audio": "audio/bab-10/tugas-2.mp3",
+   "track": "A-40",
+   "chapter": 10,
+   "explanation": "Kunci: c"
+  },
+  {
+   "id": "b10-t2-2",
+   "question": "Tugas 2 (CD A-40) · 何がありますか。何がいますか\n2) Letakkan pada peta: huruf?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b10-t2.webp",
+   "audio": "audio/bab-10/tugas-2.mp3",
+   "track": "A-40",
+   "chapter": 10,
+   "explanation": "Kunci: e"
+  },
+  {
+   "id": "b10-t2-3",
+   "question": "Tugas 2 (CD A-40) · 何がありますか。何がいますか\n3) Letakkan pada peta: huruf?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 6,
+   "image": "images/choukai/b10-t2.webp",
+   "audio": "audio/bab-10/tugas-2.mp3",
+   "track": "A-40",
+   "chapter": 10,
+   "explanation": "Kunci: g"
+  },
+  {
+   "id": "b10-t3-1",
+   "question": "Tugas 3 (CD A-41) · 女の人は今どこにいますか\n1) Di mana perempuan itu sekarang? (huruf pada peta)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b10-t3.webp",
+   "audio": "audio/bab-10/tugas-3.mp3",
+   "track": "A-41",
+   "chapter": 10,
+   "explanation": "Kunci: a"
+  },
+  {
+   "id": "b10-t3-2",
+   "question": "Tugas 3 (CD A-41) · 女の人は今どこにいますか\n2) Di mana perempuan itu sekarang? (huruf pada peta)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b10-t3.webp",
+   "audio": "audio/bab-10/tugas-3.mp3",
+   "track": "A-41",
+   "chapter": 10,
+   "explanation": "Kunci: e"
+  },
+  {
+   "id": "b10-t3-3",
+   "question": "Tugas 3 (CD A-41) · 女の人は今どこにいますか\n3) Di mana perempuan itu sekarang? (huruf pada peta)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b10-t3.webp",
+   "audio": "audio/bab-10/tugas-3.mp3",
+   "track": "A-41",
+   "chapter": 10,
+   "explanation": "Kunci: c"
+  },
+  {
+   "id": "b10-t4-1",
+   "question": "Tugas 4 (CD A-42) · スーパーへ行きました。どこにありますか\n1) ビール ada di mana? (huruf pada denah)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b10-t4.webp",
+   "audio": "audio/bab-10/tugas-4.mp3",
+   "track": "A-42",
+   "chapter": 10,
+   "explanation": "Kunci: a"
+  },
+  {
+   "id": "b10-t4-2",
+   "question": "Tugas 4 (CD A-42) · スーパーへ行きました。どこにありますか\n2) チョコレート ada di mana? (huruf pada denah)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l"
+   ],
+   "answer": 5,
+   "image": "images/choukai/b10-t4.webp",
+   "audio": "audio/bab-10/tugas-4.mp3",
+   "track": "A-42",
+   "chapter": 10,
+   "explanation": "Kunci: f"
+  },
+  {
+   "id": "b10-t4-3",
+   "question": "Tugas 4 (CD A-42) · スーパーへ行きました。どこにありますか\n3) チリソース ada di mana? (huruf pada denah)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l"
+   ],
+   "answer": 8,
+   "image": "images/choukai/b10-t4.webp",
+   "audio": "audio/bab-10/tugas-4.mp3",
+   "track": "A-42",
+   "chapter": 10,
+   "explanation": "Kunci: i"
+  }
+ ]
+}

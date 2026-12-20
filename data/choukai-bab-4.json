@@ -1,0 +1,323 @@
+{
+ "id": "choukai-bab-4",
+ "title": "Choukai Tasuku 25 · Bab 4",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b04-t1-1",
+   "question": "Tugas 1 (CD A-14) · 今何時ですか\n1) Jam berapa sekarang?",
+   "options": [
+    "1:30",
+    "1:13",
+    "2:30",
+    "12:30"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b04-t1.webp",
+   "track": "A-14",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-1.mp3",
+   "explanation": "Kunci: 1:30"
+  },
+  {
+   "id": "b04-t1-2",
+   "question": "Tugas 1 (CD A-14) · 今何時ですか\n2) Jam berapa sekarang?",
+   "options": [
+    "7:50",
+    "7:15",
+    "6:15",
+    "8:15"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b04-t1.webp",
+   "track": "A-14",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-1.mp3",
+   "explanation": "Kunci: 7:15"
+  },
+  {
+   "id": "b04-t1-3",
+   "question": "Tugas 1 (CD A-14) · 今何時ですか\n3) Jam berapa sekarang?",
+   "options": [
+    "12:15",
+    "1:50",
+    "12:50",
+    "2:50"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b04-t1.webp",
+   "track": "A-14",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-1.mp3",
+   "explanation": "Kunci: 12:50"
+  },
+  {
+   "id": "b04-t2-1",
+   "question": "Tugas 2 (CD A-15) · 何時から何時までですか。休みは何曜日ですか\n1) なにわ図書館 · jam buka?",
+   "options": [
+    "9:00〜6:00",
+    "9:00〜5:00",
+    "10:00〜6:00",
+    "9:30〜6:30"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b04-t2.webp",
+   "track": "A-15",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-2.mp3",
+   "explanation": "Kunci: 9:00〜6:00"
+  },
+  {
+   "id": "b04-t2-2",
+   "question": "Tugas 2 (CD A-15) · 何時から何時までですか。休みは何曜日ですか\n1) なにわ図書館 · hari libur?",
+   "options": [
+    "月曜日",
+    "火曜日",
+    "水曜日",
+    "日曜日"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b04-t2.webp",
+   "track": "A-15",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-2.mp3",
+   "explanation": "Kunci: 火曜日"
+  },
+  {
+   "id": "b04-t2-3",
+   "question": "Tugas 2 (CD A-15) · 何時から何時までですか。休みは何曜日ですか\n2) げんき病院 · jam buka pagi (午前)?",
+   "options": [
+    "9:00〜12:00",
+    "9:00〜11:00",
+    "10:00〜12:00",
+    "9:30〜12:30"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b04-t2.webp",
+   "track": "A-15",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-2.mp3",
+   "explanation": "Kunci: 9:00〜12:00"
+  },
+  {
+   "id": "b04-t2-4",
+   "question": "Tugas 2 (CD A-15) · 何時から何時までですか。休みは何曜日ですか\n2) げんき病院 · jam buka sore (午後)?",
+   "options": [
+    "4:30〜7:30",
+    "4:00〜7:00",
+    "5:30〜7:30",
+    "4:30〜6:30"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b04-t2.webp",
+   "track": "A-15",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-2.mp3",
+   "explanation": "Kunci: 4:30〜7:30"
+  },
+  {
+   "id": "b04-t2-5",
+   "question": "Tugas 2 (CD A-15) · 何時から何時までですか。休みは何曜日ですか\n2) げんき病院 · hari libur?",
+   "options": [
+    "土曜日",
+    "日曜日",
+    "月曜日",
+    "金曜日"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b04-t2.webp",
+   "track": "A-15",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-2.mp3",
+   "explanation": "Kunci: 日曜日"
+  },
+  {
+   "id": "b04-t3-1",
+   "question": "Tugas 3 (CD A-16) · 学生は勉強しましたか(○ belajar / × tidak belajar)\n(1) リンさん",
+   "options": [
+    "○ 勉強しました",
+    "× 勉強しませんでした"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b04-t3.webp",
+   "track": "A-16",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-3.mp3",
+   "explanation": "Kunci: × 勉強しませんでした"
+  },
+  {
+   "id": "b04-t3-2",
+   "question": "Tugas 3 (CD A-16) · 学生は勉強しましたか(○ belajar / × tidak belajar)\n(2) キムさん",
+   "options": [
+    "○ 勉強しました",
+    "× 勉強しませんでした"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b04-t3.webp",
+   "track": "A-16",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-3.mp3",
+   "explanation": "Kunci: ○ 勉強しました"
+  },
+  {
+   "id": "b04-t3-3",
+   "question": "Tugas 3 (CD A-16) · 学生は勉強しましたか(○ belajar / × tidak belajar)\n(3) エドさん",
+   "options": [
+    "○ 勉強しました",
+    "× 勉強しませんでした"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b04-t3.webp",
+   "track": "A-16",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-3.mp3",
+   "explanation": "Kunci: ○ 勉強しました"
+  },
+  {
+   "id": "b04-t4-1",
+   "question": "Tugas 4 (CD A-17) · リンさんは何曜日に働きましたか(○ bekerja / × tidak)\n月曜日",
+   "options": [
+    "○ 働きました",
+    "× 働きませんでした"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b04-t4.webp",
+   "track": "A-17",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-4.mp3",
+   "explanation": "Kunci: ○ 働きました"
+  },
+  {
+   "id": "b04-t4-2",
+   "question": "Tugas 4 (CD A-17) · リンさんは何曜日に働きましたか(○ bekerja / × tidak)\n火曜日",
+   "options": [
+    "○ 働きました",
+    "× 働きませんでした"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b04-t4.webp",
+   "track": "A-17",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-4.mp3",
+   "explanation": "Kunci: ○ 働きました"
+  },
+  {
+   "id": "b04-t4-3",
+   "question": "Tugas 4 (CD A-17) · リンさんは何曜日に働きましたか(○ bekerja / × tidak)\n水曜日",
+   "options": [
+    "○ 働きました",
+    "× 働きませんでした"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b04-t4.webp",
+   "track": "A-17",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-4.mp3",
+   "explanation": "Kunci: × 働きませんでした"
+  },
+  {
+   "id": "b04-t4-4",
+   "question": "Tugas 4 (CD A-17) · リンさんは何曜日に働きましたか(○ bekerja / × tidak)\n木曜日",
+   "options": [
+    "○ 働きました",
+    "× 働きませんでした"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b04-t4.webp",
+   "track": "A-17",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-4.mp3",
+   "explanation": "Kunci: ○ 働きました"
+  },
+  {
+   "id": "b04-t4-5",
+   "question": "Tugas 4 (CD A-17) · リンさんは何曜日に働きましたか(○ bekerja / × tidak)\n金曜日",
+   "options": [
+    "○ 働きました",
+    "× 働きませんでした"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b04-t4.webp",
+   "track": "A-17",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-4.mp3",
+   "explanation": "Kunci: × 働きませんでした"
+  },
+  {
+   "id": "b04-t4-6",
+   "question": "Tugas 4 (CD A-17) · リンさんは何曜日に働きましたか(○ bekerja / × tidak)\n土曜日",
+   "options": [
+    "○ 働きました",
+    "× 働きませんでした"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b04-t4.webp",
+   "track": "A-17",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-4.mp3",
+   "explanation": "Kunci: × 働きませんでした"
+  },
+  {
+   "id": "b04-t4-7",
+   "question": "Tugas 4 (CD A-17) · リンさんは何曜日に働きましたか(○ bekerja / × tidak)\n日曜日",
+   "options": [
+    "○ 働きました",
+    "× 働きませんでした"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b04-t4.webp",
+   "track": "A-17",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-4.mp3",
+   "explanation": "Kunci: × 働きませんでした"
+  },
+  {
+   "id": "b04-t5-1",
+   "question": "Tugas 5 (CD A-18) · 何番ですか\n1) Nomor telepon nomor 1)?",
+   "options": [
+    "090-985-3178",
+    "090-985-3718",
+    "090-958-3178",
+    "080-985-3178"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b04-t5.webp",
+   "track": "A-18",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-5.mp3",
+   "explanation": "Kunci: 090-985-3178"
+  },
+  {
+   "id": "b04-t5-2",
+   "question": "Tugas 5 (CD A-18) · 何番ですか\n2) Nomor telepon nomor 2)?",
+   "options": [
+    "078-4211-3186",
+    "078-4121-3168",
+    "078-4211-3168",
+    "087-4211-3168"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b04-t5.webp",
+   "track": "A-18",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-5.mp3",
+   "explanation": "Kunci: 078-4211-3168"
+  },
+  {
+   "id": "b04-t5-3",
+   "question": "Tugas 5 (CD A-18) · 何番ですか\n3) Nomor telepon nomor 3)?",
+   "options": [
+    "336-8008",
+    "336-8080",
+    "363-8080",
+    "338-6080"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b04-t5.webp",
+   "track": "A-18",
+   "chapter": 4,
+   "audio": "audio/bab-04/tugas-5.mp3",
+   "explanation": "Kunci: 336-8080"
+  }
+ ]
+}

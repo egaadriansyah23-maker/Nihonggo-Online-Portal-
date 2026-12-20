@@ -1,0 +1,209 @@
+{
+ "id": "choukai-bab-19",
+ "title": "Choukai Tasuku 25 · Bab 19",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b19-t1-1",
+   "question": "Tugas 1 (CD B-22) · 日本でどんな経験をしましたか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b19-t1.webp",
+   "audio": "audio/bab-19/tugas-1.mp3",
+   "track": "B-22",
+   "chapter": 19,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b19-t1-2",
+   "question": "Tugas 1 (CD B-22) · 日本でどんな経験をしましたか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b19-t1.webp",
+   "audio": "audio/bab-19/tugas-1.mp3",
+   "track": "B-22",
+   "chapter": 19,
+   "explanation": "Kunci: Gambar c"
+  },
+  {
+   "id": "b19-t1-3",
+   "question": "Tugas 1 (CD B-22) · 日本でどんな経験をしましたか\n3) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b19-t1.webp",
+   "audio": "audio/bab-19/tugas-1.mp3",
+   "track": "B-22",
+   "chapter": 19,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b19-t2-1",
+   "question": "Tugas 2 (CD B-23) · ことしの夏休みはどうですか\n① 山田さん · どこへ?",
+   "options": [
+    "友達のうち",
+    "京都",
+    "会社",
+    "両親のうち"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b19-t2.webp",
+   "audio": "audio/bab-19/tugas-2.mp3",
+   "track": "B-23",
+   "chapter": 19,
+   "explanation": "Kunci: 両親のうち"
+  },
+  {
+   "id": "b19-t2-2",
+   "question": "Tugas 2 (CD B-23) · ことしの夏休みはどうですか\n② 山田さん · 何を?",
+   "options": [
+    "買い物をした",
+    "釣りに行った",
+    "本を読んだ",
+    "泳いだ"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b19-t2.webp",
+   "audio": "audio/bab-19/tugas-2.mp3",
+   "track": "B-23",
+   "chapter": 19,
+   "explanation": "Kunci: 釣りに行った"
+  },
+  {
+   "id": "b19-t2-3",
+   "question": "Tugas 2 (CD B-23) · ことしの夏休みはどうですか\n③ 山田さん · 何を?",
+   "options": [
+    "山に登った",
+    "本を読んだ",
+    "寝た",
+    "海で泳いだ"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b19-t2.webp",
+   "audio": "audio/bab-19/tugas-2.mp3",
+   "track": "B-23",
+   "chapter": 19,
+   "explanation": "Kunci: 山に登った"
+  },
+  {
+   "id": "b19-t2-4",
+   "question": "Tugas 2 (CD B-23) · ことしの夏休みはどうですか\n④ クララさん · どのくらい?",
+   "options": [
+    "3日",
+    "1週間",
+    "3週間",
+    "2週間"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b19-t2.webp",
+   "audio": "audio/bab-19/tugas-2.mp3",
+   "track": "B-23",
+   "chapter": 19,
+   "explanation": "Kunci: 3週間"
+  },
+  {
+   "id": "b19-t2-5",
+   "question": "Tugas 2 (CD B-23) · ことしの夏休みはどうですか\n⑤ クララさん · どこへ?",
+   "options": [
+    "タイのプーケット",
+    "ベトナム",
+    "インドネシアのバリ",
+    "フィリピン"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b19-t2.webp",
+   "audio": "audio/bab-19/tugas-2.mp3",
+   "track": "B-23",
+   "chapter": 19,
+   "explanation": "Kunci: インドネシアのバリ"
+  },
+  {
+   "id": "b19-t2-6",
+   "question": "Tugas 2 (CD B-23) · ことしの夏休みはどうですか\n⑥ 何を?",
+   "options": [
+    "山に登った",
+    "海で泳いだ",
+    "釣りに行った",
+    "買い物をした"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b19-t2.webp",
+   "audio": "audio/bab-19/tugas-2.mp3",
+   "track": "B-23",
+   "chapter": 19,
+   "explanation": "Kunci: 海で泳いだ"
+  },
+  {
+   "id": "b19-t2-7",
+   "question": "Tugas 2 (CD B-23) · ことしの夏休みはどうですか\n⑦ 何を?",
+   "options": [
+    "映画を見た",
+    "寝た",
+    "本を読んだ",
+    "料理をした"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b19-t2.webp",
+   "audio": "audio/bab-19/tugas-2.mp3",
+   "track": "B-23",
+   "chapter": 19,
+   "explanation": "Kunci: 本を読んだ"
+  },
+  {
+   "id": "b19-t3-1",
+   "question": "Tugas 3 (CD B-24) · ホームステイに行って、日本人のお母さんといっしょに写真を見ます。今はどうですか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b19-t3.webp",
+   "audio": "audio/bab-19/tugas-3.mp3",
+   "track": "B-24",
+   "chapter": 19,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b19-t3-2",
+   "question": "Tugas 3 (CD B-24) · ホームステイに行って、日本人のお母さんといっしょに写真を見ます。今はどうですか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b19-t3.webp",
+   "audio": "audio/bab-19/tugas-3.mp3",
+   "track": "B-24",
+   "chapter": 19,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b19-t3-3",
+   "question": "Tugas 3 (CD B-24) · ホームステイに行って、日本人のお母さんといっしょに写真を見ます。今はどうですか\n3) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b19-t3.webp",
+   "audio": "audio/bab-19/tugas-3.mp3",
+   "track": "B-24",
+   "chapter": 19,
+   "explanation": "Kunci: Gambar a"
+  }
+ ]
+}

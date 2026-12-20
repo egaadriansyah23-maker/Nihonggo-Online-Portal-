@@ -1,0 +1,187 @@
+{
+ "id": "choukai-bab-7",
+ "title": "Choukai Tasuku 25 · Bab 7",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b07-t1-1",
+   "question": "Tugas 1 (CD A-28) · 博物館へ行きました。何を見ましたか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b07-t1.webp",
+   "audio": "audio/bab-07/tugas-1.mp3",
+   "track": "A-28",
+   "chapter": 7,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b07-t1-2",
+   "question": "Tugas 1 (CD A-28) · 博物館へ行きました。何を見ましたか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b07-t1.webp",
+   "audio": "audio/bab-07/tugas-1.mp3",
+   "track": "A-28",
+   "chapter": 7,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b07-t1-3",
+   "question": "Tugas 1 (CD A-28) · 博物館へ行きました。何を見ましたか\n3) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b07-t1.webp",
+   "audio": "audio/bab-07/tugas-1.mp3",
+   "track": "A-28",
+   "chapter": 7,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b07-t2-1",
+   "question": "Tugas 2 (CD A-29) · 日本語で何ですか\n1) Benda nomor 1) disebut apa?",
+   "options": [
+    "a. はしおき",
+    "b. しお",
+    "c. しょうゆ",
+    "d. ぶどう",
+    "e. コップ",
+    "f. カップ"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b07-t2.webp",
+   "audio": "audio/bab-07/tugas-2.mp3",
+   "track": "A-29",
+   "chapter": 7,
+   "explanation": "Kunci: c. しょうゆ"
+  },
+  {
+   "id": "b07-t2-2",
+   "question": "Tugas 2 (CD A-29) · 日本語で何ですか\n2) Benda nomor 2) disebut apa?",
+   "options": [
+    "a. はしおき",
+    "b. しお",
+    "c. しょうゆ",
+    "d. ぶどう",
+    "e. コップ",
+    "f. カップ"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b07-t2.webp",
+   "audio": "audio/bab-07/tugas-2.mp3",
+   "track": "A-29",
+   "chapter": 7,
+   "explanation": "Kunci: e. コップ"
+  },
+  {
+   "id": "b07-t2-3",
+   "question": "Tugas 2 (CD A-29) · 日本語で何ですか\n3) Benda nomor 3) disebut apa?",
+   "options": [
+    "a. はしおき",
+    "b. しお",
+    "c. しょうゆ",
+    "d. ぶどう",
+    "e. コップ",
+    "f. カップ"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b07-t2.webp",
+   "audio": "audio/bab-07/tugas-2.mp3",
+   "track": "A-29",
+   "chapter": 7,
+   "explanation": "Kunci: d. ぶどう"
+  },
+  {
+   "id": "b07-t3-1",
+   "question": "Tugas 3 (CD A-30) · aですか、bですか\n1) ミラーさんはチンさんに辞書を…",
+   "options": [
+    "もらいました",
+    "あげました"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b07-t3.webp",
+   "audio": "audio/bab-07/tugas-3.mp3",
+   "track": "A-30",
+   "chapter": 7,
+   "explanation": "Kunci: あげました"
+  },
+  {
+   "id": "b07-t3-2",
+   "question": "Tugas 3 (CD A-30) · aですか、bですか\n2) 先生はチンさんに本を…",
+   "options": [
+    "借りました",
+    "貸しました"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b07-t3.webp",
+   "audio": "audio/bab-07/tugas-3.mp3",
+   "track": "A-30",
+   "chapter": 7,
+   "explanation": "Kunci: 貸しました"
+  },
+  {
+   "id": "b07-t3-3",
+   "question": "Tugas 3 (CD A-30) · aですか、bですか\n3) チンさんは先生に手紙を…",
+   "options": [
+    "もらいました",
+    "書きました"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b07-t3.webp",
+   "audio": "audio/bab-07/tugas-3.mp3",
+   "track": "A-30",
+   "chapter": 7,
+   "explanation": "Kunci: 書きました"
+  },
+  {
+   "id": "b07-t4-1",
+   "question": "Tugas 4 (CD A-31) · イーさんは今から何をしますか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b07-t4.webp",
+   "audio": "audio/bab-07/tugas-4.mp3",
+   "track": "A-31",
+   "chapter": 7,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b07-t4-2",
+   "question": "Tugas 4 (CD A-31) · イーさんは今から何をしますか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b07-t4.webp",
+   "audio": "audio/bab-07/tugas-4.mp3",
+   "track": "A-31",
+   "chapter": 7,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b07-t4-3",
+   "question": "Tugas 4 (CD A-31) · イーさんは今から何をしますか\n3) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b07-t4.webp",
+   "audio": "audio/bab-07/tugas-4.mp3",
+   "track": "A-31",
+   "chapter": 7,
+   "explanation": "Kunci: Gambar b"
+  }
+ ]
+}

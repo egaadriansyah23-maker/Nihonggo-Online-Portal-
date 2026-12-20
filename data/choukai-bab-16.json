@@ -1,0 +1,266 @@
+{
+ "id": "choukai-bab-16",
+ "title": "Choukai Tasuku 25 · Bab 16",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b16-t1-1",
+   "question": "Tugas 1 (CD B-9) · あした京都旅行に行きます。何時に何をしますか\n① Naik apa dari stasiun Tokyo? tujuan?",
+   "options": [
+    "京都駅",
+    "大阪駅",
+    "奈良駅",
+    "三ノ宮駅"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b16-t1.webp",
+   "audio": "audio/bab-16/tugas-1.mp3",
+   "track": "B-9",
+   "chapter": 16,
+   "explanation": "Kunci: 京都駅"
+  },
+  {
+   "id": "b16-t1-2",
+   "question": "Tugas 1 (CD B-9) · あした京都旅行に行きます。何時に何をしますか\n② Kegiatan?",
+   "options": [
+    "買い物",
+    "食事"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b16-t1.webp",
+   "audio": "audio/bab-16/tugas-1.mp3",
+   "track": "B-9",
+   "chapter": 16,
+   "explanation": "Kunci: 食事"
+  },
+  {
+   "id": "b16-t1-3",
+   "question": "Tugas 1 (CD B-9) · あした京都旅行に行きます。何時に何をしますか\n③ Jam?",
+   "options": [
+    "1:00",
+    "12:00",
+    "1:30",
+    "2:00"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b16-t1.webp",
+   "audio": "audio/bab-16/tugas-1.mp3",
+   "track": "B-9",
+   "chapter": 16,
+   "explanation": "Kunci: 1:00"
+  },
+  {
+   "id": "b16-t1-4",
+   "question": "Tugas 1 (CD B-9) · あした京都旅行に行きます。何時に何をしますか\n④ Naik apa?",
+   "options": [
+    "地下鉄",
+    "バス",
+    "電車",
+    "タクシー"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b16-t1.webp",
+   "audio": "audio/bab-16/tugas-1.mp3",
+   "track": "B-9",
+   "chapter": 16,
+   "explanation": "Kunci: バス"
+  },
+  {
+   "id": "b16-t1-5",
+   "question": "Tugas 1 (CD B-9) · あした京都旅行に行きます。何時に何をしますか\n⑤ Kegiatan?",
+   "options": [
+    "散歩",
+    "スポーツ"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b16-t1.webp",
+   "audio": "audio/bab-16/tugas-1.mp3",
+   "track": "B-9",
+   "chapter": 16,
+   "explanation": "Kunci: 散歩"
+  },
+  {
+   "id": "b16-t1-6",
+   "question": "Tugas 1 (CD B-9) · あした京都旅行に行きます。何時に何をしますか\n⑥ Jam?",
+   "options": [
+    "4:00",
+    "5:30",
+    "6:00",
+    "5:00"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b16-t1.webp",
+   "audio": "audio/bab-16/tugas-1.mp3",
+   "track": "B-9",
+   "chapter": 16,
+   "explanation": "Kunci: 5:00"
+  },
+  {
+   "id": "b16-t1-7",
+   "question": "Tugas 1 (CD B-9) · あした京都旅行に行きます。何時に何をしますか\n⑦ Tempat?",
+   "options": [
+    "図書館",
+    "美術館",
+    "レストラン",
+    "喫茶店"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b16-t1.webp",
+   "audio": "audio/bab-16/tugas-1.mp3",
+   "track": "B-9",
+   "chapter": 16,
+   "explanation": "Kunci: レストラン"
+  },
+  {
+   "id": "b16-t2-1",
+   "question": "Tugas 2 (CD B-10) · どうやって行きますか\n1) Huruf stasiun/tempat berikutnya?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b16-t2.webp",
+   "audio": "audio/bab-16/tugas-2.mp3",
+   "track": "B-10",
+   "chapter": 16,
+   "explanation": "Kunci: b"
+  },
+  {
+   "id": "b16-t2-2",
+   "question": "Tugas 2 (CD B-10) · どうやって行きますか\n2) Huruf stasiun/tempat berikutnya?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 6,
+   "image": "images/choukai/b16-t2.webp",
+   "audio": "audio/bab-16/tugas-2.mp3",
+   "track": "B-10",
+   "chapter": 16,
+   "explanation": "Kunci: g"
+  },
+  {
+   "id": "b16-t3-1",
+   "question": "Tugas 3 (CD B-11) · どうやって切符を買いますか\n1) Huruf pada mesin tiket?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b16-t3.webp",
+   "audio": "audio/bab-16/tugas-3.mp3",
+   "track": "B-11",
+   "chapter": 16,
+   "explanation": "Kunci: b"
+  },
+  {
+   "id": "b16-t3-2",
+   "question": "Tugas 3 (CD B-11) · どうやって切符を買いますか\n2) Huruf pada mesin tiket?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b16-t3.webp",
+   "audio": "audio/bab-16/tugas-3.mp3",
+   "track": "B-11",
+   "chapter": 16,
+   "explanation": "Kunci: d"
+  },
+  {
+   "id": "b16-t4-1",
+   "question": "Tugas 4 (CD B-12) · パーティーをします。aとbのどちらですか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b16-t4.webp",
+   "audio": "audio/bab-16/tugas-4.mp3",
+   "track": "B-12",
+   "chapter": 16,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b16-t4-2",
+   "question": "Tugas 4 (CD B-12) · パーティーをします。aとbのどちらですか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b16-t4.webp",
+   "audio": "audio/bab-16/tugas-4.mp3",
+   "track": "B-12",
+   "chapter": 16,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b16-t5-1",
+   "question": "Tugas 5 (CD B-13) · どんな所、どんな物、どんな人ですか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b16-t5.webp",
+   "audio": "audio/bab-16/tugas-5.mp3",
+   "track": "B-13",
+   "chapter": 16,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b16-t5-2",
+   "question": "Tugas 5 (CD B-13) · どんな所、どんな物、どんな人ですか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b16-t5.webp",
+   "audio": "audio/bab-16/tugas-5.mp3",
+   "track": "B-13",
+   "chapter": 16,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b16-t5-3",
+   "question": "Tugas 5 (CD B-13) · どんな所、どんな物、どんな人ですか\n3) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b16-t5.webp",
+   "audio": "audio/bab-16/tugas-5.mp3",
+   "track": "B-13",
+   "chapter": 16,
+   "explanation": "Kunci: Gambar b"
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "id": "choukai-bab-11",
+ "title": "Choukai Tasuku 25 · Bab 11",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b11-t1-1",
+   "question": "Tugas 1 (CD A-43) · 何をいくつ注文しましたか\n1) 紅茶",
+   "options": [
+    "4つ",
+    "1つ",
+    "3つ",
+    "2つ"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b11-t1.webp",
+   "audio": "audio/bab-11/tugas-1.mp3",
+   "track": "A-43",
+   "chapter": 11,
+   "explanation": "Kunci: 1つ"
+  },
+  {
+   "id": "b11-t1-2",
+   "question": "Tugas 1 (CD A-43) · 何をいくつ注文しましたか\n1) ビール",
+   "options": [
+    "2つ",
+    "3つ",
+    "4つ",
+    "1つ"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b11-t1.webp",
+   "audio": "audio/bab-11/tugas-1.mp3",
+   "track": "A-43",
+   "chapter": 11,
+   "explanation": "Kunci: 1つ"
+  },
+  {
+   "id": "b11-t1-3",
+   "question": "Tugas 1 (CD A-43) · 何をいくつ注文しましたか\n1) サンドイッチ",
+   "options": [
+    "4つ",
+    "2つ",
+    "3つ",
+    "1つ"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b11-t1.webp",
+   "audio": "audio/bab-11/tugas-1.mp3",
+   "track": "A-43",
+   "chapter": 11,
+   "explanation": "Kunci: 2つ"
+  },
+  {
+   "id": "b11-t1-4",
+   "question": "Tugas 1 (CD A-43) · 何をいくつ注文しましたか\n2) ジュース",
+   "options": [
+    "3つ",
+    "2つ",
+    "4つ",
+    "1つ"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b11-t1.webp",
+   "audio": "audio/bab-11/tugas-1.mp3",
+   "track": "A-43",
+   "chapter": 11,
+   "explanation": "Kunci: 2つ"
+  },
+  {
+   "id": "b11-t1-5",
+   "question": "Tugas 1 (CD A-43) · 何をいくつ注文しましたか\n2) サンドイッチ",
+   "options": [
+    "1つ",
+    "2つ",
+    "4つ",
+    "3つ"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b11-t1.webp",
+   "audio": "audio/bab-11/tugas-1.mp3",
+   "track": "A-43",
+   "chapter": 11,
+   "explanation": "Kunci: 1つ"
+  },
+  {
+   "id": "b11-t1-6",
+   "question": "Tugas 1 (CD A-43) · 何をいくつ注文しましたか\n2) カレーライス",
+   "options": [
+    "4つ",
+    "3つ",
+    "1つ",
+    "2つ"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b11-t1.webp",
+   "audio": "audio/bab-11/tugas-1.mp3",
+   "track": "A-43",
+   "chapter": 11,
+   "explanation": "Kunci: 2つ"
+  },
+  {
+   "id": "b11-t2-1",
+   "question": "Tugas 2 (CD A-44) · 全部で何枚、何人、何回、何台ですか\n1) 子ども",
+   "options": [
+    "5人",
+    "4人",
+    "6人",
+    "3人"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b11-t2.webp",
+   "audio": "audio/bab-11/tugas-2.mp3",
+   "track": "A-44",
+   "chapter": 11,
+   "explanation": "Kunci: 5人"
+  },
+  {
+   "id": "b11-t2-2",
+   "question": "Tugas 2 (CD A-44) · 全部で何枚、何人、何回、何台ですか\n1) 全部で",
+   "options": [
+    "11人",
+    "12人",
+    "10人",
+    "9人"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b11-t2.webp",
+   "audio": "audio/bab-11/tugas-2.mp3",
+   "track": "A-44",
+   "chapter": 11,
+   "explanation": "Kunci: 11人"
+  },
+  {
+   "id": "b11-t2-3",
+   "question": "Tugas 2 (CD A-44) · 全部で何枚、何人、何回、何台ですか\n2) アメリカ",
+   "options": [
+    "5人",
+    "3人",
+    "2人",
+    "4人"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b11-t2.webp",
+   "audio": "audio/bab-11/tugas-2.mp3",
+   "track": "A-44",
+   "chapter": 11,
+   "explanation": "Kunci: 3人"
+  },
+  {
+   "id": "b11-t2-4",
+   "question": "Tugas 2 (CD A-44) · 全部で何枚、何人、何回、何台ですか\n2) インド",
+   "options": [
+    "2人",
+    "0人",
+    "3人",
+    "1人"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b11-t2.webp",
+   "audio": "audio/bab-11/tugas-2.mp3",
+   "track": "A-44",
+   "chapter": 11,
+   "explanation": "Kunci: 1人"
+  },
+  {
+   "id": "b11-t2-5",
+   "question": "Tugas 2 (CD A-44) · 全部で何枚、何人、何回、何台ですか\n2) ヨーロッパ",
+   "options": [
+    "6人",
+    "3人",
+    "4人",
+    "5人"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b11-t2.webp",
+   "audio": "audio/bab-11/tugas-2.mp3",
+   "track": "A-44",
+   "chapter": 11,
+   "explanation": "Kunci: 4人"
+  },
+  {
+   "id": "b11-t2-6",
+   "question": "Tugas 2 (CD A-44) · 全部で何枚、何人、何回、何台ですか\n2) 全部で",
+   "options": [
+    "10人",
+    "12人",
+    "9人",
+    "11人"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b11-t2.webp",
+   "audio": "audio/bab-11/tugas-2.mp3",
+   "track": "A-44",
+   "chapter": 11,
+   "explanation": "Kunci: 10人"
+  },
+  {
+   "id": "b11-t2-7",
+   "question": "Tugas 2 (CD A-44) · 全部で何枚、何人、何回、何台ですか\n3) わたしの車",
+   "options": [
+    "2台",
+    "3台",
+    "1台",
+    "4台"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b11-t2.webp",
+   "audio": "audio/bab-11/tugas-2.mp3",
+   "track": "A-44",
+   "chapter": 11,
+   "explanation": "Kunci: 2台"
+  },
+  {
+   "id": "b11-t2-8",
+   "question": "Tugas 2 (CD A-44) · 全部で何枚、何人、何回、何台ですか\n3) 妻の車",
+   "options": [
+    "3台",
+    "0台",
+    "1台",
+    "2台"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b11-t2.webp",
+   "audio": "audio/bab-11/tugas-2.mp3",
+   "track": "A-44",
+   "chapter": 11,
+   "explanation": "Kunci: 1台"
+  },
+  {
+   "id": "b11-t2-9",
+   "question": "Tugas 2 (CD A-44) · 全部で何枚、何人、何回、何台ですか\n3) 子どもの車",
+   "options": [
+    "2台",
+    "0台",
+    "3台",
+    "1台"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b11-t2.webp",
+   "audio": "audio/bab-11/tugas-2.mp3",
+   "track": "A-44",
+   "chapter": 11,
+   "explanation": "Kunci: 1台"
+  },
+  {
+   "id": "b11-t2-10",
+   "question": "Tugas 2 (CD A-44) · 全部で何枚、何人、何回、何台ですか\n3) 全部で",
+   "options": [
+    "5台",
+    "4台",
+    "6台",
+    "3台"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b11-t2.webp",
+   "audio": "audio/bab-11/tugas-2.mp3",
+   "track": "A-44",
+   "chapter": 11,
+   "explanation": "Kunci: 4台"
+  },
+  {
+   "id": "b11-t3-1",
+   "question": "Tugas 3 (CD A-45) · 女の人はどこにどのくらいいましたか。何をしましたか\n① Berapa bulan?",
+   "options": [
+    "4か月",
+    "5か月",
+    "14か月",
+    "3か月"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b11-t3.webp",
+   "audio": "audio/bab-11/tugas-3.mp3",
+   "track": "A-45",
+   "chapter": 11,
+   "explanation": "Kunci: 4か月"
+  },
+  {
+   "id": "b11-t3-2",
+   "question": "Tugas 3 (CD A-45) · 女の人はどこにどのくらいいましたか。何をしましたか\n① Gambar yang sesuai (a–d)?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b11-t3.webp",
+   "audio": "audio/bab-11/tugas-3.mp3",
+   "track": "A-45",
+   "chapter": 11,
+   "explanation": "Kunci: d"
+  },
+  {
+   "id": "b11-t3-3",
+   "question": "Tugas 3 (CD A-45) · 女の人はどこにどのくらいいましたか。何をしましたか\n② Berapa minggu?",
+   "options": [
+    "15週間",
+    "3週間",
+    "5週間",
+    "4週間"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b11-t3.webp",
+   "audio": "audio/bab-11/tugas-3.mp3",
+   "track": "A-45",
+   "chapter": 11,
+   "explanation": "Kunci: 5週間"
+  },
+  {
+   "id": "b11-t3-4",
+   "question": "Tugas 3 (CD A-45) · 女の人はどこにどのくらいいましたか。何をしましたか\n② Gambar yang sesuai (a–d)?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b11-t3.webp",
+   "audio": "audio/bab-11/tugas-3.mp3",
+   "track": "A-45",
+   "chapter": 11,
+   "explanation": "Kunci: b"
+  },
+  {
+   "id": "b11-t3-5",
+   "question": "Tugas 3 (CD A-45) · 女の人はどこにどのくらいいましたか。何をしましたか\n③ Berapa tahun?",
+   "options": [
+    "2年",
+    "10年",
+    "1年",
+    "3年"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b11-t3.webp",
+   "audio": "audio/bab-11/tugas-3.mp3",
+   "track": "A-45",
+   "chapter": 11,
+   "explanation": "Kunci: 1年"
+  },
+  {
+   "id": "b11-t3-6",
+   "question": "Tugas 3 (CD A-45) · 女の人はどこにどのくらいいましたか。何をしましたか\n③ Gambar yang sesuai (a–d)?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b11-t3.webp",
+   "audio": "audio/bab-11/tugas-3.mp3",
+   "track": "A-45",
+   "chapter": 11,
+   "explanation": "Kunci: c"
+  },
+  {
+   "id": "b11-t4-1",
+   "question": "Tugas 4 (CD A-46) · 何で送りますか。どのくらいかかりますか\n1) インド · cara kirim?",
+   "options": [
+    "航空便",
+    "船便"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b11-t4.webp",
+   "audio": "audio/bab-11/tugas-4.mp3",
+   "track": "A-46",
+   "chapter": 11,
+   "explanation": "Kunci: 船便"
+  },
+  {
+   "id": "b11-t4-2",
+   "question": "Tugas 4 (CD A-46) · 何で送りますか。どのくらいかかりますか\n1) インド · lama?",
+   "options": [
+    "3か月",
+    "1週間"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b11-t4.webp",
+   "audio": "audio/bab-11/tugas-4.mp3",
+   "track": "A-46",
+   "chapter": 11,
+   "explanation": "Kunci: 3か月"
+  },
+  {
+   "id": "b11-t4-3",
+   "question": "Tugas 4 (CD A-46) · 何で送りますか。どのくらいかかりますか\n2) 北海道 · cara kirim?",
+   "options": [
+    "書留",
+    "速達"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b11-t4.webp",
+   "audio": "audio/bab-11/tugas-4.mp3",
+   "track": "A-46",
+   "chapter": 11,
+   "explanation": "Kunci: 書留"
+  },
+  {
+   "id": "b11-t4-4",
+   "question": "Tugas 4 (CD A-46) · 何で送りますか。どのくらいかかりますか\n2) 北海道 · lama?",
+   "options": [
+    "3日",
+    "4日"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b11-t4.webp",
+   "audio": "audio/bab-11/tugas-4.mp3",
+   "track": "A-46",
+   "chapter": 11,
+   "explanation": "Kunci: 3日"
+  }
+ ]
+}

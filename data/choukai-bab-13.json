@@ -1,0 +1,318 @@
+{
+ "id": "choukai-bab-13",
+ "title": "Choukai Tasuku 25 · Bab 13",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b13-t1-1",
+   "question": "Tugas 1 (CD A-51) · 何が欲しいですか。どうしてですか\n1) 小山さん ① 欲しい物は?",
+   "options": [
+    "家",
+    "子ども",
+    "お金",
+    "車"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b13-t1.webp",
+   "audio": "audio/bab-13/tugas-1.mp3",
+   "track": "A-51",
+   "chapter": 13,
+   "explanation": "Kunci: 子ども"
+  },
+  {
+   "id": "b13-t1-2",
+   "question": "Tugas 1 (CD A-51) · 何が欲しいですか。どうしてですか\n1) 小山さん ② どうして?",
+   "options": [
+    "静かな",
+    "広い",
+    "新しい",
+    "にぎやかな"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b13-t1.webp",
+   "audio": "audio/bab-13/tugas-1.mp3",
+   "track": "A-51",
+   "chapter": 13,
+   "explanation": "Kunci: にぎやかな"
+  },
+  {
+   "id": "b13-t1-3",
+   "question": "Tugas 1 (CD A-51) · 何が欲しいですか。どうしてですか\n2) 奥さん ① 欲しい物は?",
+   "options": [
+    "小さい庭",
+    "広い庭",
+    "新しい車",
+    "大きい家"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b13-t1.webp",
+   "audio": "audio/bab-13/tugas-1.mp3",
+   "track": "A-51",
+   "chapter": 13,
+   "explanation": "Kunci: 広い庭"
+  },
+  {
+   "id": "b13-t1-4",
+   "question": "Tugas 1 (CD A-51) · 何が欲しいですか。どうしてですか\n2) 奥さん ② 子どもはいつもうちで…",
+   "options": [
+    "寝ます",
+    "遊びます",
+    "食べます",
+    "勉強します"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b13-t1.webp",
+   "audio": "audio/bab-13/tugas-1.mp3",
+   "track": "A-51",
+   "chapter": 13,
+   "explanation": "Kunci: 遊びます"
+  },
+  {
+   "id": "b13-t1-5",
+   "question": "Tugas 1 (CD A-51) · 何が欲しいですか。どうしてですか\n3) 次郎君 ① 欲しい物は?",
+   "options": [
+    "お金",
+    "車",
+    "本",
+    "時計"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b13-t1.webp",
+   "audio": "audio/bab-13/tugas-1.mp3",
+   "track": "A-51",
+   "chapter": 13,
+   "explanation": "Kunci: お金"
+  },
+  {
+   "id": "b13-t1-6",
+   "question": "Tugas 1 (CD A-51) · 何が欲しいですか。どうしてですか\n3) 次郎君 ② 何を買いますか?",
+   "options": [
+    "自転車",
+    "本",
+    "カメラ",
+    "パソコン"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b13-t1.webp",
+   "audio": "audio/bab-13/tugas-1.mp3",
+   "track": "A-51",
+   "chapter": 13,
+   "explanation": "Kunci: パソコン"
+  },
+  {
+   "id": "b13-t2-1",
+   "question": "Tugas 2 (CD A-52) · 日本人の友達はあなたの国へ旅行に来ました。いっしょにどこへ行きますか\n1) Ke mana? (huruf pada peta)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b13-t2.webp",
+   "audio": "audio/bab-13/tugas-2.mp3",
+   "track": "A-52",
+   "chapter": 13,
+   "explanation": "Kunci: c"
+  },
+  {
+   "id": "b13-t2-2",
+   "question": "Tugas 2 (CD A-52) · 日本人の友達はあなたの国へ旅行に来ました。いっしょにどこへ行きますか\n2) Ke mana? (huruf pada peta)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b13-t2.webp",
+   "audio": "audio/bab-13/tugas-2.mp3",
+   "track": "A-52",
+   "chapter": 13,
+   "explanation": "Kunci: e"
+  },
+  {
+   "id": "b13-t2-3",
+   "question": "Tugas 2 (CD A-52) · 日本人の友達はあなたの国へ旅行に来ました。いっしょにどこへ行きますか\n3) Ke mana? (huruf pada peta)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 7,
+   "image": "images/choukai/b13-t2.webp",
+   "audio": "audio/bab-13/tugas-2.mp3",
+   "track": "A-52",
+   "chapter": 13,
+   "explanation": "Kunci: h"
+  },
+  {
+   "id": "b13-t2-4",
+   "question": "Tugas 2 (CD A-52) · 日本人の友達はあなたの国へ旅行に来ました。いっしょにどこへ行きますか\n4) Ke mana? (huruf pada peta)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 5,
+   "image": "images/choukai/b13-t2.webp",
+   "audio": "audio/bab-13/tugas-2.mp3",
+   "track": "A-52",
+   "chapter": 13,
+   "explanation": "Kunci: f"
+  },
+  {
+   "id": "b13-t3-1",
+   "question": "Tugas 3 (CD A-53) · ミラーさんはどこへ何をしに行きますか\n1) Ke mana?",
+   "options": [
+    "駅",
+    "空港"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b13-t3.webp",
+   "audio": "audio/bab-13/tugas-3.mp3",
+   "track": "A-53",
+   "chapter": 13,
+   "explanation": "Kunci: 空港"
+  },
+  {
+   "id": "b13-t3-2",
+   "question": "Tugas 3 (CD A-53) · ミラーさんはどこへ何をしに行きますか\n1) Untuk apa? (gambar)",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b13-t3.webp",
+   "audio": "audio/bab-13/tugas-3.mp3",
+   "track": "A-53",
+   "chapter": 13,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b13-t3-3",
+   "question": "Tugas 3 (CD A-53) · ミラーさんはどこへ何をしに行きますか\n2) Ke mana?",
+   "options": [
+    "カレー屋",
+    "喫茶店"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b13-t3.webp",
+   "audio": "audio/bab-13/tugas-3.mp3",
+   "track": "A-53",
+   "chapter": 13,
+   "explanation": "Kunci: カレー屋"
+  },
+  {
+   "id": "b13-t3-4",
+   "question": "Tugas 3 (CD A-53) · ミラーさんはどこへ何をしに行きますか\n2) Untuk apa? (gambar)",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b13-t3.webp",
+   "audio": "audio/bab-13/tugas-3.mp3",
+   "track": "A-53",
+   "chapter": 13,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b13-t3-5",
+   "question": "Tugas 3 (CD A-53) · ミラーさんはどこへ何をしに行きますか\n3) Ke mana?",
+   "options": [
+    "ホテル",
+    "海"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b13-t3.webp",
+   "audio": "audio/bab-13/tugas-3.mp3",
+   "track": "A-53",
+   "chapter": 13,
+   "explanation": "Kunci: ホテル"
+  },
+  {
+   "id": "b13-t3-6",
+   "question": "Tugas 3 (CD A-53) · ミラーさんはどこへ何をしに行きますか\n3) Untuk apa? (gambar)",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b13-t3.webp",
+   "audio": "audio/bab-13/tugas-3.mp3",
+   "track": "A-53",
+   "chapter": 13,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b13-t4-1",
+   "question": "Tugas 4 (CD A-54) · 日本人はあなたの国へ何をしに来ましたか\n1) Untuk apa datang? (huruf)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b13-t4.webp",
+   "audio": "audio/bab-13/tugas-4.mp3",
+   "track": "A-54",
+   "chapter": 13,
+   "explanation": "Kunci: c"
+  },
+  {
+   "id": "b13-t4-2",
+   "question": "Tugas 4 (CD A-54) · 日本人はあなたの国へ何をしに来ましたか\n2) Untuk apa datang? (huruf)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b13-t4.webp",
+   "audio": "audio/bab-13/tugas-4.mp3",
+   "track": "A-54",
+   "chapter": 13,
+   "explanation": "Kunci: b"
+  },
+  {
+   "id": "b13-t4-3",
+   "question": "Tugas 4 (CD A-54) · 日本人はあなたの国へ何をしに来ましたか\n3) Untuk apa datang? (huruf)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b13-t4.webp",
+   "audio": "audio/bab-13/tugas-4.mp3",
+   "track": "A-54",
+   "chapter": 13,
+   "explanation": "Kunci: e"
+  }
+ ]
+}

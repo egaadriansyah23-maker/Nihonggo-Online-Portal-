@@ -1,0 +1,250 @@
+{
+ "id": "choukai-bab-6",
+ "title": "Choukai Tasuku 25 · Bab 6",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b06-t1-1",
+   "question": "Tugas 1 (CD A-24) · キムさんの1日です。何をしますか(pilih 2)\n1) Pilih dua gambar yang sesuai.",
+   "options": [
+    "a dan d",
+    "a dan b",
+    "b dan c",
+    "c dan d"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b06-t1.webp",
+   "track": "A-24",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-1.mp3",
+   "explanation": "Kunci: a dan d"
+  },
+  {
+   "id": "b06-t1-2",
+   "question": "Tugas 1 (CD A-24) · キムさんの1日です。何をしますか(pilih 2)\n2) Pilih dua gambar yang sesuai.",
+   "options": [
+    "b dan c",
+    "a dan d",
+    "a dan c",
+    "b dan d"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b06-t1.webp",
+   "track": "A-24",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-1.mp3",
+   "explanation": "Kunci: b dan c"
+  },
+  {
+   "id": "b06-t1-3",
+   "question": "Tugas 1 (CD A-24) · キムさんの1日です。何をしますか(pilih 2)\n3) Pilih dua gambar yang sesuai.",
+   "options": [
+    "a dan d",
+    "b dan d",
+    "a dan c",
+    "c dan d"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b06-t1.webp",
+   "track": "A-24",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-1.mp3",
+   "explanation": "Kunci: a dan d"
+  },
+  {
+   "id": "b06-t2-1",
+   "question": "Tugas 2 (CD A-25) · ミゲルさんはどこでしますか\n1) Di mana main sepak bola?",
+   "options": [
+    "デパート",
+    "学校",
+    "図書館",
+    "うち"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b06-t2.webp",
+   "track": "A-25",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-2.mp3",
+   "explanation": "Kunci: 学校"
+  },
+  {
+   "id": "b06-t2-2",
+   "question": "Tugas 2 (CD A-25) · ミゲルさんはどこでしますか\n1) Apa yang dilakukan?",
+   "options": [
+    "見ます",
+    "します"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b06-t2.webp",
+   "track": "A-25",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-2.mp3",
+   "explanation": "Kunci: します"
+  },
+  {
+   "id": "b06-t2-3",
+   "question": "Tugas 2 (CD A-25) · ミゲルさんはどこでしますか\n2) Di mana menulis/membaca laporan?",
+   "options": [
+    "学校",
+    "うち",
+    "図書館",
+    "デパート"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b06-t2.webp",
+   "track": "A-25",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-2.mp3",
+   "explanation": "Kunci: 図書館"
+  },
+  {
+   "id": "b06-t2-4",
+   "question": "Tugas 2 (CD A-25) · ミゲルさんはどこでしますか\n2) Apa yang dilakukan?",
+   "options": [
+    "書きます",
+    "読みます"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b06-t2.webp",
+   "track": "A-25",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-2.mp3",
+   "explanation": "Kunci: 書きます"
+  },
+  {
+   "id": "b06-t2-5",
+   "question": "Tugas 2 (CD A-25) · ミゲルさんはどこでしますか\n3) Di mana melakukan sesuatu dengan video?",
+   "options": [
+    "デパート",
+    "学校",
+    "図書館",
+    "うち"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b06-t2.webp",
+   "track": "A-25",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-2.mp3",
+   "explanation": "Kunci: うち"
+  },
+  {
+   "id": "b06-t2-6",
+   "question": "Tugas 2 (CD A-25) · ミゲルさんはどこでしますか\n3) Apa yang dilakukan?",
+   "options": [
+    "買います",
+    "見ます"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b06-t2.webp",
+   "track": "A-25",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-2.mp3",
+   "explanation": "Kunci: 見ます"
+  },
+  {
+   "id": "b06-t3-1",
+   "question": "Tugas 3 (CD A-26) · 佐藤さんのうちで写真を見ました。どこで何をしましたか\nアメリカ → gambar yang sesuai",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b06-t3.webp",
+   "track": "A-26",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-3.mp3",
+   "explanation": "Kunci: e"
+  },
+  {
+   "id": "b06-t3-2",
+   "question": "Tugas 3 (CD A-26) · 佐藤さんのうちで写真を見ました。どこで何をしましたか\nイギリス → gambar yang sesuai",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b06-t3.webp",
+   "track": "A-26",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-3.mp3",
+   "explanation": "Kunci: a"
+  },
+  {
+   "id": "b06-t3-3",
+   "question": "Tugas 3 (CD A-26) · 佐藤さんのうちで写真を見ました。どこで何をしましたか\nメキシコ → gambar yang sesuai",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b06-t3.webp",
+   "track": "A-26",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-3.mp3",
+   "explanation": "Kunci: c"
+  },
+  {
+   "id": "b06-t4-1",
+   "question": "Tugas 4 (CD A-27) · カリナさんはきょう何をしますか\n1) Apa yang akan dilakukan Karina hari ini?",
+   "options": [
+    "a. 昼ごはんを食べます",
+    "b. 映画を見ます",
+    "c. ビールを飲みます",
+    "d. 友達に会います",
+    "e. 日本語を勉強します",
+    "f. お花見をします"
+   ],
+   "answer": 5,
+   "image": "images/choukai/b06-t4.webp",
+   "track": "A-27",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-4.mp3",
+   "explanation": "Kunci: f. お花見をします"
+  },
+  {
+   "id": "b06-t4-2",
+   "question": "Tugas 4 (CD A-27) · カリナさんはきょう何をしますか\n2) Apa yang akan dilakukan Karina hari ini?",
+   "options": [
+    "a. 昼ごはんを食べます",
+    "b. 映画を見ます",
+    "c. ビールを飲みます",
+    "d. 友達に会います",
+    "e. 日本語を勉強します",
+    "f. お花見をします"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b06-t4.webp",
+   "track": "A-27",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-4.mp3",
+   "explanation": "Kunci: d. 友達に会います"
+  },
+  {
+   "id": "b06-t4-3",
+   "question": "Tugas 4 (CD A-27) · カリナさんはきょう何をしますか\n3) Apa yang akan dilakukan Karina hari ini?",
+   "options": [
+    "a. 昼ごはんを食べます",
+    "b. 映画を見ます",
+    "c. ビールを飲みます",
+    "d. 友達に会います",
+    "e. 日本語を勉強します",
+    "f. お花見をします"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b06-t4.webp",
+   "track": "A-27",
+   "chapter": 6,
+   "audio": "audio/bab-06/tugas-4.mp3",
+   "explanation": "Kunci: e. 日本語を勉強します"
+  }
+ ]
+}

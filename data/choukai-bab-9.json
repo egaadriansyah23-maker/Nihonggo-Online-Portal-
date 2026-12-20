@@ -1,0 +1,308 @@
+{
+ "id": "choukai-bab-9",
+ "title": "Choukai Tasuku 25 · Bab 9",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b09-t1-1",
+   "question": "Tugas 1 (CD A-35) · キムさんは何をしますか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b09-t1.webp",
+   "audio": "audio/bab-09/tugas-1.mp3",
+   "track": "A-35",
+   "chapter": 9,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b09-t1-2",
+   "question": "Tugas 1 (CD A-35) · キムさんは何をしますか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b09-t1.webp",
+   "audio": "audio/bab-09/tugas-1.mp3",
+   "track": "A-35",
+   "chapter": 9,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b09-t2-1",
+   "question": "Tugas 2 (CD A-36) · あい子さんはどんな人ですか\n1) Kegiatan apa? (a–d pada gambar)",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c",
+    "Gambar d"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b09-t2.webp",
+   "audio": "audio/bab-09/tugas-2.mp3",
+   "track": "A-36",
+   "chapter": 9,
+   "explanation": "Kunci: Gambar d"
+  },
+  {
+   "id": "b09-t2-2",
+   "question": "Tugas 2 (CD A-36) · あい子さんはどんな人ですか\n1) Kemampuannya?",
+   "options": [
+    "とても上手です",
+    "上手です",
+    "あまり上手じゃありません",
+    "全然上手じゃありません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b09-t2.webp",
+   "audio": "audio/bab-09/tugas-2.mp3",
+   "track": "A-36",
+   "chapter": 9,
+   "explanation": "Kunci: とても上手です"
+  },
+  {
+   "id": "b09-t2-3",
+   "question": "Tugas 2 (CD A-36) · あい子さんはどんな人ですか\n2) Kegiatan apa? (a–d pada gambar)",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c",
+    "Gambar d"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b09-t2.webp",
+   "audio": "audio/bab-09/tugas-2.mp3",
+   "track": "A-36",
+   "chapter": 9,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b09-t2-4",
+   "question": "Tugas 2 (CD A-36) · あい子さんはどんな人ですか\n2) Kemampuannya?",
+   "options": [
+    "とても上手です",
+    "上手です",
+    "あまり上手じゃありません",
+    "全然上手じゃありません"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b09-t2.webp",
+   "audio": "audio/bab-09/tugas-2.mp3",
+   "track": "A-36",
+   "chapter": 9,
+   "explanation": "Kunci: あまり上手じゃありません"
+  },
+  {
+   "id": "b09-t2-5",
+   "question": "Tugas 2 (CD A-36) · あい子さんはどんな人ですか\n3) Bahasa apa?",
+   "options": [
+    "a. 英語",
+    "b. 中国語",
+    "c. インドネシア語"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b09-t2.webp",
+   "audio": "audio/bab-09/tugas-2.mp3",
+   "track": "A-36",
+   "chapter": 9,
+   "explanation": "Kunci: c. インドネシア語"
+  },
+  {
+   "id": "b09-t2-6",
+   "question": "Tugas 2 (CD A-36) · あい子さんはどんな人ですか\n3) Pemahamannya?",
+   "options": [
+    "よくわかります",
+    "だいたいわかります",
+    "あまりわかりません",
+    "全然わかりません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b09-t2.webp",
+   "audio": "audio/bab-09/tugas-2.mp3",
+   "track": "A-36",
+   "chapter": 9,
+   "explanation": "Kunci: だいたいわかります"
+  },
+  {
+   "id": "b09-t2-7",
+   "question": "Tugas 2 (CD A-36) · あい子さんはどんな人ですか\n4) Bahasa apa?",
+   "options": [
+    "a. 英語",
+    "b. 中国語",
+    "c. インドネシア語"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b09-t2.webp",
+   "audio": "audio/bab-09/tugas-2.mp3",
+   "track": "A-36",
+   "chapter": 9,
+   "explanation": "Kunci: a. 英語"
+  },
+  {
+   "id": "b09-t2-8",
+   "question": "Tugas 2 (CD A-36) · あい子さんはどんな人ですか\n4) Pemahamannya?",
+   "options": [
+    "よくわかります",
+    "だいたいわかります",
+    "あまりわかりません",
+    "全然わかりません"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b09-t2.webp",
+   "audio": "audio/bab-09/tugas-2.mp3",
+   "track": "A-36",
+   "chapter": 9,
+   "explanation": "Kunci: あまりわかりません"
+  },
+  {
+   "id": "b09-t3-1",
+   "question": "Tugas 3 (CD A-37) · どうしてですか\n1) ( ) があります → alasan?",
+   "options": [
+    "a. 約束",
+    "b. お金",
+    "c. 仕事",
+    "d. 時間",
+    "e. 用事",
+    "f. 休み"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b09-t3.webp",
+   "audio": "audio/bab-09/tugas-3.mp3",
+   "track": "A-37",
+   "chapter": 9,
+   "explanation": "Kunci: e. 用事"
+  },
+  {
+   "id": "b09-t3-2",
+   "question": "Tugas 3 (CD A-37) · どうしてですか\n1) ビールを…",
+   "options": [
+    "飲みます",
+    "飲みません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b09-t3.webp",
+   "audio": "audio/bab-09/tugas-3.mp3",
+   "track": "A-37",
+   "chapter": 9,
+   "explanation": "Kunci: 飲みません"
+  },
+  {
+   "id": "b09-t3-3",
+   "question": "Tugas 3 (CD A-37) · どうしてですか\n2) ( ) がありません → alasan?",
+   "options": [
+    "a. 約束",
+    "b. お金",
+    "c. 仕事",
+    "d. 時間",
+    "e. 用事",
+    "f. 休み"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b09-t3.webp",
+   "audio": "audio/bab-09/tugas-3.mp3",
+   "track": "A-37",
+   "chapter": 9,
+   "explanation": "Kunci: b. お金"
+  },
+  {
+   "id": "b09-t3-4",
+   "question": "Tugas 3 (CD A-37) · どうしてですか\n2) …",
+   "options": [
+    "買います",
+    "買いません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b09-t3.webp",
+   "audio": "audio/bab-09/tugas-3.mp3",
+   "track": "A-37",
+   "chapter": 9,
+   "explanation": "Kunci: 買いません"
+  },
+  {
+   "id": "b09-t3-5",
+   "question": "Tugas 3 (CD A-37) · どうしてですか\n3) ( ) がありません → alasan?",
+   "options": [
+    "a. 約束",
+    "b. お金",
+    "c. 仕事",
+    "d. 時間",
+    "e. 用事",
+    "f. 休み"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b09-t3.webp",
+   "audio": "audio/bab-09/tugas-3.mp3",
+   "track": "A-37",
+   "chapter": 9,
+   "explanation": "Kunci: d. 時間"
+  },
+  {
+   "id": "b09-t3-6",
+   "question": "Tugas 3 (CD A-37) · どうしてですか\n3) タクシーで…",
+   "options": [
+    "行きます",
+    "行きません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b09-t3.webp",
+   "audio": "audio/bab-09/tugas-3.mp3",
+   "track": "A-37",
+   "chapter": 9,
+   "explanation": "Kunci: 行きます"
+  },
+  {
+   "id": "b09-t4-1",
+   "question": "Tugas 4 (CD A-38) · 「クイーンビー」のコンサートです。皆さんはどうして来ましたか\n1) Alasan orang nomor 1)?",
+   "options": [
+    "a. 歌が上手ですから",
+    "b. 友達にチケットをもらいましたから",
+    "c. コンサートは楽しいですから",
+    "d. ダンスはすてきですから",
+    "e. きれいですから"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b09-t4.webp",
+   "audio": "audio/bab-09/tugas-4.mp3",
+   "track": "A-38",
+   "chapter": 9,
+   "explanation": "Kunci: d. ダンスはすてきですから"
+  },
+  {
+   "id": "b09-t4-2",
+   "question": "Tugas 4 (CD A-38) · 「クイーンビー」のコンサートです。皆さんはどうして来ましたか\n2) Alasan orang nomor 2)?",
+   "options": [
+    "a. 歌が上手ですから",
+    "b. 友達にチケットをもらいましたから",
+    "c. コンサートは楽しいですから",
+    "d. ダンスはすてきですから",
+    "e. きれいですから"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b09-t4.webp",
+   "audio": "audio/bab-09/tugas-4.mp3",
+   "track": "A-38",
+   "chapter": 9,
+   "explanation": "Kunci: b. 友達にチケットをもらいましたから"
+  },
+  {
+   "id": "b09-t4-3",
+   "question": "Tugas 4 (CD A-38) · 「クイーンビー」のコンサートです。皆さんはどうして来ましたか\n3) Alasan orang nomor 3)?",
+   "options": [
+    "a. 歌が上手ですから",
+    "b. 友達にチケットをもらいましたから",
+    "c. コンサートは楽しいですから",
+    "d. ダンスはすてきですから",
+    "e. きれいですから"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b09-t4.webp",
+   "audio": "audio/bab-09/tugas-4.mp3",
+   "track": "A-38",
+   "chapter": 9,
+   "explanation": "Kunci: a. 歌が上手ですから"
+  }
+ ]
+}

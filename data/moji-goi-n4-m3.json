@@ -1,0 +1,276 @@
+{
+  "title": "Moji Goi N4 — Mondai 3–5",
+  "subtitle": "Latihan kotoba N4 - Mondai 3, 4 dan 5",
+  "level": "N4",
+  "category": "Moji Goi",
+  "source": "Moji Goi N4.pdf, Mondai 3-5",
+  "totalQuestions": 19,
+  "questions": [
+    {
+      "id": 1,
+      "mondai": "Mondai 3",
+      "question": "何か おもしろい テレビの（　　）は ありませんか。",
+      "options": [
+        "きょうみ",
+        "せいじ",
+        "よてい",
+        "ばんぐみ"
+      ],
+      "answer": 3,
+      "meaning": "Adakah acara televisi yang menarik?",
+      "explanation": "ばんぐみ = acara/program (TV)."
+    },
+    {
+      "id": 2,
+      "mondai": "Mondai 3",
+      "question": "この 住所が ただしいか どうか（　　） ください。",
+      "options": [
+        "こわれて",
+        "さわって",
+        "しらべて",
+        "すてて"
+      ],
+      "answer": 2,
+      "meaning": "Tolong periksa apakah alamat ini benar.",
+      "explanation": "しらべる = memeriksa, mengecek."
+    },
+    {
+      "id": 3,
+      "mondai": "Mondai 3",
+      "question": "子どもの（　　）は とても だいじです。",
+      "options": [
+        "けいさつ",
+        "きょういく",
+        "せんそう",
+        "ほうそう"
+      ],
+      "answer": 1,
+      "meaning": "Pendidikan anak sangat penting.",
+      "explanation": "きょういく = pendidikan."
+    },
+    {
+      "id": 4,
+      "mondai": "Mondai 3",
+      "question": "一人では できませんから、（　　） ください。",
+      "options": [
+        "てつだって",
+        "まにあって",
+        "まちがえて",
+        "つかまえて"
+      ],
+      "answer": 0,
+      "meaning": "Karena tidak bisa sendirian, tolong bantu.",
+      "explanation": "てつだう = membantu."
+    },
+    {
+      "id": 5,
+      "mondai": "Mondai 3",
+      "question": "（　　）ぜひ いっしょに しょくじを しましょう。",
+      "options": [
+        "こんど",
+        "このあいだ",
+        "このごろ",
+        "さいきん"
+      ],
+      "answer": 0,
+      "meaning": "(Lain kali) mari kita makan bersama.",
+      "explanation": "こんど = lain kali/berikutnya. Yang lain menunjukkan masa lalu."
+    },
+    {
+      "id": 6,
+      "mondai": "Mondai 3",
+      "question": "すみません。（　　）が わるいので、先に かえります。",
+      "options": [
+        "きせつ",
+        "きけん",
+        "きぶん",
+        "きそく"
+      ],
+      "answer": 2,
+      "meaning": "Maaf, karena (perasaan/kondisi badan) kurang baik, saya pulang duluan.",
+      "explanation": "きぶんが わるい = tidak enak badan."
+    },
+    {
+      "id": 7,
+      "mondai": "Mondai 3",
+      "question": "この 道は 車が あまり（　　）。",
+      "options": [
+        "ふとりません",
+        "とおりません",
+        "おくりません",
+        "かぶりません"
+      ],
+      "answer": 1,
+      "meaning": "Jalan ini jarang dilewati mobil.",
+      "explanation": "みちを とおる = melewati jalan. あまり 〜ません = tidak begitu."
+    },
+    {
+      "id": 8,
+      "mondai": "Mondai 3",
+      "question": "あついですね。（　　）を 入れましょうか。",
+      "options": [
+        "ステレオ",
+        "パソコン",
+        "ガソリン",
+        "エアコン"
+      ],
+      "answer": 3,
+      "meaning": "Panas ya. Mau saya nyalakan (AC)?",
+      "explanation": "エアコンを 入れる = menyalakan AC."
+    },
+    {
+      "id": 9,
+      "mondai": "Mondai 3",
+      "question": "ゆうべ おそく ねたので、今日は（　　）です。",
+      "options": [
+        "にがい",
+        "ねむい",
+        "あさい",
+        "うまい"
+      ],
+      "answer": 1,
+      "meaning": "Tadi malam tidur larut, jadi hari ini (mengantuk).",
+      "explanation": "ねむい = mengantuk."
+    },
+    {
+      "id": 10,
+      "mondai": "Mondai 4",
+      "question": "[おたくは どちらですか。]",
+      "options": [
+        "かいしゃは どこですか。",
+        "みせは どこですか。",
+        "いえは どこですか。",
+        "くには どこですか。"
+      ],
+      "answer": 2,
+      "meaning": "Rumah Anda di mana?",
+      "explanation": "おたく (お宅) = rumah (orang lain), sehingga sama dengan いえ."
+    },
+    {
+      "id": 11,
+      "mondai": "Mondai 4",
+      "question": "[駅で ともだちと わかれました。]",
+      "options": [
+        "駅で ともだちに 「さようなら」と 言いました。",
+        "駅で ともだちに 「おはよう」と 言いました。",
+        "駅で ともだちに 「こんにちは」と 言いました。",
+        "駅で ともだちに 「げんき？」と 言いました。"
+      ],
+      "answer": 0,
+      "meaning": "Di stasiun saya berpisah dengan teman.",
+      "explanation": "わかれる = berpisah, mengucapkan 「さようなら」."
+    },
+    {
+      "id": 12,
+      "mondai": "Mondai 4",
+      "question": "[しごとを つづけます。]",
+      "options": [
+        "しごとを 休みます。",
+        "しごとが おわります。",
+        "しごとを はじめません。",
+        "しごとを やめません。"
+      ],
+      "answer": 3,
+      "meaning": "Saya melanjutkan pekerjaan.",
+      "explanation": "つづける = terus melakukan, sama dengan tidak berhenti (やめません)."
+    },
+    {
+      "id": 13,
+      "mondai": "Mondai 4",
+      "question": "[あした 来るのは むりです。]",
+      "options": [
+        "あした 来るのは とても むずかしいです。",
+        "あした かならず 来ます。",
+        "あした 来ると おもいます。",
+        "あした 来るかも しれません。"
+      ],
+      "answer": 0,
+      "meaning": "Datang besok itu tidak mungkin.",
+      "explanation": "むり = tidak mungkin/terlalu berat, sama dengan とても むずかしい."
+    },
+    {
+      "id": 14,
+      "mondai": "Mondai 4",
+      "question": "[きょうは くうきが とても ひえて います。]",
+      "options": [
+        "きょうは あついです。",
+        "きょうは あたたかいです。",
+        "きょうは さむいです。",
+        "きょうは すずしいです。"
+      ],
+      "answer": 2,
+      "meaning": "Hari ini udaranya sangat dingin.",
+      "explanation": "ひえる = menjadi dingin, jadi さむい."
+    },
+    {
+      "id": 15,
+      "mondai": "Mondai 5",
+      "question": "「[へんじ]」の つかいかたで いちばん いい ものは どれですか。",
+      "options": [
+        "しゅっせきできるか どうか、へんじを ください。",
+        "かりた ものは はやく へんじを した ほうが いいです。",
+        "へやが きたないので へんじを して ください。",
+        "この もんだいの ただしい へんじは 3ばんです。"
+      ],
+      "answer": 0,
+      "meaning": "Pemakaian kata へんじ (balasan/jawaban) yang paling tepat.",
+      "explanation": "へんじ = balasan atas pertanyaan atau undangan. Pilihan 2 seharusnya かえす, pilihan 4 seharusnya こたえ."
+    },
+    {
+      "id": 16,
+      "mondai": "Mondai 5",
+      "question": "「[そだてる]」の つかいかたで いちばん いい ものは どれですか。",
+      "options": [
+        "わたしは 外国の 切手を そだてて います。",
+        "日本語の 勉強を ずっと そだてて います。",
+        "かのじょは 3人の 子どもを そだてて います。",
+        "そこに ごみを そだてては いけませんよ。"
+      ],
+      "answer": 2,
+      "meaning": "Pemakaian kata そだてる (membesarkan) yang paling tepat.",
+      "explanation": "そだてる = membesarkan anak atau merawat tanaman."
+    },
+    {
+      "id": 17,
+      "mondai": "Mondai 5",
+      "question": "「[めずらしい]」の つかいかたで いちばん いい ものは どれですか。",
+      "options": [
+        "あれは めずらしい とりですね。はじめて 見ました。",
+        "めずらしい 国へ りょこうを 行きたいです。",
+        "こんな 人に 会った ことは ありません。めずらしい 人です。",
+        "クラスに めずらしい せいとが 入りました。"
+      ],
+      "answer": 0,
+      "meaning": "Pemakaian kata めずらしい (langka/jarang) yang paling tepat.",
+      "explanation": "めずらしい = langka, jarang terlihat. Contoh: burung langka yang baru pertama kali dilihat."
+    },
+    {
+      "id": 18,
+      "mondai": "Mondai 5",
+      "question": "「[よてい]」の つかいかたで いちばん いい ものは どれですか。",
+      "options": [
+        "電話で 店の よていを しました。",
+        "わたしは しょうらい 大学の 先生に なる よていです。",
+        "じゅぎょうが よく わかる ように、いえで よていを します。",
+        "今年の なつやすみには 何を する よていですか。"
+      ],
+      "answer": 3,
+      "meaning": "Pemakaian kata よてい (rencana/jadwal) yang paling tepat.",
+      "explanation": "よてい = rencana/jadwal yang sudah ditentukan. Pilihan 1 seharusnya よやく, pilihan 3 seharusnya よしゅう."
+    },
+    {
+      "id": 19,
+      "mondai": "Mondai 5",
+      "question": "「[すてる]」の つかいかたで いちばん いい ものは どれですか。",
+      "options": [
+        "いえに 入った どろぼうを すてました。",
+        "ふるい ものや いらない ものを ぜんぶ すてました。",
+        "お金を ひろったので、すぐ こうばんに すてました。",
+        "きょうは、いそがしい ははの しごとを すてました。"
+      ],
+      "answer": 1,
+      "meaning": "Pemakaian kata すてる (membuang) yang paling tepat.",
+      "explanation": "すてる = membuang barang yang tidak dipakai. Pencuri dan pekerjaan tidak 'dibuang'."
+    }
+  ]
+}

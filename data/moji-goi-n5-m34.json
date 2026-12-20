@@ -1,0 +1,220 @@
+{
+  "title": "Moji Goi N5 — Mondai 3–4",
+  "subtitle": "Latihan N5 - Mondai 3 dan 4 (melengkapi kalimat, persamaan kalimat)",
+  "level": "N5",
+  "category": "Moji Goi",
+  "source": "Moji Goi N5.pdf, Mondai 3-4",
+  "totalQuestions": 15,
+  "questions": [
+    {
+      "id": 1,
+      "mondai": "Mondai 3",
+      "question": "わたしの へやは この アパートの 2（　　）です。",
+      "options": [
+        "ほん",
+        "さつ",
+        "だい",
+        "かい"
+      ],
+      "answer": 3,
+      "meaning": "Kamar saya ada di lantai 2 apartemen ini.",
+      "explanation": "〜かい = lantai (2階). ほん untuk benda panjang, さつ untuk buku, だい untuk mesin/kendaraan."
+    },
+    {
+      "id": 2,
+      "mondai": "Mondai 3",
+      "question": "その ナイフで りんごを（　　） ください。",
+      "options": [
+        "おきて",
+        "つけて",
+        "しめて",
+        "きって"
+      ],
+      "answer": 3,
+      "meaning": "Tolong potong apelnya dengan pisau itu.",
+      "explanation": "りんごを きる = memotong apel."
+    },
+    {
+      "id": 3,
+      "mondai": "Mondai 3",
+      "question": "（　　）を わすれましたから、じかんが わかりません。",
+      "options": [
+        "じしょ",
+        "ちず",
+        "とけい",
+        "さいふ"
+      ],
+      "answer": 2,
+      "meaning": "Karena lupa (jam), saya tidak tahu waktunya.",
+      "explanation": "とけい = jam. Tanpa jam tidak tahu waktu."
+    },
+    {
+      "id": 4,
+      "mondai": "Mondai 3",
+      "question": "わたしの うちは えきに ちかいですから、（　　）です。",
+      "options": [
+        "べんり",
+        "じょうぶ",
+        "いっぱい",
+        "へた"
+      ],
+      "answer": 0,
+      "meaning": "Rumah saya dekat stasiun, jadi (praktis).",
+      "explanation": "えきに ちかい = praktis, べんり."
+    },
+    {
+      "id": 5,
+      "mondai": "Mondai 3",
+      "question": "なつやすみは まいにち（　　）で およぎました。",
+      "options": [
+        "レストラン",
+        "プール",
+        "エレベーター",
+        "ビル"
+      ],
+      "answer": 1,
+      "meaning": "Liburan musim panas, setiap hari saya berenang di (kolam renang).",
+      "explanation": "およぐ (berenang) di プール (kolam renang)."
+    },
+    {
+      "id": 6,
+      "mondai": "Mondai 3",
+      "question": "しらない ことばが ありましたから、せんせいに（　　）しました。",
+      "options": [
+        "しつもん",
+        "べんきょう",
+        "れんしゅう",
+        "じゅぎょう"
+      ],
+      "answer": 0,
+      "meaning": "Karena ada kata yang tidak tahu, saya bertanya kepada guru.",
+      "explanation": "しつもんする = bertanya."
+    },
+    {
+      "id": 7,
+      "mondai": "Mondai 3",
+      "question": "この へやは あついですから、（　　）を あけましょう。",
+      "options": [
+        "おふろ",
+        "まど",
+        "エアコン",
+        "テーブル"
+      ],
+      "answer": 1,
+      "meaning": "Kamar ini panas, jadi mari kita buka (jendela).",
+      "explanation": "まどを あける = membuka jendela. エアコン dipakai つける (menyalakan)."
+    },
+    {
+      "id": 8,
+      "mondai": "Mondai 3",
+      "question": "きのうは がっこうで たくさん かんじを（　　）。",
+      "options": [
+        "うりました",
+        "もちました",
+        "おぼえました",
+        "こまりました"
+      ],
+      "answer": 2,
+      "meaning": "Kemarin di sekolah saya banyak menghafal kanji.",
+      "explanation": "かんじを おぼえる = menghafal kanji."
+    },
+    {
+      "id": 9,
+      "mondai": "Mondai 3",
+      "question": "この コーヒーは、さとうを たくさん いれましたから、（　　）です。",
+      "options": [
+        "わかい",
+        "くろい",
+        "まるい",
+        "あまい"
+      ],
+      "answer": 3,
+      "meaning": "Kopi ini diberi banyak gula, jadi (manis).",
+      "explanation": "さとう (gula) = あまい (manis)."
+    },
+    {
+      "id": 10,
+      "mondai": "Mondai 3",
+      "question": "つよい かぜが（　　） います。",
+      "options": [
+        "ふいて",
+        "いそいで",
+        "とんで",
+        "はしって"
+      ],
+      "answer": 0,
+      "meaning": "Angin kencang sedang bertiup.",
+      "explanation": "かぜが ふく = angin bertiup."
+    },
+    {
+      "id": 11,
+      "mondai": "Mondai 4",
+      "question": "これは [りょうしん]の しゃしんです。",
+      "options": [
+        "これは そふと そぼの しゃしんです。",
+        "これは ちちと ははの しゃしんです。",
+        "これは あにと おとうとの しゃしんです。",
+        "これは あねと いもうとの しゃしんです。"
+      ],
+      "answer": 1,
+      "meaning": "Ini foto orang tua saya.",
+      "explanation": "りょうしん (orang tua) = ちちと はは (ayah dan ibu)."
+    },
+    {
+      "id": 12,
+      "mondai": "Mondai 4",
+      "question": "この ダンスは [やさしい]です。",
+      "options": [
+        "この ダンスは かんたんです。",
+        "この ダンスは たいへんです。",
+        "この ダンスは たのしいです。",
+        "この ダンスは つまらないです。"
+      ],
+      "answer": 0,
+      "meaning": "Dansa ini mudah.",
+      "explanation": "やさしい (mudah) = かんたん (gampang)."
+    },
+    {
+      "id": 13,
+      "mondai": "Mondai 4",
+      "question": "ふくを [せんたく]しました。",
+      "options": [
+        "ふくを ぬぎました。",
+        "ふくを わたしました。",
+        "ふくを あらいました。",
+        "ふくを きました。"
+      ],
+      "answer": 2,
+      "meaning": "Saya mencuci pakaian.",
+      "explanation": "せんたくする = ふくを あらう (mencuci pakaian)."
+    },
+    {
+      "id": 14,
+      "mondai": "Mondai 4",
+      "question": "この へやは [くらい]ですね。",
+      "options": [
+        "この へやは あかるいですね。",
+        "この へやは あかるくないですね。",
+        "この へやは しずかじゃ ないですね。",
+        "この へやは しずかですね。"
+      ],
+      "answer": 1,
+      "meaning": "Kamar ini gelap ya.",
+      "explanation": "くらい (gelap) = あかるくない (tidak terang)."
+    },
+    {
+      "id": 15,
+      "mondai": "Mondai 4",
+      "question": "リーさんは もりさんに ペンを [かしました]。",
+      "options": [
+        "リーさんは もりさんに ペンを もらいました。",
+        "もりさんは リーさんに ペンを もらいました。",
+        "リーさんは もりさんに ペンを かりました。",
+        "もりさんは リーさんに ペンを かりました。"
+      ],
+      "answer": 3,
+      "meaning": "Lee-san meminjamkan pulpen kepada Mori-san.",
+      "explanation": "Lee meminjamkan = Mori meminjam dari Lee (かりました). もらう berarti menerima/diberi, bukan dipinjami."
+    }
+  ]
+}

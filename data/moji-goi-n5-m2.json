@@ -1,0 +1,122 @@
+{
+  "title": "Moji Goi N5 — Mondai 2",
+  "subtitle": "Latihan kotoba N5 - Mondai 2 (menulis kanji)",
+  "level": "N5",
+  "category": "Moji Goi",
+  "source": "Moji Goi N5.pdf, Mondai 2",
+  "totalQuestions": 8,
+  "questions": [
+    {
+      "id": 1,
+      "mondai": "Mondai 2",
+      "question": "この [わいしゃつ]を ください。",
+      "options": [
+        "ウイシャソ",
+        "ウイシャツ",
+        "ワイシャソ",
+        "ワイシャツ"
+      ],
+      "answer": 3,
+      "meaning": "Tolong berikan kemeja ini.",
+      "explanation": "ワイシャツ = kemeja. Awas bentuk mirip: ワ dan ウ, ツ dan ソ."
+    },
+    {
+      "id": 2,
+      "mondai": "Mondai 2",
+      "question": "わたしの くには [かわ]が おおいです。",
+      "options": [
+        "花",
+        "山",
+        "川",
+        "木"
+      ],
+      "answer": 2,
+      "meaning": "Di negara saya banyak sungai.",
+      "explanation": "かわ = 川 (sungai). 花 = はな, 山 = やま, 木 = き."
+    },
+    {
+      "id": 3,
+      "mondai": "Mondai 2",
+      "question": "ヤンさんの [がっこう]は どこですか。",
+      "options": [
+        "宇校",
+        "学校",
+        "宇枚",
+        "学枚"
+      ],
+      "answer": 1,
+      "meaning": "Di mana sekolah Yan-san?",
+      "explanation": "がっこう = 学校 (sekolah)."
+    },
+    {
+      "id": 4,
+      "mondai": "Mondai 2",
+      "question": "この ざっしを [みて] ください。",
+      "options": [
+        "見て",
+        "買て",
+        "貝て",
+        "目て"
+      ],
+      "answer": 0,
+      "meaning": "Tolong lihat majalah ini.",
+      "explanation": "みる = 見る (melihat)."
+    },
+    {
+      "id": 5,
+      "mondai": "Mondai 2",
+      "question": "この カメラは [たかい]ですね。",
+      "options": [
+        "高い",
+        "安い",
+        "古い",
+        "新い"
+      ],
+      "answer": 0,
+      "meaning": "Kamera ini mahal ya.",
+      "explanation": "たかい = 高い (mahal/tinggi). 安い = murah, 古い = lama."
+    },
+    {
+      "id": 6,
+      "mondai": "Mondai 2",
+      "question": "きのうは [かいしゃ]を やすみました。",
+      "options": [
+        "公仕",
+        "公社",
+        "会仕",
+        "会社"
+      ],
+      "answer": 3,
+      "meaning": "Kemarin saya libur dari kantor.",
+      "explanation": "かいしゃ = 会社 (perusahaan)."
+    },
+    {
+      "id": 7,
+      "mondai": "Mondai 2",
+      "question": "まだ [いわないで] ください。",
+      "options": [
+        "行わないで",
+        "言わないで",
+        "立わないで",
+        "食わないで"
+      ],
+      "answer": 1,
+      "meaning": "Tolong jangan bilang dulu.",
+      "explanation": "いう = 言う (berkata). 言わないで = jangan katakan."
+    },
+    {
+      "id": 8,
+      "mondai": "Mondai 2",
+      "question": "[らいげつ] けっこんします。",
+      "options": [
+        "今月",
+        "来月",
+        "来週",
+        "今週"
+      ],
+      "answer": 1,
+      "meaning": "Bulan depan saya akan menikah.",
+      "explanation": "らいげつ = 来月. 今月 = bulan ini, 来週 = minggu depan, 今週 = minggu ini."
+    }
+  ]
+}

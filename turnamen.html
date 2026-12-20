@@ -57,6 +57,33 @@ html[data-theme=dark] .big,html[data-theme=dark] .timer,html[data-theme=dark] .r
 html[data-theme=dark] th{color:#9fb0c9}
 html[data-theme=dark] th,html[data-theme=dark] td{border-top-color:#24314d}
 html[data-theme=dark] .me{background:#16294a}
+
+/* ---- Riwayat soal ---- */
+.rv-head{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.rv-f{background:#eaf0ff;color:#1d4ed8;padding:8px 14px;font-size:13px}
+.rv-f.on{background:#2563eb;color:#fff}
+.rv-item{border:1px solid #dbe3f0;border-radius:14px;padding:14px;margin-bottom:12px}
+.rv-top{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:6px;font-size:13px}
+.rv-st{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:800}
+.rv-st.ok{background:#dcfce7;color:#166534}.rv-st.bad{background:#fee2e2;color:#991b1b}.rv-st.emp{background:#e5e7eb;color:#374151}.rv-st.unk{background:#e0e7ff;color:#3730a3}
+.rv-q{font-size:18px;font-weight:700;line-height:1.7;white-space:pre-line;margin:4px 0 10px}
+.rv-q u{text-decoration-thickness:2px;text-underline-offset:5px;color:#1d4ed8}
+.rv-opt{border:2px solid #dbe3f0;border-radius:10px;padding:9px 12px;margin-bottom:7px;font-size:15px}
+.rv-opt.rv-ok{border-color:#16a34a;background:#f0fdf4}.rv-opt.rv-bad{border-color:#dc2626;background:#fef2f2}
+.rv-opt .muted{font-size:12px;margin-left:6px}
+.rv-ex{margin-top:8px;font-size:14px;line-height:1.6;background:#f1f5f9;border-radius:10px;padding:9px 12px}
+html[data-theme=dark] .rv-f{background:#1e2a48;color:#9db8ff}
+html[data-theme=dark] .rv-f.on{background:#2563eb;color:#fff}
+html[data-theme=dark] .rv-item{border-color:#2f3f63}
+html[data-theme=dark] .rv-st.ok{background:#0f2a22;color:#86efac}
+html[data-theme=dark] .rv-st.bad{background:#3b1414;color:#fca5a5}
+html[data-theme=dark] .rv-st.emp{background:#1e2a48;color:#cbd5e1}
+html[data-theme=dark] .rv-st.unk{background:#222a5c;color:#c7d2fe}
+html[data-theme=dark] .rv-q u{color:#93c5fd}
+html[data-theme=dark] .rv-opt{border-color:#2f3f63}
+html[data-theme=dark] .rv-opt.rv-ok{border-color:#22c55e;background:#10281e}
+html[data-theme=dark] .rv-opt.rv-bad{border-color:#ef4444;background:#331616}
+html[data-theme=dark] .rv-ex{background:#16213a}
 </style>
 </head>
 <body>
@@ -130,6 +157,7 @@ html[data-theme=dark] .me{background:#16294a}
   <h2 id="rTitle"></h2>
   <div class="muted" id="rInfo"></div>
   <div id="rMine" style="margin-top:12px"></div>
+  <div id="rReview"></div>
   <h2 style="margin-top:22px">Leaderboard</h2>
   <div class="muted" id="lbNote"></div>
   <div style="overflow-x:auto"><table id="lbTable" class="hidden"><thead><tr><th>#</th><th>Peserta</th><th>Benar</th><th>Nilai</th><th>Waktu</th></tr></thead><tbody id="lbRows"></tbody></table></div>
@@ -196,6 +224,7 @@ const PHASE_TXT = { lobi: ["Lobi dibuka", "p-lobi"], live: ["Berlangsung", "p-li
 const joinId = tid => me.uid + "_" + tid;
 const doneKey = tid => "room-done:" + me.uid + ":" + tid;
 const ansKey = tid => "room-ans:" + me.uid + ":" + tid;
+const revKey = tid => "room-review:" + me.uid + ":" + tid;
 const setsOf = t => t.sets || [];
 const deckTitles = t => setsOf(t).map(s => s.deckTitle + " " + s.ids.length).join(" · ");
 
@@ -442,6 +471,10 @@ async function submit(auto) {
   });
   const total = qs.length, percentage = Math.round(correct / total * 100);
   const durationSec = Math.round((Math.min(Date.now(), cur.endAtMs) - cur.startAtMs) / 1000);
+  const review = { items: qs.map((q, i) => ({
+    question: q.question, options: q.options, answer: q.answer, explanation: q.explanation || "",
+    deckTitle: (setsOf(cur).find(s => s.deckId === q.deckId) || {}).deckTitle || q.deckId, picked: ans[i]
+  })) };
   $("pMsg").textContent = "Mengirim jawaban…";
   try {
     await setDoc(doc(db, "tournamentEntries", joinId(cur.id)), {
@@ -451,6 +484,7 @@ async function submit(auto) {
     await touchStreak(db, me);
     stopProgress(); await pushProgress("submitted");
     localStorage.setItem(doneKey(cur.id), "1");
+    try { localStorage.setItem(revKey(cur.id), JSON.stringify(review)); } catch (e) {}
     localStorage.removeItem(ansKey(cur.id));
     const mine = await getDoc(doc(db, "tournamentEntries", joinId(cur.id)));
     showResult(mine.exists() ? mine.data() : null);
@@ -477,6 +511,7 @@ async function showResult(mine) {
     ? `<div class="card"><div><b>Hasilmu</b><div class="muted">Benar ${mine.correct} · Salah ${mine.wrong} · Kosong ${mine.empty}${estimasi}</div></div>
        <div class="big" style="margin:0">${mine.percentage}%</div></div>`
     : `<div class="muted">Kamu tidak mengumpulkan jawaban di room ini.</div>`;
+  try { await renderReview(t, mine); } catch (e) { console.warn("Riwayat soal gagal dimuat:", e); $("rReview").innerHTML = ""; }
   if (p !== "done") {
     $("lbNote").textContent = "Leaderboard tampil setelah room selesai, pada " + new Date(t.endAtMs).toLocaleString("id-ID") + ".";
     $("lbTable").classList.add("hidden");
@@ -494,6 +529,65 @@ async function showResult(mine) {
   }
   show("result");
 }
+/* ---------- riwayat soal (benar / salah / kosong) ---------- */
+let revData = null, revFilter = "all";
+async function loadReview(t) {
+  try {
+    const r = JSON.parse(localStorage.getItem(revKey(t.id)) || "null");
+    if (r && Array.isArray(r.items) && r.items.length) return r;
+  } catch (e) {}
+  // perangkat lain / data lokal hilang: bangun ulang soal dari deck (jawaban peserta tidak diketahui)
+  const items = [];
+  for (const set of setsOf(t)) {
+    const deck = await (await fetch("data/" + set.deckId + ".json", { cache: "no-cache" })).json();
+    const byId = new Map((deck.questions || []).map(q => [String(q.id), q]));
+    for (const id of set.ids) {
+      const q = byId.get(String(id)); if (!q) continue;
+      items.push({ question: q.question, options: q.options, answer: q.answer, explanation: q.explanation || "", deckTitle: set.deckTitle || set.deckId, picked: undefined });
+    }
+  }
+  return items.length ? { items, rebuilt: true } : null;
+}
+async function renderReview(t, mine) {
+  const box = $("rReview"); box.innerHTML = "";
+  if (!mine) return;
+  const rv = await loadReview(t); if (!rv) return;
+  // kunci jawaban baru dibuka setelah room selesai supaya tidak bocor ke peserta lain yang masih mengerjakan
+  const reveal = phase(t) === "done", known = !rv.rebuilt;
+  if (!known && !reveal) return;
+  revData = { rv, reveal, known, t }; revFilter = "all";
+  drawReview();
+}
+function drawReview() {
+  const { rv, reveal, known, t } = revData, box = $("rReview");
+  const items = rv.items.map((it, i) => ({ ...it, i,
+    st: !known ? "unk" : (it.picked == null ? "emp" : it.picked === it.answer ? "ok" : "bad") }));
+  const cnt = k => items.filter(x => x.st === k).length;
+  const label = { ok: "Benar", bad: "Salah", emp: "Kosong", unk: "Soal" };
+  const shown = revFilter === "all" ? items : items.filter(x => x.st === revFilter);
+  const filters = known ? `<div class="rv-head">${[["all", "Semua (" + items.length + ")"], ["bad", "Salah (" + cnt("bad") + ")"], ["emp", "Kosong (" + cnt("emp") + ")"], ["ok", "Benar (" + cnt("ok") + ")"]]
+    .map(([k, l]) => `<button type="button" class="rv-f ${revFilter === k ? "on" : ""}" data-f="${k}">${l}</button>`).join("")}</div>` : "";
+  const note = !known ? `Jawabanmu tidak tersimpan di perangkat ini, jadi hanya soal, kunci, dan penjelasan yang ditampilkan.`
+    : reveal ? "" : `Kunci jawaban dan penjelasan dibuka setelah room selesai pada ${new Date(t.endAtMs).toLocaleString("id-ID")}.`;
+  box.innerHTML = `<h2 style="margin-top:22px">Riwayat soal</h2>
+    ${note ? `<div class="muted">${note}</div>` : ""}${filters}
+    ${shown.length ? shown.map(it => `<div class="rv-item">
+      <div class="rv-top"><b>Soal ${it.i + 1}</b><span class="rv-st ${it.st}">${label[it.st]}</span></div>
+      <div class="muted">${esc(it.deckTitle || "")}</div>
+      <div class="rv-q">${fmtQ(it.question)}</div>
+      ${it.options.map((o, j) => {
+        let c = "", tag = "";
+        if (known && it.picked === j) { c = it.st === "ok" ? "rv-ok" : "rv-bad"; tag = "← jawabanmu"; }
+        if (reveal && it.answer === j) { c = "rv-ok"; tag = it.picked === j ? "← jawabanmu · benar" : "← kunci"; }
+        return `<div class="rv-opt ${c}"><b>${LETTERS[j]}.</b> ${esc(o)}<span class="muted">${tag}</span></div>`;
+      }).join("")}
+      ${reveal && it.explanation ? `<div class="rv-ex">${esc(it.explanation)}</div>` : ""}
+    </div>`).join("") : `<div class="muted">Tidak ada soal untuk filter ini.</div>`}`;
+}
+$("rReview").addEventListener("click", e => {
+  const b = e.target.closest(".rv-f"); if (!b || !revData) return;
+  revFilter = b.dataset.f; drawReview();
+});
 async function renderTeamBoard(rows) {
   const box = $("teamLb");
   try {
@@ -547,7 +641,15 @@ onAuthStateChanged(auth, user => {
   });
   // Browser baru mengizinkan musik setelah ada klik pertama dari pengguna
   document.addEventListener("click", tryPlay, { once: true });
-  window.musikView = id => { window.musikActive = id !== "result"; if (window.musikActive) tryPlay(); else bgm.pause(); };
+  // Di lobi/daftar memakai lagu turnamen; begitu turnamen dimulai (layar soal) pindah ke lagu beranda
+  const TRACK_LOBI = "audio/turnamen.mp3", TRACK_MAIN = "audio/beranda.mp3";
+  let track = TRACK_LOBI;
+  window.musikView = id => {
+    const want = id === "play" ? TRACK_MAIN : TRACK_LOBI;
+    if (want !== track) { track = want; bgm.src = want; bgm.load(); }
+    window.musikActive = id !== "result";
+    if (window.musikActive) tryPlay(); else bgm.pause();
+  };
   window.sfx = name => { if (!on) return; const a = new Audio("audio/" + name + ".mp3"); a.volume = 0.6; a.play().catch(() => {}); };
 })();
 </script>

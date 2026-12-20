@@ -321,13 +321,13 @@ function exportCsv() {
 /* ---------- room turnamen ---------- */
 const tournamentsCache = [];
 const DECK_LIST = [
-  ["bab-1","Soal Kanji N5–N4 (bab 1)"],["bab-2","Latihan Penggunaan Kotoba (bab 2)"],
+  ["bab-1","Soal Kanji N5–N4 (bab 1)"],["bab-2","Latihan Penggunaan Kotoba (bab 2)"],["bab-3","Persamaan Kalimat (bab 3)"],
   ["moji-goi-n5","Moji Goi N5"],["moji-goi-n4","Moji Goi N4"],
   ["soal-kanji-n5","Soal Kanji N5 (ankideck)"],["soal-kanji-n4","Soal Kanji N4 (ankideck)"]
 ];
 // Deck Minna no Nihongo Kotoba Bab 1–50 (file data/mn-bab-N.json)
 for (let n = 1; n <= 50; n++) DECK_LIST.push(["mn-bab-" + n, "Minna no Nihongo Bab " + n + " (Kotoba)"]);
-const DECK_W = { "moji-goi-n5":1,"soal-kanji-n5":1,"moji-goi-n4":1.5,"soal-kanji-n4":1.5,"bab-1":1,"bab-2":1 };
+const DECK_W = { "moji-goi-n5":1,"soal-kanji-n5":1,"moji-goi-n4":1.5,"soal-kanji-n4":1.5,"bab-1":1,"bab-2":1,"bab-3":1 };
 // Bobot poin deck MN: Bab 1–25 (N5) = 1, Bab 26–50 (N4) = 1.5
 for (let n = 1; n <= 50; n++) DECK_W["mn-bab-" + n] = n <= 25 ? 1 : 1.5;
 const TIERS_T = ["Genin","Chunin","Jonin","ANBU","Kage"];

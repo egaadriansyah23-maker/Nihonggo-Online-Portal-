@@ -171,6 +171,7 @@ html[data-theme=dark] .jini{background:#1e2a48;color:#9db8ff}
 html[data-theme=dark] .jtrack b{background:#e5edf9;border-color:#111a2e}
 
 /* ---- Riwayat soal ---- */
+.qaud{display:block;width:100%;margin:8px 0}.qimg{display:block;max-width:100%;height:auto;margin:10px 0 14px;border-radius:10px;background:#fff;border:1px solid rgba(128,128,128,.35)}
 .rv-head{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
 .rv-f{border:0;border-radius:12px;font:inherit;font-weight:700;cursor:pointer;background:#eaf0ff;color:#1d4ed8;padding:8px 14px;font-size:13px}
 .rv-f.on{background:#2563eb;color:#fff}
@@ -306,7 +307,24 @@ html[data-theme=dark] .rv-ex{background:#16213a}
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtQ = s => esc(s).replace(/\[([^\]]+)\]/g, "<u>$1</u>");   // [kata] -> bergaris bawah
-const LETTERS = ["A","B","C","D","E","F"];
+// Standarisasi gambar Choukai: images/choukai/bXX-tX.webp
+const resolveQuestionImage = q => {
+  const raw = String((q && q.image) || "").trim();
+  if (!raw) return "";
+  const clean = raw.split(/[?#]/)[0];
+  const file = clean.split("/").pop();
+  if (/^b\d{2}-t\d+\.webp$/i.test(file) || /^(?:gambar-choukai|images\/choukai)\//i.test(clean)) {
+    return "images/choukai/" + file;
+  }
+  return raw;
+};
+const qImg = q => {
+  if (!q) return "";
+  const image = resolveQuestionImage(q);
+  return (q.audio ? '<audio class="qaud" controls preload="none" src="' + esc(q.audio) + '"></audio>' : "") +
+    (image ? '<img class="qimg" src="' + esc(image) + '" alt="Gambar soal" loading="lazy">' : "");
+};
+const LETTERS = ["A","B","C","D","E","F","G","H","I","J"];
 
 /* ---------- pengaturan ---------- */
 const SEC_PER_Q = 60;   // detik per soal pada simulasi ujian
@@ -314,7 +332,7 @@ const MAX_VIOL  = 3;    // batas pelanggaran sebelum ujian otomatis dikumpulkan
 const PASS_PCT  = 60;   // batas lulus simulasi (%)
 
 const name = (new URLSearchParams(location.search).get("data") || "").trim().toLowerCase();
-const backHref = "index.html#" + ((name === "bab-2" || name === "moji-goi-n5-m2" || name.startsWith("mn-bab") || name.startsWith("kosakata")) ? "kotobaPanel" : (name === "bab-3" || name === "bab-4" || name === "moji-goi-n4-m3" || name === "moji-goi-n5-m34") ? "bunpouPanel" : "kanjiPanel");
+const backHref = "index.html#" + (name.startsWith("choukai") ? "choukaiPanel" : (name === "bab-2" || name === "moji-goi-n5-m2" || name.startsWith("mn-bab") || name.startsWith("kosakata")) ? "kotobaPanel" : (name === "bab-3" || name === "bab-4" || name === "moji-goi-n4-m3" || name === "moji-goi-n5-m34") ? "bunpouPanel" : "kanjiPanel");
 ["backTop","backStart","backEnd"].forEach(id => $(id).href = backHref);
 const SAVE_KEY = "ujian:" + name;
 
@@ -440,7 +458,7 @@ function render() {
   const q = list[idx]; locked = false;
   $("qCount").textContent = "Soal " + (idx + 1) + " / " + list.length;
   $("barFill").style.width = (idx / list.length * 100) + "%";
-  $("qText").innerHTML = fmtQ(q.question);
+  $("qText").innerHTML = qImg(q) + fmtQ(q.question);
   $("opts").innerHTML = q.options.map((o, i) =>
     `<button class="opt" data-i="${i}"><b>${LETTERS[i] || i + 1}</b><span>${esc(o)}</span></button>`).join("");
   $("fb").classList.add("hidden"); $("nextBtn").classList.add("hidden");
@@ -506,7 +524,7 @@ function drawReview() {
     .map(([k, l]) => `<button type="button" class="rv-f ${rvFilter === k ? "on" : ""}" data-f="${k}">${l}</button>`).join("")}</div>`;
   $("reviewList").innerHTML = shown.length ? shown.map(it => `<div class="rv-item">
       <div class="rv-top"><b>Soal ${it.i + 1}</b><span class="rv-st ${it.st}">${label[it.st]}</span></div>
-      <div class="rv-q">${fmtQ(it.q.question)}</div>
+      <div class="rv-q">${qImg(it.q) + fmtQ(it.q.question)}</div>
       ${it.q.options.map((o, j) => {
         let c = "", tag = "";
         if (it.chosen === j) { c = it.st === "ok" ? "rv-ok" : "rv-bad"; tag = "jawabanmu"; }
@@ -599,7 +617,7 @@ function renderExam() {
   const i = ex.cur, q = ex.list[i], n = ex.list.length;
   $("eTitle").textContent = deckTitle;
   $("eNo").textContent = "問題 " + (i + 1) + " / " + n;
-  $("eText").innerHTML = fmtQ(q.question);
+  $("eText").innerHTML = qImg(q) + fmtQ(q.question);
   $("eOpts").innerHTML = q.options.map((o, k) =>
     `<button class="opt ${ex.ans[i] === k ? "picked" : ""}" data-i="${k}"><b>${k + 1}</b><span>${esc(o)}</span></button>`).join("");
   $("flagBtn").textContent = ex.flag[i] ? "★ Hapus Tanda Ragu-ragu" : "☆ Tandai Ragu-ragu";

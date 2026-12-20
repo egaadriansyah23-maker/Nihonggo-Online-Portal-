@@ -64,6 +64,7 @@ html[data-theme=dark] .draw{color:#cbd5e1}
 html[data-theme=dark] .err{color:#f87171}
 
 /* ---- Riwayat soal ---- */
+.qaud{display:block;width:100%;margin:8px 0}.qimg{display:block;max-width:100%;height:auto;margin:10px 0 14px;border-radius:10px;background:#fff;border:1px solid rgba(128,128,128,.35)}
 .rv-head{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
 .rv-f{border:0;border-radius:12px;font:inherit;font-weight:700;cursor:pointer;background:#eaf0ff;color:#1d4ed8;padding:8px 14px;font-size:13px}
 .rv-f.on{background:#2563eb;color:#fff}
@@ -205,7 +206,24 @@ provider.setCustomParameters({ prompt: "select_account" });
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtQ = s => esc(s).replace(/\[([^\]]+)\]/g, "<u>$1</u>");
-const LETTERS = ["A","B","C","D"];
+// Standarisasi gambar Choukai: images/choukai/bXX-tX.webp
+const resolveQuestionImage = q => {
+  const raw = String((q && q.image) || "").trim();
+  if (!raw) return "";
+  const clean = raw.split(/[?#]/)[0];
+  const file = clean.split("/").pop();
+  if (/^b\d{2}-t\d+\.webp$/i.test(file) || /^(?:gambar-choukai|images\/choukai)\//i.test(clean)) {
+    return "images/choukai/" + file;
+  }
+  return raw;
+};
+const qImg = q => {
+  if (!q) return "";
+  const image = resolveQuestionImage(q);
+  return (q.audio ? '<audio class="qaud" controls preload="none" src="' + esc(q.audio) + '"></audio>' : "") +
+    (image ? '<img class="qimg" src="' + esc(image) + '" alt="Gambar soal" loading="lazy">' : "");
+};
+const LETTERS = ["A","B","C","D","E","F","G","H","I","J"];
 const SEC = 10000;                      // 10 detik per soal
 const TIERS = ["Genin","Chunin","Jonin","ANBU","Kage"], TOP = TIERS.length - 1;
 const WIN_PTS = [30, 25, 20, 15, 10];   // menang: makin tinggi tingkat makin kecil
@@ -219,6 +237,8 @@ const DECK_LIST = [
   ["soal-kanji-n5","Soal Kanji N5 (ankideck)"],["soal-kanji-n4","Soal Kanji N4 (ankideck)"]
 ];
 const DECK_W = { "moji-goi-n5":1,"soal-kanji-n5":1,"moji-goi-n4":1.5,"soal-kanji-n4":1.5,"bab-1":1,"bab-2":1,"bab-3":1,"bab-4":1,"moji-goi-n5-m2":1,"moji-goi-n5-m34":1,"moji-goi-n4-m3":1.5 };
+const CHOUKAI_READY = 19;
+for (let n = 1; n <= CHOUKAI_READY; n++) { DECK_LIST.push(["choukai-bab-" + n, "Choukai Tasuku Bab " + n]); DECK_W["choukai-bab-" + n] = 1; }
 
 let me = null, B = null, code = null, qs = [], myAns = {}, tick = null, role = null, startAt = 0;
 
@@ -395,7 +415,7 @@ let curQ = -1;
 function renderQ(qi) {
   const q = qs[qi];
   $("pProg").textContent = "Soal " + (qi + 1) + " / " + qs.length;
-  $("pQ").innerHTML = fmtQ(q.question);
+  $("pQ").innerHTML = qImg(q) + fmtQ(q.question);
   const locked = myAns[qi] !== undefined;
   $("pOpts").innerHTML = q.options.map((o, i) =>
     `<button class="opt ${myAns[qi] === i ? "sel" : ""}" data-i="${i}" ${locked ? "disabled" : ""}><b>${LETTERS[i]}.</b> ${esc(o)}</button>`).join("");
@@ -497,7 +517,7 @@ async function renderReview(meP, opP) {
   const mine = {}, opp = {};
   all.forEach(a => { if (a.uid === me.uid) mine[a.qi] = a.choice; else if (a.uid === oppUid) opp[a.qi] = a.choice; });
   rvData = { meName: meP.name, oppName: opP.name, items: qs.map((q, i) => ({
-    question: q.question, options: q.options, answer: q.answer, explanation: q.explanation || "", meaning: q.meaning || "",
+    question: q.question, image: q.image || "", audio: q.audio || "", options: q.options, answer: q.answer, explanation: q.explanation || "", meaning: q.meaning || "",
     mine: mine[i], opp: opp[i], st: mine[i] === undefined ? "emp" : mine[i] === q.answer ? "ok" : "bad" })) };
   rvFilter = "all"; drawReview();
 }
@@ -511,7 +531,7 @@ function drawReview() {
   box.innerHTML = `<h2 style="margin-top:22px">Riwayat soal</h2>${filters}
     ${shown.length ? shown.map(it => `<div class="rv-item">
       <div class="rv-top"><b>Soal ${it.i + 1}</b><span class="rv-st ${it.st}">${label[it.st]}</span></div>
-      <div class="rv-q">${fmtQ(it.question)}</div>
+      <div class="rv-q">${qImg(it)}${fmtQ(it.question)}</div>
       ${it.options.map((o, j) => {
         let c = "", tags = [];
         if (it.mine === j) { c = it.st === "ok" ? "rv-ok" : "rv-bad"; tags.push("jawabanmu"); }

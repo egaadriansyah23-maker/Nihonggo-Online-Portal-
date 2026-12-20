@@ -59,6 +59,7 @@ html[data-theme=dark] th,html[data-theme=dark] td{border-top-color:#24314d}
 html[data-theme=dark] .me{background:#16294a}
 
 /* ---- Riwayat soal ---- */
+.qaud{display:block;width:100%;margin:8px 0}.qimg{display:block;max-width:100%;height:auto;margin:10px 0 14px;border-radius:10px;background:#fff;border:1px solid rgba(128,128,128,.35)}
 .rv-head{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
 .rv-f{background:#eaf0ff;color:#1d4ed8;padding:8px 14px;font-size:13px}
 .rv-f.on{background:#2563eb;color:#fff}
@@ -205,7 +206,24 @@ provider.setCustomParameters({ prompt: "select_account" });
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtQ = s => esc(s).replace(/\[([^\]]+)\]/g, "<u>$1</u>");
-const LETTERS = ["A","B","C","D"];
+// Standarisasi gambar Choukai: images/choukai/bXX-tX.webp
+const resolveQuestionImage = q => {
+  const raw = String((q && q.image) || "").trim();
+  if (!raw) return "";
+  const clean = raw.split(/[?#]/)[0];
+  const file = clean.split("/").pop();
+  if (/^b\d{2}-t\d+\.webp$/i.test(file) || /^(?:gambar-choukai|images\/choukai)\//i.test(clean)) {
+    return "images/choukai/" + file;
+  }
+  return raw;
+};
+const qImg = q => {
+  if (!q) return "";
+  const image = resolveQuestionImage(q);
+  return (q.audio ? '<audio class="qaud" controls preload="none" src="' + esc(q.audio) + '"></audio>' : "") +
+    (image ? '<img class="qimg" src="' + esc(image) + '" alt="Gambar soal" loading="lazy">' : "");
+};
+const LETTERS = ["A","B","C","D","E","F","G","H","I","J"];
 
 let me = null, rooms = {}, joined = new Set(), cur = null, qs = [], ans = [], idx = 0, tick = null;
 
@@ -437,7 +455,7 @@ function renderQ() {
   const q = qs[idx];
   $("pProg").textContent = "Soal " + (idx + 1) + " / " + qs.length + " · terjawab " + ans.filter(a => a !== null).length;
   $("pDeck").textContent = "Deck: " + ((setsOf(cur).find(s => s.deckId === q.deckId) || {}).deckTitle || q.deckId);
-  $("pQ").innerHTML = fmtQ(q.question);
+  $("pQ").innerHTML = qImg(q) + fmtQ(q.question);
   $("pOpts").innerHTML = q.options.map((o, i) =>
     `<button class="opt ${ans[idx] === i ? "sel" : ""}" data-i="${i}"><b>${LETTERS[i]}.</b> ${esc(o)}</button>`).join("");
   $("pPrev").disabled = idx === 0;
@@ -472,7 +490,7 @@ async function submit(auto) {
   const total = qs.length, percentage = Math.round(correct / total * 100);
   const durationSec = Math.round((Math.min(Date.now(), cur.endAtMs) - cur.startAtMs) / 1000);
   const review = { items: qs.map((q, i) => ({
-    question: q.question, options: q.options, answer: q.answer, explanation: q.explanation || "",
+    question: q.question, image: q.image || "", audio: q.audio || "", options: q.options, answer: q.answer, explanation: q.explanation || "",
     deckTitle: (setsOf(cur).find(s => s.deckId === q.deckId) || {}).deckTitle || q.deckId, picked: ans[i]
   })) };
   $("pMsg").textContent = "Mengirim jawaban…";
@@ -543,7 +561,7 @@ async function loadReview(t) {
     const byId = new Map((deck.questions || []).map(q => [String(q.id), q]));
     for (const id of set.ids) {
       const q = byId.get(String(id)); if (!q) continue;
-      items.push({ question: q.question, options: q.options, answer: q.answer, explanation: q.explanation || "", deckTitle: set.deckTitle || set.deckId, picked: undefined });
+      items.push({ question: q.question, image: q.image || "", audio: q.audio || "", options: q.options, answer: q.answer, explanation: q.explanation || "", deckTitle: set.deckTitle || set.deckId, picked: undefined });
     }
   }
   return items.length ? { items, rebuilt: true } : null;
@@ -574,7 +592,7 @@ function drawReview() {
     ${shown.length ? shown.map(it => `<div class="rv-item">
       <div class="rv-top"><b>Soal ${it.i + 1}</b><span class="rv-st ${it.st}">${label[it.st]}</span></div>
       <div class="muted">${esc(it.deckTitle || "")}</div>
-      <div class="rv-q">${fmtQ(it.question)}</div>
+      <div class="rv-q">${qImg(it)}${fmtQ(it.question)}</div>
       ${it.options.map((o, j) => {
         let c = "", tag = "";
         if (known && it.picked === j) { c = it.st === "ok" ? "rv-ok" : "rv-bad"; tag = "← jawabanmu"; }

@@ -214,11 +214,11 @@ const DAILY_LIMIT = 3, TIER_POINTS = 100, DEMOTE_POINTS = 80;
 // Faktor poin: 20 soal ke atas = penuh (1). Di bawah 20 = jumlah soal dibagi 20.
 const pointFactor = n => Math.min(1, n / 20);
 const DECK_LIST = [
-  ["bab-1","Soal Kanji N5–N4 (bab 1)"],["bab-2","Latihan Penggunaan Kotoba (bab 2)"],["bab-3","Persamaan Kalimat (bab 3)"],
+  ["bab-1","Soal Kanji N5–N4 (bab 1)"],["bab-2","Latihan Penggunaan Kotoba (bab 2)"],["bab-3","Persamaan Kalimat (bab 3)"],["bab-4","Pemakaian Kata yang Tepat (bab 4)"],["moji-goi-n5-m2","Moji Goi N5 Mondai 2"],["moji-goi-n5-m34","Moji Goi N5 Mondai 3–4"],["moji-goi-n4-m3","Moji Goi N4 Mondai 3–5"],
   ["moji-goi-n5","Moji Goi N5"],["moji-goi-n4","Moji Goi N4"],
   ["soal-kanji-n5","Soal Kanji N5 (ankideck)"],["soal-kanji-n4","Soal Kanji N4 (ankideck)"]
 ];
-const DECK_W = { "moji-goi-n5":1,"soal-kanji-n5":1,"moji-goi-n4":1.5,"soal-kanji-n4":1.5,"bab-1":1,"bab-2":1,"bab-3":1 };
+const DECK_W = { "moji-goi-n5":1,"soal-kanji-n5":1,"moji-goi-n4":1.5,"soal-kanji-n4":1.5,"bab-1":1,"bab-2":1,"bab-3":1,"bab-4":1,"moji-goi-n5-m2":1,"moji-goi-n5-m34":1,"moji-goi-n4-m3":1.5 };
 
 let me = null, B = null, code = null, qs = [], myAns = {}, tick = null, role = null, startAt = 0;
 

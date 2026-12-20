@@ -314,7 +314,7 @@ const MAX_VIOL  = 3;    // batas pelanggaran sebelum ujian otomatis dikumpulkan
 const PASS_PCT  = 60;   // batas lulus simulasi (%)
 
 const name = (new URLSearchParams(location.search).get("data") || "").trim().toLowerCase();
-const backHref = "index.html#" + ((name === "bab-2" || name === "bab-3" || name.startsWith("mn-bab") || name.startsWith("kosakata")) ? "kotobaPanel" : "kanjiPanel");
+const backHref = "index.html#" + ((name === "bab-2" || name === "moji-goi-n5-m2" || name.startsWith("mn-bab") || name.startsWith("kosakata")) ? "kotobaPanel" : (name === "bab-3" || name === "bab-4" || name === "moji-goi-n4-m3" || name === "moji-goi-n5-m34") ? "bunpouPanel" : "kanjiPanel");
 ["backTop","backStart","backEnd"].forEach(id => $(id).href = backHref);
 const SAVE_KEY = "ujian:" + name;
 
@@ -769,7 +769,7 @@ provider.setCustomParameters({ prompt: "select_account" });
 // ---- Sistem rank bulanan berbasis poin (hanya simulasi ujian) ----
 const TIERS = ["Genin","Chunin","Jonin","ANBU","Kage"];
 const TOP = TIERS.length - 1;
-const DECK_WEIGHT = { "moji-goi-n5": 1, "soal-kanji-n5": 1, "moji-goi-n4": 1.5, "soal-kanji-n4": 1.5, "bab-1": 1, "bab-2": 1, "bab-3": 1 };
+const DECK_WEIGHT = { "moji-goi-n5": 1, "soal-kanji-n5": 1, "moji-goi-n4": 1.5, "soal-kanji-n4": 1.5, "bab-1": 1, "bab-2": 1, "bab-3": 1, "bab-4": 1, "moji-goi-n5-m2": 1, "moji-goi-n5-m34": 1, "moji-goi-n4-m3": 1.5 };
 const MIN_QUESTIONS = 20, LOSS_PENALTY = 10, TIER_POINTS = 100, DEMOTE_POINTS = 80, PASS_PCT_RANK = 60;
 // Periode rank = kuartal (3 bulan): Q1 Jan–Mar, Q2 Apr–Jun, Q3 Jul–Sep, Q4 Okt–Des.
 function periodNow() {

@@ -1,0 +1,374 @@
+{
+  "title": "Penggunaan Kata dalam Kalimat (bab 4)",
+  "subtitle": "Latihan memilih kalimat dengan penggunaan kata yang tepat",
+  "level": "N5-N4",
+  "category": "Bunpou",
+  "source": "MATERI SOAL N4 - N5.pdf, 同義語問題 hal. 30-33",
+  "totalQuestions": 26,
+  "questions": [
+    {
+      "id": 1,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[とこや]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "やさいを かいに とこやへ 行きました。",
+        "ざっしを さがしに とこやへ 行きました。",
+        "はが いたかったので とこやへ 行きました。",
+        "かみのけを きりに とこやへ 行きました。"
+      ],
+      "answer": 3,
+      "meaning": "とこや = tukang cukur (barbershop)",
+      "explanation": "とこや adalah tempat memotong rambut. Pilihan lain: beli sayur (toko sayur), cari majalah (toko buku), sakit gigi (dokter gigi)."
+    },
+    {
+      "id": 2,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[じんこう]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "今 せかいの じんこうは どの くらいか しっていますか。",
+        "この かいしゃの じんこうは だいたい 500人 くらいです。",
+        "こうつうじこで なくなる じんこうが ふえて いるそうです。",
+        "天気の いい 日は うみや 山へ 行く じんこうが おおいです。"
+      ],
+      "answer": 0,
+      "meaning": "じんこう = jumlah penduduk",
+      "explanation": "じんこう dipakai untuk jumlah penduduk negara/kota/dunia. Untuk perusahaan dipakai しゃいんのかず, untuk korban dan orang yang pergi dipakai ひと."
+    },
+    {
+      "id": 3,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[きょうみ]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "ふるい レコードを あつめるのが わたしの きょうみです。",
+        "大学では ほうりつを きょうみに べんきょうしました。",
+        "スミスさんは 日本の れきしに きょうみが ありますか。",
+        "ひまなので あたらしい きょうみを はじめようと おもいます。"
+      ],
+      "answer": 2,
+      "meaning": "きょうみ = minat, ketertarikan",
+      "explanation": "Pola ~に きょうみが ある (tertarik pada ~). Pilihan 1 dan 4 seharusnya しゅみ (hobi)."
+    },
+    {
+      "id": 4,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[ぶんか]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "よる はやく ねて、あさ はやく おきるのが、うちの ぶんかです。",
+        "日本には せいようと ちがう ぶんかが むかしから ありました。",
+        "かいぎで 話しあって、まちの あたらしい ぶんかを きめました。",
+        "ふるくて わるい ぶんかを みんなで わすれなければ なりません。"
+      ],
+      "answer": 1,
+      "meaning": "ぶんか = budaya",
+      "explanation": "ぶんか = budaya suatu bangsa/masyarakat. Pilihan 1 seharusnya しゅうかん (kebiasaan)."
+    },
+    {
+      "id": 5,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[きんじょ]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "かいしゃは えきから 5分の きんじょに あります。",
+        "アパートの きんじょに どんな ものが ありますか。",
+        "よる うるさい きんじょは ほんとうに こまりますね。",
+        "川中さんが すんで いるのは どんな きんじょですか。"
+      ],
+      "answer": 1,
+      "meaning": "きんじょ = sekitar rumah, lingkungan dekat",
+      "explanation": "~の きんじょに (di sekitar ~) adalah pemakaian paling wajar. Soal ini cukup ambigu."
+    },
+    {
+      "id": 6,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[いがい]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "りょうりと のみものは お金が いがいです。いっしょでは ありません。",
+        "こちらの みせには ないので、いがいの みせに 行って みましょう。",
+        "かんけいの ある 人 いがいは この へやに 入らないで ください。",
+        "へやは ふたつ あります。だんせいと じょせいの へやは いがいです。"
+      ],
+      "answer": 2,
+      "meaning": "いがい = selain, kecuali",
+      "explanation": "「~いがい (は)」 = selain/kecuali ~. Contoh: 関係のある人以外は入らないでください (selain yang berkepentingan dilarang masuk)."
+    },
+    {
+      "id": 7,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[さかん]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "日本は 外国との ぼうえきが さかんな 国です。",
+        "きのうの パーティーは 人が おおくて さかんでした。",
+        "山下さんは しんせつが さかんで、とても いい 人です。",
+        "駅前 デパート レストランが あって さかんです。"
+      ],
+      "answer": 0,
+      "meaning": "さかん = ramai/maju/giat",
+      "explanation": "さかん dipakai untuk kegiatan seperti perdagangan, industri, olahraga: ぼうえきが さかん."
+    },
+    {
+      "id": 8,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[わく]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "ふろが わきました。先に 入って ください。",
+        "水が あつく わいて います。火を とめましょう。",
+        "たのしい ときは だれでも こころが わきます。",
+        "みそしると ごはんが もうすぐ わきます。"
+      ],
+      "answer": 0,
+      "meaning": "わく = mendidih / air panas siap",
+      "explanation": "ふろが わく = air mandi sudah panas. ごはん dipakai たける, bukan わく."
+    },
+    {
+      "id": 9,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[やむ]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "つよい かぜが ふいて、マッチの 火が やみました。",
+        "おさけも たばこも やむ ほうが からだに いいですよ。",
+        "ひこうきが たいふうの せいで やむ ことに なりました。",
+        "けさから ふって いた 雨が ゆうがた やみました。"
+      ],
+      "answer": 3,
+      "meaning": "やむ = berhenti (hujan, angin, salju)",
+      "explanation": "やむ dipakai untuk hujan, angin, salju yang berhenti. Api padam = きえる; berhenti minum/rokok = やめる."
+    },
+    {
+      "id": 10,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[よる]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "すこし 時間が あるので かいぎに よりましょう。",
+        "はじまる 時間が よって きました。もうすぐです。",
+        "びょうきが よらない ように 気を つけてください。",
+        "ちょっと ほんやに よってから うちに かえります。"
+      ],
+      "answer": 3,
+      "meaning": "よる = mampir",
+      "explanation": "よる = mampir ke suatu tempat dalam perjalanan: ほんやに よる."
+    },
+    {
+      "id": 11,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[ほめる]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "子どもが いいことを したので、ほめて あげました。",
+        "子どもが わるいことを したので、ほめて あげました。",
+        "子どもが びょうきに なったので、ほめて あげました。",
+        "子どもが けがを したので、ほめて あげました。"
+      ],
+      "answer": 0,
+      "meaning": "ほめる = memuji",
+      "explanation": "ほめる = memuji karena hal yang baik."
+    },
+    {
+      "id": 12,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[しかる]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "カラオケに 行って 大きな こえで うたを しかりたいです。",
+        "まいあさ 友だちに げんきよく おはようと しかります。",
+        "しゅくだいを わすれて 先生に 30分も しかられました。",
+        "わたしの ことばに しかって、ちちは なにも いいませんでした。"
+      ],
+      "answer": 2,
+      "meaning": "しかる = memarahi, menegur",
+      "explanation": "しかる = memarahi. Bentuk pasif しかられる = dimarahi."
+    },
+    {
+      "id": 13,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[くれる]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "とうきょうに 来てから、もう 5年も くれました。",
+        "友だちと 話して いると 時間が すぐに くれました。",
+        "ひるは あつかったですが、日が くれて すずしく なりました。",
+        "よていの 時間を くれたのに、バスは まだ 来ません。"
+      ],
+      "answer": 2,
+      "meaning": "くれる = (hari) menjadi gelap, senja",
+      "explanation": "日が くれる = matahari terbenam/hari menjadi gelap."
+    },
+    {
+      "id": 14,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[まける]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "わたしたちが 2てん、むこうが 3てんで、わたしたちが、まけました。",
+        "わたしたちが 3てん、むこうが 2てんで、わたしたちが、まけました。",
+        "わたしたちが 1てん、むこうが 1てんで、わたしたちが、まけました。",
+        "わたしたちが 0てん、むこうが 0てんで、わたしたちが、まけました。"
+      ],
+      "answer": 0,
+      "meaning": "まける = kalah",
+      "explanation": "Kita 2 poin, lawan 3 poin, jadi kita kalah. Pilihan 2 kita menang, pilihan 3 dan 4 seri."
+    },
+    {
+      "id": 15,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[とどける]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "てがみを ふうとうに 入れて、ポストに とどけます。",
+        "たいせつな ものなので、わたしが じぶんで おたくまで とどけます。",
+        "大きな スーツケースを ひこうきの 中に とどけては いけません。",
+        "どこでも しゃしんを とれるように、いつも カメラを とどけて います。"
+      ],
+      "answer": 1,
+      "meaning": "とどける = mengantarkan, menyampaikan",
+      "explanation": "とどける = mengantarkan barang ke tujuan. Surat ke kotak pos = だす; membawa kamera = もちあるく."
+    },
+    {
+      "id": 16,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[たずねる]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "おひるは いつも おなじ しょくどうを たずねて ごはんを 食べます。",
+        "かいぎは 2時からです。おくれないように たずねて ください。",
+        "友だちと えきの 前で 3じに たずねる やくそくを しました。",
+        "友だちの アパートを たずねたら もう ひっこした 後でした。"
+      ],
+      "answer": 3,
+      "meaning": "たずねる = mengunjungi",
+      "explanation": "たずねる = mengunjungi (rumah teman). Pilihan 3 seharusnya あう."
+    },
+    {
+      "id": 17,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[そだてる]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "しゃちょうは こうじょうを おおきく そだてました。",
+        "毎日 うんどうして からだを そだてて います。",
+        "うちの にわで はなと やさいを そだてて います。",
+        "先生は がっこうを そだてて ゆうめいに しました。"
+      ],
+      "answer": 2,
+      "meaning": "そだてる = membesarkan, memelihara (tanaman, anak)",
+      "explanation": "そだてる = memelihara tanaman/hewan, mengasuh anak. Pilihan lain kurang wajar."
+    },
+    {
+      "id": 18,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[へんじ]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "としょかんの 本は なるべく はやく へんじして ください。",
+        "かりた お金を へんじは 今月の おわりまでに します。",
+        "電話が ありましたが へんじを する 前に きれました。",
+        "もらった てがみの へんじを まだ だして いません。"
+      ],
+      "answer": 3,
+      "meaning": "へんじ = balasan, jawaban",
+      "explanation": "てがみの へんじを だす = membalas surat. Mengembalikan buku/uang = かえす. Soal ini agak ambigu dengan pilihan 3."
+    },
+    {
+      "id": 19,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[よてい]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "しあいは 3時に はじまる よていですが、すこし おくれそうです。",
+        "こんばん 雨が ふる よていですから、かさを もって 行きます。",
+        "いがくを べんきょうして、よていは いしゃに なりたいです。",
+        "オリンピックで どの 国が かつか よていしましょう。"
+      ],
+      "answer": 0,
+      "meaning": "よてい = rencana, jadwal",
+      "explanation": "よてい dipakai untuk rencana/jadwal kegiatan. Cuaca = ~でしょう/そうです."
+    },
+    {
+      "id": 20,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[よやく]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "大学を そつぎょうした 後の よやくは まだ きめていません。",
+        "こんどは どこに 行きましょうか。みんなで よやくを かんがえましょう。",
+        "りょこうに 行く 前に ホテルと ひこうきを よやくします。",
+        "あしたの じゅぎょうの ために 本を 読んで よやくを して おきます。"
+      ],
+      "answer": 2,
+      "meaning": "よやく = reservasi, pesan tempat",
+      "explanation": "ホテルと ひこうきを よやくする = memesan hotel dan tiket pesawat. Persiapan pelajaran = よしゅう."
+    },
+    {
+      "id": 21,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[したく]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "じしんの ための したくは なにか して ありますか。",
+        "したくが できましたから、いつでも でかけられます。",
+        "えっ、わたしからですか。こころの したくが まだです。",
+        "したくした お金を りょこうで ぜんぶ つかいました。"
+      ],
+      "answer": 1,
+      "meaning": "したく = persiapan, bersiap",
+      "explanation": "したくが できる = persiapan sudah siap (untuk pergi). Tabungan = ちょきん."
+    },
+    {
+      "id": 22,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[しゅっせき]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "じゅぎょうの としょかんに しゅっせきします。",
+        "毎日 じゅぎょうに しゅっせきして います。",
+        "まいあさ うちから しゅっせきするのは 7時ごろです。",
+        "だいたい 9時前に かいしゃに しゅっせきします。"
+      ],
+      "answer": 1,
+      "meaning": "しゅっせき = hadir (kelas, rapat)",
+      "explanation": "しゅっせき dipakai untuk hadir di kelas, rapat, acara. Berangkat kerja = しゅっきん/いく."
+    },
+    {
+      "id": 23,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[げんいん]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "月の かたちが かわる げんいんを せつめい できますか。",
+        "毎日 としょかんへ 行く げんいん 何ですか。",
+        "カタカナことばの 90% くらいは えいごの げんいんです。",
+        "前を よく 見て いなかったのが じこの げんいんです。"
+      ],
+      "answer": 3,
+      "meaning": "げんいん = penyebab",
+      "explanation": "じこの げんいん = penyebab kecelakaan. (Pilihan 1 juga masuk akal, jadi soal ini agak ambigu.)"
+    },
+    {
+      "id": 24,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[ほんやく]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "えいごを 日本語に ほんやくする しごとを しています。",
+        "こわれた きかいを ほんやくする しごとを しています。",
+        "外国の きかいを 日本に ほんやくする しごとを しています。",
+        "日本の 車を せかいに ほんやくする しごとを しています。"
+      ],
+      "answer": 0,
+      "meaning": "ほんやく = menerjemahkan",
+      "explanation": "ほんやく = menerjemahkan bahasa, jadi objeknya bahasa/teks, bukan mesin atau mobil."
+    },
+    {
+      "id": 25,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[すっかり]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "3しゅうかん 前の けがは もう すっかり なおりました。",
+        "おもいですから すっかり もって、おとさないで ください。",
+        "かんたんな 本ですから すっかり 読めるでしょう。",
+        "この もんだいは むずかしくて すっかり わかりません。"
+      ],
+      "answer": 0,
+      "meaning": "すっかり = sepenuhnya, benar-benar",
+      "explanation": "すっかり なおる = sembuh total. Pilihan 4 seharusnya ぜんぜん わからない."
+    },
+    {
+      "id": 26,
+      "mondai": "Penggunaan Kata dalam Kalimat",
+      "question": "「[ずっと]」を ただしく つかって いる ぶんは どれですか。",
+      "options": [
+        "すわって いた 人が ずっと たって どこかへ 行きました。",
+        "3時間も かんがえて ずっと こたえが わかりました。",
+        "あさから よるまで ずっと テレビを 見て いました。",
+        "つめたい 水で かおを あらうと あたまが ずっと します。"
+      ],
+      "answer": 2,
+      "meaning": "ずっと = terus-menerus",
+      "explanation": "ずっと + kegiatan berlangsung = terus-menerus. あさから よるまで ずっと テレビを 見ていた = menonton TV terus."
+    }
+  ]
+}

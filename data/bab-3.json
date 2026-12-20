@@ -1,0 +1,990 @@
+{
+  "title": "Persamaan Kalimat (bab 3)",
+  "subtitle": "Latihan Persamaan Kalimat (同義語問題)",
+  "level": "N5-N4",
+  "category": "Bunpou",
+  "source": "MATERI SOAL N4 - N5.pdf, 同義語問題 hal. 19-29",
+  "totalQuestions": 70,
+  "questions": [
+    {
+      "id": 1,
+      "mondai": "Persamaan Kalimat",
+      "question": "[いっしょに でかけませんか。]",
+      "options": [
+        "いっしょに でんわを かけましょう。",
+        "いっしょに えを かきましょう。",
+        "いっしょに そとへ いきましょう。",
+        "いっしょに うちに いきましょう。"
+      ],
+      "answer": 2,
+      "meaning": "Mau pergi bersama?",
+      "explanation": "でかける = pergi keluar, sama dengan そとへ いく."
+    },
+    {
+      "id": 2,
+      "mondai": "Persamaan Kalimat",
+      "question": "[たなかさんは 「ごちそうさま」と いいました。]",
+      "options": [
+        "たなかさんは うちへ かえりました。",
+        "たなかさんは かいしゃへ いきました。",
+        "たなかさんは どこかへ いきました。",
+        "たなかさんは ごはんを たべました。"
+      ],
+      "answer": 3,
+      "meaning": "Tanaka-san mengucapkan 「gochisousama」.",
+      "explanation": "「ごちそうさま」 diucapkan setelah selesai makan."
+    },
+    {
+      "id": 3,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ともだちに ほんを かりました。]",
+      "options": [
+        "ともだちは わたしに ほんを かしました。",
+        "ともだちから ほんを かいました。",
+        "ともだちに ほんを かえしました。",
+        "ともだちは ほんを くれました。"
+      ],
+      "answer": 0,
+      "meaning": "Saya meminjam buku dari teman.",
+      "explanation": "Saya meminjam (かりる) = teman meminjamkan (かす) kepada saya."
+    },
+    {
+      "id": 4,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ヤンさんは べんきょうを おしえる 人です。]",
+      "options": [
+        "ヤンさんは せんせいです。",
+        "ヤンさんは がくせいです。",
+        "ヤンさんは かいしゃいんです。",
+        "ヤンさんは いしゃです。"
+      ],
+      "answer": 0,
+      "meaning": "Yan-san adalah orang yang mengajar pelajaran.",
+      "explanation": "Orang yang mengajar = せんせい (guru)."
+    },
+    {
+      "id": 5,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ここは コーヒーや こうちゃを のむ ところです。]",
+      "options": [
+        "ここは ゆうびんきょくです。",
+        "ここは プールです。",
+        "ここは きっさてんです。",
+        "ここは がっこうです。"
+      ],
+      "answer": 2,
+      "meaning": "Ini tempat untuk minum kopi atau teh.",
+      "explanation": "Tempat minum kopi/teh = きっさてん (kafe)."
+    },
+    {
+      "id": 6,
+      "mondai": "Persamaan Kalimat",
+      "question": "[わたしは りょうり が へたです。]",
+      "options": [
+        "わたしは りょうりが じょうずです。",
+        "わたしは りょうりが じょうず ではありません。",
+        "わたしは りょうりが すきです。",
+        "わたしは りょうりが すきでは ありません。"
+      ],
+      "answer": 1,
+      "meaning": "Saya tidak pandai memasak.",
+      "explanation": "へた (tidak pandai) = じょうずではありません (tidak mahir)."
+    },
+    {
+      "id": 7,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ここ は びょうきの とき くる ところです。]",
+      "options": [
+        "ここは びょういんです。",
+        "ここは がっこうです。",
+        "ここは としょかんです。",
+        "ここは こうばんです。"
+      ],
+      "answer": 0,
+      "meaning": "Ini tempat yang didatangi saat sakit.",
+      "explanation": "Tempat yang didatangi saat sakit = びょういん (rumah sakit)."
+    },
+    {
+      "id": 8,
+      "mondai": "Persamaan Kalimat",
+      "question": "[あの えいがは あまり おもしろくないです。]",
+      "options": [
+        "あの えいがは あぶないです。",
+        "あの えいがは にぎやかです。",
+        "あの えいがは つまらないです。",
+        "あの えいがは たのしいです。"
+      ],
+      "answer": 2,
+      "meaning": "Film itu tidak terlalu menarik.",
+      "explanation": "おもしろくない (tidak menarik) = つまらない (membosankan)."
+    },
+    {
+      "id": 9,
+      "mondai": "Persamaan Kalimat",
+      "question": "[まいにち えき まで あるきます。]",
+      "options": [
+        "ときどき えき まで あるきます。",
+        "いつも えき まで あるきます。",
+        "もちろん えき まで あるきます。",
+        "だんだん えき まで あるきます。"
+      ],
+      "answer": 1,
+      "meaning": "Setiap hari berjalan kaki sampai stasiun.",
+      "explanation": "まいにち (setiap hari) = いつも (selalu)."
+    },
+    {
+      "id": 10,
+      "mondai": "Persamaan Kalimat",
+      "question": "[げんかん が ひろくて きれいです。]",
+      "options": [
+        "いえの いりぐち が ひろくて きれいです。",
+        "いえの なか が ひろくて きれいです",
+        "いえの だいどころ が ひろくて きれいです",
+        "いえの おてあらい が ひろくて きれいです"
+      ],
+      "answer": 0,
+      "meaning": "Genkan (pintu masuk)-nya luas dan bersih.",
+      "explanation": "げんかん = いえの いりぐち (pintu masuk rumah)."
+    },
+    {
+      "id": 11,
+      "mondai": "Persamaan Kalimat",
+      "question": "[しごとの まえに コーヒーを のみます。]",
+      "options": [
+        "しごとを してから コーヒーを のみます。",
+        "しごとの あとで コーヒーを のみます。",
+        "コーヒーを のんでから しごとを します。",
+        "コーヒーを のみながら しごとを します。"
+      ],
+      "answer": 2,
+      "meaning": "Sebelum kerja, saya minum kopi.",
+      "explanation": "Sebelum kerja minum kopi = minum kopi dulu, baru kerja."
+    },
+    {
+      "id": 12,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ヤンさんに じしょを かして もらいます。]",
+      "options": [
+        "ヤンさんに じしょを かります。",
+        "ヤンさんに じしょを かいます。",
+        "ヤンさんに じしょを かします。",
+        "ヤンさんに じしょを あげます。"
+      ],
+      "answer": 0,
+      "meaning": "Saya dipinjami kamus oleh Yan-san.",
+      "explanation": "かして もらう (dipinjami) = かりる (meminjam)."
+    },
+    {
+      "id": 13,
+      "mondai": "Persamaan Kalimat",
+      "question": "[わたしは うた が きらいです。]",
+      "options": [
+        "わたしは うたが すきです。",
+        "わたしは うたが すきでは ありません。",
+        "わたしは うたが じょうずです。",
+        "わたしは うたが じょうずでは ありません。"
+      ],
+      "answer": 1,
+      "meaning": "Saya tidak suka lagu / menyanyi.",
+      "explanation": "きらい (benci) = すきでは ありません (tidak suka)."
+    },
+    {
+      "id": 14,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ちち は としょかん に つとめて います。]",
+      "options": [
+        "ちちは としょかん で べんきょうして います。",
+        "ちちは としょかん で はたらいて います。",
+        "ちちは としょかん で まって います。",
+        "ちちは としょかん で はしって います。"
+      ],
+      "answer": 1,
+      "meaning": "Ayah bekerja di perpustakaan.",
+      "explanation": "つとめて いる = はたらいて いる (bekerja)."
+    },
+    {
+      "id": 15,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ここは たくさんの ひとが でんしゃに のったり、おりたり、する ところです。]",
+      "options": [
+        "ここは デパートです。",
+        "ここは えきです。",
+        "ここは バスていです。",
+        "ここは みちです。"
+      ],
+      "answer": 1,
+      "meaning": "Ini tempat banyak orang naik dan turun kereta.",
+      "explanation": "Tempat naik-turun kereta = えき (stasiun)."
+    },
+    {
+      "id": 16,
+      "mondai": "Persamaan Kalimat",
+      "question": "[わたしの へやは ひろくないです。]",
+      "options": [
+        "わたしの へやは ふるいです。",
+        "わたしの へやは あたらしいです。",
+        "わたしの へやは せまいです。",
+        "わたしの へやは おおきいです。"
+      ],
+      "answer": 2,
+      "meaning": "Kamar saya tidak luas.",
+      "explanation": "ひろくない (tidak luas) = せまい (sempit)."
+    },
+    {
+      "id": 17,
+      "mondai": "Persamaan Kalimat",
+      "question": "[わたしの かいしゃは ごぜん 9じに はじまります。]",
+      "options": [
+        "わたしは ごぜん 9じから べんきょうします。",
+        "わたしは ごぜん 9じから はたらきます。",
+        "わたしは ごぜん 9じから でかけます。",
+        "わたしは ごぜん 9じから れんしゅうします。"
+      ],
+      "answer": 1,
+      "meaning": "Kantor saya mulai pukul 9 pagi.",
+      "explanation": "Perusahaan mulai pukul 9 = saya bekerja mulai pukul 9."
+    },
+    {
+      "id": 18,
+      "mondai": "Persamaan Kalimat",
+      "question": "[にちようび、ともだちと しょくじを しました。]",
+      "options": [
+        "にちようび、ともだちと ゲームを しました。",
+        "にちようび、ともだちと りょうりを つくりました。",
+        "にちようび、ともだちと こうえんを あるきました。",
+        "にちようび、ともだちと ごはんを たべました。"
+      ],
+      "answer": 3,
+      "meaning": "Hari Minggu, saya makan bersama teman.",
+      "explanation": "しょくじを する = ごはんを たべる (makan)."
+    },
+    {
+      "id": 19,
+      "mondai": "Persamaan Kalimat",
+      "question": "[けさ なんじに おきましたか。]",
+      "options": [
+        "きょうの あさ なんじに おきましたか。",
+        "きょうの ばん なんじに おきましたか。",
+        "きのうの あさ なんじに おきましたか。",
+        "きのうの ばん なんじに おきましたか。"
+      ],
+      "answer": 0,
+      "meaning": "Tadi pagi jam berapa bangun?",
+      "explanation": "けさ = きょうの あさ (pagi ini)."
+    },
+    {
+      "id": 20,
+      "mondai": "Persamaan Kalimat",
+      "question": "[リンさんは どこに すんでいますか。]",
+      "options": [
+        "リンさんの うちは どこに ありますか。",
+        "リンさんの きょうしつは どちらですか。",
+        "リンさんは どこへ いきたいですか。",
+        "リンさんは どこで れんしゅうして いますか。"
+      ],
+      "answer": 0,
+      "meaning": "Lin-san tinggal di mana?",
+      "explanation": "すんでいる (tinggal) = うちが ある (rumahnya ada di)."
+    },
+    {
+      "id": 21,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ここは としょかんです。]",
+      "options": [
+        "ここは ほんを はう ところです。",
+        "ここは ほんを かりる ところです。",
+        "ここは ひとに あう ところです。",
+        "ここは ひとと はなす ところです。"
+      ],
+      "answer": 1,
+      "meaning": "Ini perpustakaan.",
+      "explanation": "としょかん = tempat meminjam buku."
+    },
+    {
+      "id": 22,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ここは きっさてんです。]",
+      "options": [
+        "ここは えを みる ところです。",
+        "ここは うんどうを する ところです。",
+        "ここは たばこを すう ところです。",
+        "ここは コーヒーなどを のむ ところです。"
+      ],
+      "answer": 3,
+      "meaning": "Ini kafe.",
+      "explanation": "きっさてん = tempat minum kopi dan sebagainya."
+    },
+    {
+      "id": 23,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ここは びょういんです。]",
+      "options": [
+        "びょうきの とき くる ところです。",
+        "かみのけを きる とき くる ところです。",
+        "うんどうを うる とき くる ところです。",
+        "えがを みる とき くる ところです。"
+      ],
+      "answer": 0,
+      "meaning": "Ini rumah sakit.",
+      "explanation": "びょういん = tempat yang didatangi saat sakit."
+    },
+    {
+      "id": 24,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ここは くるまを とめておく ところです。]",
+      "options": [
+        "ここは えきです。",
+        "ここは ひこうじょうです。",
+        "ここは ちゅうしゃじょうです。",
+        "ここは おくじょうです。"
+      ],
+      "answer": 2,
+      "meaning": "Ini tempat untuk memarkir mobil.",
+      "explanation": "Tempat memarkir mobil = ちゅうしゃじょう (tempat parkir)."
+    },
+    {
+      "id": 25,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ここは くうこうです。]",
+      "options": [
+        "ここは でんしゃに のったり おりたり する ところです。",
+        "ここは バスに のったり おりたり する ところです。",
+        "ここは タクシーに のったり おりたり する ところです。",
+        "ここは ひこうきに のったり おりたり する ところです。"
+      ],
+      "answer": 3,
+      "meaning": "Ini bandara.",
+      "explanation": "くうこう = tempat naik-turun pesawat (ひこうき)."
+    },
+    {
+      "id": 26,
+      "mondai": "Persamaan Kalimat",
+      "question": "[おばの うちへ いきました。]",
+      "options": [
+        "ちちの あにの うちへ いきました。",
+        "ちちの あねの うちへ いきました。",
+        "ははの あにの うちへ いきました。",
+        "ははの おとうとの うちへ いきました。"
+      ],
+      "answer": 1,
+      "meaning": "Saya pergi ke rumah bibi.",
+      "explanation": "おば (bibi) = ちちの あね (kakak perempuan ayah). Pilihan lain adalah paman (おじ)."
+    },
+    {
+      "id": 27,
+      "mondai": "Persamaan Kalimat",
+      "question": "[スミスさんを ごぞんじですか。]",
+      "options": [
+        "スミスさんを しっていますか。",
+        "スミスさんを すきですか。",
+        "スミスさんを まいにち あいますか。",
+        "スミスさんを てつだいますか。"
+      ],
+      "answer": 0,
+      "meaning": "Apakah Anda mengenal Smith-san?",
+      "explanation": "ごぞんじ (bentuk hormat) = しっている (kenal/tahu)."
+    },
+    {
+      "id": 28,
+      "mondai": "Persamaan Kalimat",
+      "question": "[きのう しゃちょうに おめに かかりました。]",
+      "options": [
+        "きのう しゃちょうに ごそうだんします。",
+        "きのう しゃちょうに おあいしました。",
+        "きのう しゃちょうに ほめられました。",
+        "きのう しゃちょうに しかられました。"
+      ],
+      "answer": 1,
+      "meaning": "Kemarin saya bertemu dengan direktur.",
+      "explanation": "おめに かかる (bentuk rendah hati) = あう (bertemu)."
+    },
+    {
+      "id": 29,
+      "mondai": "Persamaan Kalimat",
+      "question": "[スミスさんは たなかさんに えいごを おしえています。]",
+      "options": [
+        "スミスさんは たなかさんに えいごを ならって います。",
+        "スミスさんは たなかさんに えいごを おしえて もらいます。",
+        "たなかさんは スミスさんに えいごを ならって います。",
+        "たなかさんは スミスさんに えいごを おしえて あげます。"
+      ],
+      "answer": 2,
+      "meaning": "Smith-san mengajar bahasa Inggris kepada Tanaka-san.",
+      "explanation": "Smith mengajar = Tanaka belajar dari Smith (ならっている)."
+    },
+    {
+      "id": 30,
+      "mondai": "Persamaan Kalimat",
+      "question": "[あやまります。]",
+      "options": [
+        "「すみませんでした」と いいます。",
+        "「おめでとうございます」と いいます。",
+        "「おはようございます」と いいます。",
+        "「どうぞ おだいじに」と いいます。"
+      ],
+      "answer": 0,
+      "meaning": "Meminta maaf.",
+      "explanation": "あやまる (minta maaf) = mengucapkan 「すみませんでした」."
+    },
+    {
+      "id": 31,
+      "mondai": "Persamaan Kalimat",
+      "question": "[あさの あいさつを します。]",
+      "options": [
+        "「すみませんでした」と いいます。",
+        "「おめでとうございます」と いいます。",
+        "「おはようございます」と いいます。",
+        "「どうぞ おだいじに」と いいます。"
+      ],
+      "answer": 2,
+      "meaning": "Mengucapkan salam pagi.",
+      "explanation": "Salam pagi = 「おはようございます」."
+    },
+    {
+      "id": 32,
+      "mondai": "Persamaan Kalimat",
+      "question": "[「おめでとうございます」と いいます。]",
+      "options": [
+        "おれいを いいました。",
+        "おいわいを いいました。",
+        "おみまいを いいました。",
+        "あやまりました。"
+      ],
+      "answer": 1,
+      "meaning": "Mengucapkan 「selamat」.",
+      "explanation": "「おめでとう」 = おいわい (ucapan selamat)."
+    },
+    {
+      "id": 33,
+      "mondai": "Persamaan Kalimat",
+      "question": "[「きを つけて ください」と いいました。]",
+      "options": [
+        "あやまりました。",
+        "あいさつを しました。",
+        "おれいを いいました。",
+        "ちゅういを しました。"
+      ],
+      "answer": 3,
+      "meaning": "Mengatakan 「hati-hati ya」.",
+      "explanation": "「きを つけて」 = ちゅういを する (mengingatkan/memperingatkan)."
+    },
+    {
+      "id": 34,
+      "mondai": "Persamaan Kalimat",
+      "question": "[たなかさんが スミスさんに あうのは ひさしぶりです。]",
+      "options": [
+        "たなかさんが スミスさんに まいにち あいます。",
+        "たなかさんが スミスさんに おととい あいました。",
+        "たなかさんが スミスさんに しばらく あいませんでした。",
+        "たなかさんが スミスさんに あった ことが ありませんでした。"
+      ],
+      "answer": 2,
+      "meaning": "Sudah lama Tanaka-san tidak bertemu Smith-san.",
+      "explanation": "ひさしぶり (sudah lama tak bertemu) = しばらく あわなかった."
+    },
+    {
+      "id": 35,
+      "mondai": "Persamaan Kalimat",
+      "question": "[「いい とけいですね」と いいました。]",
+      "options": [
+        "もんくを いいました。",
+        "おれいを いいました。",
+        "あやまります。",
+        "ほめました。"
+      ],
+      "answer": 3,
+      "meaning": "Berkata 「jam yang bagus ya」.",
+      "explanation": "Memuji = ほめる."
+    },
+    {
+      "id": 36,
+      "mondai": "Persamaan Kalimat",
+      "question": "[やましたさんは しごとがおわって かいしゃを でます。]",
+      "options": [
+        "やましたさんは 「いってきます」と いいました。",
+        "やましたさんは 「いただきます」と いいました。",
+        "やましたさんは 「ただいま」と いいました。",
+        "やましたさんは 「おさきに」と いいました。"
+      ],
+      "answer": 3,
+      "meaning": "Yamashita-san selesai kerja lalu meninggalkan kantor.",
+      "explanation": "Saat pulang lebih dulu dari kantor mengucapkan 「おさきに(しつれいします)」."
+    },
+    {
+      "id": 37,
+      "mondai": "Persamaan Kalimat",
+      "question": "[たなかさんは だいがくに かよっています。]",
+      "options": [
+        "たなかさんは いしゃです。",
+        "たなかさんは がくせいです。",
+        "たなかさんは てんいんです。",
+        "たなかさんは としょかんいんです。"
+      ],
+      "answer": 1,
+      "meaning": "Tanaka-san kuliah di universitas.",
+      "explanation": "だいがくに かよう = mahasiswa (がくせい)."
+    },
+    {
+      "id": 38,
+      "mondai": "Persamaan Kalimat",
+      "question": "[うちで ふくしゅう しました。]",
+      "options": [
+        "もう べんきょうした ことを うちで もう いちど べんきょうしました。",
+        "がっこうで べんきょうする まえに うちで べんきょうしました。",
+        "がっこうへ いかないで うちで ひとりで べんきょうしました。",
+        "がっこうの べんきょうの ために なんども れんしゅうしました。"
+      ],
+      "answer": 0,
+      "meaning": "Saya mengulang pelajaran di rumah.",
+      "explanation": "ふくしゅう = belajar ulang apa yang sudah dipelajari."
+    },
+    {
+      "id": 39,
+      "mondai": "Persamaan Kalimat",
+      "question": "[きょねん だいがくを そつぎょうしました。]",
+      "options": [
+        "きょねん だいがくに はいりました。",
+        "きょねん だいがくを やめました。",
+        "きょねん だいがくを やすみました。",
+        "きょねん だいがくを でました。"
+      ],
+      "answer": 3,
+      "meaning": "Tahun lalu saya lulus dari universitas.",
+      "explanation": "そつぎょうする = だいがくを でる (lulus)."
+    },
+    {
+      "id": 40,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ここは あんぜん です。]",
+      "options": [
+        "ここは きけんです。",
+        "ここは あぶないです。",
+        "ここは あぶなく ありません。",
+        "ここは だいじょうぶでは ありません。"
+      ],
+      "answer": 2,
+      "meaning": "Tempat ini aman.",
+      "explanation": "あんぜん (aman) = あぶなく ありません (tidak berbahaya)."
+    },
+    {
+      "id": 41,
+      "mondai": "Persamaan Kalimat",
+      "question": "[みずが ありません。]",
+      "options": [
+        "みずが じゅうぶん あります。",
+        "みずが たくさん あります。",
+        "みずが あまり ありません",
+        "みずが ぜんぜん ありません。"
+      ],
+      "answer": 3,
+      "meaning": "Tidak ada air.",
+      "explanation": "ありません (tidak ada sama sekali) = ぜんぜん ありません."
+    },
+    {
+      "id": 42,
+      "mondai": "Persamaan Kalimat",
+      "question": "[にちようび に せんたくを します。]",
+      "options": [
+        "にちようびに かおを あらいます。",
+        "にちようびに ふくを あらいます。",
+        "にちようびに からだを あらいます。",
+        "にちようびに くるまを あらいます。"
+      ],
+      "answer": 1,
+      "meaning": "Hari Minggu saya mencuci (pakaian).",
+      "explanation": "せんたく = ふくを あらう (mencuci pakaian)."
+    },
+    {
+      "id": 43,
+      "mondai": "Persamaan Kalimat",
+      "question": "[きょうは ひえますね。]",
+      "options": [
+        "きょうは あたたかいですね。",
+        "きょうは すずしいですね。",
+        "きょうは さむいですね。",
+        "きょうは いやな てんきですね。"
+      ],
+      "answer": 2,
+      "meaning": "Hari ini dingin ya.",
+      "explanation": "ひえる (terasa dingin) = さむい."
+    },
+    {
+      "id": 44,
+      "mondai": "Persamaan Kalimat",
+      "question": "[しらせを きいて おどろきました。]",
+      "options": [
+        "しらせを きいて びっくりしました。",
+        "しらせを きいて よろこびました。",
+        "しらせを きいて かなしく なりました。",
+        "しらせを きいて うれしく なりました。"
+      ],
+      "answer": 0,
+      "meaning": "Saya terkejut mendengar kabar itu.",
+      "explanation": "おどろく = びっくりする (terkejut)."
+    },
+    {
+      "id": 45,
+      "mondai": "Persamaan Kalimat",
+      "question": "[あの ぼうしは おおきそうです。]",
+      "options": [
+        "あの ぼうしは おおきかったです。",
+        "あの ぼうしより あなたは おおきいと おもいます。",
+        "あの ぼうしは おおきいと ひとから ききました。",
+        "あの ぼうしは たぶん おおきいでしょう。"
+      ],
+      "answer": 3,
+      "meaning": "Topi itu kelihatannya besar.",
+      "explanation": "〜そうです (tampaknya) = たぶん 〜でしょう (mungkin)."
+    },
+    {
+      "id": 46,
+      "mondai": "Persamaan Kalimat",
+      "question": "[さいきん ゴルフを する ひとが ずいぶん ふえました。]",
+      "options": [
+        "さいきん ゴルフを する ひとが すこし おおく なりました。",
+        "さいきん ゴルフを する ひとが だいぶ おおく なりました。",
+        "さいきん ゴルフを する ひとが すこし すくなく なりました。",
+        "さいきん ゴルフを する ひとが だいぶ すくなく なりました。"
+      ],
+      "answer": 1,
+      "meaning": "Akhir-akhir ini orang yang bermain golf bertambah banyak.",
+      "explanation": "ずいぶん = だいぶ (cukup banyak); ふえる = おおく なる (bertambah)."
+    },
+    {
+      "id": 47,
+      "mondai": "Persamaan Kalimat",
+      "question": "[できるだけ はやく きてください。]",
+      "options": [
+        "できたら はやく きてください。",
+        "なるべく はやく きてください。",
+        "かならず はやく きてください。",
+        "ちょっと はやく きてください。"
+      ],
+      "answer": 1,
+      "meaning": "Tolong datang secepat mungkin.",
+      "explanation": "できるだけ = なるべく (sebisa mungkin)."
+    },
+    {
+      "id": 48,
+      "mondai": "Persamaan Kalimat",
+      "question": "[いくら よんでも わかりません。]",
+      "options": [
+        "なんかいも よみましたが わかりません。",
+        "なんかいも よんだら わかるでしょう。",
+        "なんかいも よめば わかる はずです。",
+        "なんかいも よまないと わかりません。"
+      ],
+      "answer": 0,
+      "meaning": "Berapa kali pun dibaca tetap tidak mengerti.",
+      "explanation": "いくら 〜ても = Walaupun berkali-kali membaca, tetap tidak mengerti."
+    },
+    {
+      "id": 49,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ともだちが ひとりも いません。]",
+      "options": [
+        "ともだちが ひとりしか いません。",
+        "ともだちが すこししか いません。",
+        "ともだちが ぜんぜん いません。",
+        "ともだちが あまり いません。"
+      ],
+      "answer": 2,
+      "meaning": "Tidak punya teman seorang pun.",
+      "explanation": "ひとりも いない = ぜんぜん いない (sama sekali tidak ada)."
+    },
+    {
+      "id": 50,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ゆうべ やまださんが きました。]",
+      "options": [
+        "きのうの ひる やまださんが きました。",
+        "きのうの よる やまださんが きました。",
+        "きょうの あさ やまださんが きました。",
+        "きょうの ひる やまださんが きました。"
+      ],
+      "answer": 1,
+      "meaning": "Tadi malam Yamada-san datang.",
+      "explanation": "ゆうべ = きのうの よる (kemarin malam)."
+    },
+    {
+      "id": 51,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ちょうど たべおわった ところです。]",
+      "options": [
+        "だいぶ まえに たべおわりました。",
+        "いま たべおわりました。",
+        "もうすぐ たべおわります。",
+        "まだ たべおわりません。"
+      ],
+      "answer": 1,
+      "meaning": "Saya baru saja selesai makan.",
+      "explanation": "ちょうど 〜た ところ = baru saja = いま 〜ました."
+    },
+    {
+      "id": 52,
+      "mondai": "Persamaan Kalimat",
+      "question": "[けいかくが しっぱいしました。]",
+      "options": [
+        "けいかくが うまく いきませんでした。",
+        "けいかくが うまく いきました。",
+        "けいかくが はじまりました。",
+        "けいかくが おわりました。"
+      ],
+      "answer": 0,
+      "meaning": "Rencananya gagal.",
+      "explanation": "しっぱい = うまく いかない (tidak berjalan lancar)."
+    },
+    {
+      "id": 53,
+      "mondai": "Persamaan Kalimat",
+      "question": "[つくえの うえを きれいに しなさい。]",
+      "options": [
+        "つくえの うえを きれいに してください。",
+        "つくえの うえを きれいに ふきなさい。",
+        "つくえの うえを きれいに かざりなさい。",
+        "つくえの うえに きれいな ものを おきなさい。"
+      ],
+      "answer": 0,
+      "meaning": "Bersihkan bagian atas meja.",
+      "explanation": "〜なさい (perintah) = 〜てください (permintaan sopan); maknanya sama. (Catatan: soal ini cukup ambigu.)"
+    },
+    {
+      "id": 54,
+      "mondai": "Persamaan Kalimat",
+      "question": "[つくえの うえを かたづけなさい。]",
+      "options": [
+        "つくえの うえを きれいに しなさい。",
+        "つくえの うえを きれいに ふきなさい。",
+        "つくえの うえを きれいに かざりなさい。",
+        "つくえの うえに きれいな ものを おきなさい。"
+      ],
+      "answer": 0,
+      "meaning": "Rapikan bagian atas meja.",
+      "explanation": "かたづける (merapikan) = きれいに する (membuat bersih/rapi)."
+    },
+    {
+      "id": 55,
+      "mondai": "Persamaan Kalimat",
+      "question": "[えきへ いく バスは すいて います。]",
+      "options": [
+        "えきへ いく バスは すぐ きます。",
+        "えきへ いく バスは なかなか きません。",
+        "えきへ いく バスは ひとが たくさん のって います。",
+        "えきへ いく バスは ひとが あまり のって いません。"
+      ],
+      "answer": 3,
+      "meaning": "Bus ke stasiun sepi (kosong).",
+      "explanation": "すいている (sepi) = ひとが あまり のっていない."
+    },
+    {
+      "id": 56,
+      "mondai": "Persamaan Kalimat",
+      "question": "[ともだちに ひっこしを てつだうように いわれました。]",
+      "options": [
+        "ともだちの ひっこしを てつだいました。",
+        "ともだちに ひっこしを てつだって もらいました。",
+        "ともだちに ひっこしを てつだって くれと いいました。",
+        "ともだちが ひっこしを てつだって くれと いいます。"
+      ],
+      "answer": 3,
+      "meaning": "Saya diminta teman untuk membantu pindahan.",
+      "explanation": "いわれた = teman berkata \"tolong bantu\". Pilihan 3 terbalik: saya yang meminta."
+    },
+    {
+      "id": 57,
+      "mondai": "Persamaan Kalimat",
+      "question": "[びょういんに つとめて います。]",
+      "options": [
+        "びょういんで はたらいています。",
+        "びょういんに にゅういんしています。",
+        "びょういんを たいいんしました。",
+        "びょういんへ おみまいに いきます。"
+      ],
+      "answer": 0,
+      "meaning": "Bekerja di rumah sakit.",
+      "explanation": "つとめる = はたらく (bekerja)."
+    },
+    {
+      "id": 58,
+      "mondai": "Persamaan Kalimat",
+      "question": "[なにも たべる ものが ありません。]",
+      "options": [
+        "なにか たべる ものが あります。",
+        "すこし たべる ものが あります。",
+        "ほとんど たべる ものが ありません。",
+        "ぜんぜん たべる ものが ありません。"
+      ],
+      "answer": 3,
+      "meaning": "Tidak ada apa pun untuk dimakan.",
+      "explanation": "なにも ない = ぜんぜん ない (sama sekali tidak ada)."
+    },
+    {
+      "id": 59,
+      "mondai": "Persamaan Kalimat",
+      "question": "[パーティーを ひらきました。]",
+      "options": [
+        "パーティーに よばれました。",
+        "パーティーが おわりました。",
+        "パーティーに いってきました。",
+        "パーティーを しました。"
+      ],
+      "answer": 3,
+      "meaning": "Saya mengadakan pesta.",
+      "explanation": "ひらく (mengadakan) = する."
+    },
+    {
+      "id": 60,
+      "mondai": "Persamaan Kalimat",
+      "question": "[でんしゃに まにあいませんでした。]",
+      "options": [
+        "でんしゃが おくれて きたので こまりました。",
+        "でんしゃに ひとが おおくて こまりました。",
+        "でんしゃの きっぷを なくして のれませんでした。",
+        "でんしゃの じかんに おくれて のれませんでした。"
+      ],
+      "answer": 3,
+      "meaning": "Tidak sempat naik kereta.",
+      "explanation": "まにあわない = terlambat dari waktu kereta sehingga tidak bisa naik."
+    },
+    {
+      "id": 61,
+      "mondai": "Persamaan Kalimat",
+      "question": "[あしたの しゅっぱつ は 7じです。]",
+      "options": [
+        "あした 7じに つきます。",
+        "あした 7じに かえります。",
+        "あした 7じに とどけます。",
+        "あした 7じに でかけます。"
+      ],
+      "answer": 3,
+      "meaning": "Keberangkatan besok pukul 7.",
+      "explanation": "しゅっぱつ = でかける (berangkat)."
+    },
+    {
+      "id": 62,
+      "mondai": "Persamaan Kalimat",
+      "question": "[らいげつ りょうしんが にほんへ いきます。]",
+      "options": [
+        "らいげつ そふと そぼが にほんへ きます。",
+        "らいげつ あにと あねが にほんへ きます。",
+        "らいげつ ちちと ははが にほんへ きます。",
+        "らいげつ むすこと むすめが にほんへ きます。"
+      ],
+      "answer": 2,
+      "meaning": "Bulan depan orang tua saya pergi ke Jepang.",
+      "explanation": "りょうしん (orang tua) = ちちと はは (ayah dan ibu)."
+    },
+    {
+      "id": 63,
+      "mondai": "Persamaan Kalimat",
+      "question": "[けさ じしんが ありました。]",
+      "options": [
+        "きのうの あさ じしんが ありました。",
+        "きょうの あさ じしんが ありました。",
+        "きのうの ひるま じしんが ありました。",
+        "きょうの ひるま じしんが ありました。"
+      ],
+      "answer": 1,
+      "meaning": "Tadi pagi ada gempa bumi.",
+      "explanation": "けさ = きょうの あさ."
+    },
+    {
+      "id": 64,
+      "mondai": "Persamaan Kalimat",
+      "question": "[あまり にほんごを はなす きかいが ありません。]",
+      "options": [
+        "あまり にほんごを はなした ことが ありません。",
+        "あまり にほんごを はなす ことが ありません。",
+        "あまり にほんごを はなしたく ありません。",
+        "あまり にほんごを はなせません。"
+      ],
+      "answer": 1,
+      "meaning": "Jarang ada kesempatan berbicara bahasa Jepang.",
+      "explanation": "きかい (kesempatan) ≒ 〜ことが ない. Pilihan 1 berarti belum pernah sama sekali."
+    },
+    {
+      "id": 65,
+      "mondai": "Persamaan Kalimat",
+      "question": "[わたしは らいねん くにへ かえる よていです。]",
+      "options": [
+        "らいねん くにへ かえる はずです。",
+        "らいねん くにへ かえる つもりです。",
+        "らいねん くにへ かえるかも しれません。",
+        "らいねん くにへ かえるか どうか わかりません。"
+      ],
+      "answer": 1,
+      "meaning": "Saya berencana pulang ke negara asal tahun depan.",
+      "explanation": "よてい (rencana) = つもり (berniat)."
+    },
+    {
+      "id": 66,
+      "mondai": "Persamaan Kalimat",
+      "question": "[にほんの かいしゃで はたらいた ことが ありません。]",
+      "options": [
+        "にほんの かいしゃで はたらきません。",
+        "にほんの かいしゃで はたらけなくても かまいません。",
+        "にほんの かいしゃで はたらきたく ありません。",
+        "にほんの かいしゃで はたらく つもりでした。"
+      ],
+      "answer": 0,
+      "meaning": "Belum pernah bekerja di perusahaan Jepang.",
+      "explanation": "Pilihan terdekat adalah 1 (tidak bekerja). Soal ini kurang tepat; pilihan lain lebih jauh maknanya."
+    },
+    {
+      "id": 67,
+      "mondai": "Persamaan Kalimat",
+      "question": "[にほんごを べんきょうする ひとが ふえてきました。]",
+      "options": [
+        "にほんごを べんきょうする ひとが おおすぎます。",
+        "にほんごを べんきょうする ひとが すくなすぎます。",
+        "にほんごを べんきょうする ひとが おおく なってきました。",
+        "にほんごを べんきょうする ひとが すくなく なってきました。"
+      ],
+      "answer": 2,
+      "meaning": "Orang yang belajar bahasa Jepang semakin banyak.",
+      "explanation": "ふえる = おおく なる (bertambah banyak)."
+    },
+    {
+      "id": 68,
+      "mondai": "Persamaan Kalimat",
+      "question": "[てがみを よんで あんしんしました。]",
+      "options": [
+        "てがみを よんで しんぱいに なりました。",
+        "てがみを よんで しんぱいが なくなりました。",
+        "てがみを よんで どうしたら いいか わかりました。",
+        "てがみを よんで どうしたら いいか わからなく なりました。"
+      ],
+      "answer": 1,
+      "meaning": "Setelah membaca surat, saya merasa lega.",
+      "explanation": "あんしんする (lega) = しんぱいが なくなる (kekhawatiran hilang)."
+    },
+    {
+      "id": 69,
+      "mondai": "Persamaan Kalimat",
+      "question": "[たなかさんと がっこうの ことを そうだんします。]",
+      "options": [
+        "たなかさんに がっこうの ことを いいます。",
+        "たなかさんに がっこうの ことを おしえます。",
+        "たなかさんと がっこうの ことを はなしあいます。",
+        "たなかさんに がっこうの ことを せつめいします。"
+      ],
+      "answer": 2,
+      "meaning": "Saya berdiskusi dengan Tanaka-san soal sekolah.",
+      "explanation": "そうだんする = はなしあう (berunding)."
+    },
+    {
+      "id": 70,
+      "mondai": "Persamaan Kalimat",
+      "question": "[バスは もう くる はずです。]",
+      "options": [
+        "もう バスは いって しまいました。",
+        "もう バスは こないでしょう。",
+        "はやく バスが きて ほしいと おもいます。",
+        "そろそろ バスが くる じかんです。"
+      ],
+      "answer": 3,
+      "meaning": "Seharusnya bus segera datang.",
+      "explanation": "はず (seharusnya) = sebentar lagi waktunya bus datang."
+    }
+  ]
+}

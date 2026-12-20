@@ -1,582 +1,626 @@
 {
-  "title": "Bab 50 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 50 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 50",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 50 (PDF)",
+  "source": "みんなのにほんごのことば だい50か",
   "totalQuestions": 44,
   "questions": [
     {
       "id": 1,
-      "question": "「Pergi,datang (bentuk merendah いきます、」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[まいります]」（参ります） ?",
       "options": [
-        "参ります（まいります）",
-        "自然（しぜん）",
-        "私（わたくし）",
-        "お城（おしろ）"
+        "Pergi,datang (bentuk merendah いきます、きます)",
+        "Sekarang (bentuk hormat dari いま)",
+        "Kastil ,istana",
+        "Ada(bentuk merendah います)"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "参ります（まいります） berarti pergi,datang (bentuk merendah いきます、."
+      "meaning": "Pergi,datang (bentuk merendah いきます、きます)",
+      "explanation": "まいります（参ります） = Pergi,datang (bentuk merendah いきます、きます)"
     },
     {
       "id": 2,
-      "question": "「Ada(bentuk merendah います)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[おります]」 ?",
       "options": [
-        "おります",
-        "お礼（おれい）",
-        "緊張します（きんちょうします）",
-        "～でございます"
+        "Ada(bentuk merendah います)",
+        "Hadiah uang",
+        "Mengetahui (bentuk merndah しります)",
+        "Pemandu,guide"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "おります berarti ada(bentuk merendah います)."
+      "meaning": "Ada(bentuk merendah います)",
+      "explanation": "おります = Ada(bentuk merendah います)"
     },
     {
       "id": 3,
-      "question": "「Makan,minum,menerima (bentuk merendah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[いただきます]」 ?",
       "options": [
-        "生かします（いかします）",
-        "いただきます",
-        "自然（しぜん）",
-        "かないます"
+        "Menyiarkan",
+        "Merepotkan",
+        "Pemandu,guide",
+        "Makan,minum,menerima (bentuk merendah たべます、のみます、もらいます)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "いただきます berarti makan,minum,menerima (bentuk merendah."
+      "answer": 3,
+      "meaning": "Makan,minum,menerima (bentuk merendah たべます、のみます、もらいます)",
+      "explanation": "いただきます = Makan,minum,menerima (bentuk merendah たべます、のみます、もらいます)"
     },
     {
       "id": 4,
-      "question": "「Mengatakan (bentuk merendah いいます)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[もうします]」（申します） ?",
       "options": [
-        "最後に（さいごに）",
-        "ひとことよろしいでしょうか",
-        "ころ",
-        "申します（もうします）"
+        "Gajah",
+        "Mengatakan (bentuk merendah いいます)",
+        "Bertanya,mendengar,mengunjungi (bentuk merendah ききます、いきます)",
+        "Kastil ,istana"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "申します（もうします） berarti mengatakan (bentuk merendah いいます)."
+      "answer": 1,
+      "meaning": "Mengatakan (bentuk merendah いいます)",
+      "explanation": "もうします（申します） = Mengatakan (bentuk merendah いいます)"
     },
     {
       "id": 5,
-      "question": "「Melakukan (bentuk merendah します)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[いたします]」 ?",
       "options": [
-        "いたします",
-        "伺います（うかがいます）",
-        "～でございます",
-        "拝見します（はいけんします）"
+        "Melihat(bentuk merendah みます)",
+        "Bekerja sama",
+        "Melakukan (bentuk merendah します)",
+        "Saya (bentuk merendah わたし)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "いたします berarti melakukan (bentuk merendah します)."
+      "answer": 2,
+      "meaning": "Melakukan (bentuk merendah します)",
+      "explanation": "いたします = Melakukan (bentuk merendah します)"
     },
     {
       "id": 6,
-      "question": "「Melihat(bentuk merendah みます)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[はいけんします]」（拝見します） ?",
       "options": [
-        "再来週（さらいしゅう）",
-        "ございます",
-        "申します（もうします）",
-        "拝見します（はいけんします）"
+        "Bentuk hormat です",
+        "Pemandu,guide",
+        "Setulusnya",
+        "Melihat(bentuk merendah みます)"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "拝見します（はいけんします） berarti melihat(bentuk merendah みます)."
+      "meaning": "Melihat(bentuk merendah みます)",
+      "explanation": "はいけんします（拝見します） = Melihat(bentuk merendah みます)"
     },
     {
       "id": 7,
-      "question": "「Mengetahui (bentuk merndah しります)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[ぞんじます]」（存じます） ?",
       "options": [
-        "拝見します（はいけんします）",
-        "最初に（さいしょに）",
-        "存じます（ぞんじます）",
-        "お目にかかります（おめにかかります）"
+        "Mengetahui (bentuk merndah しります)",
+        "Mengatakan (bentuk merendah いいます)",
+        "Ucapan terima kasih",
+        "Dua tahun lagi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "存じます（ぞんじます） berarti mengetahui (bentuk merndah しります)."
+      "answer": 0,
+      "meaning": "Mengetahui (bentuk merndah しります)",
+      "explanation": "ぞんじます（存じます） = Mengetahui (bentuk merndah しります)"
     },
     {
       "id": 8,
-      "question": "「Bertanya,mendengar,mengunjungi (bentuk merendah ききます、いきます)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[うかがいます]」（伺います） ?",
       "options": [
-        "伺います（うかがいます）",
-        "かないます",
-        "お城（おしろ）",
-        "再来週（さらいしゅう）"
+        "Indah",
+        "Sekarang (bentuk hormat dari いま)",
+        "Dua minggu lagi",
+        "Bertanya,mendengar,mengunjungi (bentuk merendah ききます、いきます)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "伺います（うかがいます） berarti bertanya,mendengar,mengunjungi (bentuk merendah ききます、いきます)."
+      "answer": 3,
+      "meaning": "Bertanya,mendengar,mengunjungi (bentuk merendah ききます、いきます)",
+      "explanation": "うかがいます（伺います） = Bertanya,mendengar,mengunjungi (bentuk merendah ききます、いきます)"
     },
     {
       "id": 9,
-      "question": "「Bertemu (bentuk merendah あいます)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[おめにかかります]」（お目にかかります） ?",
       "options": [
-        "お目にかかります（おめにかかります）",
-        "放送します（ほうそうします）",
-        "おります",
-        "存じます（ぞんじます）"
+        "Bertemu (bentuk merendah あいます)",
+        "Mengetahui (bentuk merndah しります)",
+        "Hadiah uang",
+        "Dua bulan lagi"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "お目にかかります（おめにかかります） berarti bertemu (bentuk merendah あいます)."
+      "meaning": "Bertemu (bentuk merendah あいます)",
+      "explanation": "おめにかかります（お目にかかります） = Bertemu (bentuk merendah あいます)"
     },
     {
       "id": 10,
-      "question": "「Ada (bentuk hormat あります)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[ございます]」 ?",
       "options": [
-        "象（ぞう）",
-        "ございます",
-        "再来月（さらいげつ）",
-        "拝啓（はいけい）"
+        "Bertemu (bentuk merendah あいます)",
+        "Ada (bentuk hormat あります)",
+        "Setengah tahun",
+        "Menyiarkan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "ございます berarti ada (bentuk hormat あります)."
+      "meaning": "Ada (bentuk hormat あります)",
+      "explanation": "ございます = Ada (bentuk hormat あります)"
     },
     {
       "id": 11,
-      "question": "「Bentuk hormat です」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[～でございます]」 ?",
       "options": [
-        "再来週（さらいしゅう）",
-        "自然（しぜん）",
-        "～でございます",
-        "敬具（けいぐ）"
+        "Bertanya,mendengar,mengunjungi (bentuk merendah ききます、いきます)",
+        "Bentuk hormat です",
+        "Apa kabar ?(bentuk hormat おげんきですか)",
+        "Hormat saya"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～でございます berarti bentuk hormat です."
+      "answer": 1,
+      "meaning": "Bentuk hormat です",
+      "explanation": "～でございます = Bentuk hormat です"
     },
     {
       "id": 12,
-      "question": "「Saya (bentuk merendah わたし)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[わたくし]」（私） ?",
       "options": [
-        "最後に（さいごに）",
-        "私（わたくし）",
-        "申します（もうします）",
-        "敬具（けいぐ）"
+        "Menyiarkan",
+        "Saya (bentuk merendah わたし)",
+        "Bentuk hormat です",
+        "Menjadi kenyataan, terkabul"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "私（わたくし） berarti saya (bentuk merendah わたし)."
+      "meaning": "Saya (bentuk merendah わたし)",
+      "explanation": "わたくし（私） = Saya (bentuk merendah わたし)"
     },
     {
       "id": 13,
-      "question": "「Pemandu,guide」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[ガイド]」 ?",
       "options": [
-        "賞金（しょうきん）",
-        "生かします（いかします）",
-        "ひとことよろしいでしょうか",
-        "ガイド"
+        "Melihat(bentuk merendah みます)",
+        "Gajah",
+        "Hadiah uang",
+        "Pemandu,guide"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "ガイド berarti pemandu,guide."
+      "meaning": "Pemandu,guide",
+      "explanation": "ガイド = Pemandu,guide"
     },
     {
       "id": 14,
-      "question": "「Rumah (orang lain)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[おたく]」（お宅） ?",
       "options": [
-        "かないます",
-        "放送します（ほうそうします）",
-        "賞金（しょうきん）",
-        "お宅（おたく）"
+        "Rumah (orang lain)",
+        "Bekerja sama",
+        "Grogi, gugup",
+        "Ucapan terima kasih"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "お宅（おたく） berarti rumah (orang lain)."
+      "answer": 0,
+      "meaning": "Rumah (orang lain)",
+      "explanation": "おたく（お宅） = Rumah (orang lain)"
     },
     {
       "id": 15,
-      "question": "「Pinggiran kota, luar kota」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[こうがい]」（郊外） ?",
       "options": [
-        "参ります（まいります）",
-        "再来月（さらいげつ）",
-        "郊外（こうがい）",
-        "最初に（さいしょに）"
+        "Apa kabar ?(bentuk hormat おげんきですか)",
+        "Mengatakan (bentuk merendah いいます)",
+        "Pinggiran kota, luar kota",
+        "Ada (bentuk hormat あります)"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "郊外（こうがい） berarti pinggiran kota, luar kota."
+      "meaning": "Pinggiran kota, luar kota",
+      "explanation": "こうがい（郊外） = Pinggiran kota, luar kota"
     },
     {
       "id": 16,
-      "question": "「Album」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[アルバム]」 ?",
       "options": [
-        "お目にかかります（おめにかかります）",
-        "アルバム",
-        "象（ぞう）",
-        "賞金（しょうきん）"
+        "Pemandu,guide",
+        "Dua minggu lagi",
+        "Pergi,datang (bentuk merendah いきます、きます)",
+        "Album"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "アルバム berarti album."
+      "answer": 3,
+      "meaning": "Album",
+      "explanation": "アルバム = Album"
     },
     {
       "id": 17,
-      "question": "「Dua minggu lagi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[さらいしゅう]」（再来週） ?",
       "options": [
-        "再来週（さらいしゅう）",
-        "拝啓（はいけい）",
-        "かないます",
-        "放送します（ほうそうします）"
+        "Memanfaatkan",
+        "Dua minggu lagi",
+        "Saya (bentuk merendah わたし)",
+        "Grogi, gugup"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "再来週（さらいしゅう） berarti dua minggu lagi."
+      "answer": 1,
+      "meaning": "Dua minggu lagi",
+      "explanation": "さらいしゅう（再来週） = Dua minggu lagi"
     },
     {
       "id": 18,
-      "question": "「Dua bulan lagi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[さらいげつ]」（再来月） ?",
       "options": [
-        "ひとことよろしいでしょうか",
-        "再来月（さらいげつ）",
-        "いたします",
-        "参ります（まいります）"
+        "Dua bulan lagi",
+        "Hadiah uang",
+        "Bertanya,mendengar,mengunjungi (bentuk merendah ききます、いきます)",
+        "Gajah"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "再来月（さらいげつ） berarti dua bulan lagi."
+      "answer": 0,
+      "meaning": "Dua bulan lagi",
+      "explanation": "さらいげつ（再来月） = Dua bulan lagi"
     },
     {
       "id": 19,
-      "question": "「Dua tahun lagi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[さらいねん]」（再来年） ?",
       "options": [
-        "お宅（おたく）",
-        "お城（おしろ）",
-        "いただきます",
-        "再来年（さらいねん）"
+        "Ada (bentuk hormat あります)",
+        "Dua tahun lagi",
+        "Pinggiran kota, luar kota",
+        "Ucapan terima kasih"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "再来年（さらいねん） berarti dua tahun lagi."
+      "answer": 1,
+      "meaning": "Dua tahun lagi",
+      "explanation": "さらいねん（再来年） = Dua tahun lagi"
     },
     {
       "id": 20,
-      "question": "「Setengah tahun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[はんとし]」（半年） ?",
       "options": [
-        "協力します（きょうりょくします）",
-        "半年（はんとし）",
-        "象（ぞう）",
-        "迷惑をかけます（めいわくをかけます）"
+        "Menyiarkan",
+        "Dua bulan lagi",
+        "Menjadi kenyataan, terkabul",
+        "Setengah tahun"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "半年（はんとし） berarti setengah tahun."
+      "answer": 3,
+      "meaning": "Setengah tahun",
+      "explanation": "はんとし（半年） = Setengah tahun"
     },
     {
       "id": 21,
-      "question": "「Pertama, mula-mula」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[さいしょに]」（最初に） ?",
       "options": [
-        "再来週（さらいしゅう）",
-        "お城（おしろ）",
-        "～でございます",
-        "最初に（さいしょに）"
+        "Pertama, mula-mula",
+        "Setulusnya",
+        "Pergi,datang (bentuk merendah いきます、きます)",
+        "Dua bulan lagi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "最初に（さいしょに） berarti pertama, mula-mula."
+      "answer": 0,
+      "meaning": "Pertama, mula-mula",
+      "explanation": "さいしょに（最初に） = Pertama, mula-mula"
     },
     {
       "id": 22,
-      "question": "「Terakhir」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[さいごに]」（最後に） ?",
       "options": [
-        "参ります（まいります）",
-        "自然（しぜん）",
-        "～でございます",
-        "最後に（さいごに）"
+        "Ucapan terima kasih",
+        "Bertemu (bentuk merendah あいます)",
+        "Terakhir",
+        "Melihat(bentuk merendah みます)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "最後に（さいごに） berarti terakhir."
+      "answer": 2,
+      "meaning": "Terakhir",
+      "explanation": "さいごに（最後に） = Terakhir"
     },
     {
       "id": 23,
-      "question": "「いま sekarang (bentuk hormat いま)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[ただいま]」（ただ今） ?",
       "options": [
-        "緊張します（きんちょうします）",
-        "ただ今（ただいま）",
-        "いただきます",
-        "拝啓（はいけい）"
+        "Alam",
+        "Setengah tahun",
+        "Sekarang (bentuk hormat dari いま)",
+        "Bentuk hormat です"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ただ今（ただいま） berarti いま sekarang (bentuk hormat いま)."
+      "answer": 2,
+      "meaning": "Sekarang (bentuk hormat dari いま)",
+      "explanation": "ただいま（ただ今） = Sekarang (bentuk hormat dari いま)"
     },
     {
       "id": 24,
-      "question": "「Grogi, gugup」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[きんちょうします]」（緊張します） ?",
       "options": [
-        "美しい（うつくしい）",
-        "お礼（おれい）",
-        "緊張します（きんちょうします）",
-        "おります"
+        "Grogi, gugup",
+        "Dua bulan lagi",
+        "Dua tahun lagi",
+        "Saya (bentuk merendah わたし)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "緊張します（きんちょうします） berarti grogi, gugup."
+      "answer": 0,
+      "meaning": "Grogi, gugup",
+      "explanation": "きんちょうします（緊張します） = Grogi, gugup"
     },
     {
       "id": 25,
-      "question": "「Menyiarkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[ほうそうします]」（放送します） ?",
       "options": [
-        "放送します（ほうそうします）",
-        "半年（はんとし）",
-        "アルバム",
-        "伺います（うかがいます）"
+        "Merekam (video), membuat (video)",
+        "Menyiarkan",
+        "Melihat(bentuk merendah みます)",
+        "Pinggiran kota, luar kota"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "放送します（ほうそうします） berarti menyiarkan."
+      "answer": 1,
+      "meaning": "Menyiarkan",
+      "explanation": "ほうそうします（放送します） = Menyiarkan"
     },
     {
       "id": 26,
-      "question": "「Merekam (video), membuat (video)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[とります（に）]」（撮ります） ?",
       "options": [
-        "自然（しぜん）",
-        "ございます",
-        "撮ります（とります）",
-        "いたします"
+        "Setulusnya",
+        "Merekam (video), membuat (video)",
+        "Ucapan terima kasih",
+        "Dua minggu lagi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "撮ります（とります） berarti merekam (video), membuat (video)."
+      "answer": 1,
+      "meaning": "Merekam (video), membuat (video)",
+      "explanation": "とります（に）（撮ります） = Merekam (video), membuat (video)"
     },
     {
       "id": 27,
-      "question": "「Hadiah uang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[しょうきん]」（賞金） ?",
       "options": [
-        "存じます（ぞんじます）",
-        "賞金（しょうきん）",
-        "いたします",
-        "おります"
+        "Bekerja sama",
+        "Hadiah uang",
+        "Bertanya,mendengar,mengunjungi (bentuk merendah ききます、いきます)",
+        "Ada (bentuk hormat あります)"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "賞金（しょうきん） berarti hadiah uang."
+      "meaning": "Hadiah uang",
+      "explanation": "しょうきん（賞金） = Hadiah uang"
     },
     {
       "id": 28,
-      "question": "「Alam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[しぜん]」（自然） ?",
       "options": [
-        "お礼（おれい）",
-        "アルバム",
-        "賞金（しょうきん）",
-        "自然（しぜん）"
+        "Bekerja sama",
+        "Alam",
+        "Indah",
+        "Terakhir"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "自然（しぜん） berarti alam."
+      "answer": 1,
+      "meaning": "Alam",
+      "explanation": "しぜん（自然） = Alam"
     },
     {
       "id": 29,
-      "question": "「Jerapah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[きりん]」 ?",
       "options": [
-        "きりん",
-        "象（ぞう）",
-        "協力します（きょうりょくします）",
-        "放送します（ほうそうします）"
+        "Bolehkah saya menyampaikan sesuatu?",
+        "Menjadi kenyataan, terkabul",
+        "Jerapah",
+        "Menyiarkan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "きりん berarti jerapah."
+      "answer": 2,
+      "meaning": "Jerapah",
+      "explanation": "きりん = Jerapah"
     },
     {
       "id": 30,
-      "question": "「Gajah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[ぞう]」（象） ?",
       "options": [
-        "象（ぞう）",
-        "お礼（おれい）",
-        "郊外（こうがい）",
-        "再来年（さらいねん）"
+        "Memanfaatkan",
+        "Indah",
+        "Gajah",
+        "Dua tahun lagi"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "象（ぞう） berarti gajah."
+      "answer": 2,
+      "meaning": "Gajah",
+      "explanation": "ぞう（象） = Gajah"
     },
     {
       "id": 31,
-      "question": "「Masa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[ころ]」 ?",
       "options": [
-        "ころ",
-        "最後に（さいごに）",
-        "心から（こころから）",
-        "拝啓（はいけい）"
+        "Masa",
+        "Hadiah uang",
+        "Dengan hormat",
+        "Terakhir"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "ころ berarti masa."
+      "meaning": "Masa",
+      "explanation": "ころ = Masa"
     },
     {
       "id": 32,
-      "question": "「Menjadi kenyataan, terkabul」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[かないます（が）]」 ?",
       "options": [
-        "再来月（さらいげつ）",
-        "自然（しぜん）",
-        "参ります（まいります）",
-        "かないます"
+        "Hormat saya",
+        "Menjadi kenyataan, terkabul",
+        "Alam",
+        "Mengucapkan terima kasih"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "かないます berarti menjadi kenyataan, terkabul."
+      "answer": 1,
+      "meaning": "Menjadi kenyataan, terkabul",
+      "explanation": "かないます（が） = Menjadi kenyataan, terkabul"
     },
     {
       "id": 33,
-      "question": "「Bolehkah saya menyampaikan sesuatu?」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[ひとことよろしいでしょうか]」 ?",
       "options": [
-        "アルバム",
-        "ただ今（ただいま）",
-        "半年（はんとし）",
-        "ひとことよろしいでしょうか"
+        "Bolehkah saya menyampaikan sesuatu?",
+        "Mengucapkan terima kasih",
+        "Pergi,datang (bentuk merendah いきます、きます)",
+        "Dengan hormat"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ひとことよろしいでしょうか berarti bolehkah saya menyampaikan sesuatu?."
+      "answer": 0,
+      "meaning": "Bolehkah saya menyampaikan sesuatu?",
+      "explanation": "ひとことよろしいでしょうか = Bolehkah saya menyampaikan sesuatu?"
     },
     {
       "id": 34,
-      "question": "「Bekerja sama」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[きょうりょくします]」（協力します） ?",
       "options": [
-        "放送します（ほうそうします）",
-        "賞金（しょうきん）",
-        "いただきます",
-        "協力します（きょうりょくします）"
+        "Menjadi kenyataan, terkabul",
+        "Bekerja sama",
+        "Makan,minum,menerima (bentuk merendah たべます、のみます、もらいます)",
+        "Dua tahun lagi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "協力します（きょうりょくします） berarti bekerja sama."
+      "answer": 1,
+      "meaning": "Bekerja sama",
+      "explanation": "きょうりょくします（協力します） = Bekerja sama"
     },
     {
       "id": 35,
-      "question": "「Setulusnya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[こころから]」（心から） ?",
       "options": [
-        "心から（こころから）",
-        "拝啓（はいけい）",
-        "生かします（いかします）",
-        "お城（おしろ）"
+        "Setulusnya",
+        "Pinggiran kota, luar kota",
+        "Saya (bentuk merendah わたし)",
+        "Ada (bentuk hormat あります)"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "心から（こころから） berarti setulusnya."
+      "meaning": "Setulusnya",
+      "explanation": "こころから（心から） = Setulusnya"
     },
     {
       "id": 36,
-      "question": "「Mengucapkan terima kasih」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[かんしゃします]」（感謝します） ?",
       "options": [
-        "拝見します（はいけんします）",
-        "放送します（ほうそうします）",
-        "感謝します（かんしゃします）",
-        "～でございます"
+        "Hormat saya",
+        "Mengucapkan terima kasih",
+        "Hadiah uang",
+        "Alam"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "感謝します（かんしゃします） berarti mengucapkan terima kasih."
+      "answer": 1,
+      "meaning": "Mengucapkan terima kasih",
+      "explanation": "かんしゃします（感謝します） = Mengucapkan terima kasih"
     },
     {
       "id": 37,
-      "question": "「Ucapan terima kasih」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[おれい]」（お礼） ?",
       "options": [
-        "参ります（まいります）",
-        "お礼（おれい）",
-        "自然（しぜん）",
-        "伺います（うかがいます）"
+        "Ucapan terima kasih",
+        "Hormat saya",
+        "Melihat(bentuk merendah みます)",
+        "Saya (bentuk merendah わたし)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "お礼（おれい） berarti ucapan terima kasih."
+      "answer": 0,
+      "meaning": "Ucapan terima kasih",
+      "explanation": "おれい（お礼） = Ucapan terima kasih"
     },
     {
       "id": 38,
-      "question": "「Dengan hormat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[はいけい]」（拝啓） ?",
       "options": [
-        "拝啓（はいけい）",
-        "ガイド",
-        "おります",
-        "申します（もうします）"
+        "Bertemu (bentuk merendah あいます)",
+        "Dengan hormat",
+        "Mengucapkan terima kasih",
+        "Setulusnya"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "拝啓（はいけい） berarti dengan hormat."
+      "answer": 1,
+      "meaning": "Dengan hormat",
+      "explanation": "はいけい（拝啓） = Dengan hormat"
     },
     {
       "id": 39,
-      "question": "「Indah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[うつくしい]」（美しい） ?",
       "options": [
-        "私（わたくし）",
-        "緊張します（きんちょうします）",
-        "美しい（うつくしい）",
-        "象（ぞう）"
+        "Indah",
+        "Pinggiran kota, luar kota",
+        "Melakukan (bentuk merendah します)",
+        "Album"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "美しい（うつくしい） berarti indah."
+      "answer": 0,
+      "meaning": "Indah",
+      "explanation": "うつくしい（美しい） = Indah"
     },
     {
       "id": 40,
-      "question": "「Apa kabar ?(bentuk hormat おげんきですか)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[おげんきでいらっしゃいますか]」 ?",
       "options": [
-        "申します（もうします）",
-        "おげんきでいらっしゃいますか",
-        "撮ります（とります）",
-        "自然（しぜん）"
+        "Merekam (video), membuat (video)",
+        "Terakhir",
+        "Jerapah",
+        "Apa kabar ?(bentuk hormat おげんきですか)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "おげんきでいらっしゃいますか berarti apa kabar ?(bentuk hormat おげんきですか)."
+      "answer": 3,
+      "meaning": "Apa kabar ?(bentuk hormat おげんきですか)",
+      "explanation": "おげんきでいらっしゃいますか = Apa kabar ?(bentuk hormat おげんきですか)"
     },
     {
       "id": 41,
-      "question": "「Merepotkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[めいわくをかけます]」（迷惑をかけます） ?",
       "options": [
-        "おげんきでいらっしゃいますか",
-        "お礼（おれい）",
-        "協力します（きょうりょくします）",
-        "迷惑をかけます（めいわくをかけます）"
+        "Kastil ,istana",
+        "Merepotkan",
+        "Jerapah",
+        "Masa"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "迷惑をかけます（めいわくをかけます） berarti merepotkan."
+      "answer": 1,
+      "meaning": "Merepotkan",
+      "explanation": "めいわくをかけます（迷惑をかけます） = Merepotkan"
     },
     {
       "id": 42,
-      "question": "「Memanfaatkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[いかします]」（生かします） ?",
       "options": [
-        "生かします（いかします）",
-        "最後に（さいごに）",
-        "美しい（うつくしい）",
-        "きりん"
+        "Dua bulan lagi",
+        "Ada(bentuk merendah います)",
+        "Mengetahui (bentuk merndah しります)",
+        "Memanfaatkan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "生かします（いかします） berarti memanfaatkan."
+      "answer": 3,
+      "meaning": "Memanfaatkan",
+      "explanation": "いかします（生かします） = Memanfaatkan"
     },
     {
       "id": 43,
-      "question": "「Kastil,istana」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[おしろ]」（お城） ?",
       "options": [
-        "生かします（いかします）",
-        "ひとことよろしいでしょうか",
-        "象（ぞう）",
-        "お城（おしろ）"
+        "Ucapan terima kasih",
+        "Kastil ,istana",
+        "Alam",
+        "Setulusnya"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "お城（おしろ） berarti kastil,istana."
+      "answer": 1,
+      "meaning": "Kastil ,istana",
+      "explanation": "おしろ（お城） = Kastil ,istana"
     },
     {
       "id": 44,
-      "question": "「Hormat saya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 50",
+      "question": "Apa arti 「[けいぐ]」（敬具） ?",
       "options": [
-        "敬具（けいぐ）",
-        "アルバム",
-        "申します（もうします）",
-        "放送します（ほうそうします）"
+        "Mengatakan (bentuk merendah いいます)",
+        "Hormat saya",
+        "Bolehkah saya menyampaikan sesuatu?",
+        "Pinggiran kota, luar kota"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "敬具（けいぐ） berarti hormat saya."
+      "answer": 1,
+      "meaning": "Hormat saya",
+      "explanation": "けいぐ（敬具） = Hormat saya"
     }
   ]
 }

@@ -1,1167 +1,1256 @@
 {
-  "title": "Bab 34 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 34 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 34",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 34 (PDF)",
+  "source": "みんなのにほんごのことば だい34か",
   "totalQuestions": 89,
   "questions": [
     {
       "id": 1,
-      "question": "「Menggosok (gigi)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[みがきます（を）]」（磨きます） ?",
       "options": [
-        "磨きます（みがきます）",
-        "～か",
-        "ソース",
-        "蒸す（むす）"
+        "Meletakkan di atas api",
+        "Menggosok (gigi)",
+        "Menumis",
+        "Daging ayam"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "磨きます（みがきます） berarti menggosok (gigi)."
+      "answer": 1,
+      "meaning": "Menggosok (gigi)",
+      "explanation": "みがきます（を）（磨きます） = Menggosok (gigi)"
     },
     {
       "id": 2,
-      "question": "「Merakit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[くみたてます]」（組み立てます） ?",
       "options": [
-        "かき混ぜる（かきまぜる）",
-        "組み立てます（くみたてます）",
-        "気がつきます（きがつきます）",
-        "なべ"
+        "Biru tua",
+        "Melipat,mematahkan",
+        "Saus tomat",
+        "Merakit"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "組み立てます（くみたてます） berarti merakit."
+      "answer": 3,
+      "meaning": "Merakit",
+      "explanation": "くみたてます（組み立てます） = Merakit"
     },
     {
       "id": 3,
-      "question": "「Melipat,mematahkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[おります]」（折ります） ?",
       "options": [
-        "線（せん）",
-        "でんしオープンレンジ",
-        "折ります（おります）",
-        "包丁（ほうちょう）"
+        "Mayones",
+        "Melipat,mematahkan",
+        "Mustard",
+        "Kipas ventilasi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "折ります（おります） berarti melipat,mematahkan."
+      "answer": 1,
+      "meaning": "Melipat,mematahkan",
+      "explanation": "おります（折ります） = Melipat,mematahkan"
     },
     {
       "id": 4,
-      "question": "「Menyadari」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[きがつきます（に）]」（気がつきます） ?",
       "options": [
-        "ひにかけます",
-        "気がつきます（きがつきます）",
-        "黒（くろ）",
-        "しゃもじ"
+        "Melipat,mematahkan",
+        "Sendok nasi",
+        "Menyadari",
+        "Pisau dapur"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "気がつきます（きがつきます） berarti menyadari."
+      "answer": 2,
+      "meaning": "Menyadari",
+      "explanation": "きがつきます（に）（気がつきます） = Menyadari"
     },
     {
       "id": 5,
-      "question": "「Membubuhi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[つけます]」 ?",
       "options": [
-        "赤（あか）",
-        "酢（す）",
-        "ケチャップ",
-        "つけます"
+        "Biru",
+        "Membubuhi",
+        "Menanak (nasi)",
+        "Menaruh"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "つけます berarti membubuhi."
+      "answer": 1,
+      "meaning": "Membubuhi",
+      "explanation": "つけます = Membubuhi"
     },
     {
       "id": 6,
-      "question": "「Ketemu,ditemukan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[みつかります（が）]」（見つかります） ?",
       "options": [
-        "缶切り（かんきり）",
-        "先に（さきに）",
-        "ざる",
-        "見つかります（みつかります）"
+        "Tanda panah",
+        "Memakai (aksesoris)",
+        "Ketemu,ditemukan",
+        "Tutup gelas,panci,dll"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "見つかります（みつかります） berarti ketemu,ditemukan."
+      "answer": 2,
+      "meaning": "Ketemu,ditemukan",
+      "explanation": "みつかります（が）（見つかります） = Ketemu,ditemukan"
     },
     {
       "id": 7,
-      "question": "「Memakai (aksesoris)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[します（を）]」 ?",
       "options": [
-        "どんぶり",
-        "からし",
-        "いためる",
-        "します"
+        "Tipis",
+        "Memakai (aksesoris)",
+        "Kipas ventilasi",
+        "Saus tomat"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "します berarti memakai (aksesoris)."
+      "answer": 1,
+      "meaning": "Memakai (aksesoris)",
+      "explanation": "します（を） = Memakai (aksesoris)"
     },
     {
       "id": 8,
-      "question": "「Bertanya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[しつもんします]」（質問します） ?",
       "options": [
-        "ひにかけます",
-        "茶色（ちゃいろ）",
-        "磨きます（みがきます）",
-        "質問します（しつもんします）"
+        "Menanak (nasi)",
+        "Bertanya",
+        "Perabot dapur",
+        "Sendok nasi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "質問します（しつもんします） berarti bertanya."
+      "answer": 1,
+      "meaning": "Bertanya",
+      "explanation": "しつもんします（質問します） = Bertanya"
     },
     {
       "id": 9,
-      "question": "「Tipis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ほそい]」（細い） ?",
       "options": [
-        "紺（こん）",
-        "細い（ほそい）",
-        "わさび",
-        "～個（～こ）"
+        "Tipis",
+        "Mangkok besar",
+        "Menumis",
+        "Lembaran/buku petunjuk"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "細い（ほそい） berarti tipis."
+      "answer": 0,
+      "meaning": "Tipis",
+      "explanation": "ほそい（細い） = Tipis"
     },
     {
       "id": 10,
-      "question": "「Tebal」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ふとい]」（太い） ?",
       "options": [
-        "炊く（たく）",
-        "先に（さきに）",
-        "太い（ふとい）",
-        "見つかります（みつかります）"
+        "Oven microwave",
+        "Tebal",
+        "Termos",
+        "Daging ayam"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "太い（ふとい） berarti tebal."
+      "answer": 1,
+      "meaning": "Tebal",
+      "explanation": "ふとい（太い） = Tebal"
     },
     {
       "id": 11,
-      "question": "「Tarian pada festifal bon」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ぼんおどり]」（盆踊り） ?",
       "options": [
-        "盆踊り（ぼんおどり）",
-        "載せます（のせます）",
-        "油（あぶら）",
-        "さっき"
+        "Tanda panah",
+        "Kain lap dapur",
+        "Saringan bambu",
+        "Tarian pada festifal bon"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "盆踊り（ぼんおどり） berarti tarian pada festifal bon."
+      "answer": 3,
+      "meaning": "Tarian pada festifal bon",
+      "explanation": "ぼんおどり（盆踊り） = Tarian pada festifal bon"
     },
     {
       "id": 12,
-      "question": "「Klup olahraga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[スポーツクラブ]」 ?",
       "options": [
-        "スポーツクラブ",
-        "しゃもじ",
-        "わさび",
-        "苦い（にがい）"
+        "Klup olahraga",
+        "Seperempat, satu per empat",
+        "Sabuk pengaman",
+        "Menyadari"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "スポーツクラブ berarti klup olahraga."
+      "meaning": "Klup olahraga",
+      "explanation": "スポーツクラブ = Klup olahraga"
     },
     {
       "id": 13,
-      "question": "「Perabot rumah tangga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[かぐ]」（家具） ?",
       "options": [
-        "材料（ざいりょう）",
-        "家具（かぐ）",
-        "載せます（のせます）",
-        "しょうが"
+        "Bumbu masak",
+        "Daging ayam",
+        "Tanda panah",
+        "Perabot rumah tangga"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "家具（かぐ） berarti perabot rumah tangga."
+      "answer": 3,
+      "meaning": "Perabot rumah tangga",
+      "explanation": "かぐ（家具） = Perabot rumah tangga"
     },
     {
       "id": 14,
-      "question": "「Tombol jari, tuts」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[キー]」 ?",
       "options": [
-        "煮る（にる）",
-        "包丁（ほうちょう）",
-        "説明書（せつめいしょ）",
-        "キー"
+        "Tombol jari, tuts",
+        "Klup olahraga",
+        "Gram",
+        "Saus"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "キー berarti tombol jari, tuts."
+      "answer": 0,
+      "meaning": "Tombol jari, tuts",
+      "explanation": "キー = Tombol jari, tuts"
     },
     {
       "id": 15,
-      "question": "「Sabuk pengaman」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[シートベルト]」 ?",
       "options": [
-        "シートベルト",
-        "よんぶんのいち",
-        "みそ",
-        "やかん"
+        "Cuka",
+        "Tipis",
+        "Cabe merah",
+        "Sabuk pengaman"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "シートベルト berarti sabuk pengaman."
+      "answer": 3,
+      "meaning": "Sabuk pengaman",
+      "explanation": "シートベルト = Sabuk pengaman"
     },
     {
       "id": 16,
-      "question": "「Lembaran/buku petunjuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[せつめいしょ]」（説明書） ?",
       "options": [
-        "フライパン",
-        "ふた",
-        "説明書（せつめいしょ）",
-        "煮る（にる）"
+        "Ini sudah benarkan ?",
+        "Lembaran/buku petunjuk",
+        "Jahe",
+        "Tadi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "説明書（せつめいしょ） berarti lembaran/buku petunjuk."
+      "answer": 1,
+      "meaning": "Lembaran/buku petunjuk",
+      "explanation": "せつめいしょ（説明書） = Lembaran/buku petunjuk"
     },
     {
       "id": 17,
-      "question": "「Gambar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ず]」（図） ?",
       "options": [
-        "刻む（きざむ）",
-        "図（ず）",
-        "ソース",
-        "茶色（ちゃいろ）"
+        "Merah",
+        "Garis",
+        "Gambar",
+        "Tadi"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "図（ず） berarti gambar."
+      "answer": 2,
+      "meaning": "Gambar",
+      "explanation": "ず（図） = Gambar"
     },
     {
       "id": 18,
-      "question": "「Garis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[せん]」（線） ?",
       "options": [
-        "黒（くろ）",
-        "線（せん）",
-        "どんぶり",
-        "説明書（せつめいしょ）"
+        "Tebal",
+        "Garis",
+        "Saus tomat",
+        "Memanggang, membakar"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "線（せん） berarti garis."
+      "meaning": "Garis",
+      "explanation": "せん（線） = Garis"
     },
     {
       "id": 19,
-      "question": "「Tanda panah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[やじるし]」（矢印） ?",
       "options": [
-        "組み立てます（くみたてます）",
-        "酢（す）",
-        "載せます（のせます）",
-        "矢印（やじるし）"
+        "Merah",
+        "Tanda panah",
+        "Mencincang",
+        "Menggosok (gigi)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "矢印（やじるし） berarti tanda panah."
+      "answer": 1,
+      "meaning": "Tanda panah",
+      "explanation": "やじるし（矢印） = Tanda panah"
     },
     {
       "id": 20,
-      "question": "「Hitam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[くろ]」（黒） ?",
       "options": [
-        "説明書（せつめいしょ）",
-        "どんぶり",
-        "黒（くろ）",
-        "いためる"
+        "Tebal",
+        "Tepung kari",
+        "Hitam",
+        "Merica"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "黒（くろ） berarti hitam."
+      "meaning": "Hitam",
+      "explanation": "くろ（黒） = Hitam"
     },
     {
       "id": 21,
-      "question": "「Putih」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[しろ]」（白） ?",
       "options": [
-        "よんぶんのいち",
-        "図（ず）",
-        "焼く（やく）",
-        "白（しろ）"
+        "Talenan",
+        "Putih",
+        "Menaruh",
+        "Bawang bombai"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "白（しろ） berarti putih."
+      "answer": 1,
+      "meaning": "Putih",
+      "explanation": "しろ（白） = Putih"
     },
     {
       "id": 22,
-      "question": "「Merah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[あか]」（赤） ?",
       "options": [
-        "赤（あか）",
-        "先に（さきに）",
-        "フライパン",
-        "カレー粉（カレーこ）"
+        "Daging ayam",
+        "Talenan",
+        "Merah",
+        "Putih"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "赤（あか） berarti merah."
+      "answer": 2,
+      "meaning": "Merah",
+      "explanation": "あか（赤） = Merah"
     },
     {
       "id": 23,
-      "question": "「Biru」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[あお]」（青） ?",
       "options": [
-        "炊飯器（すいはんき）",
-        "青（あお）",
-        "フライパン",
-        "図（ず）"
+        "Biru",
+        "Saringan bambu",
+        "Sendok nasi",
+        "Jahe"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "青（あお） berarti biru."
+      "answer": 0,
+      "meaning": "Biru",
+      "explanation": "あお（青） = Biru"
     },
     {
       "id": 24,
-      "question": "「Biru tua」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[こん]」（紺） ?",
       "options": [
-        "細い（ほそい）",
-        "つけます",
-        "紺（こん）",
-        "～グラム"
+        "Bertanya",
+        "Tadi",
+        "Merebus",
+        "Biru tua"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "紺（こん） berarti biru tua."
+      "answer": 3,
+      "meaning": "Biru tua",
+      "explanation": "こん（紺） = Biru tua"
     },
     {
       "id": 25,
-      "question": "「Kuning」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[きいろ]」（黄色） ?",
       "options": [
-        "でんしオープンレンジ",
-        "黄色（きいろ）",
-        "炊く（たく）",
-        "むく"
+        "Sendok nasi",
+        "Oven microwave",
+        "Kuning",
+        "Talenan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "黄色（きいろ） berarti kuning."
+      "answer": 2,
+      "meaning": "Kuning",
+      "explanation": "きいろ（黄色） = Kuning"
     },
     {
       "id": 26,
-      "question": "「Coklat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ちゃいろ]」（茶色） ?",
       "options": [
-        "矢印（やじるし）",
-        "さっき",
-        "つけます",
-        "茶色（ちゃいろ）"
+        "Kecap asin jepang",
+        "Tombol jari, tuts",
+        "Membuat teh jepang",
+        "Coklat"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "茶色（ちゃいろ） berarti coklat."
+      "meaning": "Coklat",
+      "explanation": "ちゃいろ（茶色） = Coklat"
     },
     {
       "id": 27,
-      "question": "「Kecap asin jepang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[しょうゆ]」 ?",
       "options": [
-        "家具（かぐ）",
-        "しょうゆ",
-        "茶色（ちゃいろ）",
-        "赤（あか）"
+        "Saringan bambu",
+        "Nasi yang atasanya daging ayam dan telur",
+        "Kecap asin jepang",
+        "Mengukus"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "しょうゆ berarti kecap asin jepang."
+      "answer": 2,
+      "meaning": "Kecap asin jepang",
+      "explanation": "しょうゆ = Kecap asin jepang"
     },
     {
       "id": 28,
-      "question": "「Saus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ソース]」 ?",
       "options": [
-        "包丁（ほうちょう）",
-        "ソース",
-        "黄色（きいろ）",
-        "ふきん"
+        "Mengupas",
+        "Ceret, teko",
+        "Bumbu masak",
+        "Saus"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ソース berarti saus."
+      "answer": 3,
+      "meaning": "Saus",
+      "explanation": "ソース = Saus"
     },
     {
       "id": 29,
-      "question": "「Atau」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[～か～]」 ?",
       "options": [
-        "蒸す（むす）",
-        "質問します（しつもんします）",
-        "まな板（まないた）",
-        "～か"
+        "Atau",
+        "Bawang bombai",
+        "Api",
+        "Menyadari"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "～か berarti atau."
+      "answer": 0,
+      "meaning": "Atau",
+      "explanation": "～か～ = Atau"
     },
     {
       "id": 30,
-      "question": "「Tadi malam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ゆうべ]」（昨夜） ?",
       "options": [
-        "昨夜（ゆうべ）",
-        "流し台（ながしだい）",
-        "～個（～こ）",
-        "ソース"
+        "Tombol jari, tuts",
+        "Kain lap dapur",
+        "Saringan bambu",
+        "Tadi malam"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "昨夜（ゆうべ） berarti tadi malam."
+      "answer": 3,
+      "meaning": "Tadi malam",
+      "explanation": "ゆうべ（昨夜） = Tadi malam"
     },
     {
       "id": 31,
-      "question": "「Tadi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[さっき]」 ?",
       "options": [
-        "見つかります（みつかります）",
-        "これでいいですか",
-        "酢（す）",
-        "さっき"
+        "Nasi yang atasanya daging ayam dan telur",
+        "Merah",
+        "Atau",
+        "Tadi"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "さっき berarti tadi."
+      "meaning": "Tadi",
+      "explanation": "さっき = Tadi"
     },
     {
       "id": 32,
-      "question": "「Upacara minum teh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[さどう]」（茶道） ?",
       "options": [
-        "茶道（さどう）",
-        "これでいいですか",
-        "太い（ふとい）",
-        "説明書（せつめいしょ）"
+        "Rice cooker",
+        "Upacara minum teh",
+        "Memanggang, membakar",
+        "Gambar"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "茶道（さどう） berarti upacara minum teh."
+      "answer": 1,
+      "meaning": "Upacara minum teh",
+      "explanation": "さどう（茶道） = Upacara minum teh"
     },
     {
       "id": 33,
-      "question": "「Membuat teh jepang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[おちゃをたてます]」（お茶をたてます） ?",
       "options": [
-        "いためる",
-        "よんぶんのいち",
-        "家具（かぐ）",
-        "お茶をたてます（おちゃをたてます）"
+        "Membuat teh jepang",
+        "Tebal",
+        "Merebus",
+        "Termos"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "お茶をたてます（おちゃをたてます） berarti membuat teh jepang."
+      "answer": 0,
+      "meaning": "Membuat teh jepang",
+      "explanation": "おちゃをたてます（お茶をたてます） = Membuat teh jepang"
     },
     {
       "id": 34,
-      "question": "「Terlebih dahulu, duluan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[さきに]」（先に） ?",
       "options": [
-        "かき混ぜる（かきまぜる）",
-        "先に（さきに）",
-        "油（あぶら）",
-        "～個（～こ）"
+        "Atau",
+        "Terlebih dahulu, duluan",
+        "Cuka",
+        "Bumbu masak"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "先に（さきに） berarti terlebih dahulu, duluan."
+      "meaning": "Terlebih dahulu, duluan",
+      "explanation": "さきに（先に） = Terlebih dahulu, duluan"
     },
     {
       "id": 35,
-      "question": "「Menaruh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[のせます]」（載せます） ?",
       "options": [
-        "こしょう",
-        "ポット",
-        "載せます（のせます）",
-        "フライパン"
+        "Kuning",
+        "Menggoreng",
+        "Bak untuk cuci piring",
+        "Menaruh"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "載せます（のせます） berarti menaruh."
+      "answer": 3,
+      "meaning": "Menaruh",
+      "explanation": "のせます（載せます） = Menaruh"
     },
     {
       "id": 36,
-      "question": "「Ini sudah benarkan ?」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[これでいいですか]」 ?",
       "options": [
-        "太い（ふとい）",
-        "なべ",
-        "これでいいですか",
-        "先に（さきに）"
+        "Talenan",
+        "Ini sudah benarkan ?",
+        "Mengukus",
+        "Garis"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "これでいいですか berarti ini sudah benarkan ?."
+      "answer": 1,
+      "meaning": "Ini sudah benarkan ?",
+      "explanation": "これでいいですか = Ini sudah benarkan ?"
     },
     {
       "id": 37,
-      "question": "「Pahit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[にがい]」（苦い） ?",
       "options": [
-        "さっき",
-        "見つかります（みつかります）",
-        "苦い（にがい）",
-        "磨きます（みがきます）"
+        "Kuning",
+        "Bak untuk cuci piring",
+        "Coklat",
+        "Pahit"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "苦い（にがい） berarti pahit."
+      "answer": 3,
+      "meaning": "Pahit",
+      "explanation": "にがい（苦い） = Pahit"
     },
     {
       "id": 38,
-      "question": "「Nasi yang atasanya daging ayam dan telur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[おやこどんぶり]」（親子どんぶり） ?",
       "options": [
-        "ポット",
-        "しょうゆ",
-        "焼く（やく）",
-        "親子どんぶり（おやこどんぶり）"
+        "Pembuka kaleng",
+        "Mengaduk",
+        "Menyadari",
+        "Nasi yang atasanya daging ayam dan telur"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "親子どんぶり（おやこどんぶり） berarti nasi yang atasanya daging ayam dan telur."
+      "meaning": "Nasi yang atasanya daging ayam dan telur",
+      "explanation": "おやこどんぶり（親子どんぶり） = Nasi yang atasanya daging ayam dan telur"
     },
     {
       "id": 39,
-      "question": "「Bahan,material」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ざいりょう]」（材料） ?",
       "options": [
-        "こしょう",
-        "フライパン",
-        "～グラム",
-        "材料（ざいりょう）"
+        "Api",
+        "Atau",
+        "Bawang bombai",
+        "Bahan,material"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "材料（ざいりょう） berarti bahan,material."
+      "meaning": "Bahan,material",
+      "explanation": "ざいりょう（材料） = Bahan,material"
     },
     {
       "id": 40,
-      "question": "「Bagian, jatah (untuk kwantitas)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[～ぶん]」（～分） ?",
       "options": [
-        "見つかります（みつかります）",
-        "～分（～ぶん）",
-        "折ります（おります）",
-        "気がつきます（きがつきます）"
+        "Coklat",
+        "Mengukus",
+        "Bagian, jatah (untuk kwantitas)",
+        "Menumis"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～分（～ぶん） berarti bagian, jatah (untuk kwantitas)."
+      "answer": 2,
+      "meaning": "Bagian, jatah (untuk kwantitas)",
+      "explanation": "～ぶん（～分） = Bagian, jatah (untuk kwantitas)"
     },
     {
       "id": 41,
-      "question": "「Daging ayam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[とりにく]」（鶏肉） ?",
       "options": [
-        "よんぶんのいち",
-        "調味料（ちょうみりょう）",
-        "鶏肉（とりにく）",
-        "ポット"
+        "Daging ayam",
+        "Merica",
+        "Bawang bombai",
+        "Gram"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "鶏肉（とりにく） berarti daging ayam."
+      "answer": 0,
+      "meaning": "Daging ayam",
+      "explanation": "とりにく（鶏肉） = Daging ayam"
     },
     {
       "id": 42,
-      "question": "「Gram」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[～グラム]」 ?",
       "options": [
-        "磨きます（みがきます）",
-        "～グラム",
-        "白（しろ）",
-        "調味料（ちょうみりょう）"
+        "Kuning",
+        "Klup olahraga",
+        "Gram",
+        "Coklat"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～グラム berarti gram."
+      "answer": 2,
+      "meaning": "Gram",
+      "explanation": "～グラム = Gram"
     },
     {
       "id": 43,
-      "question": "「～Buah (benda yang kecil)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[～こ]」（～個） ?",
       "options": [
-        "まな板（まないた）",
-        "マヨネーズ",
-        "～個（～こ）",
-        "白（しろ）"
+        "Pisau dapur",
+        "Saringan bambu",
+        "～Buah (benda yang kecil)",
+        "Merica"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "～個（～こ） berarti ～buah (benda yang kecil)."
+      "meaning": "～Buah (benda yang kecil)",
+      "explanation": "～こ（～個） = ～Buah (benda yang kecil)"
     },
     {
       "id": 44,
-      "question": "「Bawang bombai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[たまねぎ]」 ?",
       "options": [
-        "調味料（ちょうみりょう）",
-        "たまねぎ",
-        "ひにかけます",
-        "いためる"
+        "Bawang bombai",
+        "Melipat,mematahkan",
+        "Bertanya",
+        "Tanda panah"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "たまねぎ berarti bawang bombai."
+      "answer": 0,
+      "meaning": "Bawang bombai",
+      "explanation": "たまねぎ = Bawang bombai"
     },
     {
       "id": 45,
-      "question": "「Seperempat, satu per empat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[よんぶんのいち]」 ?",
       "options": [
-        "しょうゆ",
-        "ガス台（ガスだい）",
-        "先に（さきに）",
-        "よんぶんのいち"
+        "Bagian, jatah (untuk kwantitas)",
+        "Seperempat, satu per empat",
+        "Mengaduk",
+        "Atau"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "よんぶんのいち berarti seperempat, satu per empat."
+      "answer": 1,
+      "meaning": "Seperempat, satu per empat",
+      "explanation": "よんぶんのいち = Seperempat, satu per empat"
     },
     {
       "id": 46,
-      "question": "「Bumbu masak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ちょうみりょう]」（調味料） ?",
       "options": [
-        "調味料（ちょうみりょう）",
-        "カレー粉（カレーこ）",
-        "ざる",
-        "親子どんぶり（おやこどんぶり）"
+        "Wasabi",
+        "Bumbu masak",
+        "Termos",
+        "Daging ayam"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "調味料（ちょうみりょう） berarti bumbu masak."
+      "answer": 1,
+      "meaning": "Bumbu masak",
+      "explanation": "ちょうみりょう（調味料） = Bumbu masak"
     },
     {
       "id": 47,
-      "question": "「Panci」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[なべ]」 ?",
       "options": [
-        "なべ",
-        "よんぶんのいち",
-        "昨夜（ゆうべ）",
-        "～か"
+        "Sabuk pengaman",
+        "Tombol jari, tuts",
+        "Meletakkan di atas api",
+        "Panci"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "なべ berarti panci."
+      "answer": 3,
+      "meaning": "Panci",
+      "explanation": "なべ = Panci"
     },
     {
       "id": 48,
-      "question": "「Api」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ひ]」（火） ?",
       "options": [
-        "火（ひ）",
-        "青（あお）",
-        "折ります（おります）",
-        "キー"
+        "Bagian, jatah (untuk kwantitas)",
+        "Mencincang",
+        "Api",
+        "Gambar"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "火（ひ） berarti api."
+      "answer": 2,
+      "meaning": "Api",
+      "explanation": "ひ（火） = Api"
     },
     {
       "id": 49,
-      "question": "「Meletakkan di atas api」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ひにかけます]」 ?",
       "options": [
-        "包丁（ほうちょう）",
-        "ひにかけます",
-        "まな板（まないた）",
-        "焼く（やく）"
+        "Termos",
+        "Kompor gas",
+        "Meletakkan di atas api",
+        "Perabot dapur"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ひにかけます berarti meletakkan di atas api."
+      "answer": 2,
+      "meaning": "Meletakkan di atas api",
+      "explanation": "ひにかけます = Meletakkan di atas api"
     },
     {
       "id": 50,
-      "question": "「Mangkok besar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[どんぶり]」 ?",
       "options": [
-        "換気扇（かんきせん）",
-        "どんぶり",
-        "蒸す（むす）",
-        "かき混ぜる（かきまぜる）"
+        "Mangkok besar",
+        "Merakit",
+        "Tadi malam",
+        "Tutup gelas,panci,dll"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "どんぶり berarti mangkok besar."
+      "answer": 0,
+      "meaning": "Mangkok besar",
+      "explanation": "どんぶり = Mangkok besar"
     },
     {
       "id": 51,
-      "question": "「Merebus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[にる]」（煮る） ?",
       "options": [
-        "煮る（にる）",
-        "からし",
-        "家具（かぐ）",
-        "炊飯器（すいはんき）"
+        "Pisau dapur",
+        "Merebus",
+        "Ketemu,ditemukan",
+        "Membubuhi"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "煮る（にる） berarti merebus."
+      "answer": 1,
+      "meaning": "Merebus",
+      "explanation": "にる（煮る） = Merebus"
     },
     {
       "id": 52,
-      "question": "「Memanggang, membakar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[やく]」（焼く） ?",
       "options": [
-        "焼く（やく）",
-        "かき混ぜる（かきまぜる）",
-        "油（あぶら）",
-        "茶道（さどう）"
+        "Menggoreng",
+        "Seperempat, satu per empat",
+        "Membuat teh jepang",
+        "Memanggang, membakar"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "焼く（やく） berarti memanggang, membakar."
+      "answer": 3,
+      "meaning": "Memanggang, membakar",
+      "explanation": "やく（焼く） = Memanggang, membakar"
     },
     {
       "id": 53,
-      "question": "「Menggoreng」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[あげる]」（揚げる） ?",
       "options": [
-        "太い（ふとい）",
-        "しょうゆ",
-        "赤（あか）",
-        "揚げる（あげる）"
+        "Sendok nasi",
+        "Menggoreng",
+        "Cabe merah",
+        "～Buah (benda yang kecil)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "揚げる（あげる） berarti menggoreng."
+      "answer": 1,
+      "meaning": "Menggoreng",
+      "explanation": "あげる（揚げる） = Menggoreng"
     },
     {
       "id": 54,
-      "question": "「Menumis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[いためる]」 ?",
       "options": [
-        "線（せん）",
-        "いためる",
-        "ゆでる",
-        "ふきん"
+        "Menumis",
+        "Kompor gas",
+        "Memanggang, membakar",
+        "Melipat,mematahkan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "いためる berarti menumis."
+      "answer": 0,
+      "meaning": "Menumis",
+      "explanation": "いためる = Menumis"
     },
     {
       "id": 55,
-      "question": "「Merebus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ゆでる]」 ?",
       "options": [
-        "矢印（やじるし）",
-        "ゆでる",
-        "いためる",
-        "します"
+        "Saringan bambu",
+        "Saus tomat",
+        "Merica",
+        "Merebus"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ゆでる berarti merebus."
+      "answer": 3,
+      "meaning": "Merebus",
+      "explanation": "ゆでる = Merebus"
     },
     {
       "id": 56,
-      "question": "「Mengukus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[むす]」（蒸す） ?",
       "options": [
-        "炊く（たく）",
-        "換気扇（かんきせん）",
-        "蒸す（むす）",
-        "ひにかけます"
+        "Mengukus",
+        "Mustard",
+        "Coklat",
+        "Cuka"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "蒸す（むす） berarti mengukus."
+      "answer": 0,
+      "meaning": "Mengukus",
+      "explanation": "むす（蒸す） = Mengukus"
     },
     {
       "id": 57,
-      "question": "「Menanak (nasi)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[たく]」（炊く） ?",
       "options": [
-        "ケチャップ",
-        "炊く（たく）",
-        "たまねぎ",
-        "説明書（せつめいしょ）"
+        "Ini sudah benarkan ?",
+        "Biru",
+        "Pahit",
+        "Menanak (nasi)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "炊く（たく） berarti menanak (nasi)."
+      "answer": 3,
+      "meaning": "Menanak (nasi)",
+      "explanation": "たく（炊く） = Menanak (nasi)"
     },
     {
       "id": 58,
-      "question": "「Mengupas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[むく]」 ?",
       "options": [
-        "ガス台（ガスだい）",
-        "盆踊り（ぼんおどり）",
-        "むく",
-        "揚げる（あげる）"
+        "Kompor gas",
+        "Wajan",
+        "Mengupas",
+        "Cuka"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "むく berarti mengupas."
+      "meaning": "Mengupas",
+      "explanation": "むく = Mengupas"
     },
     {
       "id": 59,
-      "question": "「Mencincang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[きざむ]」（刻む） ?",
       "options": [
-        "缶切り（かんきり）",
-        "ひにかけます",
-        "刻む（きざむ）",
-        "茶道（さどう）"
+        "Mencincang",
+        "Tutup gelas,panci,dll",
+        "Hitam",
+        "Mayones"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "刻む（きざむ） berarti mencincang."
+      "answer": 0,
+      "meaning": "Mencincang",
+      "explanation": "きざむ（刻む） = Mencincang"
     },
     {
       "id": 60,
-      "question": "「Mengaduk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[かきまぜる]」（かき混ぜる） ?",
       "options": [
-        "栓抜き（せんぬき）",
-        "かき混ぜる（かきまぜる）",
-        "流し台（ながしだい）",
-        "マヨネーズ"
+        "Mengaduk",
+        "Atau",
+        "Tipis",
+        "Bak untuk cuci piring"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "かき混ぜる（かきまぜる） berarti mengaduk."
+      "answer": 0,
+      "meaning": "Mengaduk",
+      "explanation": "かきまぜる（かき混ぜる） = Mengaduk"
     },
     {
       "id": 61,
-      "question": "「Cuka」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[す]」（酢） ?",
       "options": [
-        "しゃもじ",
-        "酢（す）",
-        "いためる",
-        "磨きます（みがきます）"
+        "Klup olahraga",
+        "Saringan bambu",
+        "Pahit",
+        "Cuka"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "酢（す） berarti cuka."
+      "answer": 3,
+      "meaning": "Cuka",
+      "explanation": "す（酢） = Cuka"
     },
     {
       "id": 62,
-      "question": "「Miso (tauco jepang)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[みそ]」 ?",
       "options": [
-        "～グラム",
-        "蒸す（むす）",
-        "青（あお）",
-        "みそ"
+        "Membuat teh jepang",
+        "～Buah (benda yang kecil)",
+        "Oven microwave",
+        "Miso (tauco jepang)"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "みそ berarti miso (tauco jepang)."
+      "meaning": "Miso (tauco jepang)",
+      "explanation": "みそ = Miso (tauco jepang)"
     },
     {
       "id": 63,
-      "question": "「Minyak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[あぶら]」（油） ?",
       "options": [
-        "組み立てます（くみたてます）",
-        "油（あぶら）",
-        "煮る（にる）",
-        "見つかります（みつかります）"
+        "Kain lap dapur",
+        "Kuning",
+        "Minyak",
+        "Gram"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "油（あぶら） berarti minyak."
+      "answer": 2,
+      "meaning": "Minyak",
+      "explanation": "あぶら（油） = Minyak"
     },
     {
       "id": 64,
-      "question": "「Mayones」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[マヨネーズ]」 ?",
       "options": [
-        "まな板（まないた）",
-        "ふきん",
-        "マヨネーズ",
-        "台所用品（だいどころようひん）"
+        "Mayones",
+        "Mangkok besar",
+        "Termos",
+        "Putih"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "マヨネーズ berarti mayones."
+      "answer": 0,
+      "meaning": "Mayones",
+      "explanation": "マヨネーズ = Mayones"
     },
     {
       "id": 65,
-      "question": "「Saus tomat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ケチャップ]」 ?",
       "options": [
-        "しょうが",
-        "なべ",
-        "ケチャップ",
-        "材料（ざいりょう）"
+        "Tadi",
+        "Saus tomat",
+        "Merica",
+        "Merebus"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ケチャップ berarti saus tomat."
+      "answer": 1,
+      "meaning": "Saus tomat",
+      "explanation": "ケチャップ = Saus tomat"
     },
     {
       "id": 66,
-      "question": "「Mustard」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[からし（マスタード）]」 ?",
       "options": [
-        "矢印（やじるし）",
-        "からし",
-        "なべ",
-        "～グラム"
+        "Kipas ventilasi",
+        "Mustard",
+        "Cabe merah",
+        "Bagian, jatah (untuk kwantitas)"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "からし berarti mustard."
+      "meaning": "Mustard",
+      "explanation": "からし（マスタード） = Mustard"
     },
     {
       "id": 67,
-      "question": "「Merica」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[こしょう]」 ?",
       "options": [
-        "カレー粉（カレーこ）",
-        "スポーツクラブ",
-        "こしょう",
-        "とうがらし"
+        "Bertanya",
+        "Merica",
+        "Tanda panah",
+        "Menggosok (gigi)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "こしょう berarti merica."
+      "answer": 1,
+      "meaning": "Merica",
+      "explanation": "こしょう = Merica"
     },
     {
       "id": 68,
-      "question": "「Cabe merah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[とうがらし]」 ?",
       "options": [
-        "磨きます（みがきます）",
-        "とうがらし",
-        "ガス台（ガスだい）",
-        "スポーツクラブ"
+        "Cabe merah",
+        "Merica",
+        "Tebal",
+        "Termos"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "とうがらし berarti cabe merah."
+      "answer": 0,
+      "meaning": "Cabe merah",
+      "explanation": "とうがらし = Cabe merah"
     },
     {
       "id": 69,
-      "question": "「Wasabi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[わさび]」 ?",
       "options": [
-        "マヨネーズ",
-        "わさび",
-        "しゃもじ",
-        "みそ"
+        "Atau",
+        "Kipas ventilasi",
+        "Wasabi",
+        "Tadi"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "わさび berarti wasabi."
+      "answer": 2,
+      "meaning": "Wasabi",
+      "explanation": "わさび = Wasabi"
     },
     {
       "id": 70,
-      "question": "「Jahe」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[しょうが]」 ?",
       "options": [
-        "気がつきます（きがつきます）",
-        "煮る（にる）",
-        "しょうが",
-        "黒（くろ）"
+        "Mangkok besar",
+        "Jahe",
+        "Talenan",
+        "Mayones"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "しょうが berarti jahe."
+      "answer": 1,
+      "meaning": "Jahe",
+      "explanation": "しょうが = Jahe"
     },
     {
       "id": 71,
-      "question": "「Tepung kari」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[カレーこ]」（カレー粉） ?",
       "options": [
-        "ポット",
-        "刻む（きざむ）",
-        "ひにかけます",
-        "カレー粉（カレーこ）"
+        "Talenan",
+        "Tepung kari",
+        "Cuka",
+        "Melipat,mematahkan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "カレー粉（カレーこ） berarti tepung kari."
+      "answer": 1,
+      "meaning": "Tepung kari",
+      "explanation": "カレーこ（カレー粉） = Tepung kari"
     },
     {
       "id": 72,
-      "question": "「Perabot dapur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[だいどころようひん]」（台所用品） ?",
       "options": [
-        "細い（ほそい）",
-        "炊飯器（すいはんき）",
-        "たまねぎ",
-        "台所用品（だいどころようひん）"
+        "Pahit",
+        "Minyak",
+        "Daging ayam",
+        "Perabot dapur"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "台所用品（だいどころようひん） berarti perabot dapur."
+      "meaning": "Perabot dapur",
+      "explanation": "だいどころようひん（台所用品） = Perabot dapur"
     },
     {
       "id": 73,
-      "question": "「Ceret, teko」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[やかん]」 ?",
       "options": [
-        "これでいいですか",
-        "線（せん）",
-        "とうがらし",
-        "やかん"
+        "Ceret, teko",
+        "Mengaduk",
+        "Hitam",
+        "Memakai (aksesoris)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "やかん berarti ceret, teko."
+      "answer": 0,
+      "meaning": "Ceret, teko",
+      "explanation": "やかん = Ceret, teko"
     },
     {
       "id": 74,
-      "question": "「Tutup gelas,panci,dll」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ふた]」 ?",
       "options": [
-        "なべ",
-        "ふた",
-        "～分（～ぶん）",
-        "火（ひ）"
+        "Oven microwave",
+        "Tutup gelas,panci,dll",
+        "Membuat teh jepang",
+        "Sendok sayur"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "ふた berarti tutup gelas,panci,dll."
+      "meaning": "Tutup gelas,panci,dll",
+      "explanation": "ふた = Tutup gelas,panci,dll"
     },
     {
       "id": 75,
-      "question": "「Sendok sayur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[おたま]」 ?",
       "options": [
-        "しゃもじ",
-        "紺（こん）",
-        "おたま",
-        "細い（ほそい）"
+        "Bak untuk cuci piring",
+        "Sendok sayur",
+        "Merebus",
+        "Menggoreng"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "おたま berarti sendok sayur."
+      "answer": 1,
+      "meaning": "Sendok sayur",
+      "explanation": "おたま = Sendok sayur"
     },
     {
       "id": 76,
-      "question": "「Talenan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[まないた]」（まな板） ?",
       "options": [
-        "ひにかけます",
-        "苦い（にがい）",
-        "まな板（まないた）",
-        "鶏肉（とりにく）"
+        "Talenan",
+        "Lembaran/buku petunjuk",
+        "Bumbu masak",
+        "Sabuk pengaman"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "まな板（まないた） berarti talenan."
+      "answer": 0,
+      "meaning": "Talenan",
+      "explanation": "まないた（まな板） = Talenan"
     },
     {
       "id": 77,
-      "question": "「Pisau dapur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ほうちょう]」（包丁） ?",
       "options": [
-        "ふきん",
-        "包丁（ほうちょう）",
-        "見つかります（みつかります）",
-        "載せます（のせます）"
+        "Pisau dapur",
+        "Panci",
+        "Minyak",
+        "Termos"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "包丁（ほうちょう） berarti pisau dapur."
+      "answer": 0,
+      "meaning": "Pisau dapur",
+      "explanation": "ほうちょう（包丁） = Pisau dapur"
     },
     {
       "id": 78,
-      "question": "「Kain lap dapur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ふきん]」 ?",
       "options": [
-        "見つかります（みつかります）",
-        "いためる",
-        "線（せん）",
-        "ふきん"
+        "Tebal",
+        "Biru",
+        "Kain lap dapur",
+        "Rice cooker"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ふきん berarti kain lap dapur."
+      "answer": 2,
+      "meaning": "Kain lap dapur",
+      "explanation": "ふきん = Kain lap dapur"
     },
     {
       "id": 79,
-      "question": "「Wajan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[フライパン]」 ?",
       "options": [
-        "質問します（しつもんします）",
-        "蒸す（むす）",
-        "煮る（にる）",
-        "フライパン"
+        "Seperempat, satu per empat",
+        "Bertanya",
+        "Wajan",
+        "Menyadari"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "フライパン berarti wajan."
+      "answer": 2,
+      "meaning": "Wajan",
+      "explanation": "フライパン = Wajan"
     },
     {
       "id": 80,
-      "question": "「Oven microwave」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[でんしオープンレンジ]」 ?",
       "options": [
-        "家具（かぐ）",
-        "でんしオープンレンジ",
-        "します",
-        "苦い（にがい）"
+        "Api",
+        "Oven microwave",
+        "Mencincang",
+        "Mangkok besar"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "でんしオープンレンジ berarti oven microwave."
+      "meaning": "Oven microwave",
+      "explanation": "でんしオープンレンジ = Oven microwave"
     },
     {
       "id": 81,
-      "question": "「Rice cooker」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[すいはんき]」（炊飯器） ?",
       "options": [
-        "炊飯器（すいはんき）",
-        "ふた",
-        "茶色（ちゃいろ）",
-        "蒸す（むす）"
+        "Wasabi",
+        "Merebus",
+        "Rice cooker",
+        "Kompor gas"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "炊飯器（すいはんき） berarti rice cooker."
+      "answer": 2,
+      "meaning": "Rice cooker",
+      "explanation": "すいはんき（炊飯器） = Rice cooker"
     },
     {
       "id": 82,
-      "question": "「Sendok nasi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[しゃもじ]」 ?",
       "options": [
-        "いためる",
-        "先に（さきに）",
-        "スポーツクラブ",
-        "しゃもじ"
+        "Cabe merah",
+        "Kecap asin jepang",
+        "Sendok nasi",
+        "Daging ayam"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "しゃもじ berarti sendok nasi."
+      "answer": 2,
+      "meaning": "Sendok nasi",
+      "explanation": "しゃもじ = Sendok nasi"
     },
     {
       "id": 83,
-      "question": "「Pembuka kaleng」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[かんきり]」（缶切り） ?",
       "options": [
-        "缶切り（かんきり）",
-        "とうがらし",
-        "カレー粉（カレーこ）",
-        "気がつきます（きがつきます）"
+        "Pisau dapur",
+        "Merebus",
+        "Pembuka kaleng",
+        "Lembaran/buku petunjuk"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "缶切り（かんきり） berarti pembuka kaleng."
+      "answer": 2,
+      "meaning": "Pembuka kaleng",
+      "explanation": "かんきり（缶切り） = Pembuka kaleng"
     },
     {
       "id": 84,
-      "question": "「Pembuka botol」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[せんぬき]」（栓抜き） ?",
       "options": [
-        "材料（ざいりょう）",
-        "盆踊り（ぼんおどり）",
-        "栓抜き（せんぬき）",
-        "まな板（まないた）"
+        "Rice cooker",
+        "Pembuka botol",
+        "Merebus",
+        "Merakit"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "栓抜き（せんぬき） berarti pembuka botol."
+      "answer": 1,
+      "meaning": "Pembuka botol",
+      "explanation": "せんぬき（栓抜き） = Pembuka botol"
     },
     {
       "id": 85,
-      "question": "「Saringan bambu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ざる]」 ?",
       "options": [
-        "ざる",
-        "鶏肉（とりにく）",
-        "昨夜（ゆうべ）",
-        "組み立てます（くみたてます）"
+        "Saringan bambu",
+        "Jahe",
+        "Sendok sayur",
+        "Tarian pada festifal bon"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "ざる berarti saringan bambu."
+      "meaning": "Saringan bambu",
+      "explanation": "ざる = Saringan bambu"
     },
     {
       "id": 86,
-      "question": "「Termos」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ポット]」 ?",
       "options": [
-        "栓抜き（せんぬき）",
-        "ポット",
-        "図（ず）",
-        "家具（かぐ）"
+        "Merebus",
+        "Cuka",
+        "Saringan bambu",
+        "Termos"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ポット berarti termos."
+      "answer": 3,
+      "meaning": "Termos",
+      "explanation": "ポット = Termos"
     },
     {
       "id": 87,
-      "question": "「Kompor gas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ガスだい]」（ガス台） ?",
       "options": [
-        "線（せん）",
-        "ガス台（ガスだい）",
-        "～分（～ぶん）",
-        "茶色（ちゃいろ）"
+        "Merakit",
+        "Menyadari",
+        "Kompor gas",
+        "Coklat"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ガス台（ガスだい） berarti kompor gas."
+      "answer": 2,
+      "meaning": "Kompor gas",
+      "explanation": "ガスだい（ガス台） = Kompor gas"
     },
     {
       "id": 88,
-      "question": "「Bak untuk cuci piring」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[ながしだい]」（流し台） ?",
       "options": [
-        "流し台（ながしだい）",
-        "ふきん",
-        "まな板（まないた）",
-        "矢印（やじるし）"
+        "Mengaduk",
+        "Bak untuk cuci piring",
+        "～Buah (benda yang kecil)",
+        "Kipas ventilasi"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "流し台（ながしだい） berarti bak untuk cuci piring."
+      "answer": 1,
+      "meaning": "Bak untuk cuci piring",
+      "explanation": "ながしだい（流し台） = Bak untuk cuci piring"
     },
     {
       "id": 89,
-      "question": "「Kipas ventilasi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 34",
+      "question": "Apa arti 「[かんきせん]」（換気扇） ?",
       "options": [
-        "でんしオープンレンジ",
-        "フライパン",
-        "換気扇（かんきせん）",
-        "むく"
+        "Ketemu,ditemukan",
+        "Kipas ventilasi",
+        "Kecap asin jepang",
+        "Tadi malam"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "換気扇（かんきせん） berarti kipas ventilasi."
+      "answer": 1,
+      "meaning": "Kipas ventilasi",
+      "explanation": "かんきせん（換気扇） = Kipas ventilasi"
     }
   ]
 }

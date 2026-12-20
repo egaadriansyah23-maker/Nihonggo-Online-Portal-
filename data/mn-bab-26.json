@@ -1,842 +1,906 @@
 {
-  "title": "Bab 26 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 26 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 26",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 26 (PDF)",
+  "source": "みんなのにほんごのことば だい26か",
   "totalQuestions": 64,
   "questions": [
     {
       "id": 1,
-      "question": "「Melihat, memeriksa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[みます]」（見ます。診ます） ?",
       "options": [
-        "ごみ",
-        "ガス",
-        "見ます（みます）",
-        "参加します（さんかします）"
+        "Tidak enak badan",
+        "Melihat , memeriksa",
+        "Kaleng bekas",
+        "Barang-barang elektronik rumah tangga"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "見ます（みます） berarti melihat, memeriksa."
+      "answer": 1,
+      "meaning": "Melihat , memeriksa",
+      "explanation": "みます（見ます。診ます） = Melihat , memeriksa"
     },
     {
       "id": 2,
-      "question": "「Mencari」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[さがします]」（探します） ?",
       "options": [
-        "古新聞（ふるしんぶん）",
-        "ごみ",
-        "探します（さがします）",
-        "可燃ごみ（かねんごみ）"
+        "Pesta olahraga, pertandingan olahraga",
+        "Terlambat",
+        "Kapanpun",
+        "Mencari"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "探します（さがします） berarti mencari."
+      "answer": 3,
+      "meaning": "Mencari",
+      "explanation": "さがします（探します） = Mencari"
     },
     {
       "id": 3,
-      "question": "「Terlambat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[おくれます（じかんに）]」（遅れます） ?",
       "options": [
-        "缶（かん）",
-        "紙くず（かみくず）",
-        "可燃ごみ（かねんごみ）",
-        "遅れます（おくれます）"
+        "Terlambat",
+        "Botol bekas",
+        "Siapapun",
+        "Ada halangan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "遅れます（おくれます） berarti terlambat."
+      "answer": 0,
+      "meaning": "Terlambat",
+      "explanation": "おくれます（じかんに）（遅れます） = Terlambat"
     },
     {
       "id": 4,
-      "question": "「Tepat waktu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[まにあいます（じかんに）]」（間に合います） ?",
       "options": [
-        "金属製台所用品（きんぞくせいだいだいどころようひん）",
-        "間に合います（まにあいます）",
-        "第 3 火曜日（だい３かようび）",
-        "ごみ"
+        "Tepat waktu",
+        "Tempat pembuangan",
+        "Dibereskan, dirapikan",
+        "Botol"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "間に合います（まにあいます） berarti tepat waktu."
+      "answer": 0,
+      "meaning": "Tepat waktu",
+      "explanation": "まにあいます（じかんに）（間に合います） = Tepat waktu"
     },
     {
       "id": 5,
-      "question": "「Melakukan, mengerjakan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[やります]」 ?",
       "options": [
-        "やります",
-        "出します（だします）",
-        "ボランティア",
-        "瓶（びん）"
+        "Mendaftar",
+        "Kaleng",
+        "Melakukan, mengerjakan",
+        "Menghubungi"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "やります berarti melakukan, mengerjakan."
+      "answer": 2,
+      "meaning": "Melakukan, mengerjakan",
+      "explanation": "やります = Melakukan, mengerjakan"
     },
     {
       "id": 6,
-      "question": "「Turut serta, ikut, berpartisipasi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[さんかします（パーティーに）]」（参加します） ?",
       "options": [
-        "参加します（さんかします）",
-        "宇宙飛行士（うちゅうひこうし）",
-        "可燃ごみ（かねんごみ）",
-        "宇宙（うちゅう）"
+        "Pesta olahraga, pertandingan olahraga",
+        "Dimanapun",
+        "Menghubungi",
+        "Turut serta, ikut , berpartisipasi"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "参加します（さんかします） berarti turut serta, ikut, berpartisipasi."
+      "answer": 3,
+      "meaning": "Turut serta, ikut , berpartisipasi",
+      "explanation": "さんかします（パーティーに）（参加します） = Turut serta, ikut , berpartisipasi"
     },
     {
       "id": 7,
-      "question": "「Mendaftar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[もうしこみます]」（申し込みます） ?",
       "options": [
-        "申し込みます（もうしこみます）",
-        "遅れます（おくれます）",
-        "片付きます（かたづきます）",
-        "収集日（しゅうしゅうび）"
+        "Dapat dibakar",
+        "Sampah yang tidak dapat dibakar",
+        "Mendaftar",
+        "Payah ya. Gawat"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "申し込みます（もうしこみます） berarti mendaftar."
+      "answer": 2,
+      "meaning": "Mendaftar",
+      "explanation": "もうしこみます（申し込みます） = Mendaftar"
     },
     {
       "id": 8,
-      "question": "「Tidak ada halangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[つごうがいい]」（都合がいい） ?",
       "options": [
-        "都合がいい（つごうがいい）",
-        "別の（べつの）",
-        "運動会（うんどうかい）",
-        "瓶（びん）"
+        "Langsung",
+        "Tidak ada halangan",
+        "Pesawat ruang angkasa",
+        "Senin.rabu.jumat"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "都合がいい（つごうがいい） berarti tidak ada halangan."
+      "answer": 1,
+      "meaning": "Tidak ada halangan",
+      "explanation": "つごうがいい（都合がいい） = Tidak ada halangan"
     },
     {
       "id": 9,
-      "question": "「Ada halangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[つごうがわるい]」（都合が悪い） ?",
       "options": [
-        "遅れます（おくれます）",
-        "空きびん（あきびん）",
-        "参加します（さんかします）",
-        "都合が悪い（つごうがわるい）"
+        "Ada halangan",
+        "Volunteer, sukarelawan",
+        "Pesta olahraga, pertandingan olahraga",
+        "~seperti ini"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "都合が悪い（つごうがわるい） berarti ada halangan."
+      "answer": 0,
+      "meaning": "Ada halangan",
+      "explanation": "つごうがわるい（都合が悪い） = Ada halangan"
     },
     {
       "id": 10,
-      "question": "「Kondisi badan / perasaan baik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[きぶんがいい]」（気分がいい） ?",
       "options": [
-        "でんしメール",
-        "そんな",
-        "ずいぶん",
-        "気分がいい（きぶんがいい）"
+        "Berikutnya, lain kali",
+        "Perabot rumah tangga",
+        "Kondisi badan / perasaan baik",
+        "Yang lain"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "気分がいい（きぶんがいい） berarti kondisi badan / perasaan baik."
+      "answer": 2,
+      "meaning": "Kondisi badan / perasaan baik",
+      "explanation": "きぶんがいい（気分がいい） = Kondisi badan / perasaan baik"
     },
     {
       "id": 11,
-      "question": "「Tidak enak badan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[きぶんがわるい]」（気分が悪い） ?",
       "options": [
-        "気分が悪い（きぶんがわるい）",
-        "生ごみ（なまごみ）",
-        "新聞社（しんぶんしゃ）",
-        "怖い（こわい）"
+        "Logat ~, dialek~",
+        "Pemberitahuan hari pembuangan sampah",
+        "Tidak enak badan",
+        "Berikutnya, lain kali"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "気分が悪い（きぶんがわるい） berarti tidak enak badan."
+      "answer": 2,
+      "meaning": "Tidak enak badan",
+      "explanation": "きぶんがわるい（気分が悪い） = Tidak enak badan"
     },
     {
       "id": 12,
-      "question": "「Perusahaan surat kabar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[しんぶんしゃ]」（新聞社） ?",
       "options": [
-        "空きびん（あきびん）",
-        "新聞社（しんぶんしゃ）",
-        "申し込みます（もうしこみます）",
-        "出します（だします）"
+        "Perusahaan surat kabar",
+        "Takut",
+        "Ada halangan",
+        "Volunteer, sukarelawan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "新聞社（しんぶんしゃ） berarti perusahaan surat kabar."
+      "answer": 0,
+      "meaning": "Perusahaan surat kabar",
+      "explanation": "しんぶんしゃ（新聞社） = Perusahaan surat kabar"
     },
     {
       "id": 13,
-      "question": "「Judo(olahraga tradisional jepang)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[じゅうどう]」（柔道） ?",
       "options": [
-        "やります",
-        "ずいぶん",
-        "柔道（じゅうどう）",
-        "ガラス製品（ガラスせいひん）"
+        "Judo(olahraga tradisional jepang)",
+        "Mencari",
+        "Kaleng",
+        "Tempat pembuangan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "柔道（じゅうどう） berarti judo(olahraga tradisional jepang)."
+      "answer": 0,
+      "meaning": "Judo(olahraga tradisional jepang)",
+      "explanation": "じゅうどう（柔道） = Judo(olahraga tradisional jepang)"
     },
     {
       "id": 14,
-      "question": "「Pesta olahraga, pertandingan olahraga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[うんどうかい]」（運動会） ?",
       "options": [
-        "どこでも",
-        "探します（さがします）",
-        "気分がいい（きぶんがいい）",
-        "運動会（うんどうかい）"
+        "Pesta olahraga, pertandingan olahraga",
+        "Sampah kertas",
+        "Gas",
+        "Barang yang dipakai di dapur dan terbuat dari logam"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "運動会（うんどうかい） berarti pesta olahraga, pertandingan olahraga."
+      "answer": 0,
+      "meaning": "Pesta olahraga, pertandingan olahraga",
+      "explanation": "うんどうかい（運動会） = Pesta olahraga, pertandingan olahraga"
     },
     {
       "id": 15,
-      "question": "「Tempat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[ばしょ]」（場所） ?",
       "options": [
-        "こんな",
-        "場所（ばしょ）",
-        "空きびん（あきびん）",
-        "家庭電化製品（かていでんかせいひん）"
+        "Gas",
+        "Botol",
+        "Tempat",
+        "Langsung"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "場所（ばしょ） berarti tempat."
+      "answer": 2,
+      "meaning": "Tempat",
+      "explanation": "ばしょ（場所） = Tempat"
     },
     {
       "id": 16,
-      "question": "「Volunteer, sukarelawan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[ボランティア]」 ?",
       "options": [
-        "あんな",
-        "資源ごみ（しげんごみ）",
-        "ボランティア",
-        "連絡します（れんらくします）"
+        "Botol bekas",
+        "Dimanapun",
+        "Sampah",
+        "Volunteer, sukarelawan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ボランティア berarti volunteer, sukarelawan."
+      "answer": 3,
+      "meaning": "Volunteer, sukarelawan",
+      "explanation": "ボランティア = Volunteer, sukarelawan"
     },
     {
       "id": 17,
-      "question": "「Logat ~, dialek~」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[～べん]」（～弁） ?",
       "options": [
-        "何でも（なんでも）",
-        "あんな",
-        "～弁（～べん）",
-        "月（げつ）"
+        "Pesta olahraga, pertandingan olahraga",
+        "Logat ~, dialek~",
+        "Kaleng",
+        "Mencari"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～弁（～べん） berarti logat ~, dialek~."
+      "answer": 1,
+      "meaning": "Logat ~, dialek~",
+      "explanation": "～べん（～弁） = Logat ~, dialek~"
     },
     {
       "id": 18,
-      "question": "「Berikutnya, lain kali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[こんど]」（今度） ?",
       "options": [
-        "今度（こんど）",
-        "宇宙船（うちゅうせん）",
-        "直接（ちょくせつ）",
-        "空きびん（あきびん）"
+        "Berikutnya, lain kali",
+        "Sampah yang dapat dibakar",
+        "Gas",
+        "Sampah kertas"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "今度（こんど） berarti berikutnya, lain kali."
+      "meaning": "Berikutnya, lain kali",
+      "explanation": "こんど（今度） = Berikutnya, lain kali"
     },
     {
       "id": 19,
-      "question": "「Cukup (lebih dari perkiraan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[ずいぶん]」 ?",
       "options": [
-        "ずいぶん",
-        "宇宙飛行士（うちゅうひこうし）",
-        "ごみ収集日のお知らせ（ごみしゅうしゅうびのおしらせ）",
-        "参加します（さんかします）"
+        "Cukup (lebih dari perkiraan)",
+        "Volunteer, sukarelawan",
+        "~seperti itu",
+        "Pesta olahraga, pertandingan olahraga"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "ずいぶん berarti cukup (lebih dari perkiraan)."
+      "meaning": "Cukup (lebih dari perkiraan)",
+      "explanation": "ずいぶん = Cukup (lebih dari perkiraan)"
     },
     {
       "id": 20,
-      "question": "「Langsung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[ちょくせつ]」（直接） ?",
       "options": [
-        "都合がいい（つごうがいい）",
-        "プラスチック製品（プラスチックせいひん）",
-        "直接（ちょくせつ）",
-        "別の（べつの）"
+        "Langsung",
+        "~seperti ini",
+        "Membuang (sampah)",
+        "Logat ~, dialek~"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "直接（ちょくせつ） berarti langsung."
+      "answer": 0,
+      "meaning": "Langsung",
+      "explanation": "ちょくせつ（直接） = Langsung"
     },
     {
       "id": 21,
-      "question": "「Kapanpun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[いつでも]」 ?",
       "options": [
-        "月（げつ）",
-        "燃えます（もえます）",
-        "いつでも",
-        "宇宙飛行士（うちゅうひこうし）"
+        "Membuang (sampah)",
+        "Hari selasa minggu ke 3",
+        "Kapanpun",
+        "Hari pengumpulan sampah"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "いつでも berarti kapanpun."
+      "meaning": "Kapanpun",
+      "explanation": "いつでも = Kapanpun"
     },
     {
       "id": 22,
-      "question": "「Dimanapun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[どこでも]」 ?",
       "options": [
-        "どこでも",
-        "あんな",
-        "別の（べつの）",
-        "宇宙飛行士（うちゅうひこうし）"
+        "Cukup (lebih dari perkiraan)",
+        "Sampah dapur",
+        "Dimanapun",
+        "Tempat pembuangan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "どこでも berarti dimanapun."
+      "answer": 2,
+      "meaning": "Dimanapun",
+      "explanation": "どこでも = Dimanapun"
     },
     {
       "id": 23,
-      "question": "「Siapapun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[だれでも]」 ?",
       "options": [
-        "間に合います（まにあいます）",
-        "探します（さがします）",
-        "だれでも",
-        "家具（かぐ）"
+        "Hari selasa minggu ke 3",
+        "~seperti ini",
+        "Siapapun",
+        "Kaleng bekas"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "だれでも berarti siapapun."
+      "meaning": "Siapapun",
+      "explanation": "だれでも = Siapapun"
     },
     {
       "id": 24,
-      "question": "「Apapun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[なんでも]」（何でも） ?",
       "options": [
-        "何でも（なんでも）",
-        "缶（かん）",
-        "いつでも",
-        "気分がいい（きぶんがいい）"
+        "Apapun",
+        "Mencari",
+        "Tidak enak badan",
+        "Email"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "何でも（なんでも） berarti apapun."
+      "meaning": "Apapun",
+      "explanation": "なんでも（何でも） = Apapun"
     },
     {
       "id": 25,
-      "question": "「~seperti ini」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[こんな～]」 ?",
       "options": [
-        "横（よこ）",
-        "ごみの出し方（ごみのだしかた）",
-        "こんな",
-        "片付きます（かたづきます）"
+        "Apapun",
+        "Pesawat ruang angkasa",
+        "Judo(olahraga tradisional jepang)",
+        "~seperti ini"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "こんな berarti ~seperti ini."
+      "answer": 3,
+      "meaning": "~seperti ini",
+      "explanation": "こんな～ = ~seperti ini"
     },
     {
       "id": 26,
-      "question": "「~seperti itu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[そんな～]」 ?",
       "options": [
-        "可燃ごみ（かねんごみ）",
-        "運動会（うんどうかい）",
-        "そんな",
-        "参加します（さんかします）"
+        "Barang-barang elektronik rumah tangga",
+        "Pesta olahraga, pertandingan olahraga",
+        "Terlambat",
+        "~seperti itu"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "そんな berarti ~seperti itu."
+      "answer": 3,
+      "meaning": "~seperti itu",
+      "explanation": "そんな～ = ~seperti itu"
     },
     {
       "id": 27,
-      "question": "「Seperti yang di sana」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[あんな～]」 ?",
       "options": [
-        "参加します（さんかします）",
-        "あんな",
-        "困ったなあ（こまったなあ）",
-        "不燃ごみ（ふねんごみ）"
+        "Seperti yang di sana",
+        "Volunteer, sukarelawan",
+        "Air panas",
+        "Sampah"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "あんな berarti seperti yang di sana."
+      "answer": 0,
+      "meaning": "Seperti yang di sana",
+      "explanation": "あんな～ = Seperti yang di sana"
     },
     {
       "id": 28,
-      "question": "「Dibereskan, dirapikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[かたづきます（にもつが）]」（片付きます） ?",
       "options": [
-        "都合がいい（つごうがいい）",
-        "連絡します（れんらくします）",
-        "瓶（びん）",
-        "片付きます（かたづきます）"
+        "Perabot rumah tangga",
+        "Dibereskan, dirapikan",
+        "Koran bekas",
+        "Ada halangan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "片付きます（かたづきます） berarti dibereskan, dirapikan."
+      "answer": 1,
+      "meaning": "Dibereskan, dirapikan",
+      "explanation": "かたづきます（にもつが）（片付きます） = Dibereskan, dirapikan"
     },
     {
       "id": 29,
-      "question": "「Sampah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[ごみ]」 ?",
       "options": [
-        "ごみ",
-        "第 3 火曜日（だい３かようび）",
-        "今度（こんど）",
-        "連絡します（れんらくします）"
+        "Sampah",
+        "Yang lain",
+        "Langsung",
+        "Dapat dibakar"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "ごみ berarti sampah."
+      "meaning": "Sampah",
+      "explanation": "ごみ = Sampah"
     },
     {
       "id": 30,
-      "question": "「Membuang (sampah)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[だします]」（出します） ?",
       "options": [
-        "だれでも",
-        "出します（だします）",
-        "別の（べつの）",
-        "そんな"
+        "Turut serta, ikut , berpartisipasi",
+        "Membuang (sampah)",
+        "Berikutnya, lain kali",
+        "Gas"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "出します（だします） berarti membuang (sampah)."
+      "meaning": "Membuang (sampah)",
+      "explanation": "だします（出します） = Membuang (sampah)"
     },
     {
       "id": 31,
-      "question": "「Dapat dibakar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[もえます]」（燃えます） ?",
       "options": [
-        "宇宙船（うちゅうせん）",
-        "燃えます（もえます）",
-        "生ごみ（なまごみ）",
-        "宇宙（うちゅう）"
+        "Dapat dibakar",
+        "Sampah yang tidak dapat dibakar",
+        "Botol bekas",
+        "Koran bekas"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "燃えます（もえます） berarti dapat dibakar."
+      "answer": 0,
+      "meaning": "Dapat dibakar",
+      "explanation": "もえます（燃えます） = Dapat dibakar"
     },
     {
       "id": 32,
-      "question": "「Senin.rabu.jumat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[げつ。すい。きん]」（月。水。金） ?",
       "options": [
-        "～弁（～べん）",
-        "今度（こんど）",
-        "月（げつ）",
-        "可燃ごみ（かねんごみ）"
+        "Senin.rabu.jumat",
+        "Sebelah",
+        "Sampah yang dapat dibakar",
+        "Botol bekas"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "月（げつ） berarti senin.rabu.jumat."
+      "answer": 0,
+      "meaning": "Senin.rabu.jumat",
+      "explanation": "げつ。すい。きん（月。水。金） = Senin.rabu.jumat"
     },
     {
       "id": 33,
-      "question": "「Tempat pembuangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[おきば]」（置き場） ?",
       "options": [
-        "場所（ばしょ）",
-        "家庭電化製品（かていでんかせいひん）",
-        "置き場（おきば）",
-        "柔道（じゅうどう）"
+        "Mencari",
+        "Berikutnya, lain kali",
+        "Tempat pembuangan",
+        "Langsung"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "置き場（おきば） berarti tempat pembuangan."
+      "meaning": "Tempat pembuangan",
+      "explanation": "おきば（置き場） = Tempat pembuangan"
     },
     {
       "id": 34,
-      "question": "「Sebelah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[よこ]」（横） ?",
       "options": [
-        "資源ごみ（しげんごみ）",
-        "横（よこ）",
-        "どこでも",
-        "出します（だします）"
+        "Perusahaan surat kabar",
+        "Sebelah",
+        "Sampah besar",
+        "Email"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "横（よこ） berarti sebelah."
+      "meaning": "Sebelah",
+      "explanation": "よこ（横） = Sebelah"
     },
     {
       "id": 35,
-      "question": "「Botol」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[びん]」（瓶） ?",
       "options": [
-        "空きびん（あきびん）",
-        "瓶（びん）",
-        "お湯（おゆ）",
-        "空き缶（あきかん）"
+        "Botol",
+        "Luar angkasa",
+        "Siapapun",
+        "Tempat pembuangan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "瓶（びん） berarti botol."
+      "answer": 0,
+      "meaning": "Botol",
+      "explanation": "びん（瓶） = Botol"
     },
     {
       "id": 36,
-      "question": "「Kaleng」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[かん]」（缶） ?",
       "options": [
-        "缶（かん）",
-        "別の（べつの）",
-        "今度（こんど）",
-        "何でも（なんでも）"
+        "Barang-barang yang terbuat dari plastik",
+        "Langsung",
+        "Kaleng",
+        "Dibereskan, dirapikan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "缶（かん） berarti kaleng."
+      "answer": 2,
+      "meaning": "Kaleng",
+      "explanation": "かん（缶） = Kaleng"
     },
     {
       "id": 37,
-      "question": "「Air panas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[おゆ]」（お湯） ?",
       "options": [
-        "ガラス製品（ガラスせいひん）",
-        "運動会（うんどうかい）",
-        "都合が悪い（つごうがわるい）",
-        "お湯（おゆ）"
+        "Cara membuang sampah",
+        "Sampah yang tidak dapat dibakar",
+        "Air panas",
+        "Gas"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "お湯（おゆ） berarti air panas."
+      "answer": 2,
+      "meaning": "Air panas",
+      "explanation": "おゆ（お湯） = Air panas"
     },
     {
       "id": 38,
-      "question": "「Gas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[ガス]」 ?",
       "options": [
-        "宇宙飛行士（うちゅうひこうし）",
-        "ガス",
-        "場所（ばしょ）",
-        "都合がいい（つごうがいい）"
+        "Pesta olahraga, pertandingan olahraga",
+        "Gas",
+        "Yang lain",
+        "Pemberitahuan hari pembuangan sampah"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "ガス berarti gas."
+      "meaning": "Gas",
+      "explanation": "ガス = Gas"
     },
     {
       "id": 39,
-      "question": "「Menghubungi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[れんらくします]」（連絡します） ?",
       "options": [
-        "出します（だします）",
-        "怖い（こわい）",
-        "柔道（じゅうどう）",
-        "連絡します（れんらくします）"
+        "Menghubungi",
+        "Yang lain",
+        "Melihat , memeriksa",
+        "Apapun"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "連絡します（れんらくします） berarti menghubungi."
+      "answer": 0,
+      "meaning": "Menghubungi",
+      "explanation": "れんらくします（連絡します） = Menghubungi"
     },
     {
       "id": 40,
-      "question": "「Payah ya. Gawat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[こまったなあ]」（困ったなあ） ?",
       "options": [
-        "気分が悪い（きぶんがわるい）",
-        "困ったなあ（こまったなあ）",
-        "都合がいい（つごうがいい）",
-        "出します（だします）"
+        "Judo(olahraga tradisional jepang)",
+        "Melakukan, mengerjakan",
+        "Payah ya. Gawat",
+        "Mencari"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "困ったなあ（こまったなあ） berarti payah ya. gawat."
+      "answer": 2,
+      "meaning": "Payah ya. Gawat",
+      "explanation": "こまったなあ（困ったなあ） = Payah ya. Gawat"
     },
     {
       "id": 41,
-      "question": "「Email」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[でんしメール]」 ?",
       "options": [
-        "ボランティア",
-        "でんしメール",
-        "家庭電化製品（かていでんかせいひん）",
-        "不燃ごみ（ふねんごみ）"
+        "Email",
+        "Logat ~, dialek~",
+        "Sampah yang bisa didaur ulang",
+        "Kapanpun"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "でんしメール berarti email."
+      "answer": 0,
+      "meaning": "Email",
+      "explanation": "でんしメール = Email"
     },
     {
       "id": 42,
-      "question": "「Luar angkasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[うちゅう]」（宇宙） ?",
       "options": [
-        "連絡します（れんらくします）",
-        "古新聞（ふるしんぶん）",
-        "宇宙（うちゅう）",
-        "お湯（おゆ）"
+        "Barang-barang yang terbuat dari kaca",
+        "Koran bekas",
+        "Mencari",
+        "Luar angkasa"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "宇宙（うちゅう） berarti luar angkasa."
+      "answer": 3,
+      "meaning": "Luar angkasa",
+      "explanation": "うちゅう（宇宙） = Luar angkasa"
     },
     {
       "id": 43,
-      "question": "「Takut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[こわい]」（怖い） ?",
       "options": [
-        "困ったなあ（こまったなあ）",
-        "怖い（こわい）",
-        "宇宙（うちゅう）",
-        "置き場（おきば）"
+        "Apapun",
+        "Takut",
+        "Sampah yang bisa didaur ulang",
+        "~seperti ini"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "怖い（こわい） berarti takut."
+      "meaning": "Takut",
+      "explanation": "こわい（怖い） = Takut"
     },
     {
       "id": 44,
-      "question": "「Pesawat ruang angkasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[うちゅうせん]」（宇宙船） ?",
       "options": [
-        "宇宙（うちゅう）",
-        "宇宙船（うちゅうせん）",
-        "第 3 火曜日（だい３かようび）",
-        "見ます（みます）"
+        "Melakukan, mengerjakan",
+        "Pesawat ruang angkasa",
+        "Perusahaan surat kabar",
+        "Berikutnya, lain kali"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "宇宙船（うちゅうせん） berarti pesawat ruang angkasa."
+      "meaning": "Pesawat ruang angkasa",
+      "explanation": "うちゅうせん（宇宙船） = Pesawat ruang angkasa"
     },
     {
       "id": 45,
-      "question": "「Yang lain」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[べつの]」（別の） ?",
       "options": [
-        "宇宙（うちゅう）",
-        "ずいぶん",
-        "困ったなあ（こまったなあ）",
-        "別の（べつの）"
+        "Sebelah",
+        "Yang lain",
+        "Pesta olahraga, pertandingan olahraga",
+        "Hari pengumpulan sampah"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "別の（べつの） berarti yang lain."
+      "answer": 1,
+      "meaning": "Yang lain",
+      "explanation": "べつの（別の） = Yang lain"
     },
     {
       "id": 46,
-      "question": "「Astronot」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[うちゅうひこうし]」（宇宙飛行士） ?",
       "options": [
-        "月（げつ）",
-        "あんな",
-        "宇宙飛行士（うちゅうひこうし）",
-        "出します（だします）"
+        "Kaleng",
+        "Sampah dapur",
+        "Astronot",
+        "Dapat dibakar"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "宇宙飛行士（うちゅうひこうし） berarti astronot."
+      "meaning": "Astronot",
+      "explanation": "うちゅうひこうし（宇宙飛行士） = Astronot"
     },
     {
       "id": 47,
-      "question": "「Cara membuang sampah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[ごみのだしかた]」（ごみの出し方） ?",
       "options": [
-        "家庭電化製品（かていでんかせいひん）",
-        "空きびん（あきびん）",
-        "資源ごみ（しげんごみ）",
-        "ごみの出し方（ごみのだしかた）"
+        "Hari selasa minggu ke 3",
+        "Kaleng bekas",
+        "Barang-barang yang terbuat dari plastik",
+        "Cara membuang sampah"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "ごみの出し方（ごみのだしかた） berarti cara membuang sampah."
+      "meaning": "Cara membuang sampah",
+      "explanation": "ごみのだしかた（ごみの出し方） = Cara membuang sampah"
     },
     {
       "id": 48,
-      "question": "「Pemberitahuan hari pembuangan sampah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[ごみしゅうしゅうびのおしらせ]」（ごみ収集日のお知らせ） ?",
       "options": [
-        "ごみ収集日のお知らせ（ごみしゅうしゅうびのおしらせ）",
-        "月（げつ）",
-        "家具（かぐ）",
-        "ずいぶん"
+        "Pemberitahuan hari pembuangan sampah",
+        "Perusahaan surat kabar",
+        "Terlambat",
+        "Seperti yang di sana"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "ごみ収集日のお知らせ（ごみしゅうしゅうびのおしらせ） berarti pemberitahuan hari pembuangan sampah."
+      "meaning": "Pemberitahuan hari pembuangan sampah",
+      "explanation": "ごみしゅうしゅうびのおしらせ（ごみ収集日のお知らせ） = Pemberitahuan hari pembuangan sampah"
     },
     {
       "id": 49,
-      "question": "「Sampah yang dapat dibakar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[かねんごみ／もえるごみ]」（可燃ごみ／燃えるごみ） ?",
       "options": [
-        "困ったなあ（こまったなあ）",
-        "怖い（こわい）",
-        "ガス",
-        "可燃ごみ（かねんごみ）"
+        "Hari pengumpulan sampah",
+        "Sampah yang dapat dibakar",
+        "Tempat",
+        "Terlambat"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "可燃ごみ（かねんごみ） berarti sampah yang dapat dibakar."
+      "answer": 1,
+      "meaning": "Sampah yang dapat dibakar",
+      "explanation": "かねんごみ／もえるごみ（可燃ごみ／燃えるごみ） = Sampah yang dapat dibakar"
     },
     {
       "id": 50,
-      "question": "「Hari pengumpulan sampah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[しゅうしゅうび]」（収集日） ?",
       "options": [
-        "収集日（しゅうしゅうび）",
-        "そんな",
-        "ボランティア",
-        "今度（こんど）"
+        "Barang-barang elektronik rumah tangga",
+        "Luar angkasa",
+        "Hari pengumpulan sampah",
+        "Hari selasa minggu ke 3"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "収集日（しゅうしゅうび） berarti hari pengumpulan sampah."
+      "answer": 2,
+      "meaning": "Hari pengumpulan sampah",
+      "explanation": "しゅうしゅうび（収集日） = Hari pengumpulan sampah"
     },
     {
       "id": 51,
-      "question": "「Sampah kertas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[かみくず]」（紙くず） ?",
       "options": [
-        "見ます（みます）",
-        "紙くず（かみくず）",
-        "空きびん（あきびん）",
-        "参加します（さんかします）"
+        "Barang-barang yang terbuat dari plastik",
+        "Botol bekas",
+        "Sampah kertas",
+        "Dibereskan, dirapikan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "紙くず（かみくず） berarti sampah kertas."
+      "answer": 2,
+      "meaning": "Sampah kertas",
+      "explanation": "かみくず（紙くず） = Sampah kertas"
     },
     {
       "id": 52,
-      "question": "「Sampah dapur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[なまごみ]」（生ごみ） ?",
       "options": [
-        "探します（さがします）",
-        "家具（かぐ）",
-        "空きびん（あきびん）",
-        "生ごみ（なまごみ）"
+        "Hari selasa minggu ke 3",
+        "Judo(olahraga tradisional jepang)",
+        "Turut serta, ikut , berpartisipasi",
+        "Sampah dapur"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "生ごみ（なまごみ） berarti sampah dapur."
+      "meaning": "Sampah dapur",
+      "explanation": "なまごみ（生ごみ） = Sampah dapur"
     },
     {
       "id": 53,
-      "question": "「Sampah yang tidak dapat dibakar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[ふねんごみ／もえないごみ]」（不燃ごみ／燃えないごみ） ?",
       "options": [
-        "不燃ごみ（ふねんごみ）",
-        "場所（ばしょ）",
-        "宇宙（うちゅう）",
-        "探します（さがします）"
+        "Melihat , memeriksa",
+        "Barang-barang elektronik rumah tangga",
+        "Barang yang dipakai di dapur dan terbuat dari logam",
+        "Sampah yang tidak dapat dibakar"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "不燃ごみ（ふねんごみ） berarti sampah yang tidak dapat dibakar."
+      "answer": 3,
+      "meaning": "Sampah yang tidak dapat dibakar",
+      "explanation": "ふねんごみ／もえないごみ（不燃ごみ／燃えないごみ） = Sampah yang tidak dapat dibakar"
     },
     {
       "id": 54,
-      "question": "「Barang-barang yang terbuat dari kaca」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[ガラスせいひん]」（ガラス製品） ?",
       "options": [
-        "怖い（こわい）",
-        "ガラス製品（ガラスせいひん）",
-        "探します（さがします）",
-        "場所（ばしょ）"
+        "Logat ~, dialek~",
+        "Sampah yang tidak dapat dibakar",
+        "Barang-barang yang terbuat dari plastik",
+        "Barang-barang yang terbuat dari kaca"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ガラス製品（ガラスせいひん） berarti barang-barang yang terbuat dari kaca."
+      "answer": 3,
+      "meaning": "Barang-barang yang terbuat dari kaca",
+      "explanation": "ガラスせいひん（ガラス製品） = Barang-barang yang terbuat dari kaca"
     },
     {
       "id": 55,
-      "question": "「Barang yang dipakai di dapur dan terbuat dari logam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[きんぞくせいだいだいどころようひん]」（金属製台所用品） ?",
       "options": [
-        "申し込みます（もうしこみます）",
-        "金属製台所用品（きんぞくせいだいだいどころようひん）",
-        "困ったなあ（こまったなあ）",
-        "資源ごみ（しげんごみ）"
+        "Sampah yang dapat dibakar",
+        "Barang yang dipakai di dapur dan terbuat dari logam",
+        "Apapun",
+        "Sampah"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "金属製台所用品（きんぞくせいだいだいどころようひん） berarti barang yang dipakai di dapur dan terbuat dari logam."
+      "meaning": "Barang yang dipakai di dapur dan terbuat dari logam",
+      "explanation": "きんぞくせいだいだいどころようひん（金属製台所用品） = Barang yang dipakai di dapur dan terbuat dari logam"
     },
     {
       "id": 56,
-      "question": "「Sampah besar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[そだいごみ]」（粗大ごみ） ?",
       "options": [
-        "宇宙船（うちゅうせん）",
-        "粗大ごみ（そだいごみ）",
-        "家具（かぐ）",
-        "ごみ収集日のお知らせ（ごみしゅうしゅうびのおしらせ）"
+        "Sampah besar",
+        "Barang yang dipakai di dapur dan terbuat dari logam",
+        "Tempat",
+        "Melakukan, mengerjakan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "粗大ごみ（そだいごみ） berarti sampah besar."
+      "answer": 0,
+      "meaning": "Sampah besar",
+      "explanation": "そだいごみ（粗大ごみ） = Sampah besar"
     },
     {
       "id": 57,
-      "question": "「Perabot rumah tangga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[かぐ]」（家具） ?",
       "options": [
-        "別の（べつの）",
-        "家具（かぐ）",
-        "いつでも",
-        "都合が悪い（つごうがわるい）"
+        "Mencari",
+        "Tempat pembuangan",
+        "Sampah",
+        "Perabot rumah tangga"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "家具（かぐ） berarti perabot rumah tangga."
+      "answer": 3,
+      "meaning": "Perabot rumah tangga",
+      "explanation": "かぐ（家具） = Perabot rumah tangga"
     },
     {
       "id": 58,
-      "question": "「Barang-barang elektronik rumah tangga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[かていでんかせいひん]」（家庭電化製品） ?",
       "options": [
-        "困ったなあ（こまったなあ）",
-        "家庭電化製品（かていでんかせいひん）",
-        "柔道（じゅうどう）",
-        "出します（だします）"
+        "Koran bekas",
+        "Tepat waktu",
+        "Sebelah",
+        "Barang-barang elektronik rumah tangga"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "家庭電化製品（かていでんかせいひん） berarti barang-barang elektronik rumah tangga."
+      "answer": 3,
+      "meaning": "Barang-barang elektronik rumah tangga",
+      "explanation": "かていでんかせいひん（家庭電化製品） = Barang-barang elektronik rumah tangga"
     },
     {
       "id": 59,
-      "question": "「Sampah yang bisa didaur ulang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[しげんごみ]」（資源ごみ） ?",
       "options": [
-        "粗大ごみ（そだいごみ）",
-        "横（よこ）",
-        "ごみ",
-        "資源ごみ（しげんごみ）"
+        "Kapanpun",
+        "Ada halangan",
+        "Sampah yang bisa didaur ulang",
+        "Perabot rumah tangga"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "資源ごみ（しげんごみ） berarti sampah yang bisa didaur ulang."
+      "answer": 2,
+      "meaning": "Sampah yang bisa didaur ulang",
+      "explanation": "しげんごみ（資源ごみ） = Sampah yang bisa didaur ulang"
     },
     {
       "id": 60,
-      "question": "「Kaleng bekas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[あきかん]」（空き缶） ?",
       "options": [
-        "空き缶（あきかん）",
-        "生ごみ（なまごみ）",
-        "瓶（びん）",
-        "怖い（こわい）"
+        "Volunteer, sukarelawan",
+        "Air panas",
+        "Kaleng bekas",
+        "Botol bekas"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "空き缶（あきかん） berarti kaleng bekas."
+      "answer": 2,
+      "meaning": "Kaleng bekas",
+      "explanation": "あきかん（空き缶） = Kaleng bekas"
     },
     {
       "id": 61,
-      "question": "「Botol bekas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[あきびん]」（空きびん） ?",
       "options": [
-        "プラスチック製品（プラスチックせいひん）",
-        "空きびん（あきびん）",
-        "こんな",
-        "宇宙（うちゅう）"
+        "Sampah yang tidak dapat dibakar",
+        "Sebelah",
+        "Botol bekas",
+        "Koran bekas"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "空きびん（あきびん） berarti botol bekas."
+      "answer": 2,
+      "meaning": "Botol bekas",
+      "explanation": "あきびん（空きびん） = Botol bekas"
     },
     {
       "id": 62,
-      "question": "「Koran bekas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[ふるしんぶん]」（古新聞） ?",
       "options": [
-        "探します（さがします）",
-        "ずいぶん",
-        "～弁（～べん）",
-        "古新聞（ふるしんぶん）"
+        "Perusahaan surat kabar",
+        "Perabot rumah tangga",
+        "Judo(olahraga tradisional jepang)",
+        "Koran bekas"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "古新聞（ふるしんぶん） berarti koran bekas."
+      "meaning": "Koran bekas",
+      "explanation": "ふるしんぶん（古新聞） = Koran bekas"
     },
     {
       "id": 63,
-      "question": "「Barang-barang yang terbuat dari plastik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[プラスチックせいひん]」（プラスチック製品） ?",
       "options": [
-        "プラスチック製品（プラスチックせいひん）",
-        "ガス",
-        "あんな",
-        "こんな"
+        "Sebelah",
+        "Barang-barang yang terbuat dari plastik",
+        "Air panas",
+        "Email"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "プラスチック製品（プラスチックせいひん） berarti barang-barang yang terbuat dari plastik."
+      "answer": 1,
+      "meaning": "Barang-barang yang terbuat dari plastik",
+      "explanation": "プラスチックせいひん（プラスチック製品） = Barang-barang yang terbuat dari plastik"
     },
     {
       "id": 64,
-      "question": "「Hari selasa minggu ke 3」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 26",
+      "question": "Apa arti 「[だい３かようび]」（第3火曜日） ?",
       "options": [
-        "やります",
-        "宇宙飛行士（うちゅうひこうし）",
-        "あんな",
-        "第 3 火曜日（だい３かようび）"
+        "Luar angkasa",
+        "Barang-barang yang terbuat dari plastik",
+        "Hari selasa minggu ke 3",
+        "Perusahaan surat kabar"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "第 3 火曜日（だい３かようび） berarti hari selasa minggu ke 3."
+      "answer": 2,
+      "meaning": "Hari selasa minggu ke 3",
+      "explanation": "だい３かようび（第3火曜日） = Hari selasa minggu ke 3"
     }
   ]
 }

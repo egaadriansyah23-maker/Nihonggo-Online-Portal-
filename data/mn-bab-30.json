@@ -1,803 +1,864 @@
 {
-  "title": "Bab 30 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 30 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 30",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 30 (PDF)",
+  "source": "みんなのにほんごのことば だい30か",
   "totalQuestions": 61,
   "questions": [
     {
       "id": 1,
-      "question": "「Menempelkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[はります]」 ?",
       "options": [
-        "上から 2 段目（うえから２だんめ）",
-        "花瓶（かびん）",
-        "隅（すみ）",
-        "はります"
+        "Menempelkan",
+        "Menyusun",
+        "Tempat semula",
+        "Poster"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "はります berarti menempelkan."
+      "answer": 0,
+      "meaning": "Menempelkan",
+      "explanation": "はります = Menempelkan"
     },
     {
       "id": 2,
-      "question": "「Menggantungkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[かけます]」（掛けます） ?",
       "options": [
-        "そば",
-        "掛けます（かけます）",
-        "予定（よてい）",
-        "月（つき）"
+        "Tempat semula",
+        "Menggantungkan",
+        "Di tengah-tengah",
+        "Menjajarkan, meletakkan (secara teratur)"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "掛けます（かけます） berarti menggantungkan."
+      "meaning": "Menggantungkan",
+      "explanation": "かけます（掛けます） = Menggantungkan"
     },
     {
       "id": 3,
-      "question": "「Menghias,mendekor」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[かざります]」（飾ります） ?",
       "options": [
-        "決めます（きめます）",
-        "掛けます（かけます）",
-        "お子さん（おこさん）",
-        "飾ります（かざります）"
+        "Baris ke 2 (buku)",
+        "Menghias,mendekor",
+        "Tempat semula",
+        "Bulan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "飾ります（かざります） berarti menghias,mendekor."
+      "answer": 1,
+      "meaning": "Menghias,mendekor",
+      "explanation": "かざります（飾ります） = Menghias,mendekor"
     },
     {
       "id": 4,
-      "question": "「Menjajarkan, meletakkan (secara teratur)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ならべます]」（並べます） ?",
       "options": [
-        "周り（まわり）",
-        "並べます（ならべます）",
-        "知らせます（しらせます）",
-        "上から 2 段目（うえから２だんめ）"
+        "Mempersiapkan pelajaran",
+        "Kuliah",
+        "Terbangun",
+        "Menjajarkan, meletakkan (secara teratur)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "並べます（ならべます） berarti menjajarkan, meletakkan (secara teratur)."
+      "answer": 3,
+      "meaning": "Menjajarkan, meletakkan (secara teratur)",
+      "explanation": "ならべます（並べます） = Menjajarkan, meletakkan (secara teratur)"
     },
     {
       "id": 5,
-      "question": "「Menanam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[うえます]」（植えます） ?",
       "options": [
-        "人形（にんぎょう）",
-        "池（いけ）",
-        "植えます（うえます）",
-        "地球（ちきゅう）"
+        "Bulan",
+        "Menempelkan",
+        "Menghias,mendekor",
+        "Menanam"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "植えます（うえます） berarti menanam."
+      "answer": 3,
+      "meaning": "Menanam",
+      "explanation": "うえます（植えます） = Menanam"
     },
     {
       "id": 6,
-      "question": "「Mengembalikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[もどします]」（戻します） ?",
       "options": [
-        "鏡（かがみ）",
-        "戻します（もどします）",
-        "しまいます",
-        "予定（よてい）"
+        "Lorong, koridor, gang",
+        "Pintu masuk, ruang muka",
+        "Bulan",
+        "Mengembalikan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "戻します（もどします） berarti mengembalikan."
+      "answer": 3,
+      "meaning": "Mengembalikan",
+      "explanation": "もどします（戻します） = Mengembalikan"
     },
     {
       "id": 7,
-      "question": "「Menyusun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[まとめます]」 ?",
       "options": [
-        "斜め前（ななめまえ）",
-        "ごみ箱（ごみばこ）",
-        "周り（まわり）",
-        "まとめます"
+        "Pelajaran di sekolah",
+        "Samping belakang",
+        "Kira-kira",
+        "Menyusun"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "まとめます berarti menyusun."
+      "meaning": "Menyusun",
+      "explanation": "まとめます = Menyusun"
     },
     {
       "id": 8,
-      "question": "「Membereskan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[かたづけます]」（片づけます） ?",
       "options": [
-        "植えます（うえます）",
-        "片づけます（かたづけます）",
-        "丸い（まるい）",
-        "奥（おく）"
+        "Membiarkan begitu saja",
+        "Bulan",
+        "Tempat semula",
+        "Membereskan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "片づけます（かたづけます） berarti membereskan."
+      "answer": 3,
+      "meaning": "Membereskan",
+      "explanation": "かたづけます（片づけます） = Membereskan"
     },
     {
       "id": 9,
-      "question": "「Memasukkan, menyimpan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[しまいます]」 ?",
       "options": [
-        "知らせます（しらせます）",
-        "しまいます",
-        "ポスター",
-        "予習します（よしゅうします）"
+        "Drama musik",
+        "Memasukkan, menyimpan",
+        "Poster",
+        "Boneka"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "しまいます berarti memasukkan, menyimpan."
+      "meaning": "Memasukkan, menyimpan",
+      "explanation": "しまいます = Memasukkan, menyimpan"
     },
     {
       "id": 10,
-      "question": "「Menentukan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[きめます]」（決めます） ?",
       "options": [
-        "決めます（きめます）",
-        "周り（まわり）",
-        "片づけます（かたづけます）",
-        "授業（じゅぎょう）"
+        "Bumi",
+        "Menyusun",
+        "Menentukan",
+        "Lorong, koridor, gang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "決めます（きめます） berarti menentukan."
+      "answer": 2,
+      "meaning": "Menentukan",
+      "explanation": "きめます（決めます） = Menentukan"
     },
     {
       "id": 11,
-      "question": "「Memberitahukan, mengumumkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[しらせます]」（知らせます） ?",
       "options": [
-        "授業（じゅぎょう）",
-        "予定（よてい）",
-        "知らせます（しらせます）",
-        "お知らせ（おしらせ）"
+        "Senang, gembira",
+        "Memberitahukan, mengumumkan",
+        "Pelajaran di sekolah",
+        "Buku/lembaran panduan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "知らせます（しらせます） berarti memberitahukan, mengumumkan."
+      "answer": 1,
+      "meaning": "Memberitahukan, mengumumkan",
+      "explanation": "しらせます（知らせます） = Memberitahukan, mengumumkan"
     },
     {
       "id": 12,
-      "question": "「Berunding, membicarakan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[そうだんします]」（相談します） ?",
       "options": [
-        "相談します（そうだんします）",
-        "丸い（まるい）",
-        "月（つき）",
-        "ミュージカル"
+        "Senang, gembira",
+        "Bulan",
+        "Berunding, membicarakan",
+        "Buku/lembaran panduan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "相談します（そうだんします） berarti berunding, membicarakan."
+      "answer": 2,
+      "meaning": "Berunding, membicarakan",
+      "explanation": "そうだんします（相談します） = Berunding, membicarakan"
     },
     {
       "id": 13,
-      "question": "「Mempersiapkan pelajaran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[よしゅうします]」（予習します） ?",
       "options": [
-        "予習します（よしゅうします）",
-        "交番（こうばん）",
-        "壁（かべ）",
-        "玄関（げんかん）"
+        "Mempersiapkan pelajaran",
+        "Memberitahukan, mengumumkan",
+        "Menjajarkan, meletakkan (secara teratur)",
+        "Menyusun"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "予習します（よしゅうします） berarti mempersiapkan pelajaran."
+      "meaning": "Mempersiapkan pelajaran",
+      "explanation": "よしゅうします（予習します） = Mempersiapkan pelajaran"
     },
     {
       "id": 14,
-      "question": "「Mengulang pelajaran kembali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ふくしゅうします]」（復習します） ?",
       "options": [
-        "花瓶（かびん）",
-        "ご苦労様です（ごくろうさまです）",
-        "復習します（ふくしゅうします）",
-        "なにかごきぼうがありますか"
+        "Samping depan",
+        "Senang, gembira",
+        "Poster",
+        "Mengulang pelajaran kembali"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "復習します（ふくしゅうします） berarti mengulang pelajaran kembali."
+      "answer": 3,
+      "meaning": "Mengulang pelajaran kembali",
+      "explanation": "ふくしゅうします（復習します） = Mengulang pelajaran kembali"
     },
     {
       "id": 15,
-      "question": "「Membiarkan begitu saja」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[そのままにします]」 ?",
       "options": [
-        "そのままにします",
-        "人形（にんぎょう）",
-        "お知らせ（おしらせ）",
-        "そば"
+        "Pelajaran di sekolah",
+        "Membereskan",
+        "Membiarkan begitu saja",
+        "Menempelkan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "そのままにします berarti membiarkan begitu saja."
+      "answer": 2,
+      "meaning": "Membiarkan begitu saja",
+      "explanation": "そのままにします = Membiarkan begitu saja"
     },
     {
       "id": 16,
-      "question": "「Anak (orang lain)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[おこさん]」（お子さん） ?",
       "options": [
-        "廊下（ろうか）",
-        "並べます（ならべます）",
-        "交番（こうばん）",
-        "お子さん（おこさん）"
+        "Bagian dalam",
+        "Anak (orang lain)",
+        "Tempat semula",
+        "Menanam"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "お子さん（おこさん） berarti anak (orang lain)."
+      "answer": 1,
+      "meaning": "Anak (orang lain)",
+      "explanation": "おこさん（お子さん） = Anak (orang lain)"
     },
     {
       "id": 17,
-      "question": "「Pelajaran di sekolah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[じゅぎょう]」（授業） ?",
       "options": [
-        "すると",
-        "授業（じゅぎょう）",
-        "花瓶（かびん）",
-        "知らせます（しらせます）"
+        "Pelajaran di sekolah",
+        "Kira-kira",
+        "Pojok,sudut",
+        "Keinginan, permintaan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "授業（じゅぎょう） berarti pelajaran di sekolah."
+      "answer": 0,
+      "meaning": "Pelajaran di sekolah",
+      "explanation": "じゅぎょう（授業） = Pelajaran di sekolah"
     },
     {
       "id": 18,
-      "question": "「Kuliah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[こうぎ]」（講義） ?",
       "options": [
-        "なにかごきぼうがありますか",
-        "しまいます",
-        "講義（こうぎ）",
-        "交番（こうばん）"
+        "Tempat sampah",
+        "Kuliah",
+        "Pemberitahuan, berita",
+        "Lorong, koridor, gang"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "講義（こうぎ） berarti kuliah."
+      "answer": 1,
+      "meaning": "Kuliah",
+      "explanation": "こうぎ（講義） = Kuliah"
     },
     {
       "id": 19,
-      "question": "「Rapat, pertemuan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ミーティング]」 ?",
       "options": [
-        "斜め後ろ（ななめうしろ）",
-        "植えます（うえます）",
-        "ミーティング",
-        "手前（てまえ）"
+        "Jambangan, vas bunga",
+        "Samping depan",
+        "Dinding",
+        "Rapat, pertemuan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ミーティング berarti rapat, pertemuan."
+      "answer": 3,
+      "meaning": "Rapat, pertemuan",
+      "explanation": "ミーティング = Rapat, pertemuan"
     },
     {
       "id": 20,
-      "question": "「Acara, rencana」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[よてい]」（予定） ?",
       "options": [
-        "予定（よてい）",
-        "手前（てまえ）",
-        "カレンダー",
-        "並べます（ならべます）"
+        "Acara, rencana",
+        "Terima kasih atas jerih payah anda (diucapkan atasan kepada bawahan)",
+        "Mempersiapkan pelajaran",
+        "Membiarkan begitu saja"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "予定（よてい） berarti acara, rencana."
+      "meaning": "Acara, rencana",
+      "explanation": "よてい（予定） = Acara, rencana"
     },
     {
       "id": 21,
-      "question": "「Pemberitahuan, berita」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[おしらせ]」（お知らせ） ?",
       "options": [
-        "植えます（うえます）",
-        "お知らせ（おしらせ）",
-        "池（いけ）",
-        "花瓶（かびん）"
+        "Pemberitahuan, berita",
+        "Bumi",
+        "Mempersiapkan pelajaran",
+        "Sekitar, keliling"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "お知らせ（おしらせ） berarti pemberitahuan, berita."
+      "answer": 0,
+      "meaning": "Pemberitahuan, berita",
+      "explanation": "おしらせ（お知らせ） = Pemberitahuan, berita"
     },
     {
       "id": 22,
-      "question": "「Buku/lembaran panduan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[あんないしょ]」（案内書） ?",
       "options": [
-        "案内書（あんないしょ）",
-        "目が覚めます（めがさめます）",
-        "隅（すみ）",
-        "地球（ちきゅう）"
+        "Sekitar, keliling",
+        "Buku/lembaran panduan",
+        "Mengembalikan",
+        "Pemberitahuan, berita"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "案内書（あんないしょ） berarti buku/lembaran panduan."
+      "answer": 1,
+      "meaning": "Buku/lembaran panduan",
+      "explanation": "あんないしょ（案内書） = Buku/lembaran panduan"
     },
     {
       "id": 23,
-      "question": "「Kalender」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[カレンダー]」 ?",
       "options": [
-        "花瓶（かびん）",
-        "お知らせ（おしらせ）",
-        "隅（すみ）",
-        "カレンダー"
+        "Kalender",
+        "Tempat sampah",
+        "Bumi",
+        "Jambangan, vas bunga"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "カレンダー berarti kalender."
+      "answer": 0,
+      "meaning": "Kalender",
+      "explanation": "カレンダー = Kalender"
     },
     {
       "id": 24,
-      "question": "「Poster」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ポスター]」 ?",
       "options": [
-        "人形（にんぎょう）",
-        "決めます（きめます）",
-        "ポスター",
-        "～ほど"
+        "Poster",
+        "Daftar/rencana",
+        "Sekitar, keliling",
+        "Pemberitahuan, berita"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ポスター berarti poster."
+      "answer": 0,
+      "meaning": "Poster",
+      "explanation": "ポスター = Poster"
     },
     {
       "id": 25,
-      "question": "「Tempat sampah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ごみばこ]」（ごみ箱） ?",
       "options": [
-        "位置（いち）",
-        "奥（おく）",
-        "ごみ箱（ごみばこ）",
-        "お子さん（おこさん）"
+        "Samping, sebelah",
+        "Tempat sampah",
+        "Anak (orang lain)",
+        "Daftar/rencana"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ごみ箱（ごみばこ） berarti tempat sampah."
+      "answer": 1,
+      "meaning": "Tempat sampah",
+      "explanation": "ごみばこ（ごみ箱） = Tempat sampah"
     },
     {
       "id": 26,
-      "question": "「Boneka」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[にんぎょう]」（人形） ?",
       "options": [
-        "ごみ箱（ごみばこ）",
-        "予習します（よしゅうします）",
-        "はります",
-        "人形（にんぎょう）"
+        "Pelajaran di sekolah",
+        "Boneka",
+        "Acara, rencana",
+        "Bulat"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "人形（にんぎょう） berarti boneka."
+      "answer": 1,
+      "meaning": "Boneka",
+      "explanation": "にんぎょう（人形） = Boneka"
     },
     {
       "id": 27,
-      "question": "「Jambangan, vas bunga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[かびん]」（花瓶） ?",
       "options": [
-        "真ん中（まんなか）",
-        "花瓶（かびん）",
-        "希望（きぼう）",
-        "相談します（そうだんします）"
+        "Rapat, pertemuan",
+        "Memberitahukan, mengumumkan",
+        "Poster",
+        "Jambangan, vas bunga"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "花瓶（かびん） berarti jambangan, vas bunga."
+      "answer": 3,
+      "meaning": "Jambangan, vas bunga",
+      "explanation": "かびん（花瓶） = Jambangan, vas bunga"
     },
     {
       "id": 28,
-      "question": "「Cermin, kaca」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[かがみ]」（鏡） ?",
       "options": [
-        "予定表（よていひょう）",
-        "戻します（もどします）",
-        "鏡（かがみ）",
-        "しまいます"
+        "Tidak suka",
+        "Membiarkan begitu saja",
+        "Drama musik",
+        "Cermin, kaca"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "鏡（かがみ） berarti cermin, kaca."
+      "answer": 3,
+      "meaning": "Cermin, kaca",
+      "explanation": "かがみ（鏡） = Cermin, kaca"
     },
     {
       "id": 29,
-      "question": "「Laci」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ひきだし]」（引き出し） ?",
       "options": [
-        "引き出し（ひきだし）",
-        "斜め前（ななめまえ）",
-        "お子さん（おこさん）",
-        "うれしい"
+        "Menyusun",
+        "Laci",
+        "Daftar/rencana",
+        "Samping belakang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "引き出し（ひきだし） berarti laci."
+      "answer": 1,
+      "meaning": "Laci",
+      "explanation": "ひきだし（引き出し） = Laci"
     },
     {
       "id": 30,
-      "question": "「Pintu masuk, ruang muka」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[げんかん]」（玄関） ?",
       "options": [
-        "元の所（もとのところ）",
-        "カレンダー",
-        "予定（よてい）",
-        "玄関（げんかん）"
+        "Acara, rencana",
+        "Pintu masuk, ruang muka",
+        "Pemberitahuan, berita",
+        "Sekitar, keliling"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "玄関（げんかん） berarti pintu masuk, ruang muka."
+      "answer": 1,
+      "meaning": "Pintu masuk, ruang muka",
+      "explanation": "げんかん（玄関） = Pintu masuk, ruang muka"
     },
     {
       "id": 31,
-      "question": "「Lorong, koridor, gang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ろうか]」（廊下） ?",
       "options": [
-        "お子さん（おこさん）",
-        "カレンダー",
-        "廊下（ろうか）",
-        "並べます（ならべます）"
+        "Laci",
+        "Memasukkan, menyimpan",
+        "Pojok,sudut",
+        "Lorong, koridor, gang"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "廊下（ろうか） berarti lorong, koridor, gang."
+      "answer": 3,
+      "meaning": "Lorong, koridor, gang",
+      "explanation": "ろうか（廊下） = Lorong, koridor, gang"
     },
     {
       "id": 32,
-      "question": "「Dinding」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[かべ]」（壁） ?",
       "options": [
-        "飾ります（かざります）",
-        "壁（かべ）",
-        "手前（てまえ）",
-        "決めます（きめます）"
+        "Terima kasih atas jerih payah anda (diucapkan atasan kepada bawahan)",
+        "Poster",
+        "Bumi",
+        "Dinding"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "壁（かべ） berarti dinding."
+      "answer": 3,
+      "meaning": "Dinding",
+      "explanation": "かべ（壁） = Dinding"
     },
     {
       "id": 33,
-      "question": "「Kolam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[いけ]」（池） ?",
       "options": [
-        "希望（きぼう）",
-        "池（いけ）",
-        "ミュージカル",
-        "復習します（ふくしゅうします）"
+        "Keinginan, permintaan",
+        "Letak , arah",
+        "Kolam",
+        "Menentukan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "池（いけ） berarti kolam."
+      "answer": 2,
+      "meaning": "Kolam",
+      "explanation": "いけ（池） = Kolam"
     },
     {
       "id": 34,
-      "question": "「Pos polisi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[こうばん]」（交番） ?",
       "options": [
-        "予定（よてい）",
-        "上から 2 段目（うえから２だんめ）",
-        "交番（こうばん）",
-        "丸い（まるい）"
+        "Boneka",
+        "Pos polisi",
+        "Laci",
+        "Baris ke 2 dari depan (barisan orang)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "交番（こうばん） berarti pos polisi."
+      "answer": 1,
+      "meaning": "Pos polisi",
+      "explanation": "こうばん（交番） = Pos polisi"
     },
     {
       "id": 35,
-      "question": "「Tempat semula」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[もとのところ]」（元の所） ?",
       "options": [
-        "まだ",
-        "ミュージカル",
-        "元の所（もとのところ）",
-        "カレンダー"
+        "Berunding, membicarakan",
+        "Poster",
+        "Tidak suka",
+        "Tempat semula"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "元の所（もとのところ） berarti tempat semula."
+      "answer": 3,
+      "meaning": "Tempat semula",
+      "explanation": "もとのところ（元の所） = Tempat semula"
     },
     {
       "id": 36,
-      "question": "「Sekitar, keliling」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[まわり]」（周り） ?",
       "options": [
-        "周り（まわり）",
-        "真ん中（まんなか）",
-        "しまいます",
-        "廊下（ろうか）"
+        "Memberitahukan, mengumumkan",
+        "Samping depan",
+        "Sekitar, keliling",
+        "Dinding"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "周り（まわり） berarti sekitar, keliling."
+      "answer": 2,
+      "meaning": "Sekitar, keliling",
+      "explanation": "まわり（周り） = Sekitar, keliling"
     },
     {
       "id": 37,
-      "question": "「Di tengah-tengah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[まんなか]」（真ん中） ?",
       "options": [
-        "掛けます（かけます）",
-        "真ん中（まんなか）",
-        "うれしい",
-        "予定表（よていひょう）"
+        "Dinding",
+        "Di tengah-tengah",
+        "Mengulang pelajaran kembali",
+        "Pintu masuk, ruang muka"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "真ん中（まんなか） berarti di tengah-tengah."
+      "meaning": "Di tengah-tengah",
+      "explanation": "まんなか（真ん中） = Di tengah-tengah"
     },
     {
       "id": 38,
-      "question": "「Pojok,sudut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[すみ]」（隅） ?",
       "options": [
-        "隅（すみ）",
-        "予定表（よていひょう）",
-        "元の所（もとのところ）",
-        "案内書（あんないしょ）"
+        "Acara, rencana",
+        "Pojok,sudut",
+        "Mengulang pelajaran kembali",
+        "Jadi,lalu"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "隅（すみ） berarti pojok,sudut."
+      "answer": 1,
+      "meaning": "Pojok,sudut",
+      "explanation": "すみ（隅） = Pojok,sudut"
     },
     {
       "id": 39,
-      "question": "「Masih」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[まだ（＋）]」 ?",
       "options": [
-        "月（つき）",
-        "まだ",
-        "授業（じゅぎょう）",
-        "予定（よてい）"
+        "Masih",
+        "Baris ke 2 dari depan (barisan orang)",
+        "Menentukan",
+        "Drama musik"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "まだ berarti masih."
+      "answer": 0,
+      "meaning": "Masih",
+      "explanation": "まだ（＋） = Masih"
     },
     {
       "id": 40,
-      "question": "「Kira-kira」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[～ほど]」 ?",
       "options": [
-        "～ほど",
-        "お子さん（おこさん）",
-        "元の所（もとのところ）",
-        "予定表（よていひょう）"
+        "Bulan",
+        "Lorong, koridor, gang",
+        "Kira-kira",
+        "Drama musik"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "～ほど berarti kira-kira."
+      "answer": 2,
+      "meaning": "Kira-kira",
+      "explanation": "～ほど = Kira-kira"
     },
     {
       "id": 41,
-      "question": "「Daftar/rencana」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[よていひょう]」（予定表） ?",
       "options": [
-        "地球（ちきゅう）",
-        "引き出し（ひきだし）",
-        "花瓶（かびん）",
-        "予定表（よていひょう）"
+        "Menghias,mendekor",
+        "Daftar/rencana",
+        "Lorong, koridor, gang",
+        "Memasukkan, menyimpan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "予定表（よていひょう） berarti daftar/rencana."
+      "answer": 1,
+      "meaning": "Daftar/rencana",
+      "explanation": "よていひょう（予定表） = Daftar/rencana"
     },
     {
       "id": 42,
-      "question": "「Terima kasih atas jerih payah anda (diucapkan atasan kepada bawahan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ごくろうさまです]」（ご苦労様です） ?",
       "options": [
-        "カレンダー",
-        "掛けます（かけます）",
-        "ごみ箱（ごみばこ）",
-        "ご苦労様です（ごくろうさまです）"
+        "Menentukan",
+        "Samping belakang",
+        "Terima kasih atas jerih payah anda (diucapkan atasan kepada bawahan)",
+        "Apakah ada sesuatu keinginan?"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ご苦労様です（ごくろうさまです） berarti terima kasih atas jerih payah anda (diucapkan atasan kepada bawahan)."
+      "answer": 2,
+      "meaning": "Terima kasih atas jerih payah anda (diucapkan atasan kepada bawahan)",
+      "explanation": "ごくろうさまです（ご苦労様です） = Terima kasih atas jerih payah anda (diucapkan atasan kepada bawahan)"
     },
     {
       "id": 43,
-      "question": "「Keinginan, permintaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[きぼう]」（希望） ?",
       "options": [
-        "元の所（もとのところ）",
-        "予習します（よしゅうします）",
-        "希望（きぼう）",
-        "月（つき）"
+        "Menyusun",
+        "Keinginan, permintaan",
+        "Mengembalikan",
+        "Kolam"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "希望（きぼう） berarti keinginan, permintaan."
+      "answer": 1,
+      "meaning": "Keinginan, permintaan",
+      "explanation": "きぼう（希望） = Keinginan, permintaan"
     },
     {
       "id": 44,
-      "question": "「Apakah ada sesuatu keinginan?」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[なにかごきぼうがありますか]」 ?",
       "options": [
-        "斜め後ろ（ななめうしろ）",
-        "案内書（あんないしょ）",
-        "人形（にんぎょう）",
-        "なにかごきぼうがありますか"
+        "Apakah ada sesuatu keinginan?",
+        "Baris ke 2 dari depan (barisan orang)",
+        "Menggantungkan",
+        "Baris ke 2 (buku)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "なにかごきぼうがありますか berarti apakah ada sesuatu keinginan?."
+      "answer": 0,
+      "meaning": "Apakah ada sesuatu keinginan?",
+      "explanation": "なにかごきぼうがありますか = Apakah ada sesuatu keinginan?"
     },
     {
       "id": 45,
-      "question": "「Drama musik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ミュージカル]」 ?",
       "options": [
-        "ミュージカル",
-        "お子さん（おこさん）",
-        "復習します（ふくしゅうします）",
-        "うれしい"
+        "Ke 2 dari atas",
+        "Drama musik",
+        "Buku/lembaran panduan",
+        "Di tengah-tengah"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ミュージカル berarti drama musik."
+      "answer": 1,
+      "meaning": "Drama musik",
+      "explanation": "ミュージカル = Drama musik"
     },
     {
       "id": 46,
-      "question": "「Bulat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[まるい]」（丸い） ?",
       "options": [
-        "丸い（まるい）",
-        "前から２列目（まえから２れつめ）",
-        "月（つき）",
-        "花瓶（かびん）"
+        "Menentukan",
+        "Bulat",
+        "Kalender",
+        "Samping, sebelah"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "丸い（まるい） berarti bulat."
+      "answer": 1,
+      "meaning": "Bulat",
+      "explanation": "まるい（丸い） = Bulat"
     },
     {
       "id": 47,
-      "question": "「Bulan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[つき]」（月） ?",
       "options": [
-        "嫌な（いやな）",
-        "月（つき）",
-        "並べます（ならべます）",
-        "掛けます（かけます）"
+        "Bulan",
+        "Terima kasih atas jerih payah anda (diucapkan atasan kepada bawahan)",
+        "Terbangun",
+        "Menggantungkan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "月（つき） berarti bulan."
+      "answer": 0,
+      "meaning": "Bulan",
+      "explanation": "つき（月） = Bulan"
     },
     {
       "id": 48,
-      "question": "「Bumi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ちきゅう]」（地球） ?",
       "options": [
-        "まだ",
-        "うれしい",
-        "地球（ちきゅう）",
-        "掛けます（かけます）"
+        "Bulat",
+        "Bagian dalam",
+        "Boneka",
+        "Bumi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "地球（ちきゅう） berarti bumi."
+      "answer": 3,
+      "meaning": "Bumi",
+      "explanation": "ちきゅう（地球） = Bumi"
     },
     {
       "id": 49,
-      "question": "「Senang, gembira」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[うれしい]」 ?",
       "options": [
-        "元の所（もとのところ）",
-        "はります",
-        "予定表（よていひょう）",
-        "うれしい"
+        "Tempat semula",
+        "Baris ke 2 (buku)",
+        "Bumi",
+        "Senang, gembira"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "うれしい berarti senang, gembira."
+      "meaning": "Senang, gembira",
+      "explanation": "うれしい = Senang, gembira"
     },
     {
       "id": 50,
-      "question": "「Tidak suka」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[いやな]」（嫌な） ?",
       "options": [
-        "しまいます",
-        "お知らせ（おしらせ）",
-        "嫌な（いやな）",
-        "元の所（もとのところ）"
+        "Kolam",
+        "Kalender",
+        "Pelajaran di sekolah",
+        "Tidak suka"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "嫌な（いやな） berarti tidak suka."
+      "answer": 3,
+      "meaning": "Tidak suka",
+      "explanation": "いやな（嫌な） = Tidak suka"
     },
     {
       "id": 51,
-      "question": "「Jadi,lalu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[すると]」 ?",
       "options": [
-        "すると",
-        "カレンダー",
-        "まだ",
-        "ミュージカル"
+        "Terbangun",
+        "Anak (orang lain)",
+        "Jadi,lalu",
+        "Baris ke 2 (buku)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "すると berarti jadi,lalu."
+      "answer": 2,
+      "meaning": "Jadi,lalu",
+      "explanation": "すると = Jadi,lalu"
     },
     {
       "id": 52,
-      "question": "「Terbangun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[めがさめます]」（目が覚めます） ?",
       "options": [
-        "月（つき）",
-        "目が覚めます（めがさめます）",
-        "並べます（ならべます）",
-        "廊下（ろうか）"
+        "Terbangun",
+        "Mengulang pelajaran kembali",
+        "Samping depan",
+        "Ke 2 dari atas"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "目が覚めます（めがさめます） berarti terbangun."
+      "answer": 0,
+      "meaning": "Terbangun",
+      "explanation": "めがさめます（目が覚めます） = Terbangun"
     },
     {
       "id": 53,
-      "question": "「Ke 2 dari atas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[うえから２だんめ]」（上から2段目） ?",
       "options": [
-        "植えます（うえます）",
-        "上から 2 段目（うえから２だんめ）",
-        "ミーティング",
-        "手前（てまえ）"
+        "Menjajarkan, meletakkan (secara teratur)",
+        "Kolam",
+        "Ke 2 dari atas",
+        "Letak , arah"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "上から 2 段目（うえから２だんめ） berarti ke 2 dari atas."
+      "answer": 2,
+      "meaning": "Ke 2 dari atas",
+      "explanation": "うえから２だんめ（上から2段目） = Ke 2 dari atas"
     },
     {
       "id": 54,
-      "question": "「Bagian dalam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[おく]」（奥） ?",
       "options": [
-        "２行目（２ぎょうめ）",
-        "授業（じゅぎょう）",
-        "ご苦労様です（ごくろうさまです）",
-        "奥（おく）"
+        "Bagian dalam",
+        "Sekitar, keliling",
+        "Menjajarkan, meletakkan (secara teratur)",
+        "Drama musik"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "奥（おく） berarti bagian dalam."
+      "answer": 0,
+      "meaning": "Bagian dalam",
+      "explanation": "おく（奥） = Bagian dalam"
     },
     {
       "id": 55,
-      "question": "「Bagian depan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[てまえ]」（手前） ?",
       "options": [
-        "そば",
-        "手前（てまえ）",
-        "斜め後ろ（ななめうしろ）",
-        "丸い（まるい）"
+        "Bagian depan",
+        "Laci",
+        "Menyusun",
+        "Jambangan, vas bunga"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "手前（てまえ） berarti bagian depan."
+      "answer": 0,
+      "meaning": "Bagian depan",
+      "explanation": "てまえ（手前） = Bagian depan"
     },
     {
       "id": 56,
-      "question": "「Baris ke 2 dari depan (barisan orang)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[まえから２れつめ]」（前から２列目） ?",
       "options": [
-        "すると",
-        "人形（にんぎょう）",
-        "前から２列目（まえから２れつめ）",
-        "上から 2 段目（うえから２だんめ）"
+        "Laci",
+        "Poster",
+        "Kalender",
+        "Baris ke 2 dari depan (barisan orang)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "前から２列目（まえから２れつめ） berarti baris ke 2 dari depan (barisan orang)."
+      "answer": 3,
+      "meaning": "Baris ke 2 dari depan (barisan orang)",
+      "explanation": "まえから２れつめ（前から２列目） = Baris ke 2 dari depan (barisan orang)"
     },
     {
       "id": 57,
-      "question": "「Samping belakang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ななめうしろ]」（斜め後ろ） ?",
       "options": [
-        "位置（いち）",
-        "斜め後ろ（ななめうしろ）",
-        "引き出し（ひきだし）",
-        "鏡（かがみ）"
+        "Menentukan",
+        "Tempat semula",
+        "Samping belakang",
+        "Terbangun"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "斜め後ろ（ななめうしろ） berarti samping belakang."
+      "answer": 2,
+      "meaning": "Samping belakang",
+      "explanation": "ななめうしろ（斜め後ろ） = Samping belakang"
     },
     {
       "id": 58,
-      "question": "「Samping depan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[ななめまえ]」（斜め前） ?",
       "options": [
-        "斜め前（ななめまえ）",
-        "元の所（もとのところ）",
-        "手前（てまえ）",
-        "壁（かべ）"
+        "Samping depan",
+        "Bulan",
+        "Boneka",
+        "Samping belakang"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "斜め前（ななめまえ） berarti samping depan."
+      "meaning": "Samping depan",
+      "explanation": "ななめまえ（斜め前） = Samping depan"
     },
     {
       "id": 59,
-      "question": "「Samping,sebelah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[そば]」 ?",
       "options": [
-        "掛けます（かけます）",
-        "そば",
-        "手前（てまえ）",
-        "ポスター"
+        "Samping, sebelah",
+        "Pelajaran di sekolah",
+        "Kolam",
+        "Berunding, membicarakan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "そば berarti samping,sebelah."
+      "answer": 0,
+      "meaning": "Samping, sebelah",
+      "explanation": "そば = Samping, sebelah"
     },
     {
       "id": 60,
-      "question": "「Letak, arah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[いち]」（位置） ?",
       "options": [
-        "斜め前（ななめまえ）",
-        "カレンダー",
-        "授業（じゅぎょう）",
-        "位置（いち）"
+        "Tempat sampah",
+        "Senang, gembira",
+        "Menjajarkan, meletakkan (secara teratur)",
+        "Letak , arah"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "位置（いち） berarti letak, arah."
+      "meaning": "Letak , arah",
+      "explanation": "いち（位置） = Letak , arah"
     },
     {
       "id": 61,
-      "question": "「Baris ke 2 (buku)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 30",
+      "question": "Apa arti 「[２ぎょうめ]」（２行目） ?",
       "options": [
-        "お子さん（おこさん）",
-        "奥（おく）",
-        "２行目（２ぎょうめ）",
-        "講義（こうぎ）"
+        "Tempat semula",
+        "Samping depan",
+        "Poster",
+        "Baris ke 2 (buku)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "２行目（２ぎょうめ） berarti baris ke 2 (buku)."
+      "answer": 3,
+      "meaning": "Baris ke 2 (buku)",
+      "explanation": "２ぎょうめ（２行目） = Baris ke 2 (buku)"
     }
   ]
 }

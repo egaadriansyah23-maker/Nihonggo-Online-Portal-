@@ -1,595 +1,640 @@
 {
-  "title": "Bab 43 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 43 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 43",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 43 (PDF)",
+  "source": "みんなのにほんごのことば だい43か",
   "totalQuestions": 45,
   "questions": [
     {
       "id": 1,
-      "question": "「Meningkat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[ふえます（が）]」（増えます） ?",
       "options": [
-        "増えます（ふえます）",
-        "収入（しゅうにゅう）",
-        "冷房（れいぼう）",
-        "とれます"
+        "Tidak mau kalah",
+        "Meningkat",
+        "Ceria",
+        "Aneh"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "増えます（ふえます） berarti meningkat."
+      "answer": 1,
+      "meaning": "Meningkat",
+      "explanation": "ふえます（が）（増えます） = Meningkat"
     },
     {
       "id": 2,
-      "question": "「Menurun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[へります（が）]」（減ります） ?",
       "options": [
-        "減ります（へります）",
-        "火（ひ）",
-        "幸せな（しあわせな）",
-        "なくなります"
+        "Keras kepala",
+        "Tulus",
+        "Naik",
+        "Menurun"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "減ります（へります） berarti menurun."
+      "answer": 3,
+      "meaning": "Menurun",
+      "explanation": "へります（が）（減ります） = Menurun"
     },
     {
       "id": 3,
-      "question": "「Naik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[あがります（が）]」（上がります） ?",
       "options": [
-        "誠実な（せいじつな）",
-        "神経質な（しんけいしつな）",
-        "上がります（あがります）",
-        "変な（へんな）"
+        "Sekarangpun",
+        "Penggugup, mudah gelisah",
+        "Tulus",
+        "Naik"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "上がります（あがります） berarti naik."
+      "answer": 3,
+      "meaning": "Naik",
+      "explanation": "あがります（が）（上がります） = Naik"
     },
     {
       "id": 4,
-      "question": "「Turun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[さがります（が）]」（下がります） ?",
       "options": [
-        "ばら",
-        "とれます",
-        "下がります（さがります）",
-        "気が短い（きがみじかい）"
+        "AC",
+        "Muram",
+        "Turun",
+        "Bosan, tidak menarik"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "下がります（さがります） berarti turun."
+      "meaning": "Turun",
+      "explanation": "さがります（が）（下がります） = Turun"
     },
     {
       "id": 5,
-      "question": "「Putus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[きれます（が）]」（切れます） ?",
       "options": [
-        "素直な（すなおな）",
-        "暗い（くらい）",
-        "冷たい（つめたい）",
-        "切れます（きれます）"
+        "Putus",
+        "Bepergian naik mobil",
+        "AC",
+        "Habis"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "切れます（きれます） berarti putus."
+      "answer": 0,
+      "meaning": "Putus",
+      "explanation": "きれます（が）（切れます） = Putus"
     },
     {
       "id": 6,
-      "question": "「Lepas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[とれます（が）]」 ?",
       "options": [
-        "冷房（れいぼう）",
-        "会員（かいいん）",
-        "落ちます（おちます）",
-        "とれます"
+        "Lepas",
+        "Muram",
+        "Sekarangpun",
+        "Keras, disiplin"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "とれます berarti lepas."
+      "answer": 0,
+      "meaning": "Lepas",
+      "explanation": "とれます（が） = Lepas"
     },
     {
       "id": 7,
-      "question": "「Jatuh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[おちます（が）]」（落ちます） ?",
       "options": [
-        "ドライブ",
-        "今にも（いまにも）",
-        "落ちます（おちます）",
-        "わがままな"
+        "Jatuh",
+        "Penyabar",
+        "Sekarangpun",
+        "Penggugup, mudah gelisah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "落ちます（おちます） berarti jatuh."
+      "answer": 0,
+      "meaning": "Jatuh",
+      "explanation": "おちます（が）（落ちます） = Jatuh"
     },
     {
       "id": 8,
-      "question": "「Habis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[なくなります（が）]」 ?",
       "options": [
-        "活発な（かっぱつな）",
-        "～といいます",
-        "変な（へんな）",
-        "なくなります"
+        "Egois",
+        "Pemanas",
+        "Bepergian naik mobil",
+        "Habis"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "なくなります berarti habis."
+      "meaning": "Habis",
+      "explanation": "なくなります（が） = Habis"
     },
     {
       "id": 9,
-      "question": "「Kuat, sehat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[じょうぶな]」（丈夫な） ?",
       "options": [
-        "丈夫な（じょうぶな）",
-        "わがままな",
-        "～といいます",
-        "変な（へんな）"
+        "Jatuh",
+        "Pendapatan, penghasilan",
+        "Enak, ahli dalam",
+        "Kuat, sehat"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "丈夫な（じょうぶな） berarti kuat, sehat."
+      "answer": 3,
+      "meaning": "Kuat, sehat",
+      "explanation": "じょうぶな（丈夫な） = Kuat, sehat"
     },
     {
       "id": 10,
-      "question": "「Aneh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[へんな]」（変な） ?",
       "options": [
-        "神経質な（しんけいしつな）",
-        "収入（しゅうにゅう）",
-        "変な（へんな）",
-        "とれます"
+        "AC",
+        "Keras kepala",
+        "Tidak mau kalah",
+        "Aneh"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "変な（へんな） berarti aneh."
+      "answer": 3,
+      "meaning": "Aneh",
+      "explanation": "へんな（変な） = Aneh"
     },
     {
       "id": 11,
-      "question": "「Bahagia」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[しあわせな]」（幸せな） ?",
       "options": [
-        "暗い（くらい）",
-        "勝気な（かちきな）",
-        "幸せな（しあわせな）",
-        "まずい"
+        "Berkemauan keras",
+        "Tidak mau kalah",
+        "Aneh",
+        "Bahagia"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "幸せな（しあわせな） berarti bahagia."
+      "answer": 3,
+      "meaning": "Bahagia",
+      "explanation": "しあわせな（幸せな） = Bahagia"
     },
     {
       "id": 12,
-      "question": "「Enak, ahli dalam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[うまい]」 ?",
       "options": [
-        "センス",
-        "うまい",
-        "幸せな（しあわせな）",
-        "冷房（れいぼう）"
+        "Umur",
+        "Enak, ahli dalam",
+        "Meningkat",
+        "Pendapatan, penghasilan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "うまい berarti enak, ahli dalam."
+      "meaning": "Enak, ahli dalam",
+      "explanation": "うまい = Enak, ahli dalam"
     },
     {
       "id": 13,
-      "question": "「Tidak enak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[まずい]」 ?",
       "options": [
-        "上がります（あがります）",
-        "火（ひ）",
-        "明るい（あかるい）",
-        "まずい"
+        "Tidak enak",
+        "Selera (punya selera pakaian)",
+        "Pendapatan, penghasilan",
+        "AC"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "まずい berarti tidak enak."
+      "answer": 0,
+      "meaning": "Tidak enak",
+      "explanation": "まずい = Tidak enak"
     },
     {
       "id": 14,
-      "question": "「Bosan, tidak menarik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[つまらない]」 ?",
       "options": [
-        "厳しい（きびしい）",
-        "素直な（すなおな）",
-        "つまらない",
-        "上がります（あがります）"
+        "Bosan, tidak menarik",
+        "Umur",
+        "Kuat, sehat",
+        "Penggugup, mudah gelisah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "つまらない berarti bosan, tidak menarik."
+      "answer": 0,
+      "meaning": "Bosan, tidak menarik",
+      "explanation": "つまらない = Bosan, tidak menarik"
     },
     {
       "id": 15,
-      "question": "「Bensin」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[ガソリン]」 ?",
       "options": [
-        "変な（へんな）",
-        "今にも（いまにも）",
-        "ガソリン",
-        "気が強い（きがつよい）"
+        "Penakut, berjiwa lemah",
+        "Cocok",
+        "Keras kepala",
+        "Bensin"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ガソリン berarti bensin."
+      "answer": 3,
+      "meaning": "Bensin",
+      "explanation": "ガソリン = Bensin"
     },
     {
       "id": 16,
-      "question": "「Api」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[ひ]」（火） ?",
       "options": [
-        "うまい",
-        "センス",
-        "火（ひ）",
-        "なくなります"
+        "Pendapatan, penghasilan",
+        "Api",
+        "Bepergian naik mobil",
+        "Bensin"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "火（ひ） berarti api."
+      "answer": 1,
+      "meaning": "Api",
+      "explanation": "ひ（火） = Api"
     },
     {
       "id": 17,
-      "question": "「Pemanas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[だんぼう]」（暖房） ?",
       "options": [
-        "～といいます",
-        "冷房（れいぼう）",
-        "誠実な（せいじつな）",
-        "暖房（だんぼう）"
+        "Tidak mau kalah",
+        "Lagi pula",
+        "Api",
+        "Pemanas"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "暖房（だんぼう） berarti pemanas."
+      "meaning": "Pemanas",
+      "explanation": "だんぼう（暖房） = Pemanas"
     },
     {
       "id": 18,
-      "question": "「AC」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[れいぼう]」（冷房） ?",
       "options": [
-        "火（ひ）",
-        "素直な（すなおな）",
-        "～といいます",
-        "冷房（れいぼう）"
+        "Jatuh",
+        "AC",
+        "Selera (punya selera pakaian)",
+        "Ceria"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "冷房（れいぼう） berarti ac."
+      "answer": 1,
+      "meaning": "AC",
+      "explanation": "れいぼう（冷房） = AC"
     },
     {
       "id": 19,
-      "question": "「Selera (punya selera pakaian)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[センス（ふくの～がある）]」 ?",
       "options": [
-        "センス",
-        "冷たい（つめたい）",
-        "そのうえ",
-        "収入（しゅうにゅう）"
+        "Penakut, berjiwa lemah",
+        "Selera (punya selera pakaian)",
+        "Naik",
+        "AC"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "センス berarti selera (punya selera pakaian)."
+      "answer": 1,
+      "meaning": "Selera (punya selera pakaian)",
+      "explanation": "センス（ふくの～がある） = Selera (punya selera pakaian)"
     },
     {
       "id": 20,
-      "question": "「Sekarangpun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[いまにも]」（今にも） ?",
       "options": [
-        "今にも（いまにも）",
-        "落ちます（おちます）",
-        "気が短い（きがみじかい）",
-        "明るい（あかるい）"
+        "Pemanas",
+        "Sekarangpun",
+        "Bensin",
+        "Enak, ahli dalam"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "今にも（いまにも） berarti sekarangpun."
+      "answer": 1,
+      "meaning": "Sekarangpun",
+      "explanation": "いまにも（今にも） = Sekarangpun"
     },
     {
       "id": 21,
-      "question": "「Anggota」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[かいいん]」（会員） ?",
       "options": [
-        "意地悪な（いじわるな）",
-        "気が短い（きがみじかい）",
-        "会員（かいいん）",
-        "誠実な（せいじつな）"
+        "Anggota",
+        "Tidak mau kalah",
+        "Tulus",
+        "Tidak enak"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "会員（かいいん） berarti anggota."
+      "answer": 0,
+      "meaning": "Anggota",
+      "explanation": "かいいん（会員） = Anggota"
     },
     {
       "id": 22,
-      "question": "「Cocok」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[てきとうな]」（適当な） ?",
       "options": [
-        "幸せな（しあわせな）",
-        "上がります（あがります）",
-        "適当な（てきとうな）",
-        "落ちます（おちます）"
+        "Lepas",
+        "Putus",
+        "Cocok",
+        "Jatuh"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "適当な（てきとうな） berarti cocok."
+      "meaning": "Cocok",
+      "explanation": "てきとうな（適当な） = Cocok"
     },
     {
       "id": 23,
-      "question": "「Umur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[ねんれい]」（年齢） ?",
       "options": [
-        "なくなります",
-        "そのうえ",
-        "ぴったり",
-        "年齢（ねんれい）"
+        "Aktif",
+        "Turun",
+        "Umur",
+        "Penurut"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "年齢（ねんれい） berarti umur."
+      "answer": 2,
+      "meaning": "Umur",
+      "explanation": "ねんれい（年齢） = Umur"
     },
     {
       "id": 24,
-      "question": "「Pendapatan, penghasilan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[しゅうにゅう]」（収入） ?",
       "options": [
-        "気が強い（きがつよい）",
-        "変な（へんな）",
-        "とれます",
-        "収入（しゅうにゅう）"
+        "Bernama -",
+        "Jahat",
+        "Pendapatan, penghasilan",
+        "Bunga mawar"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "収入（しゅうにゅう） berarti pendapatan, penghasilan."
+      "answer": 2,
+      "meaning": "Pendapatan, penghasilan",
+      "explanation": "しゅうにゅう（収入） = Pendapatan, penghasilan"
     },
     {
       "id": 25,
-      "question": "「Pas sekali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[ぴったり]」 ?",
       "options": [
-        "活発な（かっぱつな）",
-        "適当な（てきとうな）",
-        "ぴったり",
-        "神経質な（しんけいしつな）"
+        "Pemanas",
+        "Tulus",
+        "Naik",
+        "Pas sekali"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ぴったり berarti pas sekali."
+      "answer": 3,
+      "meaning": "Pas sekali",
+      "explanation": "ぴったり = Pas sekali"
     },
     {
       "id": 26,
-      "question": "「Lagi pula」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[そのうえ]」 ?",
       "options": [
-        "誠実な（せいじつな）",
-        "冷たい（つめたい）",
-        "そのうえ",
-        "うまい"
+        "Putus",
+        "Penurut",
+        "Pendapatan, penghasilan",
+        "Lagi pula"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "そのうえ berarti lagi pula."
+      "answer": 3,
+      "meaning": "Lagi pula",
+      "explanation": "そのうえ = Lagi pula"
     },
     {
       "id": 27,
-      "question": "「Bernama -」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[～といいます]」 ?",
       "options": [
-        "上がります（あがります）",
-        "～といいます",
-        "センス",
-        "丈夫な（じょうぶな）"
+        "Bepergian naik mobil",
+        "Cocok",
+        "Tulus",
+        "Bernama -"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～といいます berarti bernama -."
+      "answer": 3,
+      "meaning": "Bernama -",
+      "explanation": "～といいます = Bernama -"
     },
     {
       "id": 28,
-      "question": "「Bunga mawar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[ばら]」 ?",
       "options": [
-        "誠実な（せいじつな）",
-        "収入（しゅうにゅう）",
-        "ばら",
-        "気が強い（きがつよい）"
+        "Penggugup, mudah gelisah",
+        "Cocok",
+        "Bunga mawar",
+        "Api"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "ばら berarti bunga mawar."
+      "meaning": "Bunga mawar",
+      "explanation": "ばら = Bunga mawar"
     },
     {
       "id": 29,
-      "question": "「Bepergian naik mobil」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[ドライブ]」 ?",
       "options": [
-        "ドライブ",
-        "気が長い（きがながい）",
-        "火（ひ）",
-        "活発な（かっぱつな）"
+        "Tulus",
+        "Naik",
+        "Bepergian naik mobil",
+        "Muram"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ドライブ berarti bepergian naik mobil."
+      "answer": 2,
+      "meaning": "Bepergian naik mobil",
+      "explanation": "ドライブ = Bepergian naik mobil"
     },
     {
       "id": 30,
-      "question": "「Ceria」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[あかるい]」（明るい） ?",
       "options": [
-        "明るい（あかるい）",
-        "ぴったり",
-        "神経質な（しんけいしつな）",
-        "火（ひ）"
+        "Selera (punya selera pakaian)",
+        "Kuat, sehat",
+        "Penyabar",
+        "Ceria"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "明るい（あかるい） berarti ceria."
+      "answer": 3,
+      "meaning": "Ceria",
+      "explanation": "あかるい（明るい） = Ceria"
     },
     {
       "id": 31,
-      "question": "「Muram」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[くらい]」（暗い） ?",
       "options": [
-        "暗い（くらい）",
-        "とれます",
-        "ドライブ",
-        "気が長い（きがながい）"
+        "Selera (punya selera pakaian)",
+        "Meningkat",
+        "Muram",
+        "Aneh"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "暗い（くらい） berarti muram."
+      "answer": 2,
+      "meaning": "Muram",
+      "explanation": "くらい（暗い） = Muram"
     },
     {
       "id": 32,
-      "question": "「Aktif」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[かっぱつな]」（活発な） ?",
       "options": [
-        "増えます（ふえます）",
-        "幸せな（しあわせな）",
-        "気が弱い（きがよわい）",
-        "活発な（かっぱつな）"
+        "Pas sekali",
+        "Aktif",
+        "Kuat, sehat",
+        "Bosan, tidak menarik"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "活発な（かっぱつな） berarti aktif."
+      "answer": 1,
+      "meaning": "Aktif",
+      "explanation": "かっぱつな（活発な） = Aktif"
     },
     {
       "id": 33,
-      "question": "「Tulus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[せいじつな]」（誠実な） ?",
       "options": [
-        "気が短い（きがみじかい）",
-        "誠実な（せいじつな）",
-        "変な（へんな）",
-        "厳しい（きびしい）"
+        "Tidak mau kalah",
+        "Pas sekali",
+        "Enak, ahli dalam",
+        "Tulus"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "誠実な（せいじつな） berarti tulus."
+      "answer": 3,
+      "meaning": "Tulus",
+      "explanation": "せいじつな（誠実な） = Tulus"
     },
     {
       "id": 34,
-      "question": "「Egois」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[わがままな]」 ?",
       "options": [
-        "ぴったり",
-        "減ります（へります）",
-        "とれます",
-        "わがままな"
+        "Egois",
+        "Tulus",
+        "AC",
+        "Aneh"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "わがままな berarti egois."
+      "answer": 0,
+      "meaning": "Egois",
+      "explanation": "わがままな = Egois"
     },
     {
       "id": 35,
-      "question": "「Kaku, dingin」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[つめたい]」（冷たい） ?",
       "options": [
-        "変な（へんな）",
-        "冷たい（つめたい）",
-        "収入（しゅうにゅう）",
-        "気が強い（きがつよい）"
+        "Bunga mawar",
+        "AC",
+        "Jahat",
+        "Kaku, dingin"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "冷たい（つめたい） berarti kaku, dingin."
+      "answer": 3,
+      "meaning": "Kaku, dingin",
+      "explanation": "つめたい（冷たい） = Kaku, dingin"
     },
     {
       "id": 36,
-      "question": "「Keras, disiplin」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[きびしい]」（厳しい） ?",
       "options": [
-        "適当な（てきとうな）",
-        "厳しい（きびしい）",
-        "気が長い（きがながい）",
-        "今にも（いまにも）"
+        "Muram",
+        "Aneh",
+        "Cepat marah, tidak sabar",
+        "Keras, disiplin"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "厳しい（きびしい） berarti keras, disiplin."
+      "answer": 3,
+      "meaning": "Keras, disiplin",
+      "explanation": "きびしい（厳しい） = Keras, disiplin"
     },
     {
       "id": 37,
-      "question": "「Penyabar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[きがながい]」（気が長い） ?",
       "options": [
-        "気が弱い（きがよわい）",
-        "気が長い（きがながい）",
-        "切れます（きれます）",
-        "～といいます"
+        "Habis",
+        "Penyabar",
+        "Selera (punya selera pakaian)",
+        "Bepergian naik mobil"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "気が長い（きがながい） berarti penyabar."
+      "meaning": "Penyabar",
+      "explanation": "きがながい（気が長い） = Penyabar"
     },
     {
       "id": 38,
-      "question": "「Cepat marah, tidak sabar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[きがみじかい]」（気が短い） ?",
       "options": [
-        "適当な（てきとうな）",
-        "気が短い（きがみじかい）",
-        "頑固な（がんこな）",
-        "わがままな"
+        "Cepat marah, tidak sabar",
+        "Kuat, sehat",
+        "Menurun",
+        "Jahat"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "気が短い（きがみじかい） berarti cepat marah, tidak sabar."
+      "answer": 0,
+      "meaning": "Cepat marah, tidak sabar",
+      "explanation": "きがみじかい（気が短い） = Cepat marah, tidak sabar"
     },
     {
       "id": 39,
-      "question": "「Keras kepala」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[がんこな]」（頑固な） ?",
       "options": [
-        "頑固な（がんこな）",
-        "気が長い（きがながい）",
-        "今にも（いまにも）",
-        "気が弱い（きがよわい）"
+        "Bosan, tidak menarik",
+        "Penurut",
+        "Kaku, dingin",
+        "Keras kepala"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "頑固な（がんこな） berarti keras kepala."
+      "answer": 3,
+      "meaning": "Keras kepala",
+      "explanation": "がんこな（頑固な） = Keras kepala"
     },
     {
       "id": 40,
-      "question": "「Penurut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[すなおな]」（素直な） ?",
       "options": [
-        "気が長い（きがながい）",
-        "素直な（すなおな）",
-        "厳しい（きびしい）",
-        "神経質な（しんけいしつな）"
+        "Pas sekali",
+        "Bensin",
+        "Penurut",
+        "Pemanas"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "素直な（すなおな） berarti penurut."
+      "answer": 2,
+      "meaning": "Penurut",
+      "explanation": "すなおな（素直な） = Penurut"
     },
     {
       "id": 41,
-      "question": "「Berkemauan keras」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[きがつよい]」（気が強い） ?",
       "options": [
-        "ばら",
-        "気が強い（きがつよい）",
-        "そのうえ",
-        "活発な（かっぱつな）"
+        "Berkemauan keras",
+        "Menurun",
+        "Lepas",
+        "Egois"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "気が強い（きがつよい） berarti berkemauan keras."
+      "answer": 0,
+      "meaning": "Berkemauan keras",
+      "explanation": "きがつよい（気が強い） = Berkemauan keras"
     },
     {
       "id": 42,
-      "question": "「Penakut, berjiwa lemah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[きがよわい]」（気が弱い） ?",
       "options": [
-        "今にも（いまにも）",
-        "気が弱い（きがよわい）",
-        "厳しい（きびしい）",
-        "気が短い（きがみじかい）"
+        "Umur",
+        "AC",
+        "Penakut, berjiwa lemah",
+        "Kaku, dingin"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "気が弱い（きがよわい） berarti penakut, berjiwa lemah."
+      "answer": 2,
+      "meaning": "Penakut, berjiwa lemah",
+      "explanation": "きがよわい（気が弱い） = Penakut, berjiwa lemah"
     },
     {
       "id": 43,
-      "question": "「Jahat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[いじわるな]」（意地悪な） ?",
       "options": [
-        "落ちます（おちます）",
-        "冷房（れいぼう）",
-        "ばら",
-        "意地悪な（いじわるな）"
+        "Turun",
+        "Jahat",
+        "Tulus",
+        "Penyabar"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "意地悪な（いじわるな） berarti jahat."
+      "answer": 1,
+      "meaning": "Jahat",
+      "explanation": "いじわるな（意地悪な） = Jahat"
     },
     {
       "id": 44,
-      "question": "「Tidak mau kalah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[かちきな]」（勝気な） ?",
       "options": [
-        "神経質な（しんけいしつな）",
-        "今にも（いまにも）",
-        "勝気な（かちきな）",
-        "上がります（あがります）"
+        "Cocok",
+        "Bosan, tidak menarik",
+        "Anggota",
+        "Tidak mau kalah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "勝気な（かちきな） berarti tidak mau kalah."
+      "answer": 3,
+      "meaning": "Tidak mau kalah",
+      "explanation": "かちきな（勝気な） = Tidak mau kalah"
     },
     {
       "id": 45,
-      "question": "「Penggugup, mudah gelisah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 43",
+      "question": "Apa arti 「[しんけいしつな]」（神経質な） ?",
       "options": [
-        "ドライブ",
-        "下がります（さがります）",
-        "神経質な（しんけいしつな）",
-        "気が弱い（きがよわい）"
+        "Bepergian naik mobil",
+        "Penggugup, mudah gelisah",
+        "Cepat marah, tidak sabar",
+        "Anggota"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "神経質な（しんけいしつな） berarti penggugup, mudah gelisah."
+      "answer": 1,
+      "meaning": "Penggugup, mudah gelisah",
+      "explanation": "しんけいしつな（神経質な） = Penggugup, mudah gelisah"
     }
   ]
 }

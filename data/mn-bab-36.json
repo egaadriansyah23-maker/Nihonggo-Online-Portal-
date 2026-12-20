@@ -1,959 +1,1032 @@
 {
-  "title": "Bab 36 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 36 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 36",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 36 (PDF)",
+  "source": "みんなのにほんごのことば だい36か",
   "totalQuestions": 73,
   "questions": [
     {
       "id": 1,
-      "question": "「Sampai (barang)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[とどきます（が）]」（届きます） ?",
       "options": [
-        "届きます（とどきます）",
-        "していらっしゃいます",
-        "絶対に（ぜったいに）",
-        "毎年（まいとし）"
+        "Cepat tidur dan bangun lebih awal",
+        "Sampai (barang)",
+        "Tahu",
+        "Kesehatan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "届きます（とどきます） berarti sampai (barang)."
+      "answer": 1,
+      "meaning": "Sampai (barang)",
+      "explanation": "とどきます（が）（届きます） = Sampai (barang)"
     },
     {
       "id": 2,
-      "question": "「Ikut (pertandingan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[でます（に）]」（出ます） ?",
       "options": [
-        "うんどうする",
-        "汽船（きせん）",
-        "硬い（かたい）",
-        "出ます（でます）"
+        "Sampai (barang)",
+        "Setiap tahun",
+        "Ikut (pertandingan)",
+        "Sejarah"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "出ます（でます） berarti ikut (pertandingan)."
+      "answer": 2,
+      "meaning": "Ikut (pertandingan)",
+      "explanation": "でます（に）（出ます） = Ikut (pertandingan)"
     },
     {
       "id": 3,
-      "question": "「Mengetik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[うちます（を）]」（打ちます） ?",
       "options": [
-        "打ちます（うちます）",
-        "～ずつ",
-        "やっと",
-        "すききらいがある"
+        "- yang mudah dibawa",
+        "Mengetik",
+        "Rumput laut basah",
+        "Setiap tahun"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "打ちます（うちます） berarti mengetik."
+      "answer": 1,
+      "meaning": "Mengetik",
+      "explanation": "うちます（を）（打ちます） = Mengetik"
     },
     {
       "id": 4,
-      "question": "「Menabung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[ちょきんします]」（貯金します） ?",
       "options": [
-        "貯金します（ちょきんします）",
-        "していらっしゃいます",
-        "遠く（とおく）",
-        "よふかしをする"
+        "- demi -",
+        "Menabung",
+        "Tango(tarian argentina)",
+        "- elektronik"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "貯金します（ちょきんします） berarti menabung."
+      "answer": 1,
+      "meaning": "Menabung",
+      "explanation": "ちょきんします（貯金します） = Menabung"
     },
     {
       "id": 5,
-      "question": "「Menjadi gemuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[ふとります]」（太ります） ?",
       "options": [
-        "太ります（ふとります）",
-        "含む（ふくむ）",
-        "このごろ",
-        "軟らかい（やわらかい）"
+        "Aman",
+        "Kalsium",
+        "Dengan pandai",
+        "Menjadi gemuk"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "太ります（ふとります） berarti menjadi gemuk."
+      "answer": 3,
+      "meaning": "Menjadi gemuk",
+      "explanation": "ふとります（太ります） = Menjadi gemuk"
     },
     {
       "id": 6,
-      "question": "「Menjadi kurus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[やせます]」 ?",
       "options": [
-        "やせます",
-        "あまりうんどうしない",
-        "汽車（きしゃ）",
-        "歴史（れきし）"
+        "Renang",
+        "Selalu,pasti",
+        "Menjadi kurus",
+        "Sering mengkonsumsi makanan instan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "やせます berarti menjadi kurus."
+      "answer": 2,
+      "meaning": "Menjadi kurus",
+      "explanation": "やせます = Menjadi kurus"
     },
     {
       "id": 7,
-      "question": "「Berlalu,melewati (pukul 7)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[すぎます（７じを）]」（過ぎます） ?",
       "options": [
-        "よくインスタントしょくひんを",
-        "過ぎます（すぎます）",
-        "～とか～とか",
-        "がいしょくがおおい"
+        "- elektronik",
+        "Berlalu,melewati (pukul 7)",
+        "Akhir-akhir ini",
+        "Rumput laut kering"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "過ぎます（すぎます） berarti berlalu,melewati (pukul 7)."
+      "meaning": "Berlalu,melewati (pukul 7)",
+      "explanation": "すぎます（７じを）（過ぎます） = Berlalu,melewati (pukul 7)"
     },
     {
       "id": 8,
-      "question": "「Terbiasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[なれます（に）]」（慣れます） ?",
       "options": [
-        "よくインスタントしょくひんを",
-        "ビタミン",
-        "脂肪（しぼう）",
-        "慣れます（なれます）"
+        "Menabung",
+        "Umbi-umbian",
+        "Istimewa, khusus",
+        "Terbiasa"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "慣れます（なれます） berarti terbiasa."
+      "meaning": "Terbiasa",
+      "explanation": "なれます（に）（慣れます） = Terbiasa"
     },
     {
       "id": 9,
-      "question": "「Keras」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[かたい]」（硬い） ?",
       "options": [
-        "このごろ",
-        "乗り物（のりもの）",
-        "硬い（かたい）",
-        "たんぱく質（たんぱくしつ）"
+        "Istimewa, khusus",
+        "Sering mengkonsumsi makanan instan",
+        "Kendaraan",
+        "Keras"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "硬い（かたい） berarti keras."
+      "answer": 3,
+      "meaning": "Keras",
+      "explanation": "かたい（硬い） = Keras"
     },
     {
       "id": 10,
-      "question": "「Lunak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[やわらかい]」（軟らかい） ?",
       "options": [
-        "届きます（とどきます）",
-        "気持ち（きもち）",
-        "軟らかい（やわらかい）",
-        "よくあるく"
+        "Sedang melakukan (hormat)",
+        "Lemak",
+        "Lunak",
+        "Akhirnya"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "軟らかい（やわらかい） berarti lunak."
+      "meaning": "Lunak",
+      "explanation": "やわらかい（軟らかい） = Lunak"
     },
     {
       "id": 11,
-      "question": "「- elektronik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[でんし～]」（電子～） ?",
       "options": [
-        "ビタミン",
-        "電子（でんし）",
-        "うんどうする",
-        "けんこうしだんをうける"
+        "- demi -",
+        "- elektronik",
+        "Rumput laut kering",
+        "Sama sekali,bagaimanapun (diikuti bentuk negatif)"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "電子（でんし） berarti - elektronik."
+      "meaning": "- elektronik",
+      "explanation": "でんし～（電子～） = - elektronik"
     },
     {
       "id": 12,
-      "question": "「- yang mudah dibawa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[けいたい～]」（携帯～） ?",
       "options": [
-        "携帯（けいたい）",
-        "豆（まめ）",
-        "飛びます（とびます）",
-        "必ず（かならず）"
+        "Terbang",
+        "Nutrisi",
+        "Setiap tahun",
+        "- yang mudah dibawa"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "携帯（けいたい） berarti - yang mudah dibawa."
+      "answer": 3,
+      "meaning": "- yang mudah dibawa",
+      "explanation": "けいたい～（携帯～） = - yang mudah dibawa"
     },
     {
       "id": 13,
-      "question": "「Pabrik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[こうじょう]」（工場） ?",
       "options": [
-        "～ずつ",
-        "絶対に（ぜったいに）",
-        "栄養素（えいようそ）",
-        "工場（こうじょう）"
+        "Sering makan di luar",
+        "Pabrik",
+        "Aman",
+        "Sering bergadang"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "工場（こうじょう） berarti pabrik."
+      "answer": 1,
+      "meaning": "Pabrik",
+      "explanation": "こうじょう（工場） = Pabrik"
     },
     {
       "id": 14,
-      "question": "「Kesehatan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[けんこう]」（健康） ?",
       "options": [
-        "含む（ふくむ）",
-        "宇宙（うちゅう）",
-        "チャレンジします",
-        "健康（けんこう）"
+        "Kesehatan",
+        "Menjadi kurus",
+        "Umbi-umbian",
+        "Setiap minggu"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "健康（けんこう） berarti kesehatan."
+      "answer": 0,
+      "meaning": "Kesehatan",
+      "explanation": "けんこう（健康） = Kesehatan"
     },
     {
       "id": 15,
-      "question": "「Kendo」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[けんどう]」（剣道） ?",
       "options": [
-        "していらっしゃいます",
-        "剣道（けんどう）",
-        "よくおさけをのむ",
-        "うんどうする"
+        "Banyak berjalan kaki",
+        "Keras",
+        "Kapal api",
+        "Kendo"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "剣道（けんどう） berarti kendo."
+      "answer": 3,
+      "meaning": "Kendo",
+      "explanation": "けんどう（剣道） = Kendo"
     },
     {
       "id": 16,
-      "question": "「Setiap minggu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[まいしゅう]」（毎週） ?",
       "options": [
-        "やせます",
-        "絶対に（ぜったいに）",
-        "～とか～とか",
-        "毎週（まいしゅう）"
+        "Setiap minggu",
+        "Mengetik",
+        "Membawa, mengangkut",
+        "Terbiasa"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "毎週（まいしゅう） berarti setiap minggu."
+      "answer": 0,
+      "meaning": "Setiap minggu",
+      "explanation": "まいしゅう（毎週） = Setiap minggu"
     },
     {
       "id": 17,
-      "question": "「Setiap bulan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[まいつき]」（毎月） ?",
       "options": [
-        "毎月（まいつき）",
-        "特別な（とくべつな）",
-        "すききらいがない",
-        "必ず（かならず）"
+        "Hidup secara teratur",
+        "Kurang berolahraga",
+        "Memeriksa kesehatan",
+        "Setiap bulan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "毎月（まいつき） berarti setiap bulan."
+      "answer": 3,
+      "meaning": "Setiap bulan",
+      "explanation": "まいつき（毎月） = Setiap bulan"
     },
     {
       "id": 18,
-      "question": "「Setiap tahun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[まいとし／まいねん]」（毎年） ?",
       "options": [
-        "かなり",
-        "そのほうが",
-        "毎年（まいとし）",
-        "とうふ"
+        "Yang itu lebih -",
+        "Banyak (orang)",
+        "Akhir-akhir ini",
+        "Setiap tahun"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "毎年（まいとし） berarti setiap tahun."
+      "answer": 3,
+      "meaning": "Setiap tahun",
+      "explanation": "まいとし／まいねん（毎年） = Setiap tahun"
     },
     {
       "id": 19,
-      "question": "「Akhirnya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[やっと]」 ?",
       "options": [
-        "チャレンジします",
-        "やっと",
-        "していらっしゃいます",
-        "お客様（おきゃくさま）"
+        "Renang",
+        "Akhirnya",
+        "Menabung",
+        "Kacang-kacangan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "やっと berarti akhirnya."
+      "meaning": "Akhirnya",
+      "explanation": "やっと = Akhirnya"
     },
     {
       "id": 20,
-      "question": "「Lumayan, agak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[かなり]」 ?",
       "options": [
-        "ビタミン",
-        "かなり",
-        "太ります（ふとります）",
-        "安全な（あんぜんな）"
+        "Tidak pilih-pilih makanan",
+        "Lumayan, agak",
+        "Ikut (pertandingan)",
+        "Keinginan,perasaan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "かなり berarti lumayan, agak."
+      "meaning": "Lumayan, agak",
+      "explanation": "かなり = Lumayan, agak"
     },
     {
       "id": 21,
-      "question": "「Selalu,pasti」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[かならず]」（必ず） ?",
       "options": [
-        "必ず（かならず）",
-        "乗り物（のりもの）",
-        "地球（ちきゅう）",
-        "打ちます（うちます）"
+        "Keras",
+        "Selalu,pasti",
+        "Lunak",
+        "Sama sekali,bagaimanapun (diikuti bentuk negatif)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "必ず（かならず） berarti selalu,pasti."
+      "answer": 1,
+      "meaning": "Selalu,pasti",
+      "explanation": "かならず（必ず） = Selalu,pasti"
     },
     {
       "id": 22,
-      "question": "「Sama sekali,bagaimanapun (diikuti bentuk negatif)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[ぜったいに]」（絶対に） ?",
       "options": [
-        "携帯（けいたい）",
-        "のり",
-        "汽車（きしゃ）",
-        "絶対に（ぜったいに）"
+        "Istimewa, khusus",
+        "Kesehatan",
+        "Sama sekali,bagaimanapun (diikuti bentuk negatif)",
+        "Kalsium"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "絶対に（ぜったいに） berarti sama sekali,bagaimanapun (diikuti bentuk negatif)."
+      "answer": 2,
+      "meaning": "Sama sekali,bagaimanapun (diikuti bentuk negatif)",
+      "explanation": "ぜったいに（絶対に） = Sama sekali,bagaimanapun (diikuti bentuk negatif)"
     },
     {
       "id": 23,
-      "question": "「Dengan pandai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[じょうずに]」（上手に） ?",
       "options": [
-        "うんどうする",
-        "上手に（じょうずに）",
-        "剣道（けんどう）",
-        "やせます"
+        "Dengan pandai",
+        "Makan dengan mempertimbangkan keseimbangan gizi",
+        "Tahu",
+        "Protein"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "上手に（じょうずに） berarti dengan pandai."
+      "answer": 0,
+      "meaning": "Dengan pandai",
+      "explanation": "じょうずに（上手に） = Dengan pandai"
     },
     {
       "id": 24,
-      "question": "「Sedapat mungkin, sebisa mungkin,sebisanya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[できるだけ]」 ?",
       "options": [
-        "含む（ふくむ）",
-        "歴史（れきし）",
-        "できるだけ",
-        "はやね"
+        "Kalsium",
+        "Sedapat mungkin, sebisa mungkin,sebisanya",
+        "Makan dengan mempertimbangkan keseimbangan gizi",
+        "Yang itu lebih -"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "できるだけ berarti sedapat mungkin, sebisa mungkin,sebisanya."
+      "answer": 1,
+      "meaning": "Sedapat mungkin, sebisa mungkin,sebisanya",
+      "explanation": "できるだけ = Sedapat mungkin, sebisa mungkin,sebisanya"
     },
     {
       "id": 25,
-      "question": "「Akhir-akhir ini」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[このごろ]」 ?",
       "options": [
-        "いも",
-        "貯金します（ちょきんします）",
-        "このごろ",
-        "地球（ちきゅう）"
+        "Istimewa, khusus",
+        "Jauh, tempat yang jauh",
+        "Akhir-akhir ini",
+        "Akhirnya"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "このごろ berarti akhir-akhir ini."
+      "meaning": "Akhir-akhir ini",
+      "explanation": "このごろ = Akhir-akhir ini"
     },
     {
       "id": 26,
-      "question": "「- demi -」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[～ずつ]」 ?",
       "options": [
-        "よくあるく",
-        "～ずつ",
-        "大勢の（おおぜいの）",
-        "カルシウム"
+        "Keinginan,perasaan",
+        "Langganan, tamu",
+        "- demi -",
+        "Renang"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～ずつ berarti - demi -."
+      "answer": 2,
+      "meaning": "- demi -",
+      "explanation": "～ずつ = - demi -"
     },
     {
       "id": 27,
-      "question": "「Yang itu lebih -」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[そのほうが～]」 ?",
       "options": [
-        "太ります（ふとります）",
-        "～とか～とか",
-        "そのほうが",
-        "のり"
+        "Sering makan di luar",
+        "Membawa, mengangkut",
+        "Yang itu lebih -",
+        "Akhir-akhir ini"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "そのほうが berarti yang itu lebih -."
+      "meaning": "Yang itu lebih -",
+      "explanation": "そのほうが～ = Yang itu lebih -"
     },
     {
       "id": 28,
-      "question": "「Langganan, tamu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[おきゃくさま]」（お客様） ?",
       "options": [
-        "特別な（とくべつな）",
-        "打ちます（うちます）",
-        "軟らかい（やわらかい）",
-        "お客様（おきゃくさま）"
+        "Langganan, tamu",
+        "Nutrisi",
+        "Menjadi kurus",
+        "Kereta api"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "お客様（おきゃくさま） berarti langganan, tamu."
+      "answer": 0,
+      "meaning": "Langganan, tamu",
+      "explanation": "おきゃくさま（お客様） = Langganan, tamu"
     },
     {
       "id": 29,
-      "question": "「Istimewa, khusus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[とくべつな]」（特別な） ?",
       "options": [
-        "特別な（とくべつな）",
-        "上手に（じょうずに）",
-        "太ります（ふとります）",
-        "安全な（あんぜんな）"
+        "Cepat tidur dan bangun lebih awal",
+        "Luar angkasa",
+        "Abad",
+        "Istimewa, khusus"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "特別な（とくべつな） berarti istimewa, khusus."
+      "answer": 3,
+      "meaning": "Istimewa, khusus",
+      "explanation": "とくべつな（特別な） = Istimewa, khusus"
     },
     {
       "id": 30,
-      "question": "「Sedang melakukan (hormat)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[していらっしゃいます]」 ?",
       "options": [
-        "していらっしゃいます",
-        "気持ち（きもち）",
-        "硬い（かたい）",
-        "剣道（けんどう）"
+        "Pabrik",
+        "Banyak merokok",
+        "Sedang melakukan (hormat)",
+        "Akhirnya"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "していらっしゃいます berarti sedang melakukan (hormat)."
+      "answer": 2,
+      "meaning": "Sedang melakukan (hormat)",
+      "explanation": "していらっしゃいます = Sedang melakukan (hormat)"
     },
     {
       "id": 31,
-      "question": "「Renang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[すいえい]」（水泳） ?",
       "options": [
-        "宇宙（うちゅう）",
-        "水泳（すいえい）",
-        "のり",
-        "脂肪（しぼう）"
+        "Sering mengkonsumsi makanan instan",
+        "Hidup secara teratur",
+        "Renang",
+        "Keinginan,perasaan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "水泳（すいえい） berarti renang."
+      "answer": 2,
+      "meaning": "Renang",
+      "explanation": "すいえい（水泳） = Renang"
     },
     {
       "id": 32,
-      "question": "「Atau,atau dan lain-lain」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[～とか～とか]」 ?",
       "options": [
-        "運びます（はこびます）",
-        "やっと",
-        "～とか～とか",
-        "がいしょくがおおい"
+        "Atau,atau dan lain-lain",
+        "Pilih-pilih makanan",
+        "Banyak (orang)",
+        "Lemak"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～とか～とか berarti atau,atau dan lain-lain."
+      "answer": 0,
+      "meaning": "Atau,atau dan lain-lain",
+      "explanation": "～とか～とか = Atau,atau dan lain-lain"
     },
     {
       "id": 33,
-      "question": "「Tango(tarian argentina)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[タンゴ]」 ?",
       "options": [
-        "特別な（とくべつな）",
-        "工場（こうじょう）",
-        "タンゴ",
-        "運びます（はこびます）"
+        "Kalsium",
+        "- yang mudah dibawa",
+        "Terbang",
+        "Tango(tarian argentina)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "タンゴ berarti tango(tarian argentina)."
+      "answer": 3,
+      "meaning": "Tango(tarian argentina)",
+      "explanation": "タンゴ = Tango(tarian argentina)"
     },
     {
       "id": 34,
-      "question": "「Menantang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[チャレンジします]」 ?",
       "options": [
-        "遠く（とおく）",
-        "よくインスタントしょくひんを",
-        "安全な（あんぜんな）",
-        "チャレンジします"
+        "Tango(tarian argentina)",
+        "Menantang",
+        "Rumput laut basah",
+        "Renang"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "チャレンジします berarti menantang."
+      "answer": 1,
+      "meaning": "Menantang",
+      "explanation": "チャレンジします = Menantang"
     },
     {
       "id": 35,
-      "question": "「Keinginan,perasaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[きもち]」（気持ち） ?",
       "options": [
-        "健康（けんこう）",
-        "気持ち（きもち）",
-        "～ずつ",
-        "毎週（まいしゅう）"
+        "Setiap bulan",
+        "Kendaraan",
+        "Keinginan,perasaan",
+        "Kesehatan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "気持ち（きもち） berarti keinginan,perasaan."
+      "answer": 2,
+      "meaning": "Keinginan,perasaan",
+      "explanation": "きもち（気持ち） = Keinginan,perasaan"
     },
     {
       "id": 36,
-      "question": "「Kendaraan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[のりもの]」（乗り物） ?",
       "options": [
-        "乗り物（のりもの）",
-        "よくあるく",
-        "歴史（れきし）",
-        "とうふ"
+        "Tahu",
+        "Kendaraan",
+        "Protein",
+        "Banyak merokok"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "乗り物（のりもの） berarti kendaraan."
+      "answer": 1,
+      "meaning": "Kendaraan",
+      "explanation": "のりもの（乗り物） = Kendaraan"
     },
     {
       "id": 37,
-      "question": "「Sejarah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[れきし]」（歴史） ?",
       "options": [
-        "太ります（ふとります）",
-        "できるだけ",
-        "歴史（れきし）",
-        "～世紀（～せいき）"
+        "Sejarah",
+        "Menjadi kurus",
+        "Yang itu lebih -",
+        "Sampai (barang)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "歴史（れきし） berarti sejarah."
+      "answer": 0,
+      "meaning": "Sejarah",
+      "explanation": "れきし（歴史） = Sejarah"
     },
     {
       "id": 38,
-      "question": "「Abad」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[～せいき]」（～世紀） ?",
       "options": [
-        "カルシウム",
-        "上手に（じょうずに）",
-        "～世紀（～せいき）",
-        "よふかしをする"
+        "Abad",
+        "Menjadi kurus",
+        "- yang mudah dibawa",
+        "Sama sekali,bagaimanapun (diikuti bentuk negatif)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～世紀（～せいき） berarti abad."
+      "answer": 0,
+      "meaning": "Abad",
+      "explanation": "～せいき（～世紀） = Abad"
     },
     {
       "id": 39,
-      "question": "「Jauh, tempat yang jauh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[とおく]」（遠く） ?",
       "options": [
-        "遠く（とおく）",
-        "貯金します（ちょきんします）",
-        "うんどうする",
-        "カルシウム"
+        "Setiap tahun",
+        "Jauh, tempat yang jauh",
+        "Protein",
+        "Sedang melakukan (hormat)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "遠く（とおく） berarti jauh, tempat yang jauh."
+      "answer": 1,
+      "meaning": "Jauh, tempat yang jauh",
+      "explanation": "とおく（遠く） = Jauh, tempat yang jauh"
     },
     {
       "id": 40,
-      "question": "「Kereta api」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[きしゃ]」（汽車） ?",
       "options": [
-        "よくあるく",
-        "よくおさけをのむ",
-        "汽車（きしゃ）",
-        "剣道（けんどう）"
+        "Banyak berjalan kaki",
+        "Menantang",
+        "Sering minum-minuman keras",
+        "Kereta api"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "汽車（きしゃ） berarti kereta api."
+      "answer": 3,
+      "meaning": "Kereta api",
+      "explanation": "きしゃ（汽車） = Kereta api"
     },
     {
       "id": 41,
-      "question": "「Kapal api」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[きせん]」（汽船） ?",
       "options": [
-        "特別な（とくべつな）",
-        "カルシウム",
-        "汽船（きせん）",
-        "すききらいがある"
+        "Aman",
+        "Membawa, mengangkut",
+        "Kapal api",
+        "Renang"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "汽船（きせん） berarti kapal api."
+      "meaning": "Kapal api",
+      "explanation": "きせん（汽船） = Kapal api"
     },
     {
       "id": 42,
-      "question": "「Banyak (orang)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[おおぜいの～]」（大勢の～） ?",
       "options": [
-        "工場（こうじょう）",
-        "大勢の（おおぜいの）",
-        "飛びます（とびます）",
-        "出ます（でます）"
+        "Berolahraga",
+        "Banyak (orang)",
+        "Pabrik",
+        "Luar angkasa"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "大勢の（おおぜいの） berarti banyak (orang)."
+      "meaning": "Banyak (orang)",
+      "explanation": "おおぜいの～（大勢の～） = Banyak (orang)"
     },
     {
       "id": 43,
-      "question": "「Membawa, mengangkut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[はこびます]」（運びます） ?",
       "options": [
-        "必ず（かならず）",
-        "～ずつ",
-        "はやね",
-        "運びます（はこびます）"
+        "Aman",
+        "Membawa, mengangkut",
+        "Terbiasa",
+        "Ikut (pertandingan)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "運びます（はこびます） berarti membawa, mengangkut."
+      "answer": 1,
+      "meaning": "Membawa, mengangkut",
+      "explanation": "はこびます（運びます） = Membawa, mengangkut"
     },
     {
       "id": 44,
-      "question": "「Terbang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[とびます]」（飛びます） ?",
       "options": [
-        "飛びます（とびます）",
-        "よくおさけをのむ",
-        "絶対に（ぜったいに）",
-        "軟らかい（やわらかい）"
+        "Aman",
+        "Terbang",
+        "Sama sekali,bagaimanapun (diikuti bentuk negatif)",
+        "Kesehatan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "飛びます（とびます） berarti terbang."
+      "answer": 1,
+      "meaning": "Terbang",
+      "explanation": "とびます（飛びます） = Terbang"
     },
     {
       "id": 45,
-      "question": "「Aman」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[あんぜんな]」（安全な） ?",
       "options": [
-        "安全な（あんぜんな）",
-        "かなり",
-        "地球（ちきゅう）",
-        "毎週（まいしゅう）"
+        "Lunak",
+        "Aman",
+        "Terbiasa",
+        "Sama sekali,bagaimanapun (diikuti bentuk negatif)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "安全な（あんぜんな） berarti aman."
+      "answer": 1,
+      "meaning": "Aman",
+      "explanation": "あんぜんな（安全な） = Aman"
     },
     {
       "id": 46,
-      "question": "「Luar angkasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[うちゅう]」（宇宙） ?",
       "options": [
-        "宇宙（うちゅう）",
-        "チャレンジします",
-        "していらっしゃいます",
-        "あまりうんどうしない"
+        "Luar angkasa",
+        "Umbi-umbian",
+        "Keras",
+        "Akhirnya"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "宇宙（うちゅう） berarti luar angkasa."
+      "meaning": "Luar angkasa",
+      "explanation": "うちゅう（宇宙） = Luar angkasa"
     },
     {
       "id": 47,
-      "question": "「Bumi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[ちきゅう]」（地球） ?",
       "options": [
-        "いも",
-        "汽船（きせん）",
-        "軟らかい（やわらかい）",
-        "地球（ちきゅう）"
+        "Bumi",
+        "Keras",
+        "Tidak pilih-pilih makanan",
+        "Menjadi gemuk"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "地球（ちきゅう） berarti bumi."
+      "answer": 0,
+      "meaning": "Bumi",
+      "explanation": "ちきゅう（地球） = Bumi"
     },
     {
       "id": 48,
-      "question": "「Hidup secara teratur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[きそくただしいせいかつをする]」 ?",
       "options": [
-        "健康（けんこう）",
-        "上手に（じょうずに）",
-        "たばこをすう",
-        "きそくただしいせいかつをする"
+        "Sering makan di luar",
+        "Hidup secara teratur",
+        "Rumput laut kering",
+        "Menabung"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "きそくただしいせいかつをする berarti hidup secara teratur."
+      "answer": 1,
+      "meaning": "Hidup secara teratur",
+      "explanation": "きそくただしいせいかつをする = Hidup secara teratur"
     },
     {
       "id": 49,
-      "question": "「Cepat tidur dan bangun lebih awal」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[はやね、はやおきをする]」 ?",
       "options": [
-        "できるだけ",
-        "水泳（すいえい）",
-        "剣道（けんどう）",
-        "はやね"
+        "Cepat tidur dan bangun lebih awal",
+        "Mengandung",
+        "Sama sekali,bagaimanapun (diikuti bentuk negatif)",
+        "Keinginan,perasaan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "はやね berarti cepat tidur dan bangun lebih awal."
+      "answer": 0,
+      "meaning": "Cepat tidur dan bangun lebih awal",
+      "explanation": "はやね、はやおきをする = Cepat tidur dan bangun lebih awal"
     },
     {
       "id": 50,
-      "question": "「Berolahraga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[うんどうする]」 ?",
       "options": [
-        "かなり",
-        "すききらいがない",
-        "よくあるく",
-        "うんどうする"
+        "Menabung",
+        "Tahu",
+        "Berlalu,melewati (pukul 7)",
+        "Berolahraga"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "うんどうする berarti berolahraga."
+      "meaning": "Berolahraga",
+      "explanation": "うんどうする = Berolahraga"
     },
     {
       "id": 51,
-      "question": "「Banyak berjalan kaki」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[よくあるく]」 ?",
       "options": [
-        "乗り物（のりもの）",
-        "よくあるく",
-        "やせます",
-        "海草（かいそう）"
+        "Hidup secara teratur",
+        "Atau,atau dan lain-lain",
+        "Banyak berjalan kaki",
+        "Kendaraan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "よくあるく berarti banyak berjalan kaki."
+      "answer": 2,
+      "meaning": "Banyak berjalan kaki",
+      "explanation": "よくあるく = Banyak berjalan kaki"
     },
     {
       "id": 52,
-      "question": "「Tidak pilih-pilih makanan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[すききらいがない]」 ?",
       "options": [
-        "～とか～とか",
-        "軟らかい（やわらかい）",
-        "特別な（とくべつな）",
-        "すききらいがない"
+        "Kendo",
+        "Tidak pilih-pilih makanan",
+        "Banyak merokok",
+        "Langganan, tamu"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "すききらいがない berarti tidak pilih-pilih makanan."
+      "answer": 1,
+      "meaning": "Tidak pilih-pilih makanan",
+      "explanation": "すききらいがない = Tidak pilih-pilih makanan"
     },
     {
       "id": 53,
-      "question": "「Makan dengan mempertimbangkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[えいようのバランスをかんがえてたべる]」 ?",
       "options": [
-        "えいようのバランスをかんがえて",
-        "そのほうが",
-        "過ぎます（すぎます）",
-        "タンゴ"
+        "Cepat tidur dan bangun lebih awal",
+        "Sering makan di luar",
+        "Makan dengan mempertimbangkan keseimbangan gizi",
+        "Mengandung"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "えいようのバランスをかんがえて berarti makan dengan mempertimbangkan."
+      "answer": 2,
+      "meaning": "Makan dengan mempertimbangkan keseimbangan gizi",
+      "explanation": "えいようのバランスをかんがえてたべる = Makan dengan mempertimbangkan keseimbangan gizi"
     },
     {
       "id": 54,
-      "question": "「Memeriksa kesehatan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[けんこうしだんをうける]」 ?",
       "options": [
-        "歴史（れきし）",
-        "～世紀（～せいき）",
-        "けんこうしだんをうける",
-        "がいしょくがおおい"
+        "Lumayan, agak",
+        "Ikut (pertandingan)",
+        "Bumi",
+        "Memeriksa kesehatan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "けんこうしだんをうける berarti memeriksa kesehatan."
+      "answer": 3,
+      "meaning": "Memeriksa kesehatan",
+      "explanation": "けんこうしだんをうける = Memeriksa kesehatan"
     },
     {
       "id": 55,
-      "question": "「Sering bergadang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[よふかしをする]」 ?",
       "options": [
-        "よふかしをする",
-        "タンゴ",
-        "毎年（まいとし）",
-        "打ちます（うちます）"
+        "Lunak",
+        "Karbohidrat",
+        "Sering bergadang",
+        "Berlalu,melewati (pukul 7)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "よふかしをする berarti sering bergadang."
+      "answer": 2,
+      "meaning": "Sering bergadang",
+      "explanation": "よふかしをする = Sering bergadang"
     },
     {
       "id": 56,
-      "question": "「Kurang berolahraga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[あまりうんどうしない]」 ?",
       "options": [
-        "炭水化物（たんすいかぶつ）",
-        "よくインスタントしょくひんを",
-        "あまりうんどうしない",
-        "届きます（とどきます）"
+        "Langganan, tamu",
+        "Makan dengan mempertimbangkan keseimbangan gizi",
+        "Umbi-umbian",
+        "Kurang berolahraga"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "あまりうんどうしない berarti kurang berolahraga."
+      "answer": 3,
+      "meaning": "Kurang berolahraga",
+      "explanation": "あまりうんどうしない = Kurang berolahraga"
     },
     {
       "id": 57,
-      "question": "「Pilih-pilih makanan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[すききらいがある]」 ?",
       "options": [
-        "～とか～とか",
-        "このごろ",
-        "すききらいがある",
-        "いも"
+        "Berolahraga",
+        "Lumayan, agak",
+        "Karbohidrat",
+        "Pilih-pilih makanan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "すききらいがある berarti pilih-pilih makanan."
+      "answer": 3,
+      "meaning": "Pilih-pilih makanan",
+      "explanation": "すききらいがある = Pilih-pilih makanan"
     },
     {
       "id": 58,
-      "question": "「Sering mengkonsumsi makanan instan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[よくインスタントしょくひんをたべる]」 ?",
       "options": [
-        "よふかしをする",
-        "炭水化物（たんすいかぶつ）",
-        "よくインスタントしょくひんを",
-        "歴史（れきし）"
+        "Sering mengkonsumsi makanan instan",
+        "Setiap minggu",
+        "Protein",
+        "Sampai (barang)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "よくインスタントしょくひんを berarti sering mengkonsumsi makanan instan."
+      "answer": 0,
+      "meaning": "Sering mengkonsumsi makanan instan",
+      "explanation": "よくインスタントしょくひんをたべる = Sering mengkonsumsi makanan instan"
     },
     {
       "id": 59,
-      "question": "「Sering makan di luar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[がいしょくがおおい]」 ?",
       "options": [
-        "工場（こうじょう）",
-        "健康（けんこう）",
-        "がいしょくがおおい",
-        "大勢の（おおぜいの）"
+        "Terbang",
+        "Cepat tidur dan bangun lebih awal",
+        "Sering makan di luar",
+        "Kalsium"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "がいしょくがおおい berarti sering makan di luar."
+      "meaning": "Sering makan di luar",
+      "explanation": "がいしょくがおおい = Sering makan di luar"
     },
     {
       "id": 60,
-      "question": "「Banyak merokok」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[たばこをすう]」 ?",
       "options": [
-        "たばこをすう",
-        "はやね",
-        "～世紀（～せいき）",
-        "慣れます（なれます）"
+        "Berlalu,melewati (pukul 7)",
+        "Abad",
+        "Protein",
+        "Banyak merokok"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "たばこをすう berarti banyak merokok."
+      "answer": 3,
+      "meaning": "Banyak merokok",
+      "explanation": "たばこをすう = Banyak merokok"
     },
     {
       "id": 61,
-      "question": "「Sering minum-minuman keras」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[よくおさけをのむ]」 ?",
       "options": [
-        "やせます",
-        "携帯（けいたい）",
-        "よくおさけをのむ",
-        "はやね"
+        "Tidak pilih-pilih makanan",
+        "Sama sekali,bagaimanapun (diikuti bentuk negatif)",
+        "Sering minum-minuman keras",
+        "Atau,atau dan lain-lain"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "よくおさけをのむ berarti sering minum-minuman keras."
+      "meaning": "Sering minum-minuman keras",
+      "explanation": "よくおさけをのむ = Sering minum-minuman keras"
     },
     {
       "id": 62,
-      "question": "「Nutrisi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[えいようそ]」（栄養素） ?",
       "options": [
-        "栄養素（えいようそ）",
-        "特別な（とくべつな）",
-        "大勢の（おおぜいの）",
-        "よくインスタントしょくひんを"
+        "- demi -",
+        "Langganan, tamu",
+        "Nutrisi",
+        "Kapal api"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "栄養素（えいようそ） berarti nutrisi."
+      "answer": 2,
+      "meaning": "Nutrisi",
+      "explanation": "えいようそ（栄養素） = Nutrisi"
     },
     {
       "id": 63,
-      "question": "「mengandung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[ふくむ]」（含む） ?",
       "options": [
-        "していらっしゃいます",
-        "えいようのバランスをかんがえて",
-        "含む（ふくむ）",
-        "軟らかい（やわらかい）"
+        "Makan dengan mempertimbangkan keseimbangan gizi",
+        "Berlalu,melewati (pukul 7)",
+        "Mengandung",
+        "Luar angkasa"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "含む（ふくむ） berarti mengandung."
+      "meaning": "Mengandung",
+      "explanation": "ふくむ（含む） = Mengandung"
     },
     {
       "id": 64,
-      "question": "「Karbohidrat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[たんすいかぶつ]」（炭水化物） ?",
       "options": [
-        "炭水化物（たんすいかぶつ）",
-        "毎週（まいしゅう）",
-        "脂肪（しぼう）",
-        "電子（でんし）"
+        "Karbohidrat",
+        "- elektronik",
+        "Luar angkasa",
+        "Yang itu lebih -"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "炭水化物（たんすいかぶつ） berarti karbohidrat."
+      "meaning": "Karbohidrat",
+      "explanation": "たんすいかぶつ（炭水化物） = Karbohidrat"
     },
     {
       "id": 65,
-      "question": "「Lemak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[いも]」 ?",
       "options": [
-        "～ずつ",
-        "やせます",
-        "いも",
-        "たばこをすう"
+        "Atau,atau dan lain-lain",
+        "Dengan pandai",
+        "Umbi-umbian",
+        "Kalsium"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "いも berarti lemak."
+      "meaning": "Umbi-umbian",
+      "explanation": "いも = Umbi-umbian"
     },
     {
       "id": 66,
-      "question": "「Umbi-umbian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[しぼう]」（脂肪） ?",
       "options": [
-        "脂肪（しぼう）",
-        "毎週（まいしゅう）",
-        "地球（ちきゅう）",
-        "よくおさけをのむ"
+        "Lemak",
+        "Karbohidrat",
+        "Tango(tarian argentina)",
+        "Kalsium"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "脂肪（しぼう） berarti umbi-umbian."
+      "meaning": "Lemak",
+      "explanation": "しぼう（脂肪） = Lemak"
     },
     {
       "id": 67,
-      "question": "「Tahu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[とうふ]」 ?",
       "options": [
-        "やっと",
-        "必ず（かならず）",
-        "運びます（はこびます）",
-        "とうふ"
+        "Banyak (orang)",
+        "Tahu",
+        "Kendaraan",
+        "- demi -"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "とうふ berarti tahu."
+      "answer": 1,
+      "meaning": "Tahu",
+      "explanation": "とうふ = Tahu"
     },
     {
       "id": 68,
-      "question": "「Protein」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[たんぱくしつ]」（たんぱく質） ?",
       "options": [
-        "乗り物（のりもの）",
-        "たんぱく質（たんぱくしつ）",
-        "気持ち（きもち）",
-        "きそくただしいせいかつをする"
+        "Setiap minggu",
+        "Protein",
+        "Sering bergadang",
+        "Terbiasa"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "たんぱく質（たんぱくしつ） berarti protein."
+      "meaning": "Protein",
+      "explanation": "たんぱくしつ（たんぱく質） = Protein"
     },
     {
       "id": 69,
-      "question": "「Kacang-kacangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[まめ]」（豆） ?",
       "options": [
-        "よふかしをする",
-        "太ります（ふとります）",
-        "豆（まめ）",
-        "できるだけ"
+        "Berlalu,melewati (pukul 7)",
+        "Luar angkasa",
+        "Kacang-kacangan",
+        "- elektronik"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "豆（まめ） berarti kacang-kacangan."
+      "meaning": "Kacang-kacangan",
+      "explanation": "まめ（豆） = Kacang-kacangan"
     },
     {
       "id": 70,
-      "question": "「Rumput laut kering」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[のり]」 ?",
       "options": [
-        "乗り物（のりもの）",
-        "のり",
-        "軟らかい（やわらかい）",
-        "毎週（まいしゅう）"
+        "Sedapat mungkin, sebisa mungkin,sebisanya",
+        "Pabrik",
+        "Rumput laut kering",
+        "Tango(tarian argentina)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "のり berarti rumput laut kering."
+      "answer": 2,
+      "meaning": "Rumput laut kering",
+      "explanation": "のり = Rumput laut kering"
     },
     {
       "id": 71,
-      "question": "「Kalsium」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[カルシウム]」 ?",
       "options": [
-        "カルシウム",
-        "できるだけ",
-        "このごろ",
-        "がいしょくがおおい"
+        "Nutrisi",
+        "Sering mengkonsumsi makanan instan",
+        "Sering makan di luar",
+        "Kalsium"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "カルシウム berarti kalsium."
+      "answer": 3,
+      "meaning": "Kalsium",
+      "explanation": "カルシウム = Kalsium"
     },
     {
       "id": 72,
-      "question": "「Rumput laut basah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[かいそう]」（海草） ?",
       "options": [
-        "していらっしゃいます",
-        "脂肪（しぼう）",
-        "やせます",
-        "海草（かいそう）"
+        "Luar angkasa",
+        "Akhir-akhir ini",
+        "Rumput laut basah",
+        "Sering makan di luar"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "海草（かいそう） berarti rumput laut basah."
+      "answer": 2,
+      "meaning": "Rumput laut basah",
+      "explanation": "かいそう（海草） = Rumput laut basah"
     },
     {
       "id": 73,
-      "question": "「Vitamin」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 36",
+      "question": "Apa arti 「[ビタミン]」 ?",
       "options": [
-        "チャレンジします",
-        "ビタミン",
-        "よくおさけをのむ",
-        "やせます"
+        "Vitamin",
+        "Lunak",
+        "Keras",
+        "Protein"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ビタミン berarti vitamin."
+      "answer": 0,
+      "meaning": "Vitamin",
+      "explanation": "ビタミン = Vitamin"
     }
   ]
 }

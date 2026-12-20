@@ -1,712 +1,766 @@
 {
-  "title": "Bab 47 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 47 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 47",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 47 (PDF)",
+  "source": "みんなのにほんごのことば だい47か",
   "totalQuestions": 54,
   "questions": [
     {
       "id": 1,
-      "question": "「berkumpul」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[あつまります（が）]」（集まります） ?",
       "options": [
-        "ひどい",
-        "集まります（あつまります）",
-        "降る（ザーザー）",
-        "声がします（こえがします）"
+        "Tidur nyenyak",
+        "Berkumpul",
+        "Dandanan (berdandan)",
+        "Hujan lebat"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "集まります（あつまります） berarti berkumpul."
+      "meaning": "Berkumpul",
+      "explanation": "あつまります（が）（集まります） = Berkumpul"
     },
     {
       "id": 2,
-      "question": "「Berpisah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[わかれます（が）]」（別れます） ?",
       "options": [
-        "さします",
-        "別れます（わかれます）",
-        "天気予報（てんきよほう）",
-        "人口（じんこう）"
+        "Berpisah",
+        "Penelitian, pemeriksaan",
+        "Dibandingkan dengan",
+        "Mobil ambulans"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "別れます（わかれます） berarti berpisah."
+      "answer": 0,
+      "meaning": "Berpisah",
+      "explanation": "わかれます（が）（別れます） = Berpisah"
     },
     {
       "id": 3,
-      "question": "「Berumur panjang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ながいきします]」（長生きします） ?",
       "options": [
-        "鳴く（カーカー）",
-        "味がします（あじがします）",
-        "長生きします（ながいきします）",
-        "化粧品（けしょうひん）"
+        "Berumur panjang",
+        "Percobaan",
+        "Ilmu pengetahuan",
+        "Berkumpul"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "長生きします（ながいきします） berarti berumur panjang."
+      "answer": 0,
+      "meaning": "Berumur panjang",
+      "explanation": "ながいきします（長生きします） = Berumur panjang"
     },
     {
       "id": 4,
-      "question": "「Terdengar suara」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[おとがします]」（音がします） ?",
       "options": [
-        "音がします（おとがします）",
-        "吹く（ピューピュー）",
-        "鳴る（ゴロゴロ）",
-        "声がします（こえがします）"
+        "Makan dengan lahap",
+        "Rata-rata usia lanjut",
+        "Pengumuman, presentasi",
+        "Terdengar suara"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "音がします（おとがします） berarti terdengar suara."
+      "answer": 3,
+      "meaning": "Terdengar suara",
+      "explanation": "おとがします（音がします） = Terdengar suara"
     },
     {
       "id": 5,
-      "question": "「Terdengar suara」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[こえがします]」（声がします） ?",
       "options": [
-        "食べる（ぱくぱく）",
-        "声がします（こえがします）",
-        "科学（かがく）",
-        "見る（きょろきょろ）"
+        "Terdengar suara",
+        "Terasa",
+        "Pulau bali",
+        "Jodoh, pasangan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "声がします（こえがします） berarti terdengar suara."
+      "answer": 0,
+      "meaning": "Terdengar suara",
+      "explanation": "こえがします（声がします） = Terdengar suara"
     },
     {
       "id": 6,
-      "question": "「Terasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[あじがします]」（味がします） ?",
       "options": [
-        "相手（あいて）",
-        "婚約します（こんやくします）",
-        "味がします（あじがします）",
-        "声がします（こえがします）"
+        "Kelihatannya (digunakan ketika menyatakan prakiraan)",
+        "Menangis terisak-isak",
+        "Terasa",
+        "Bertunangan"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "味がします（あじがします） berarti terasa."
+      "meaning": "Terasa",
+      "explanation": "あじがします（味がします） = Terasa"
     },
     {
       "id": 7,
-      "question": "「Tercium, berbau」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[においがします]」 ?",
       "options": [
-        "知合います（しりあいます）",
-        "鳴く（ニャーニャー）",
-        "においがします",
-        "さします"
+        "Tidak setuju",
+        "Tercium, berbau",
+        "Kesusastraan",
+        "Luar biasa"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "においがします berarti tercium, berbau."
+      "answer": 1,
+      "meaning": "Tercium, berbau",
+      "explanation": "においがします = Tercium, berbau"
     },
     {
       "id": 8,
-      "question": "「Membuka (payung)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[さします（を）]」 ?",
       "options": [
-        "知合います（しりあいます）",
-        "博士（はかせ）",
-        "さします",
-        "比べます（くらべます）"
+        "Mobil ambulans",
+        "Membuka (payung)",
+        "Menoleh kanan kiri",
+        "Kosmetik"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "さします berarti membuka (payung)."
+      "answer": 1,
+      "meaning": "Membuka (payung)",
+      "explanation": "さします（を） = Membuka (payung)"
     },
     {
       "id": 9,
-      "question": "「Luar biasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ひどい]」 ?",
       "options": [
-        "鳴る（ゴロゴロ）",
-        "天気予報（てんきよほう）",
-        "鳴く（ニャーニャー）",
-        "ひどい"
+        "Luar biasa",
+        "Dandanan (berdandan)",
+        "Pulau bali",
+        "Kesusastraan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ひどい berarti luar biasa."
+      "answer": 0,
+      "meaning": "Luar biasa",
+      "explanation": "ひどい = Luar biasa"
     },
     {
       "id": 10,
-      "question": "「Takut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[こわい]」（怖い） ?",
       "options": [
-        "音がします（おとがします）",
-        "笑う（げらげら）",
-        "怖い（こわい）",
-        "パトカー"
+        "Tertawa terbahak-bahak",
+        "Prakiraan cuaca",
+        "Takut",
+        "Luar biasa"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "怖い（こわい） berarti takut."
+      "meaning": "Takut",
+      "explanation": "こわい（怖い） = Takut"
     },
     {
       "id": 11,
-      "question": "「Prakiraan cuaca」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[てんきよほう]」（天気予報） ?",
       "options": [
-        "見る（きょろきょろ）",
-        "天気予報（てんきよほう）",
-        "バリ島（バリとう）",
-        "博士（はかせ）"
+        "Prakiraan cuaca",
+        "Ilmu pengetahuan",
+        "Jodoh, pasangan",
+        "Tidur nyenyak"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "天気予報（てんきよほう） berarti prakiraan cuaca."
+      "answer": 0,
+      "meaning": "Prakiraan cuaca",
+      "explanation": "てんきよほう（天気予報） = Prakiraan cuaca"
     },
     {
       "id": 12,
-      "question": "「Pengumuman, presentasi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[はっぴょう]」（発表） ?",
       "options": [
-        "笑う（げらげら）",
-        "婚約します（こんやくします）",
-        "博士（はかせ）",
-        "発表（はっぴょう）"
+        "Meong! Meong!",
+        "Pengumuman, presentasi",
+        "Pulau bali",
+        "Hujan lebat"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "発表（はっぴょう） berarti pengumuman, presentasi."
+      "answer": 1,
+      "meaning": "Pengumuman, presentasi",
+      "explanation": "はっぴょう（発表） = Pengumuman, presentasi"
     },
     {
       "id": 13,
-      "question": "「Percobaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[じっけん]」（実験） ?",
       "options": [
-        "音がします（おとがします）",
-        "実験（じっけん）",
-        "さします",
-        "化粧（けしょう します）"
+        "Pria",
+        "Bau",
+        "Percobaan",
+        "Dibandingkan dengan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "実験（じっけん） berarti percobaan."
+      "answer": 2,
+      "meaning": "Percobaan",
+      "explanation": "じっけん（実験） = Percobaan"
     },
     {
       "id": 14,
-      "question": "「Jumlah penduduk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[じんこう]」（人口） ?",
       "options": [
-        "においがします",
-        "人口（じんこう）",
-        "降る（ザーザー）",
-        "泣く（しくしく）"
+        "Hujan lebat",
+        "Hormon",
+        "Jumlah penduduk",
+        "Makan dengan lahap"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "人口（じんこう） berarti jumlah penduduk."
+      "answer": 2,
+      "meaning": "Jumlah penduduk",
+      "explanation": "じんこう（人口） = Jumlah penduduk"
     },
     {
       "id": 15,
-      "question": "「Bau」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[におい]」 ?",
       "options": [
-        "におい",
-        "においがします",
-        "読む（すらすら）",
-        "実験（じっけん）"
+        "Kesusastraan",
+        "Doktor",
+        "Penelitian, pemeriksaan",
+        "Bau"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "におい berarti bau."
+      "answer": 3,
+      "meaning": "Bau",
+      "explanation": "におい = Bau"
     },
     {
       "id": 16,
-      "question": "「Ilmu pengetahuan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[かがく]」（科学） ?",
       "options": [
-        "味がします（あじがします）",
-        "別れます（わかれます）",
-        "科学（かがく）",
-        "婚約します（こんやくします）"
+        "Ilmu pengetahuan",
+        "Saling mengenal",
+        "Terasa kasar",
+        "Ilmu kedokteran"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "科学（かがく） berarti ilmu pengetahuan."
+      "answer": 0,
+      "meaning": "Ilmu pengetahuan",
+      "explanation": "かがく（科学） = Ilmu pengetahuan"
     },
     {
       "id": 17,
-      "question": "「Ilmu kedokteran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[いがく]」（医学） ?",
       "options": [
-        "味がします（あじがします）",
-        "脳（のう）",
-        "ざらざら",
-        "医学（いがく）"
+        "Petir menggelegar",
+        "Terasa licin",
+        "Percobaan",
+        "Ilmu kedokteran"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "医学（いがく） berarti ilmu kedokteran."
+      "meaning": "Ilmu kedokteran",
+      "explanation": "いがく（医学） = Ilmu kedokteran"
     },
     {
       "id": 18,
-      "question": "「Kesusastraan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ぶんがく]」（文学） ?",
       "options": [
-        "鳴く（ニャーニャー）",
-        "文学（ぶんがく）",
-        "～によると",
-        "擬音語（ぎおんご）"
+        "Berpisah",
+        "Tertawa terbahak-bahak",
+        "Kesusastraan",
+        "Percobaan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "文学（ぶんがく） berarti kesusastraan."
+      "answer": 2,
+      "meaning": "Kesusastraan",
+      "explanation": "ぶんがく（文学） = Kesusastraan"
     },
     {
       "id": 19,
-      "question": "「Mobil patroli」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[パトカー]」 ?",
       "options": [
-        "博士（はかせ）",
-        "怖い（こわい）",
-        "音がします（おとがします）",
-        "パトカー"
+        "Percobaan",
+        "Membaca dengan lancar",
+        "Terdengar suara",
+        "Mobil patroli"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "パトカー berarti mobil patroli."
+      "meaning": "Mobil patroli",
+      "explanation": "パトカー = Mobil patroli"
     },
     {
       "id": 20,
-      "question": "「Mobil ambulans」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[きゅうきゅうしゃ]」（救急車） ?",
       "options": [
-        "救急車（きゅうきゅうしゃ）",
-        "ひどい",
-        "擬音語（ぎおんご）",
-        "調べ（しらべ）"
+        "Mobil ambulans",
+        "Makan dengan lahap",
+        "Wanita",
+        "Jumlah penduduk"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "救急車（きゅうきゅうしゃ） berarti mobil ambulans."
+      "meaning": "Mobil ambulans",
+      "explanation": "きゅうきゅうしゃ（救急車） = Mobil ambulans"
     },
     {
       "id": 21,
-      "question": "「Setuju」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[さんせい]」（賛成） ?",
       "options": [
-        "平均寿命（へいきんじゅみょう）",
-        "賛成（さんせい）",
-        "発表（はっぴょう）",
-        "救急車（きゅうきゅうしゃ）"
+        "Membaca dengan lancar",
+        "Setuju",
+        "Kelihatannya (digunakan ketika menyatakan prakiraan)",
+        "Terasa lengket"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "賛成（さんせい） berarti setuju."
+      "meaning": "Setuju",
+      "explanation": "さんせい（賛成） = Setuju"
     },
     {
       "id": 22,
-      "question": "「Tidak setuju」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[はんたい]」（反対） ?",
       "options": [
-        "相手（あいて）",
-        "医学（いがく）",
-        "反対（はんたい）",
-        "長生きします（ながいきします）"
+        "Tidak setuju",
+        "Berpisah",
+        "Guk!guk! (menggonggong)",
+        "Terdengar suara"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "反対（はんたい） berarti tidak setuju."
+      "answer": 0,
+      "meaning": "Tidak setuju",
+      "explanation": "はんたい（反対） = Tidak setuju"
     },
     {
       "id": 23,
-      "question": "「Pria」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[だんせい]」（男性） ?",
       "options": [
-        "女性（じょせい）",
-        "ワンワン",
-        "～によると",
-        "男性（だんせい）"
+        "Pria",
+        "Terasa lengket",
+        "Dandanan (berdandan)",
+        "Setuju"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "男性（だんせい） berarti pria."
+      "answer": 0,
+      "meaning": "Pria",
+      "explanation": "だんせい（男性） = Pria"
     },
     {
       "id": 24,
-      "question": "「Wanita」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[じょせい]」（女性） ?",
       "options": [
-        "においがします",
-        "女性（じょせい）",
-        "発表（はっぴょう）",
-        "別れます（わかれます）"
+        "Wanita",
+        "Menangis terisak-isak",
+        "Gak! Gak!",
+        "Rata-rata usia lanjut"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "女性（じょせい） berarti wanita."
+      "answer": 0,
+      "meaning": "Wanita",
+      "explanation": "じょせい（女性） = Wanita"
     },
     {
       "id": 25,
-      "question": "「Kelihatannya(digunakan ketika menyatakan prakiraan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[どうも]」 ?",
       "options": [
-        "どうも",
-        "パトカー",
-        "科学（かがく）",
-        "集まります（あつまります）"
+        "Doktor",
+        "Berumur panjang",
+        "Kelihatannya (digunakan ketika menyatakan prakiraan)",
+        "Menangis terisak-isak"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "どうも berarti kelihatannya(digunakan ketika menyatakan prakiraan)."
+      "answer": 2,
+      "meaning": "Kelihatannya (digunakan ketika menyatakan prakiraan)",
+      "explanation": "どうも = Kelihatannya (digunakan ketika menyatakan prakiraan)"
     },
     {
       "id": 26,
-      "question": "「Menurut ----」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[～によると]」 ?",
       "options": [
-        "人口（じんこう）",
-        "鳴る（ゴロゴロ）",
-        "～によると",
-        "食べる（ぱくぱく）"
+        "Menurut ----",
+        "Pria",
+        "Berpisah",
+        "Terasa lengket"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～によると berarti menurut ----."
+      "answer": 0,
+      "meaning": "Menurut ----",
+      "explanation": "～によると = Menurut ----"
     },
     {
       "id": 27,
-      "question": "「Pulau bali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[バリとう]」（バリ島） ?",
       "options": [
-        "バリ島（バリとう）",
-        "長生きします（ながいきします）",
-        "降る（ザーザー）",
-        "ざらざら"
+        "Hormon",
+        "Berkumpul",
+        "Doktor",
+        "Pulau bali"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "バリ島（バリとう） berarti pulau bali."
+      "answer": 3,
+      "meaning": "Pulau bali",
+      "explanation": "バリとう（バリ島） = Pulau bali"
     },
     {
       "id": 28,
-      "question": "「Bertunangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[こんやくします]」（婚約します） ?",
       "options": [
-        "婚約します（こんやくします）",
-        "天気予報（てんきよほう）",
-        "鳴く（カーカー）",
-        "擬音語（ぎおんご）"
+        "Pria",
+        "Percobaan",
+        "Takut",
+        "Bertunangan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "婚約します（こんやくします） berarti bertunangan."
+      "answer": 3,
+      "meaning": "Bertunangan",
+      "explanation": "こんやくします（婚約します） = Bertunangan"
     },
     {
       "id": 29,
-      "question": "「Jodoh, pasangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[あいて]」（相手） ?",
       "options": [
-        "相手（あいて）",
-        "鳴る（ゴロゴロ）",
-        "つるつる",
-        "読む（すらすら）"
+        "Jodoh, pasangan",
+        "Tertawa terbahak-bahak",
+        "Terasa",
+        "Prakiraan cuaca"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "相手（あいて） berarti jodoh, pasangan."
+      "meaning": "Jodoh, pasangan",
+      "explanation": "あいて（相手） = Jodoh, pasangan"
     },
     {
       "id": 30,
-      "question": "「Saling mengenal」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[しりあいます]」（知合います） ?",
       "options": [
-        "相手（あいて）",
-        "人口（じんこう）",
-        "集まります（あつまります）",
-        "知合います（しりあいます）"
+        "Saling mengenal",
+        "Menoleh kanan kiri",
+        "Tercium, berbau",
+        "Terasa"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "知合います（しりあいます） berarti saling mengenal."
+      "answer": 0,
+      "meaning": "Saling mengenal",
+      "explanation": "しりあいます（知合います） = Saling mengenal"
     },
     {
       "id": 31,
-      "question": "「Rata-rata usia lanjut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[へいきんじゅみょう]」（平均寿命） ?",
       "options": [
-        "人口（じんこう）",
-        "知合います（しりあいます）",
-        "平均寿命（へいきんじゅみょう）",
-        "ワンワン"
+        "Terdengar suara",
+        "Tidak setuju",
+        "Rata-rata usia lanjut",
+        "Doktor"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "平均寿命（へいきんじゅみょう） berarti rata-rata usia lanjut."
+      "meaning": "Rata-rata usia lanjut",
+      "explanation": "へいきんじゅみょう（平均寿命） = Rata-rata usia lanjut"
     },
     {
       "id": 32,
-      "question": "「Dibandingkan dengan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[くらべます（と）]」（比べます） ?",
       "options": [
-        "泣く（しくしく）",
-        "平均寿命（へいきんじゅみょう）",
-        "知合います（しりあいます）",
-        "比べます（くらべます）"
+        "Membaca dengan lancar",
+        "Luar biasa",
+        "Dibandingkan dengan",
+        "Gak! Gak!"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "比べます（くらべます） berarti dibandingkan dengan."
+      "answer": 2,
+      "meaning": "Dibandingkan dengan",
+      "explanation": "くらべます（と）（比べます） = Dibandingkan dengan"
     },
     {
       "id": 33,
-      "question": "「Doktor」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[はかせ]」（博士） ?",
       "options": [
-        "鳴る（ゴロゴロ）",
-        "博士（はかせ）",
-        "長生きします（ながいきします）",
-        "吹く（ピューピュー）"
+        "Membaca dengan lancar",
+        "Pria",
+        "Doktor",
+        "Menurut ----"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "博士（はかせ） berarti doktor."
+      "answer": 2,
+      "meaning": "Doktor",
+      "explanation": "はかせ（博士） = Doktor"
     },
     {
       "id": 34,
-      "question": "「Otak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[のう]」（脳） ?",
       "options": [
-        "博士（はかせ）",
-        "脳（のう）",
-        "発表（はっぴょう）",
-        "べたべた"
+        "Otak",
+        "Tertawa terbahak-bahak",
+        "Terasa licin",
+        "Terasa kasar"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "脳（のう） berarti otak."
+      "answer": 0,
+      "meaning": "Otak",
+      "explanation": "のう（脳） = Otak"
     },
     {
       "id": 35,
-      "question": "「Hormon」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ホルモン]」 ?",
       "options": [
-        "科学（かがく）",
-        "脳（のう）",
-        "女性（じょせい）",
-        "ホルモン"
+        "Makan dengan lahap",
+        "Tidur nyenyak",
+        "Hormon",
+        "Jodoh, pasangan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ホルモン berarti hormon."
+      "answer": 2,
+      "meaning": "Hormon",
+      "explanation": "ホルモン = Hormon"
     },
     {
       "id": 36,
-      "question": "「Kosmetik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[けしょうひん]」（化粧品） ?",
       "options": [
-        "比べます（くらべます）",
-        "救急車（きゅうきゅうしゃ）",
-        "見る（きょろきょろ）",
-        "化粧品（けしょうひん）"
+        "Wanita",
+        "Bau",
+        "Ilmu pengetahuan",
+        "Kosmetik"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "化粧品（けしょうひん） berarti kosmetik."
+      "meaning": "Kosmetik",
+      "explanation": "けしょうひん（化粧品） = Kosmetik"
     },
     {
       "id": 37,
-      "question": "「Penelitian, pemeriksaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[しらべ]」（調べ） ?",
       "options": [
-        "降る（ザーザー）",
-        "調べ（しらべ）",
-        "救急車（きゅうきゅうしゃ）",
-        "味がします（あじがします）"
+        "Penelitian, pemeriksaan",
+        "Pengumuman, presentasi",
+        "Onomatope",
+        "Petir menggelegar"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "調べ（しらべ） berarti penelitian, pemeriksaan."
+      "answer": 0,
+      "meaning": "Penelitian, pemeriksaan",
+      "explanation": "しらべ（調べ） = Penelitian, pemeriksaan"
     },
     {
       "id": 38,
-      "question": "「Dandanan (berdandan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[けしょう（を）します]」（化粧） ?",
       "options": [
-        "化粧（けしょう します）",
-        "声がします（こえがします）",
-        "医学（いがく）",
-        "博士（はかせ）"
+        "Mobil ambulans",
+        "Dandanan (berdandan)",
+        "Gak! Gak!",
+        "Wanita"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "化粧（けしょう します） berarti dandanan (berdandan)."
+      "answer": 1,
+      "meaning": "Dandanan (berdandan)",
+      "explanation": "けしょう（を）します（化粧） = Dandanan (berdandan)"
     },
     {
       "id": 39,
-      "question": "「Onomatope」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ぎおんご。ぎたいご]」（擬音語。擬態語） ?",
       "options": [
-        "擬音語（ぎおんご）",
-        "見る（きょろきょろ）",
-        "脳（のう）",
-        "救急車（きゅうきゅうしゃ）"
+        "Ilmu kedokteran",
+        "Tidak setuju",
+        "Menoleh kanan kiri",
+        "Onomatope"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "擬音語（ぎおんご） berarti onomatope."
+      "answer": 3,
+      "meaning": "Onomatope",
+      "explanation": "ぎおんご。ぎたいご（擬音語。擬態語） = Onomatope"
     },
     {
       "id": 40,
-      "question": "「Hujan lebat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ザーザー（ふる）]」（降る） ?",
       "options": [
-        "見る（きょろきょろ）",
-        "擬音語（ぎおんご）",
-        "降る（ザーザー）",
-        "ホルモン"
+        "Ilmu kedokteran",
+        "Percobaan",
+        "Hujan lebat",
+        "Berumur panjang"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "降る（ザーザー） berarti hujan lebat."
+      "meaning": "Hujan lebat",
+      "explanation": "ザーザー（ふる）（降る） = Hujan lebat"
     },
     {
       "id": 41,
-      "question": "「Angin bertiup kencang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ピューピュー（ふく）]」（吹く） ?",
       "options": [
-        "人口（じんこう）",
-        "ざらざら",
-        "バリ島（バリとう）",
-        "吹く（ピューピュー）"
+        "Makan dengan lahap",
+        "Meong! Meong!",
+        "Angin bertiup kencang",
+        "Tidur nyenyak"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "吹く（ピューピュー） berarti angin bertiup kencang."
+      "answer": 2,
+      "meaning": "Angin bertiup kencang",
+      "explanation": "ピューピュー（ふく）（吹く） = Angin bertiup kencang"
     },
     {
       "id": 42,
-      "question": "「Petir menggelegar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ゴロゴロ（なる）]」（鳴る） ?",
       "options": [
-        "さします",
-        "調べ（しらべ）",
-        "鳴る（ゴロゴロ）",
-        "平均寿命（へいきんじゅみょう）"
+        "Meong! Meong!",
+        "Petir menggelegar",
+        "Percobaan",
+        "Makan dengan lahap"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "鳴る（ゴロゴロ） berarti petir menggelegar."
+      "answer": 1,
+      "meaning": "Petir menggelegar",
+      "explanation": "ゴロゴロ（なる）（鳴る） = Petir menggelegar"
     },
     {
       "id": 43,
-      "question": "「Guk!guk! (menggonggong)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ワンワン（ほえる）]」 ?",
       "options": [
-        "実験（じっけん）",
-        "擬音語（ぎおんご）",
-        "科学（かがく）",
-        "ワンワン"
+        "Membuka (payung)",
+        "Tidur nyenyak",
+        "Guk!guk! (menggonggong)",
+        "Pulau bali"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ワンワン berarti guk!guk! (menggonggong)."
+      "answer": 2,
+      "meaning": "Guk!guk! (menggonggong)",
+      "explanation": "ワンワン（ほえる） = Guk!guk! (menggonggong)"
     },
     {
       "id": 44,
-      "question": "「Meong! Meong!」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ニャーニャー（なく）]」（鳴く） ?",
       "options": [
-        "鳴く（ニャーニャー）",
-        "知合います（しりあいます）",
-        "においがします",
-        "さします"
+        "Meong! Meong!",
+        "Tercium, berbau",
+        "Tidur nyenyak",
+        "Bau"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "鳴く（ニャーニャー） berarti meong! meong!."
+      "meaning": "Meong! Meong!",
+      "explanation": "ニャーニャー（なく）（鳴く） = Meong! Meong!"
     },
     {
       "id": 45,
-      "question": "「Gak! Gak!」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[カーカー（なく）]」（鳴く） ?",
       "options": [
-        "救急車（きゅうきゅうしゃ）",
-        "文学（ぶんがく）",
-        "比べます（くらべます）",
-        "鳴く（カーカー）"
+        "Tidak setuju",
+        "Gak! Gak!",
+        "Membuka (payung)",
+        "Ilmu kedokteran"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "鳴く（カーカー） berarti gak! gak!."
+      "answer": 1,
+      "meaning": "Gak! Gak!",
+      "explanation": "カーカー（なく）（鳴く） = Gak! Gak!"
     },
     {
       "id": 46,
-      "question": "「Tertawa terbahak-bahak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[げらげら（わらう）]」（笑う） ?",
       "options": [
-        "賛成（さんせい）",
-        "笑う（げらげら）",
-        "つるつる",
-        "婚約します（こんやくします）"
+        "Wanita",
+        "Angin bertiup kencang",
+        "Doktor",
+        "Tertawa terbahak-bahak"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "笑う（げらげら） berarti tertawa terbahak-bahak."
+      "answer": 3,
+      "meaning": "Tertawa terbahak-bahak",
+      "explanation": "げらげら（わらう）（笑う） = Tertawa terbahak-bahak"
     },
     {
       "id": 47,
-      "question": "「Menangis terisak-isak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[しくしく（なく）]」（泣く） ?",
       "options": [
-        "平均寿命（へいきんじゅみょう）",
-        "泣く（しくしく）",
-        "相手（あいて）",
-        "比べます（くらべます）"
+        "Mobil patroli",
+        "Berumur panjang",
+        "Berkumpul",
+        "Menangis terisak-isak"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "泣く（しくしく） berarti menangis terisak-isak."
+      "answer": 3,
+      "meaning": "Menangis terisak-isak",
+      "explanation": "しくしく（なく）（泣く） = Menangis terisak-isak"
     },
     {
       "id": 48,
-      "question": "「Menoleh kanan kiri」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[きょろきょろ（みる）]」（見る） ?",
       "options": [
-        "見る（きょろきょろ）",
-        "化粧（けしょう します）",
-        "科学（かがく）",
-        "どうも"
+        "Dandanan (berdandan)",
+        "Kesusastraan",
+        "Bertunangan",
+        "Menoleh kanan kiri"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "見る（きょろきょろ） berarti menoleh kanan kiri."
+      "answer": 3,
+      "meaning": "Menoleh kanan kiri",
+      "explanation": "きょろきょろ（みる）（見る） = Menoleh kanan kiri"
     },
     {
       "id": 49,
-      "question": "「Makan dengan lahap」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ぱくぱく（たべる）]」（食べる） ?",
       "options": [
-        "食べる（ぱくぱく）",
-        "におい",
-        "声がします（こえがします）",
-        "バリ島（バリとう）"
+        "Makan dengan lahap",
+        "Penelitian, pemeriksaan",
+        "Rata-rata usia lanjut",
+        "Takut"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "食べる（ぱくぱく） berarti makan dengan lahap."
+      "meaning": "Makan dengan lahap",
+      "explanation": "ぱくぱく（たべる）（食べる） = Makan dengan lahap"
     },
     {
       "id": 50,
-      "question": "「Tidur nyenyak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ぐうぐう（ねる）]」（寝る） ?",
       "options": [
-        "怖い（こわい）",
-        "寝る（ぐうぐう）",
-        "バリ島（バリとう）",
-        "実験（じっけん）"
+        "Tidur nyenyak",
+        "Dibandingkan dengan",
+        "Percobaan",
+        "Dandanan (berdandan)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "寝る（ぐうぐう） berarti tidur nyenyak."
+      "answer": 0,
+      "meaning": "Tidur nyenyak",
+      "explanation": "ぐうぐう（ねる）（寝る） = Tidur nyenyak"
     },
     {
       "id": 51,
-      "question": "「Membaca dengan lancar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[すらすら（よむ）]」（読む） ?",
       "options": [
-        "味がします（あじがします）",
-        "女性（じょせい）",
-        "文学（ぶんがく）",
-        "読む（すらすら）"
+        "Luar biasa",
+        "Terasa licin",
+        "Terdengar suara",
+        "Membaca dengan lancar"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "読む（すらすら） berarti membaca dengan lancar."
+      "meaning": "Membaca dengan lancar",
+      "explanation": "すらすら（よむ）（読む） = Membaca dengan lancar"
     },
     {
       "id": 52,
-      "question": "「Terasa kasar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[ざらざら（している）]」 ?",
       "options": [
-        "怖い（こわい）",
-        "ざらざら",
-        "におい",
-        "ホルモン"
+        "Berkumpul",
+        "Terdengar suara",
+        "Terasa kasar",
+        "Menoleh kanan kiri"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ざらざら berarti terasa kasar."
+      "answer": 2,
+      "meaning": "Terasa kasar",
+      "explanation": "ざらざら（している） = Terasa kasar"
     },
     {
       "id": 53,
-      "question": "「Terasa lengket」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[べたべた（している）]」 ?",
       "options": [
-        "科学（かがく）",
-        "鳴る（ゴロゴロ）",
-        "婚約します（こんやくします）",
-        "べたべた"
+        "Terasa lengket",
+        "Gak! Gak!",
+        "Pengumuman, presentasi",
+        "Hujan lebat"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "べたべた berarti terasa lengket."
+      "answer": 0,
+      "meaning": "Terasa lengket",
+      "explanation": "べたべた（している） = Terasa lengket"
     },
     {
       "id": 54,
-      "question": "「Terasa licin」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 47",
+      "question": "Apa arti 「[つるつる（している）]」 ?",
       "options": [
-        "知合います（しりあいます）",
-        "さします",
-        "つるつる",
-        "怖い（こわい）"
+        "Terasa licin",
+        "Takut",
+        "Berpisah",
+        "Bertunangan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "つるつる berarti terasa licin."
+      "answer": 0,
+      "meaning": "Terasa licin",
+      "explanation": "つるつる（している） = Terasa licin"
     }
   ]
 }

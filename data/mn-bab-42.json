@@ -1,1011 +1,1088 @@
 {
-  "title": "Bab 42 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 42 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 42",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 42 (PDF)",
+  "source": "みんなのにほんごのことば だい42か",
   "totalQuestions": 77,
   "questions": [
     {
       "id": 1,
-      "question": "「Membungkus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[つつみます]」（包みます） ?",
       "options": [
-        "ローン",
-        "包みます（つつみます）",
-        "鉛筆削り（えんぴつけずり）",
-        "修正液（しゅうせいえき）"
+        "Penyelidikan",
+        "Membungkus",
+        "Tujuan,makud",
+        "Menghitung"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "包みます（つつみます） berarti membungkus."
+      "meaning": "Membungkus",
+      "explanation": "つつみます（包みます） = Membungkus"
     },
     {
       "id": 2,
-      "question": "「Merebus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[わかします]」（沸かします） ?",
       "options": [
-        "けしゴム",
-        "歴史（れきし）",
-        "くぎを打つ（くぎをうつ）",
-        "沸かします（わかします）"
+        "Panci",
+        "Merebus",
+        "Memasang sekrup",
+        "Gunting"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "沸かします（わかします） berarti merebus."
+      "answer": 1,
+      "meaning": "Merebus",
+      "explanation": "わかします（沸かします） = Merebus"
     },
     {
       "id": 3,
-      "question": "「Mencampur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[まぜます]」（混ぜます） ?",
       "options": [
-        "薄い（うすい）",
-        "混ぜます（まぜます）",
-        "パンチ",
-        "歴史（れきし）"
+        "Sejarah",
+        "Kalkulator",
+        "Mencampur",
+        "Memasang sekrup"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "混ぜます（まぜます） berarti mencampur."
+      "answer": 2,
+      "meaning": "Mencampur",
+      "explanation": "まぜます（混ぜます） = Mencampur"
     },
     {
       "id": 4,
-      "question": "「Menghitung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[けいさんします]」（計算します） ?",
       "options": [
-        "計算します（けいさんします）",
-        "戦争（せんそう）",
-        "ねじを締める（ねじをしめる）",
-        "関係（かんけい）"
+        "Menghitung",
+        "Tujuan,makud",
+        "Makanan",
+        "Pendidikan"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "計算します（けいさんします） berarti menghitung."
+      "meaning": "Menghitung",
+      "explanation": "けいさんします（計算します） = Menghitung"
     },
     {
       "id": 5,
-      "question": "「Tebal」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[あつい]」（厚い） ?",
       "options": [
-        "切る（きる）",
-        "計算する（けいさんする）",
-        "厚い（あつい）",
-        "はさむ"
+        "Penggaris",
+        "Tebal",
+        "Keselamatan, keamanan",
+        "File"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "厚い（あつい） berarti tebal."
+      "answer": 1,
+      "meaning": "Tebal",
+      "explanation": "あつい（厚い） = Tebal"
     },
     {
       "id": 6,
-      "question": "「Tipis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[うすい]」（薄い） ?",
       "options": [
-        "厚い（あつい）",
-        "石（いし）",
-        "薄い（うすい）",
-        "ものさし"
+        "Alat pelubang kertas",
+        "Kredit",
+        "Tipis",
+        "Membungkus"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "薄い（うすい） berarti tipis."
+      "meaning": "Tipis",
+      "explanation": "うすい（薄い） = Tipis"
     },
     {
       "id": 7,
-      "question": "「Pengacara」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[べんごし]」（弁護士） ?",
       "options": [
-        "どんぶり",
-        "ファイル",
-        "弁護士（べんごし）",
-        "はる"
+        "Pengacara",
+        "Paku payung",
+        "Mencampur",
+        "Penggaris"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "弁護士（べんごし） berarti pengacara."
+      "answer": 0,
+      "meaning": "Pengacara",
+      "explanation": "べんごし（弁護士） = Pengacara"
     },
     {
       "id": 8,
-      "question": "「Ahli musik, pemusik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[おんがくか]」（音楽家） ?",
       "options": [
-        "ファイルする",
-        "音楽家（おんがくか）",
-        "缶切り（かんきり）",
-        "のこぎり"
+        "Ahli musik, pemusik",
+        "Penggaris",
+        "Tesis, skripsi",
+        "Lem"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "音楽家（おんがくか） berarti ahli musik, pemusik."
+      "answer": 0,
+      "meaning": "Ahli musik, pemusik",
+      "explanation": "おんがくか（音楽家） = Ahli musik, pemusik"
     },
     {
       "id": 9,
-      "question": "「Pendidikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[きょういく]」（教育） ?",
       "options": [
-        "教育（きょういく）",
-        "鉛筆削り（えんぴつけずり）",
-        "沸かします（わかします）",
-        "法律（ほうりつ）"
+        "Menempelkan",
+        "Ahli musik, pemusik",
+        "Pendidikan",
+        "Termometer"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "教育（きょういく） berarti pendidikan."
+      "answer": 2,
+      "meaning": "Pendidikan",
+      "explanation": "きょういく（教育） = Pendidikan"
     },
     {
       "id": 10,
-      "question": "「Sejarah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[れきし]」（歴史） ?",
       "options": [
-        "歴史（れきし）",
-        "ふろしき",
-        "関係（かんけい）",
-        "削る（けずる）"
+        "Menghitung",
+        "Bahan-bahan",
+        "Sejarah",
+        "Melubangi"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "歴史（れきし） berarti sejarah."
+      "answer": 2,
+      "meaning": "Sejarah",
+      "explanation": "れきし（歴史） = Sejarah"
     },
     {
       "id": 11,
-      "question": "「Kebudayaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ぶんか]」（文化） ?",
       "options": [
-        "文化（ぶんか）",
-        "そろばん",
-        "鉛筆削り（えんぴつけずり）",
-        "どんぶり"
+        "Memaku",
+        "Memasang sekrup",
+        "Kebudayaan",
+        "Klip"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "文化（ぶんか） berarti kebudayaan."
+      "answer": 2,
+      "meaning": "Kebudayaan",
+      "explanation": "ぶんか（文化） = Kebudayaan"
     },
     {
       "id": 12,
-      "question": "「Masyarakat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[しゃかい]」（社会） ?",
       "options": [
-        "社会（しゃかい）",
-        "そろばん",
-        "計算します（けいさんします）",
-        "薄い（うすい）"
+        "Masyarakat",
+        "Meruncingkan",
+        "Mie instan",
+        "Negara kesatuan"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "社会（しゃかい） berarti masyarakat."
+      "meaning": "Masyarakat",
+      "explanation": "しゃかい（社会） = Masyarakat"
     },
     {
       "id": 13,
-      "question": "「Hukum」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ほうりつ]」（法律） ?",
       "options": [
-        "ガムテープ",
-        "なべ",
-        "論文（ろんぶん）",
-        "法律（ほうりつ）"
+        "Hukum",
+        "Penyelidikan",
+        "Tip ex",
+        "Gelas"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "法律（ほうりつ） berarti hukum."
+      "answer": 0,
+      "meaning": "Hukum",
+      "explanation": "ほうりつ（法律） = Hukum"
     },
     {
       "id": 14,
-      "question": "「Perang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[せんそう]」（戦争） ?",
       "options": [
-        "カップ",
-        "けしゴム",
-        "のり",
-        "戦争（せんそう）"
+        "Penggaris",
+        "Gunting",
+        "Perang",
+        "Set"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "戦争（せんそう） berarti perang."
+      "answer": 2,
+      "meaning": "Perang",
+      "explanation": "せんそう（戦争） = Perang"
     },
     {
       "id": 15,
-      "question": "「Damai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[へいわ]」（平和） ?",
       "options": [
-        "栓抜き（せんぬき）",
-        "平和（へいわ）",
-        "ピラミッド",
-        "なぜ"
+        "Makanan kaleng",
+        "Damai",
+        "Hekter/stapler",
+        "Pengganti -"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "平和（へいわ） berarti damai."
+      "meaning": "Damai",
+      "explanation": "へいわ（平和） = Damai"
     },
     {
       "id": 16,
-      "question": "「Tujuan,makud」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[もくてき]」（目的） ?",
       "options": [
-        "ペンチ",
-        "平和（へいわ）",
-        "～の代わりに（～のかわりに）",
-        "目的（もくてき）"
+        "Hukum",
+        "Selotip kertas",
+        "Negara kesatuan",
+        "Tujuan,makud"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "目的（もくてき） berarti tujuan,makud."
+      "meaning": "Tujuan,makud",
+      "explanation": "もくてき（目的） = Tujuan,makud"
     },
     {
       "id": 17,
-      "question": "「Keselamatan, keamanan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[あんぜん]」（安全） ?",
       "options": [
-        "沸かします（わかします）",
-        "セロテープ",
-        "安全（あんぜん）",
-        "留める（とめる）"
+        "Ahli musik, pemusik",
+        "Batu",
+        "Merebus",
+        "Keselamatan, keamanan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "安全（あんぜん） berarti keselamatan, keamanan."
+      "answer": 3,
+      "meaning": "Keselamatan, keamanan",
+      "explanation": "あんぜん（安全） = Keselamatan, keamanan"
     },
     {
       "id": 18,
-      "question": "「Tesis, skripsi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ろんぶん]」（論文） ?",
       "options": [
-        "論文（ろんぶん）",
-        "ローン",
-        "厚い（あつい）",
-        "混ぜます（まぜます）"
+        "Tesis, skripsi",
+        "Kredit",
+        "Penggaris",
+        "Blender"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "論文（ろんぶん） berarti tesis, skripsi."
+      "meaning": "Tesis, skripsi",
+      "explanation": "ろんぶん（論文） = Tesis, skripsi"
     },
     {
       "id": 19,
-      "question": "「Hubungan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[かんけい]」（関係） ?",
       "options": [
-        "関係（かんけい）",
-        "そろばん",
-        "とじる",
-        "沸かします（わかします）"
+        "Tip ex",
+        "Palu besi",
+        "Hubungan",
+        "Gergaji"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "関係（かんけい） berarti hubungan."
+      "answer": 2,
+      "meaning": "Hubungan",
+      "explanation": "かんけい（関係） = Hubungan"
     },
     {
       "id": 20,
-      "question": "「Blender」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ミキサー]」 ?",
       "options": [
-        "画びょう（がびょう）",
-        "包みます（つつみます）",
-        "ミキサー",
-        "切る（きる）"
+        "Makanan",
+        "Damai",
+        "Blender",
+        "Sisa"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "ミキサー berarti blender."
+      "meaning": "Blender",
+      "explanation": "ミキサー = Blender"
     },
     {
       "id": 21,
-      "question": "「Ceret, teko」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[やかん]」 ?",
       "options": [
-        "やかん",
-        "弁護士（べんごし）",
-        "混ぜます（まぜます）",
-        "～の代わりに（～のかわりに）"
+        "Ceret, teko",
+        "Tipis",
+        "Piramida",
+        "Klip"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "やかん berarti ceret, teko."
+      "meaning": "Ceret, teko",
+      "explanation": "やかん = Ceret, teko"
     },
     {
       "id": 22,
-      "question": "「Pembuka tutup botol」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[せんぬき]」（栓抜き） ?",
       "options": [
-        "金づち（かなづち）",
-        "栓抜き（せんぬき）",
-        "缶詰（かんづめ）",
-        "カッター"
+        "Palu besi",
+        "Negara kesatuan",
+        "Batu",
+        "Pembuka tutup botol"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "栓抜き（せんぬき） berarti pembuka tutup botol."
+      "answer": 3,
+      "meaning": "Pembuka tutup botol",
+      "explanation": "せんぬき（栓抜き） = Pembuka tutup botol"
     },
     {
       "id": 23,
-      "question": "「Pembuka kaleng」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[かんきり]」（缶切り） ?",
       "options": [
-        "缶切り（かんきり）",
-        "削る（けずる）",
-        "けしゴム",
-        "歴史（れきし）"
+        "Memotong",
+        "Pembuka kaleng",
+        "Pengacara",
+        "Mencampur"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "缶切り（かんきり） berarti pembuka kaleng."
+      "answer": 1,
+      "meaning": "Pembuka kaleng",
+      "explanation": "かんきり（缶切り） = Pembuka kaleng"
     },
     {
       "id": 24,
-      "question": "「Makanan kaleng」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[かんづめ]」（缶詰） ?",
       "options": [
-        "法律（ほうりつ）",
-        "ファイル",
-        "画びょう（がびょう）",
-        "缶詰（かんづめ）"
+        "Ahli musik, pemusik",
+        "Makanan kaleng",
+        "Hubungan",
+        "Sejarah"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "缶詰（かんづめ） berarti makanan kaleng."
+      "answer": 1,
+      "meaning": "Makanan kaleng",
+      "explanation": "かんづめ（缶詰） = Makanan kaleng"
     },
     {
       "id": 25,
-      "question": "「Kain pembungkus untuk membawa barang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ふろしき]」 ?",
       "options": [
-        "パンチ",
-        "のり",
-        "ふろしき",
-        "厚い（あつい）"
+        "Kain pembungkus untuk membawa barang",
+        "Data",
+        "Selotip",
+        "Selotip kertas"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ふろしき berarti kain pembungkus untuk membawa barang."
+      "answer": 0,
+      "meaning": "Kain pembungkus untuk membawa barang",
+      "explanation": "ふろしき = Kain pembungkus untuk membawa barang"
     },
     {
       "id": 26,
-      "question": "「Alat hitung cina, sempoa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[そろばん]」 ?",
       "options": [
-        "～の代わりに（～のかわりに）",
-        "安全（あんぜん）",
-        "そろばん",
-        "ピラミッド"
+        "Kalkulator",
+        "Alat hitung cina, sempoa",
+        "Memotong",
+        "Gelas"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "そろばん berarti alat hitung cina, sempoa."
+      "answer": 1,
+      "meaning": "Alat hitung cina, sempoa",
+      "explanation": "そろばん = Alat hitung cina, sempoa"
     },
     {
       "id": 27,
-      "question": "「Termometer」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[たいおんけい]」（体温計） ?",
       "options": [
-        "電卓（でんたく）",
-        "ねじを締める（ねじをしめる）",
-        "体温計（たいおんけい）",
-        "セット"
+        "Mencampur",
+        "Melubangi",
+        "Penghapus karet",
+        "Termometer"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "体温計（たいおんけい） berarti termometer."
+      "answer": 3,
+      "meaning": "Termometer",
+      "explanation": "たいおんけい（体温計） = Termometer"
     },
     {
       "id": 28,
-      "question": "「Bahan-bahan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ざいりょう]」（材料） ?",
       "options": [
-        "緩める（ゆるめる）",
-        "材料（ざいりょう）",
-        "どんぶり",
-        "石（いし）"
+        "Blender",
+        "Bahan-bahan",
+        "Tip ex",
+        "Tujuan,makud"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "材料（ざいりょう） berarti bahan-bahan."
+      "meaning": "Bahan-bahan",
+      "explanation": "ざいりょう（材料） = Bahan-bahan"
     },
     {
       "id": 29,
-      "question": "「Batu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[いし]」（石） ?",
       "options": [
-        "体温計（たいおんけい）",
-        "調査（ちょうさ）",
-        "カッター",
-        "石（いし）"
+        "Hukum",
+        "Makanan",
+        "Mie instan",
+        "Batu"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "石（いし） berarti batu."
+      "meaning": "Batu",
+      "explanation": "いし（石） = Batu"
     },
     {
       "id": 30,
-      "question": "「Piramida」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ピラミッド]」 ?",
       "options": [
-        "修正液（しゅうせいえき）",
-        "計算します（けいさんします）",
-        "教育（きょういく）",
-        "ピラミッド"
+        "Kebudayaan",
+        "Memaku",
+        "Piramida",
+        "Blender"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ピラミッド berarti piramida."
+      "answer": 2,
+      "meaning": "Piramida",
+      "explanation": "ピラミッド = Piramida"
     },
     {
       "id": 31,
-      "question": "「Data」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[データ]」 ?",
       "options": [
-        "体温計（たいおんけい）",
-        "データ",
-        "のり",
-        "あと"
+        "Masyarakat",
+        "Menjilid",
+        "Merebus",
+        "Data"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "データ berarti data."
+      "answer": 3,
+      "meaning": "Data",
+      "explanation": "データ = Data"
     },
     {
       "id": 32,
-      "question": "「File」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ファイル]」 ?",
       "options": [
-        "とじる",
-        "けしゴム",
-        "弁護士（べんごし）",
-        "ファイル"
+        "Negara kesatuan",
+        "File",
+        "Alat pelubang kertas",
+        "Bahan-bahan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ファイル berarti file."
+      "answer": 1,
+      "meaning": "File",
+      "explanation": "ファイル = File"
     },
     {
       "id": 33,
-      "question": "「Mengapa, kenapa?」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[なぜ]」 ?",
       "options": [
-        "なぜ",
-        "鉛筆削り（えんぴつけずり）",
-        "関係（かんけい）",
-        "画びょう（がびょう）"
+        "Piramida",
+        "Batu",
+        "Mengapa, kenapa?",
+        "Data"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "なぜ berarti mengapa, kenapa?."
+      "answer": 2,
+      "meaning": "Mengapa, kenapa?",
+      "explanation": "なぜ = Mengapa, kenapa?"
     },
     {
       "id": 34,
-      "question": "「Negara kesatuan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[こくれん]」（国連） ?",
       "options": [
-        "カッター",
-        "文化（ぶんか）",
-        "電卓（でんたく）",
-        "国連（こくれん）"
+        "Penghapus karet",
+        "Batu",
+        "Negara kesatuan",
+        "Keselamatan, keamanan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "国連（こくれん） berarti negara kesatuan."
+      "answer": 2,
+      "meaning": "Negara kesatuan",
+      "explanation": "こくれん（国連） = Negara kesatuan"
     },
     {
       "id": 35,
-      "question": "「Kredit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ローン]」 ?",
       "options": [
-        "ローン",
-        "戦争（せんそう）",
-        "栓抜き（せんぬき）",
-        "教育（きょういく）"
+        "Klip",
+        "Tesis, skripsi",
+        "Kredit",
+        "Tujuan,makud"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ローン berarti kredit."
+      "answer": 2,
+      "meaning": "Kredit",
+      "explanation": "ローン = Kredit"
     },
     {
       "id": 36,
-      "question": "「Set」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[セット]」 ?",
       "options": [
-        "定規（じょうぎ）",
-        "カップラーメン",
-        "切る（きる）",
-        "セット"
+        "Pengganti -",
+        "Makanan",
+        "Set",
+        "Menghitung"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "セット berarti set."
+      "answer": 2,
+      "meaning": "Set",
+      "explanation": "セット = Set"
     },
     {
       "id": 37,
-      "question": "「Sisa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[あと]」 ?",
       "options": [
-        "法律（ほうりつ）",
-        "線を引く（せんをひく）",
-        "あと",
-        "はさむ"
+        "Sisa",
+        "Melonggarkan",
+        "Sejarah",
+        "Menempelkan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "あと berarti sisa."
+      "answer": 0,
+      "meaning": "Sisa",
+      "explanation": "あと = Sisa"
     },
     {
       "id": 38,
-      "question": "「Mie instan gelas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[カップラーメン]」 ?",
       "options": [
-        "のこぎり",
-        "カップラーメン",
-        "ガムテープ",
-        "あと"
+        "Piramida",
+        "Mengapa, kenapa?",
+        "Menempelkan",
+        "Mie instan gelas"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "カップラーメン berarti mie instan gelas."
+      "answer": 3,
+      "meaning": "Mie instan gelas",
+      "explanation": "カップラーメン = Mie instan gelas"
     },
     {
       "id": 39,
-      "question": "「Mie instan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[インスタントラーメン]」 ?",
       "options": [
-        "栓抜き（せんぬき）",
-        "どんぶり",
-        "缶切り（かんきり）",
-        "インスタントラーメン"
+        "Merebus",
+        "Gergaji",
+        "Pengganti -",
+        "Mie instan"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "インスタントラーメン berarti mie instan."
+      "meaning": "Mie instan",
+      "explanation": "インスタントラーメン = Mie instan"
     },
     {
       "id": 40,
-      "question": "「Panci」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[なべ]」 ?",
       "options": [
-        "缶詰（かんづめ）",
-        "なぜ",
-        "修正液（しゅうせいえき）",
-        "なべ"
+        "Menjepit",
+        "Panci",
+        "Gunting",
+        "Memotong"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "なべ berarti panci."
+      "answer": 1,
+      "meaning": "Panci",
+      "explanation": "なべ = Panci"
     },
     {
       "id": 41,
-      "question": "「Mangkok besar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[どんぶり]」 ?",
       "options": [
-        "どんぶり",
-        "歴史（れきし）",
-        "削る（けずる）",
-        "教育（きょういく）"
+        "Bahan-bahan",
+        "Mangkok besar",
+        "Penggaris",
+        "Termometer"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "どんぶり berarti mangkok besar."
+      "answer": 1,
+      "meaning": "Mangkok besar",
+      "explanation": "どんぶり = Mangkok besar"
     },
     {
       "id": 42,
-      "question": "「Makanan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[しょくひん]」（食品） ?",
       "options": [
-        "音楽家（おんがくか）",
-        "食品（しょくひん）",
-        "インスタントラーメン",
-        "計算する（けいさんする）"
+        "Selotip kertas",
+        "Tip ex",
+        "Pembuka kaleng",
+        "Makanan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "食品（しょくひん） berarti makanan."
+      "answer": 3,
+      "meaning": "Makanan",
+      "explanation": "しょくひん（食品） = Makanan"
     },
     {
       "id": 43,
-      "question": "「Penyelidikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ちょうさ]」（調査） ?",
       "options": [
-        "体温計（たいおんけい）",
-        "調査（ちょうさ）",
-        "はさむ",
-        "缶詰（かんづめ）"
+        "Penyelidikan",
+        "Data",
+        "Gergaji",
+        "Ahli musik, pemusik"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "調査（ちょうさ） berarti penyelidikan."
+      "answer": 0,
+      "meaning": "Penyelidikan",
+      "explanation": "ちょうさ（調査） = Penyelidikan"
     },
     {
       "id": 44,
-      "question": "「Gelas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[カップ]」 ?",
       "options": [
-        "カップ",
-        "文化（ぶんか）",
-        "ふろしき",
-        "カッター"
+        "Gelas",
+        "Penggaris",
+        "Membungkus",
+        "Gergaji"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "カップ berarti gelas."
+      "meaning": "Gelas",
+      "explanation": "カップ = Gelas"
     },
     {
       "id": 45,
-      "question": "「Pengganti -」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[～のかわりに]」（～の代わりに） ?",
       "options": [
-        "はさむ",
-        "鋏（はさみ）",
-        "くぎを打つ（くぎをうつ）",
-        "～の代わりに（～のかわりに）"
+        "Pengganti -",
+        "Hekter/stapler",
+        "Ahli musik, pemusik",
+        "Alat hitung cina, sempoa"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "～の代わりに（～のかわりに） berarti pengganti -."
+      "answer": 0,
+      "meaning": "Pengganti -",
+      "explanation": "～のかわりに（～の代わりに） = Pengganti -"
     },
     {
       "id": 46,
-      "question": "「Menjilid」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[とじる]」 ?",
       "options": [
-        "とじる",
-        "ローン",
-        "社会（しゃかい）",
-        "カップ"
+        "Menjilid",
+        "Sejarah",
+        "Alat hitung cina, sempoa",
+        "Memotong"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "とじる berarti menjilid."
+      "meaning": "Menjilid",
+      "explanation": "とじる = Menjilid"
     },
     {
       "id": 47,
-      "question": "「Hekter/stapler」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ホッチキス]」 ?",
       "options": [
-        "～の代わりに（～のかわりに）",
-        "計算します（けいさんします）",
-        "ホッチキス",
-        "はる"
+        "Gelas",
+        "Meruncingkan",
+        "Hekter/stapler",
+        "Data"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "ホッチキス berarti hekter/stapler."
+      "meaning": "Hekter/stapler",
+      "explanation": "ホッチキス = Hekter/stapler"
     },
     {
       "id": 48,
-      "question": "「Menjepit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[はさむ]」 ?",
       "options": [
-        "そろばん",
-        "はさむ",
-        "薄い（うすい）",
-        "安全（あんぜん）"
+        "Tebal",
+        "Ceret, teko",
+        "Keselamatan, keamanan",
+        "Menjepit"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "はさむ berarti menjepit."
+      "answer": 3,
+      "meaning": "Menjepit",
+      "explanation": "はさむ = Menjepit"
     },
     {
       "id": 49,
-      "question": "「Klip」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[クリップ]」 ?",
       "options": [
-        "食品（しょくひん）",
-        "ホッチキス",
-        "石（いし）",
-        "クリップ"
+        "Pembuka kaleng",
+        "Pengacara",
+        "Klip",
+        "Melubangi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "クリップ berarti klip."
+      "answer": 2,
+      "meaning": "Klip",
+      "explanation": "クリップ = Klip"
     },
     {
       "id": 50,
-      "question": "「Menyematkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[とめる]」（留める） ?",
       "options": [
-        "のこぎり",
-        "インスタントラーメン",
-        "留める（とめる）",
-        "安全（あんぜん）"
+        "Gelas",
+        "Menyematkan",
+        "Tang",
+        "Mengapa, kenapa?"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "留める（とめる） berarti menyematkan."
+      "answer": 1,
+      "meaning": "Menyematkan",
+      "explanation": "とめる（留める） = Menyematkan"
     },
     {
       "id": 51,
-      "question": "「Paku payung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[がびょう／おしピン]」（画びょう／押しピン） ?",
       "options": [
-        "画びょう（がびょう）",
-        "はさむ",
-        "電卓（でんたく）",
-        "セット"
+        "Paku payung",
+        "Tip ex",
+        "Perang",
+        "Pembuka kaleng"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "画びょう（がびょう） berarti paku payung."
+      "meaning": "Paku payung",
+      "explanation": "がびょう／おしピン（画びょう／押しピン） = Paku payung"
     },
     {
       "id": 52,
-      "question": "「Memotong」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[きる]」（切る） ?",
       "options": [
-        "切る（きる）",
-        "クリップ",
-        "緩める（ゆるめる）",
-        "修正液（しゅうせいえき）"
+        "Ceret, teko",
+        "Negara kesatuan",
+        "Pembuka kaleng",
+        "Memotong"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "切る（きる） berarti memotong."
+      "answer": 3,
+      "meaning": "Memotong",
+      "explanation": "きる（切る） = Memotong"
     },
     {
       "id": 53,
-      "question": "「Cutter」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[カッター]」 ?",
       "options": [
-        "ペンチ",
-        "カッター",
-        "栓抜き（せんぬき）",
-        "厚い（あつい）"
+        "Selotip kertas",
+        "Mengarsipkan",
+        "Menghapus",
+        "Cutter"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "カッター berarti cutter."
+      "answer": 3,
+      "meaning": "Cutter",
+      "explanation": "カッター = Cutter"
     },
     {
       "id": 54,
-      "question": "「Gunting」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[はさみ]」（鋏） ?",
       "options": [
-        "けしゴム",
-        "そろばん",
-        "食品（しょくひん）",
-        "鋏（はさみ）"
+        "Kain pembungkus untuk membawa barang",
+        "Gunting",
+        "Menempelkan",
+        "Menjilid"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "鋏（はさみ） berarti gunting."
+      "answer": 1,
+      "meaning": "Gunting",
+      "explanation": "はさみ（鋏） = Gunting"
     },
     {
       "id": 55,
-      "question": "「Menempelkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[はる]」 ?",
       "options": [
-        "定規（じょうぎ）",
-        "はる",
-        "ペンチ",
-        "線を引く（せんをひく）"
+        "Menempelkan",
+        "Negara kesatuan",
+        "Keselamatan, keamanan",
+        "Penghapus karet"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "はる berarti menempelkan."
+      "answer": 0,
+      "meaning": "Menempelkan",
+      "explanation": "はる = Menempelkan"
     },
     {
       "id": 56,
-      "question": "「Selotip」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[セロテープ]」 ?",
       "options": [
-        "データ",
-        "あと",
-        "文化（ぶんか）",
-        "セロテープ"
+        "Kredit",
+        "File",
+        "Peruncing pensil",
+        "Selotip"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "セロテープ berarti selotip."
+      "meaning": "Selotip",
+      "explanation": "セロテープ = Selotip"
     },
     {
       "id": 57,
-      "question": "「Selotip kertas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ガムテープ]」 ?",
       "options": [
-        "はさむ",
-        "どんぶり",
-        "ガムテープ",
-        "ふろしき"
+        "Selotip kertas",
+        "File",
+        "Sejarah",
+        "Mencampur"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ガムテープ berarti selotip kertas."
+      "answer": 0,
+      "meaning": "Selotip kertas",
+      "explanation": "ガムテープ = Selotip kertas"
     },
     {
       "id": 58,
-      "question": "「Lem」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[のり]」 ?",
       "options": [
-        "のり",
-        "なぜ",
-        "戦争（せんそう）",
-        "ガムテープ"
+        "Hubungan",
+        "Selotip",
+        "Bahan-bahan",
+        "Lem"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "のり berarti lem."
+      "answer": 3,
+      "meaning": "Lem",
+      "explanation": "のり = Lem"
     },
     {
       "id": 59,
-      "question": "「Meruncingkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[けずる]」（削る） ?",
       "options": [
-        "とじる",
-        "調査（ちょうさ）",
-        "目的（もくてき）",
-        "削る（けずる）"
+        "Pendidikan",
+        "Sejarah",
+        "Peruncing pensil",
+        "Meruncingkan"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "削る（けずる） berarti meruncingkan."
+      "meaning": "Meruncingkan",
+      "explanation": "けずる（削る） = Meruncingkan"
     },
     {
       "id": 60,
-      "question": "「Peruncing pensil」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[えんぴつけずり]」（鉛筆削り） ?",
       "options": [
-        "けしゴム",
-        "鉛筆削り（えんぴつけずり）",
-        "ねじを締める（ねじをしめる）",
-        "緩める（ゆるめる）"
+        "Perang",
+        "Penyelidikan",
+        "Set",
+        "Peruncing pensil"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "鉛筆削り（えんぴつけずり） berarti peruncing pensil."
+      "answer": 3,
+      "meaning": "Peruncing pensil",
+      "explanation": "えんぴつけずり（鉛筆削り） = Peruncing pensil"
     },
     {
       "id": 61,
-      "question": "「Mengarsipkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ファイルする]」 ?",
       "options": [
-        "カップラーメン",
-        "石（いし）",
-        "包みます（つつみます）",
-        "ファイルする"
+        "Melubangi",
+        "Mengarsipkan",
+        "Penghapus karet",
+        "Makanan kaleng"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ファイルする berarti mengarsipkan."
+      "answer": 1,
+      "meaning": "Mengarsipkan",
+      "explanation": "ファイルする = Mengarsipkan"
     },
     {
       "id": 62,
-      "question": "「Menghapus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[けす]」（消す） ?",
       "options": [
-        "戦争（せんそう）",
-        "沸かします（わかします）",
-        "修正液（しゅうせいえき）",
-        "消す（けす）"
+        "Keselamatan, keamanan",
+        "Menghapus",
+        "Kredit",
+        "Hukum"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "消す（けす） berarti menghapus."
+      "answer": 1,
+      "meaning": "Menghapus",
+      "explanation": "けす（消す） = Menghapus"
     },
     {
       "id": 63,
-      "question": "「Penghapus karet」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[けしゴム]」 ?",
       "options": [
-        "法律（ほうりつ）",
-        "石（いし）",
-        "切る（きる）",
-        "けしゴム"
+        "Palu besi",
+        "Penyelidikan",
+        "Penghapus karet",
+        "Keselamatan, keamanan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "けしゴム berarti penghapus karet."
+      "answer": 2,
+      "meaning": "Penghapus karet",
+      "explanation": "けしゴム = Penghapus karet"
     },
     {
       "id": 64,
-      "question": "「Tip ex」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[しゅうせいえき]」（修正液） ?",
       "options": [
-        "混ぜます（まぜます）",
-        "修正液（しゅうせいえき）",
-        "なべ",
-        "ホッチキス"
+        "Makanan",
+        "Blender",
+        "Tip ex",
+        "Negara kesatuan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "修正液（しゅうせいえき） berarti tip ex."
+      "answer": 2,
+      "meaning": "Tip ex",
+      "explanation": "しゅうせいえき（修正液） = Tip ex"
     },
     {
       "id": 65,
-      "question": "「Alat pelubang kertas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[パンチ]」 ?",
       "options": [
-        "材料（ざいりょう）",
-        "パンチ",
-        "鋏（はさみ）",
-        "ファイル"
+        "Tip ex",
+        "Meruncingkan",
+        "Alat pelubang kertas",
+        "Memotong"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "パンチ berarti alat pelubang kertas."
+      "answer": 2,
+      "meaning": "Alat pelubang kertas",
+      "explanation": "パンチ = Alat pelubang kertas"
     },
     {
       "id": 66,
-      "question": "「Melubangi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[あなをあける]」（穴をあける） ?",
       "options": [
-        "セット",
-        "音楽家（おんがくか）",
-        "論文（ろんぶん）",
-        "穴をあける（あなをあける）"
+        "Alat pelubang kertas",
+        "Mengapa, kenapa?",
+        "Kredit",
+        "Melubangi"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "穴をあける（あなをあける） berarti melubangi."
+      "meaning": "Melubangi",
+      "explanation": "あなをあける（穴をあける） = Melubangi"
     },
     {
       "id": 67,
-      "question": "「Menghitung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[けいさんする]」（計算する） ?",
       "options": [
-        "栓抜き（せんぬき）",
-        "缶切り（かんきり）",
-        "計算する（けいさんする）",
-        "のこぎり"
+        "Menghitung",
+        "Penghapus karet",
+        "Sisa",
+        "Pendidikan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "計算する（けいさんする） berarti menghitung."
+      "answer": 0,
+      "meaning": "Menghitung",
+      "explanation": "けいさんする（計算する） = Menghitung"
     },
     {
       "id": 68,
-      "question": "「Kalkulator」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[でんたく]」（電卓） ?",
       "options": [
-        "ねじを締める（ねじをしめる）",
-        "ペンチ",
-        "クリップ",
-        "電卓（でんたく）"
+        "Memotong",
+        "Mangkok besar",
+        "Kalkulator",
+        "Pengganti -"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "電卓（でんたく） berarti kalkulator."
+      "answer": 2,
+      "meaning": "Kalkulator",
+      "explanation": "でんたく（電卓） = Kalkulator"
     },
     {
       "id": 69,
-      "question": "「Gergaji」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[のこぎり]」 ?",
       "options": [
-        "戦争（せんそう）",
-        "石（いし）",
-        "音楽家（おんがくか）",
-        "のこぎり"
+        "Hubungan",
+        "Gergaji",
+        "Menghapus",
+        "Melonggarkan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "のこぎり berarti gergaji."
+      "answer": 1,
+      "meaning": "Gergaji",
+      "explanation": "のこぎり = Gergaji"
     },
     {
       "id": 70,
-      "question": "「Memaku」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[くぎをうつ]」（くぎを打つ） ?",
       "options": [
-        "社会（しゃかい）",
-        "ローン",
-        "くぎを打つ（くぎをうつ）",
-        "ねじを締める（ねじをしめる）"
+        "Pembuka tutup botol",
+        "Memaku",
+        "Kredit",
+        "Tang"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "くぎを打つ（くぎをうつ） berarti memaku."
+      "answer": 1,
+      "meaning": "Memaku",
+      "explanation": "くぎをうつ（くぎを打つ） = Memaku"
     },
     {
       "id": 71,
-      "question": "「Palu besi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[かなづち]」（金づち） ?",
       "options": [
-        "ねじを締める（ねじをしめる）",
-        "関係（かんけい）",
-        "金づち（かなづち）",
-        "とじる"
+        "Perang",
+        "Palu besi",
+        "Lem",
+        "Selotip"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "金づち（かなづち） berarti palu besi."
+      "answer": 1,
+      "meaning": "Palu besi",
+      "explanation": "かなづち（金づち） = Palu besi"
     },
     {
       "id": 72,
-      "question": "「Membuat garis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[せんをひく]」（線を引く） ?",
       "options": [
-        "国連（こくれん）",
-        "線を引く（せんをひく）",
-        "厚い（あつい）",
-        "セロテープ"
+        "Tujuan,makud",
+        "Melubangi",
+        "Menjepit",
+        "Membuat garis"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "線を引く（せんをひく） berarti membuat garis."
+      "answer": 3,
+      "meaning": "Membuat garis",
+      "explanation": "せんをひく（線を引く） = Membuat garis"
     },
     {
       "id": 73,
-      "question": "「Penggaris」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[じょうぎ]」（定規） ?",
       "options": [
-        "留める（とめる）",
-        "定規（じょうぎ）",
-        "論文（ろんぶん）",
-        "電卓（でんたく）"
+        "Penggaris",
+        "Batu",
+        "Lem",
+        "Ceret, teko"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "定規（じょうぎ） berarti penggaris."
+      "answer": 0,
+      "meaning": "Penggaris",
+      "explanation": "じょうぎ（定規） = Penggaris"
     },
     {
       "id": 74,
-      "question": "「Penggaris」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ものさし]」 ?",
       "options": [
-        "あと",
-        "計算します（けいさんします）",
-        "ものさし",
-        "薄い（うすい）"
+        "Menghitung",
+        "Makanan kaleng",
+        "Lem",
+        "Penggaris"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ものさし berarti penggaris."
+      "answer": 3,
+      "meaning": "Penggaris",
+      "explanation": "ものさし = Penggaris"
     },
     {
       "id": 75,
-      "question": "「Tang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ペンチ]」 ?",
       "options": [
-        "缶詰（かんづめ）",
-        "関係（かんけい）",
-        "ペンチ",
-        "くぎを打つ（くぎをうつ）"
+        "Penggaris",
+        "Pendidikan",
+        "Tang",
+        "Makanan kaleng"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "ペンチ berarti tang."
+      "meaning": "Tang",
+      "explanation": "ペンチ = Tang"
     },
     {
       "id": 76,
-      "question": "「Memasang sekrup」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ねじをしめる]」（ねじを締める） ?",
       "options": [
-        "ねじを締める（ねじをしめる）",
-        "ペンチ",
-        "鉛筆削り（えんぴつけずり）",
-        "包みます（つつみます）"
+        "Memasang sekrup",
+        "Makanan",
+        "Mengarsipkan",
+        "Panci"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "ねじを締める（ねじをしめる） berarti memasang sekrup."
+      "meaning": "Memasang sekrup",
+      "explanation": "ねじをしめる（ねじを締める） = Memasang sekrup"
     },
     {
       "id": 77,
-      "question": "「Melonggarkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 42",
+      "question": "Apa arti 「[ゆるめる]」（緩める） ?",
       "options": [
-        "緩める（ゆるめる）",
-        "包みます（つつみます）",
-        "けしゴム",
-        "ものさし"
+        "Ceret, teko",
+        "Melonggarkan",
+        "Penyelidikan",
+        "Cutter"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "緩める（ゆるめる） berarti melonggarkan."
+      "answer": 1,
+      "meaning": "Melonggarkan",
+      "explanation": "ゆるめる（緩める） = Melonggarkan"
     }
   ]
 }

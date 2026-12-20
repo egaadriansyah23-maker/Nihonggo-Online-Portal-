@@ -1,1141 +1,1228 @@
 {
-  "title": "Bab 46 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 46 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 46",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 46 (PDF)",
+  "source": "みんなのにほんごのことば だい46か",
   "totalQuestions": 87,
   "questions": [
     {
       "id": 1,
-      "question": "「Membakar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[やきます]」（焼きます） ?",
       "options": [
-        "焼きます（やきます）",
-        "ビロード",
-        "ストレス",
-        "コンクール"
+        "Badut",
+        "Ham",
+        "Membakar",
+        "Tisu"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "焼きます（やきます） berarti membakar."
+      "answer": 2,
+      "meaning": "Membakar",
+      "explanation": "やきます（焼きます） = Membakar"
     },
     {
       "id": 2,
-      "question": "「Menyerahkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[わたします]」（渡します） ?",
       "options": [
-        "メス",
-        "バレリーナ",
-        "コーラス",
-        "渡します（わたします）"
+        "Menyerahkan",
+        "Stress",
+        "Rok",
+        "Celana"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "渡します（わたします） berarti menyerahkan."
+      "answer": 0,
+      "meaning": "Menyerahkan",
+      "explanation": "わたします（渡します） = Menyerahkan"
     },
     {
       "id": 3,
-      "question": "「Kembali lagi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[かえってきます]」（帰って来ます） ?",
       "options": [
-        "クッキー",
-        "ズック",
-        "帰って来ます（かえってきます）",
-        "宝庫（ほうこ）"
+        "Kembali lagi",
+        "Badut",
+        "Tisu",
+        "Ballerina"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "帰って来ます（かえってきます） berarti kembali lagi."
+      "answer": 0,
+      "meaning": "Kembali lagi",
+      "explanation": "かえってきます（帰って来ます） = Kembali lagi"
     },
     {
       "id": 4,
-      "question": "「Berangkat (bis)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[でます（が）]」（出ます） ?",
       "options": [
-        "いまいいでしょうか",
-        "エプロン",
-        "出ます（でます）",
-        "一部分（いちぶぶん）"
+        "Berangkat (bis)",
+        "Roti",
+        "Suntikan",
+        "Kaca"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "出ます（でます） berarti berangkat (bis)."
+      "answer": 0,
+      "meaning": "Berangkat (bis)",
+      "explanation": "でます（が）（出ます） = Berangkat (bis)"
     },
     {
       "id": 5,
-      "question": "「Tidak ada di rumah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[るす]」（留守） ?",
       "options": [
-        "カルタ",
-        "留守（るす）",
-        "スケジュール",
-        "原因（げんいん）"
+        "Satu bagian",
+        "Tidak ada di rumah",
+        "Makaroni",
+        "Mendapatkan (informasi)"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "留守（るす） berarti tidak ada di rumah."
+      "meaning": "Tidak ada di rumah",
+      "explanation": "るす（留守） = Tidak ada di rumah"
     },
     {
       "id": 6,
-      "question": "「Jasa pengatnatan barang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[たくはいびん]」（宅配便） ?",
       "options": [
-        "トラブル",
-        "どちらさまでしょうか",
-        "宅配便（たくはいびん）",
-        "ガスレンジ"
+        "Telur dadar",
+        "Makaroni",
+        "Jasa pengatnatan barang",
+        "Koki"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "宅配便（たくはいびん） berarti jasa pengatnatan barang."
+      "meaning": "Jasa pengatnatan barang",
+      "explanation": "たくはいびん（宅配便） = Jasa pengatnatan barang"
     },
     {
       "id": 7,
-      "question": "「Penyebab」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[げんいん]」（原因） ?",
       "options": [
-        "原因（げんいん）",
-        "キーワード",
-        "手に入ります（てにはいります）",
-        "レントゲン"
+        "Tisu",
+        "Menuju ke",
+        "Paduan suara",
+        "Penyebab"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "原因（げんいん） berarti penyebab."
+      "answer": 3,
+      "meaning": "Penyebab",
+      "explanation": "げんいん（原因） = Penyebab"
     },
     {
       "id": 8,
-      "question": "「Suntikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ちゅうしゃ]」（注射） ?",
       "options": [
-        "焼きます（やきます）",
-        "コンクール",
-        "注射（ちゅうしゃ）",
-        "アルバイト"
+        "Suntikan",
+        "Beludru",
+        "Tungku gas",
+        "Telur dadar"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "注射（ちゅうしゃ） berarti suntikan."
+      "answer": 0,
+      "meaning": "Suntikan",
+      "explanation": "ちゅうしゃ（注射） = Suntikan"
     },
     {
       "id": 9,
-      "question": "「Nafsu makan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[しょくよく]」 ?",
       "options": [
-        "しょくよく",
-        "システム",
-        "レジャー",
-        "原因（げんいん）"
+        "Setelan",
+        "Telur dadar",
+        "Pakaian dalam wanita",
+        "Nafsu makan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "しょくよく berarti nafsu makan."
+      "answer": 3,
+      "meaning": "Nafsu makan",
+      "explanation": "しょくよく = Nafsu makan"
     },
     {
       "id": 10,
-      "question": "「Pamflet, brosur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[パンフレット]」 ?",
       "options": [
-        "マカロニ",
-        "パンフレット",
-        "アルバイト",
-        "コロッケ"
+        "Keadaan",
+        "Keju",
+        "Makaroni",
+        "Pamflet, brosur"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "パンフレット berarti pamflet, brosur."
+      "answer": 3,
+      "meaning": "Pamflet, brosur",
+      "explanation": "パンフレット = Pamflet, brosur"
     },
     {
       "id": 11,
-      "question": "「Stereo」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ステレオ]」 ?",
       "options": [
-        "ステレオ",
-        "ガラス",
-        "キーワード",
-        "フランクフルト"
+        "Stress",
+        "Stereo",
+        "Rompi",
+        "Berangkat (bis)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ステレオ berarti stereo."
+      "answer": 1,
+      "meaning": "Stereo",
+      "explanation": "ステレオ = Stereo"
     },
     {
       "id": 12,
-      "question": "「Sebelah sini」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[こちら]」 ?",
       "options": [
-        "バレリーナ",
-        "マカロニ",
-        "パンフレット",
-        "こちら"
+        "Sebelah sini",
+        "Kaca",
+        "Melodi",
+        "Memasukkan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "こちら berarti sebelah sini."
+      "answer": 0,
+      "meaning": "Sebelah sini",
+      "explanation": "こちら = Sebelah sini"
     },
     {
       "id": 13,
-      "question": "「Sekitar---」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[～のところ]」（～の所） ?",
       "options": [
-        "ソーセージ",
-        "こちら",
-        "クッキー",
-        "～の所（～のところ）"
+        "Kopi",
+        "Menyerahkan",
+        "Roti",
+        "Sekitar---"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "～の所（～のところ） berarti sekitar---."
+      "meaning": "Sekitar---",
+      "explanation": "～のところ（～の所） = Sekitar---"
     },
     {
       "id": 14,
-      "question": "「Pas, tepat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ちょうど]」 ?",
       "options": [
-        "ゲレンデ",
-        "宅配便（たくはいびん）",
-        "メルヘン",
-        "ちょうど"
+        "Penyebab",
+        "Spageti",
+        "Maaf anda telah menunggu lama",
+        "Pas, tepat"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "ちょうど berarti pas, tepat."
+      "meaning": "Pas, tepat",
+      "explanation": "ちょうど = Pas, tepat"
     },
     {
       "id": 15,
-      "question": "「Baru saja」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[たったいま]」（たった今） ?",
       "options": [
-        "たった今（たったいま）",
-        "バレエ",
-        "ガスレンジ",
-        "手に入ります（てにはいります）"
+        "Nafsu makan",
+        "Baru saja",
+        "Tungku gas",
+        "Konkurensi"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "たった今（たったいま） berarti baru saja."
+      "answer": 1,
+      "meaning": "Baru saja",
+      "explanation": "たったいま（たった今） = Baru saja"
     },
     {
       "id": 16,
-      "question": "「Bolehkah saya bicara sekarang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[いまいいでしょうか]」 ?",
       "options": [
-        "マカロニ",
-        "いまいいでしょうか",
-        "ガスレンジ",
-        "ちょうど"
+        "Bolehkah saya bicara sekarang",
+        "Nafsu makan",
+        "Kesulitan",
+        "Badut"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "いまいいでしょうか berarti bolehkah saya bicara sekarang."
+      "answer": 0,
+      "meaning": "Bolehkah saya bicara sekarang",
+      "explanation": "いまいいでしょうか = Bolehkah saya bicara sekarang"
     },
     {
       "id": 17,
-      "question": "「Pusat pelayanan gas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ガスサービスセンター]」 ?",
       "options": [
-        "エネルギー",
-        "アレルギー",
-        "コック",
-        "ガスサービスセンター"
+        "Waktu santai",
+        "Pusat pelayanan gas",
+        "Tungku gas",
+        "Memasukkan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ガスサービスセンター berarti pusat pelayanan gas."
+      "answer": 1,
+      "meaning": "Pusat pelayanan gas",
+      "explanation": "ガスサービスセンター = Pusat pelayanan gas"
     },
     {
       "id": 18,
-      "question": "「Tungku gas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ガスレンジ]」 ?",
       "options": [
-        "原因（げんいん）",
-        "向かいます（むかいます）",
-        "たった今（たったいま）",
-        "ガスレンジ"
+        "Roti",
+        "Tungku gas",
+        "Badut",
+        "Kesulitan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ガスレンジ berarti tungku gas."
+      "answer": 1,
+      "meaning": "Tungku gas",
+      "explanation": "ガスレンジ = Tungku gas"
     },
     {
       "id": 19,
-      "question": "「Keadaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ぐあい]」（具合） ?",
       "options": [
-        "具合（ぐあい）",
-        "お待たせしました（おまたせしました）",
-        "スーツ",
-        "入力します（にゅうりょくします）"
+        "Sinar rontgen",
+        "Tempat bermain ski",
+        "Sakit saraf",
+        "Keadaan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "具合（ぐあい） berarti keadaan."
+      "answer": 3,
+      "meaning": "Keadaan",
+      "explanation": "ぐあい（具合） = Keadaan"
     },
     {
       "id": 20,
-      "question": "「Anda siapa?」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[どちらさまでしょうか]」 ?",
       "options": [
-        "シャンソン",
-        "原因（げんいん）",
-        "どちらさまでしょうか",
-        "パン"
+        "Balet",
+        "Tempat bermain ski",
+        "Anda siapa?",
+        "Kopi"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "どちらさまでしょうか berarti anda siapa?."
+      "meaning": "Anda siapa?",
+      "explanation": "どちらさまでしょうか = Anda siapa?"
     },
     {
       "id": 21,
-      "question": "「Menuju ke」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[むかいます]」（向かいます） ?",
       "options": [
-        "アレルギー",
-        "ドラマ",
-        "コロッケ",
-        "向かいます（むかいます）"
+        "Kesulitan",
+        "Menuju ke",
+        "Menyerahkan",
+        "Anda siapa?"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "向かいます（むかいます） berarti menuju ke."
+      "answer": 1,
+      "meaning": "Menuju ke",
+      "explanation": "むかいます（向かいます） = Menuju ke"
     },
     {
       "id": 22,
-      "question": "「Maaf anda telah menunggu lama」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[おまたせしました]」（お待たせしました） ?",
       "options": [
-        "具合（ぐあい）",
-        "お待たせしました（おまたせしました）",
-        "エネルギー",
-        "知識（ちしき）"
+        "Paduan suara",
+        "Maaf anda telah menunggu lama",
+        "Detik",
+        "Sebelah sini"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "お待たせしました（おまたせしました） berarti maaf anda telah menunggu lama."
+      "meaning": "Maaf anda telah menunggu lama",
+      "explanation": "おまたせしました（お待たせしました） = Maaf anda telah menunggu lama"
     },
     {
       "id": 23,
-      "question": "「Pengetahuan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ちしき]」（知識） ?",
       "options": [
-        "宝庫（ほうこ）",
-        "知識（ちしき）",
-        "焼きます（やきます）",
-        "ピンセット"
+        "Ballerina",
+        "Khazanah",
+        "Pengetahuan",
+        "Pisau bedah"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "知識（ちしき） berarti pengetahuan."
+      "answer": 2,
+      "meaning": "Pengetahuan",
+      "explanation": "ちしき（知識） = Pengetahuan"
     },
     {
       "id": 24,
-      "question": "「Khazanah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ほうこ]」（宝庫） ?",
       "options": [
-        "パン",
-        "ホック",
-        "ランジェリー",
-        "宝庫（ほうこ）"
+        "Karet",
+        "Kembali lagi",
+        "Khazanah",
+        "Berangkat (bis)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "宝庫（ほうこ） berarti khazanah."
+      "answer": 2,
+      "meaning": "Khazanah",
+      "explanation": "ほうこ（宝庫） = Khazanah"
     },
     {
       "id": 25,
-      "question": "「Mendapatkan (informasi)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[てにはいります（が）]」（手に入ります） ?",
       "options": [
-        "レジャー",
-        "手に入ります（てにはいります）",
-        "秒（びょう）",
-        "メス"
+        "Studio",
+        "Mendapatkan (informasi)",
+        "Tungku gas",
+        "Bir"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "手に入ります（てにはいります） berarti mendapatkan (informasi)."
+      "meaning": "Mendapatkan (informasi)",
+      "explanation": "てにはいります（が）（手に入ります） = Mendapatkan (informasi)"
     },
     {
       "id": 26,
-      "question": "「Sistem」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[システム]」 ?",
       "options": [
-        "システム",
-        "ゲレンデ",
-        "コーヒー",
-        "ガスサービスセンター"
+        "Kata kunci",
+        "Jadwal",
+        "Kancing hak",
+        "Sistem"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "システム berarti sistem."
+      "answer": 3,
+      "meaning": "Sistem",
+      "explanation": "システム = Sistem"
     },
     {
       "id": 27,
-      "question": "「Kata kunci」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[キーワード]」 ?",
       "options": [
-        "留守（るす）",
-        "メルヘン",
-        "キーワード",
-        "ハム"
+        "Spageti",
+        "Kata kunci",
+        "Kancing hak",
+        "Membakar"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "キーワード berarti kata kunci."
+      "answer": 1,
+      "meaning": "Kata kunci",
+      "explanation": "キーワード = Kata kunci"
     },
     {
       "id": 28,
-      "question": "「Satu bagian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[いちぶぶん]」（一部分） ?",
       "options": [
-        "ピーマン",
-        "バレリーナ",
-        "一部分（いちぶぶん）",
-        "ビロード"
+        "Satu bagian",
+        "Pakaian dalam wanita",
+        "Stereo",
+        "Kerja sambilan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "一部分（いちぶぶん） berarti satu bagian."
+      "answer": 0,
+      "meaning": "Satu bagian",
+      "explanation": "いちぶぶん（一部分） = Satu bagian"
     },
     {
       "id": 29,
-      "question": "「Memasukkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[にゅうりょくします]」（入力します） ?",
       "options": [
-        "向かいます（むかいます）",
-        "レントゲン",
-        "エネルギー",
-        "入力します（にゅうりょくします）"
+        "Memasukkan",
+        "Keju",
+        "Cat",
+        "Waktu santai"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "入力します（にゅうりょくします） berarti memasukkan."
+      "answer": 0,
+      "meaning": "Memasukkan",
+      "explanation": "にゅうりょくします（入力します） = Memasukkan"
     },
     {
       "id": 30,
-      "question": "「Detik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[びょう]」（秒） ?",
       "options": [
-        "秒（びょう）",
-        "留守（るす）",
-        "チーズ",
-        "どちらさまでしょうか"
+        "Maaf anda telah menunggu lama",
+        "Rompi",
+        "Alergi",
+        "Detik"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "秒（びょう） berarti detik."
+      "answer": 3,
+      "meaning": "Detik",
+      "explanation": "びょう（秒） = Detik"
     },
     {
       "id": 31,
-      "question": "「Selai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ジャム]」 ?",
       "options": [
-        "ステレオ",
-        "ジャム",
-        "ガスサービスセンター",
-        "アルバイト"
+        "Pamflet, brosur",
+        "Karet",
+        "Frankurt",
+        "Selai"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ジャム berarti selai."
+      "answer": 3,
+      "meaning": "Selai",
+      "explanation": "ジャム = Selai"
     },
     {
       "id": 32,
-      "question": "「Ham」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ハム]」 ?",
       "options": [
-        "ハム",
-        "こちら",
-        "バレエ",
-        "メロディー"
+        "Makaroni",
+        "Ham",
+        "Setelan",
+        "Sinar rontgen"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ハム berarti ham."
+      "answer": 1,
+      "meaning": "Ham",
+      "explanation": "ハム = Ham"
     },
     {
       "id": 33,
-      "question": "「Biskuit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[クッキー]」 ?",
       "options": [
-        "カルタ",
-        "クッキー",
-        "具合（ぐあい）",
-        "テーマ"
+        "Biskuit",
+        "Rok",
+        "Telur dadar",
+        "Jasa pengatnatan barang"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "クッキー berarti biskuit."
+      "answer": 0,
+      "meaning": "Biskuit",
+      "explanation": "クッキー = Biskuit"
     },
     {
       "id": 34,
-      "question": "「Keju」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[チーズ]」 ?",
       "options": [
-        "チーズ",
-        "ズボン",
-        "コーラス",
-        "お待たせしました（おまたせしました）"
+        "Tisu",
+        "Kaca",
+        "Keju",
+        "Frankurt"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "チーズ berarti keju."
+      "answer": 2,
+      "meaning": "Keju",
+      "explanation": "チーズ = Keju"
     },
     {
       "id": 35,
-      "question": "「Celemek」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[エプロン]」 ?",
       "options": [
-        "アルバイト",
-        "ハム",
-        "エプロン",
-        "渡します（わたします）"
+        "Kembali lagi",
+        "Sekitar---",
+        "Celemek",
+        "Makaroni"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "エプロン berarti celemek."
+      "meaning": "Celemek",
+      "explanation": "エプロン = Celemek"
     },
     {
       "id": 36,
-      "question": "「Rok」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[スカート]」 ?",
       "options": [
-        "スカート",
-        "シャンソン",
-        "オペラ",
-        "ソーセージ"
+        "Sponge cake",
+        "Frankurt",
+        "Rok",
+        "Setelan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "スカート berarti rok."
+      "answer": 2,
+      "meaning": "Rok",
+      "explanation": "スカート = Rok"
     },
     {
       "id": 37,
-      "question": "「Setelan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[スーツ]」 ?",
       "options": [
-        "チョッキ",
-        "～の所（～のところ）",
-        "ゲレンデ",
-        "スーツ"
+        "Setelan",
+        "Pakaian dalam wanita",
+        "Stereo",
+        "Kancing hak"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "スーツ berarti setelan."
+      "answer": 0,
+      "meaning": "Setelan",
+      "explanation": "スーツ = Setelan"
     },
     {
       "id": 38,
-      "question": "「Flu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[インフルエンザ]」 ?",
       "options": [
-        "インフルエンザ",
-        "いまいいでしょうか",
-        "宝庫（ほうこ）",
-        "ビール"
+        "Penyebab",
+        "Flu",
+        "Mendapatkan (informasi)",
+        "Baru saja"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "インフルエンザ berarti flu."
+      "answer": 1,
+      "meaning": "Flu",
+      "explanation": "インフルエンザ = Flu"
     },
     {
       "id": 39,
-      "question": "「Stress」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ストレス]」 ?",
       "options": [
-        "スパゲッティ",
-        "アルバイト",
-        "マカロニ",
-        "ストレス"
+        "Mendapatkan (informasi)",
+        "Nafsu makan",
+        "Jadwal",
+        "Stress"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "ストレス berarti stress."
+      "meaning": "Stress",
+      "explanation": "ストレス = Stress"
     },
     {
       "id": 40,
-      "question": "「Drama」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ドラマ]」 ?",
       "options": [
-        "チーズ",
-        "ドラマ",
-        "～の所（～のところ）",
-        "シャンソン"
+        "Kata kunci",
+        "Tisu",
+        "Celemek",
+        "Drama"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ドラマ berarti drama."
+      "answer": 3,
+      "meaning": "Drama",
+      "explanation": "ドラマ = Drama"
     },
     {
       "id": 41,
-      "question": "「Paduan suara」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[コーラス]」 ?",
       "options": [
-        "コーラス",
-        "スケジュール",
-        "ゴム",
-        "アトリエ"
+        "Celemek",
+        "Paduan suara",
+        "Lagu rakyat perancis",
+        "Celana"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "コーラス berarti paduan suara."
+      "answer": 1,
+      "meaning": "Paduan suara",
+      "explanation": "コーラス = Paduan suara"
     },
     {
       "id": 42,
-      "question": "「Melodi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[メロディー]」 ?",
       "options": [
-        "エプロン",
-        "システム",
-        "メロディー",
-        "いまいいでしょうか"
+        "Waktu santai",
+        "Pengetahuan",
+        "Membakar",
+        "Melodi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "メロディー berarti melodi."
+      "answer": 3,
+      "meaning": "Melodi",
+      "explanation": "メロディー = Melodi"
     },
     {
       "id": 43,
-      "question": "「Jadwal」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[スケジュール]」 ?",
       "options": [
-        "ガラス",
-        "スケジュール",
-        "コーラス",
-        "ビロード"
+        "Kartu",
+        "Jadwal",
+        "Sepatu karet",
+        "Selai"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "スケジュール berarti jadwal."
+      "meaning": "Jadwal",
+      "explanation": "スケジュール = Jadwal"
     },
     {
       "id": 44,
-      "question": "「Tisu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ティッシュペーパー]」 ?",
       "options": [
-        "焼きます（やきます）",
-        "ティッシュペーパー",
-        "ちょうど",
-        "ステレオ"
+        "Tisu",
+        "Kesulitan",
+        "Tempat bermain ski",
+        "Pas, tepat"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ティッシュペーパー berarti tisu."
+      "answer": 0,
+      "meaning": "Tisu",
+      "explanation": "ティッシュペーパー = Tisu"
     },
     {
       "id": 45,
-      "question": "「Kesulitan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[トラブル]」 ?",
       "options": [
-        "～の所（～のところ）",
-        "トラブル",
-        "バレリーナ",
-        "注射（ちゅうしゃ）"
+        "Berangkat (bis)",
+        "Kartu",
+        "Ham",
+        "Kesulitan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "トラブル berarti kesulitan."
+      "answer": 3,
+      "meaning": "Kesulitan",
+      "explanation": "トラブル = Kesulitan"
     },
     {
       "id": 46,
-      "question": "「Waktu santai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[レジャー]」 ?",
       "options": [
-        "ゲレンデ",
-        "しょくよく",
-        "レジャー",
-        "テーマ"
+        "Tempat bermain ski",
+        "Waktu santai",
+        "Nafsu makan",
+        "Setelan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "レジャー berarti waktu santai."
+      "answer": 1,
+      "meaning": "Waktu santai",
+      "explanation": "レジャー = Waktu santai"
     },
     {
       "id": 47,
-      "question": "「Kroket」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[コロッケ]」 ?",
       "options": [
-        "ズボン",
-        "コロッケ",
-        "ビール",
-        "ピンセット"
+        "Khazanah",
+        "Sepatu karet",
+        "Kroket",
+        "Melodi"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "コロッケ berarti kroket."
+      "answer": 2,
+      "meaning": "Kroket",
+      "explanation": "コロッケ = Kroket"
     },
     {
       "id": 48,
-      "question": "「Telur dadar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[オムレツ]」 ?",
       "options": [
-        "オムレツ",
-        "入力します（にゅうりょくします）",
-        "コーラス",
-        "～の所（～のところ）"
+        "Pengetahuan",
+        "Satu bagian",
+        "Telur dadar",
+        "Menyerahkan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "オムレツ berarti telur dadar."
+      "answer": 2,
+      "meaning": "Telur dadar",
+      "explanation": "オムレツ = Telur dadar"
     },
     {
       "id": 49,
-      "question": "「Paprika」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ピーマン]」 ?",
       "options": [
-        "ピーマン",
-        "マカロニ",
-        "バレエ",
-        "スーツ"
+        "Rok",
+        "Sosis",
+        "Roti",
+        "Paprika"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ピーマン berarti paprika."
+      "answer": 3,
+      "meaning": "Paprika",
+      "explanation": "ピーマン = Paprika"
     },
     {
       "id": 50,
-      "question": "「Celana」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ズボン]」 ?",
       "options": [
-        "ズボン",
-        "パン",
-        "ペンキ",
-        "スケジュール"
+        "Sponge cake",
+        "Jadwal",
+        "Beludru",
+        "Celana"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ズボン berarti celana."
+      "answer": 3,
+      "meaning": "Celana",
+      "explanation": "ズボン = Celana"
     },
     {
       "id": 51,
-      "question": "「Pakaian dalam wanita」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ランジェリー]」 ?",
       "options": [
-        "手に入ります（てにはいります）",
-        "スカート",
-        "ランジェリー",
-        "ビロード"
+        "Energi",
+        "Pakaian dalam wanita",
+        "Sinar rontgen",
+        "Anda siapa?"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ランジェリー berarti pakaian dalam wanita."
+      "answer": 1,
+      "meaning": "Pakaian dalam wanita",
+      "explanation": "ランジェリー = Pakaian dalam wanita"
     },
     {
       "id": 52,
-      "question": "「Kulot」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[キュロット]」 ?",
       "options": [
-        "スケジュール",
-        "宝庫（ほうこ）",
-        "どちらさまでしょうか",
-        "キュロット"
+        "Kulot",
+        "Pengetahuan",
+        "Kartu",
+        "Sistem"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "キュロット berarti kulot."
+      "answer": 0,
+      "meaning": "Kulot",
+      "explanation": "キュロット = Kulot"
     },
     {
       "id": 53,
-      "question": "「Balet」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[バレエ]」 ?",
       "options": [
-        "バレエ",
-        "クッキー",
-        "アトリエ",
-        "トラブル"
+        "Balet",
+        "Kesulitan",
+        "Sistem",
+        "Sosis"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "バレエ berarti balet."
+      "meaning": "Balet",
+      "explanation": "バレエ = Balet"
     },
     {
       "id": 54,
-      "question": "「Lagu rakyat perancis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[シャンソン]」 ?",
       "options": [
-        "メロディー",
-        "いまいいでしょうか",
-        "ズボン",
-        "シャンソン"
+        "Kesulitan",
+        "Beludru",
+        "Stress",
+        "Lagu rakyat perancis"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "シャンソン berarti lagu rakyat perancis."
+      "meaning": "Lagu rakyat perancis",
+      "explanation": "シャンソン = Lagu rakyat perancis"
     },
     {
       "id": 55,
-      "question": "「Studio」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[アトリエ]」 ?",
       "options": [
-        "ノイローゼ",
-        "スカート",
-        "アトリエ",
-        "アルバイト"
+        "Studio",
+        "Ham",
+        "Celana",
+        "Cat"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "アトリエ berarti studio."
+      "answer": 0,
+      "meaning": "Studio",
+      "explanation": "アトリエ = Studio"
     },
     {
       "id": 56,
-      "question": "「Angket」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[アンケート]」 ?",
       "options": [
-        "コーヒー",
-        "出ます（でます）",
-        "宅配便（たくはいびん）",
-        "アンケート"
+        "Sepatu karet",
+        "Celana",
+        "Detik",
+        "Angket"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "アンケート berarti angket."
+      "meaning": "Angket",
+      "explanation": "アンケート = Angket"
     },
     {
       "id": 57,
-      "question": "「Konkurensi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[コンクール]」 ?",
       "options": [
-        "ピーマン",
-        "コンクール",
-        "留守（るす）",
-        "スーツ"
+        "Konkurensi",
+        "Sosis",
+        "Celana",
+        "Tema"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "コンクール berarti konkurensi."
+      "answer": 0,
+      "meaning": "Konkurensi",
+      "explanation": "コンクール = Konkurensi"
     },
     {
       "id": 58,
-      "question": "「Badut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ピエロ]」 ?",
       "options": [
-        "ピエロ",
-        "バレエ",
-        "コーラス",
-        "アルバイト"
+        "Badut",
+        "Makaroni",
+        "Keadaan",
+        "Karet"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "ピエロ berarti badut."
+      "meaning": "Badut",
+      "explanation": "ピエロ = Badut"
     },
     {
       "id": 59,
-      "question": "「Frankurt」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[フランクフルト]」 ?",
       "options": [
-        "フランクフルト",
-        "ビール",
-        "ピンセット",
-        "バレエ"
+        "Frankurt",
+        "Telur dadar",
+        "Kesulitan",
+        "Suntikan"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "フランクフルト berarti frankurt."
+      "meaning": "Frankurt",
+      "explanation": "フランクフルト = Frankurt"
     },
     {
       "id": 60,
-      "question": "「Sosis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ソーセージ]」 ?",
       "options": [
-        "スーツ",
-        "ソーセージ",
-        "バレリーナ",
-        "スカート"
+        "Sosis",
+        "Paprika",
+        "Mendapatkan (informasi)",
+        "Cerita dongeng"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ソーセージ berarti sosis."
+      "answer": 0,
+      "meaning": "Sosis",
+      "explanation": "ソーセージ = Sosis"
     },
     {
       "id": 61,
-      "question": "「Sinar rontgen」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[レントゲン]」 ?",
       "options": [
-        "コーヒー",
-        "ノイローゼ",
-        "出ます（でます）",
-        "レントゲン"
+        "Selai",
+        "Energi",
+        "Jasa pengatnatan barang",
+        "Sinar rontgen"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "レントゲン berarti sinar rontgen."
+      "meaning": "Sinar rontgen",
+      "explanation": "レントゲン = Sinar rontgen"
     },
     {
       "id": 62,
-      "question": "「Sakit saraf」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ノイローゼ]」 ?",
       "options": [
-        "秒（びょう）",
-        "バレエ",
-        "ノイローゼ",
-        "メルヘン"
+        "Sakit saraf",
+        "Kerja sambilan",
+        "Lagu rakyat perancis",
+        "Stress"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ノイローゼ berarti sakit saraf."
+      "answer": 0,
+      "meaning": "Sakit saraf",
+      "explanation": "ノイローゼ = Sakit saraf"
     },
     {
       "id": 63,
-      "question": "「Alergi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[アレルギー]」 ?",
       "options": [
-        "アレルギー",
-        "アトリエ",
-        "テーマ",
-        "オペラ"
+        "Alergi",
+        "Jasa pengatnatan barang",
+        "Kartu",
+        "Balet"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "アレルギー berarti alergi."
+      "meaning": "Alergi",
+      "explanation": "アレルギー = Alergi"
     },
     {
       "id": 64,
-      "question": "「Cerita dongeng」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[メルヘン]」 ?",
       "options": [
-        "メルヘン",
-        "メロディー",
-        "ガスレンジ",
-        "ティッシュペーパー"
+        "Kopi",
+        "Cerita dongeng",
+        "Satu bagian",
+        "Kaca"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "メルヘン berarti cerita dongeng."
+      "answer": 1,
+      "meaning": "Cerita dongeng",
+      "explanation": "メルヘン = Cerita dongeng"
     },
     {
       "id": 65,
-      "question": "「Kerja sambilan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[アルバイト]」 ?",
       "options": [
-        "ハム",
-        "レジャー",
-        "一部分（いちぶぶん）",
-        "アルバイト"
+        "Kerja sambilan",
+        "Pusat pelayanan gas",
+        "Bolehkah saya bicara sekarang",
+        "Rok"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "アルバイト berarti kerja sambilan."
+      "answer": 0,
+      "meaning": "Kerja sambilan",
+      "explanation": "アルバイト = Kerja sambilan"
     },
     {
       "id": 66,
-      "question": "「Energi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[エネルギー]」 ?",
       "options": [
-        "エネルギー",
-        "シャンソン",
-        "留守（るす）",
-        "ジャム"
+        "Mendapatkan (informasi)",
+        "Beludru",
+        "Energi",
+        "Pusat pelayanan gas"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "エネルギー berarti energi."
+      "answer": 2,
+      "meaning": "Energi",
+      "explanation": "エネルギー = Energi"
     },
     {
       "id": 67,
-      "question": "「Tempat bermain ski」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ゲレンデ]」 ?",
       "options": [
-        "どちらさまでしょうか",
-        "ゲレンデ",
-        "バレリーナ",
-        "出ます（でます）"
+        "Angket",
+        "Sekitar---",
+        "Tempat bermain ski",
+        "Beludru"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ゲレンデ berarti tempat bermain ski."
+      "answer": 2,
+      "meaning": "Tempat bermain ski",
+      "explanation": "ゲレンデ = Tempat bermain ski"
     },
     {
       "id": 68,
-      "question": "「Tema」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[テーマ]」 ?",
       "options": [
-        "コック",
-        "パン",
-        "テーマ",
-        "ピンセット"
+        "Tema",
+        "Setelan",
+        "Kata kunci",
+        "Pamflet, brosur"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "テーマ berarti tema."
+      "answer": 0,
+      "meaning": "Tema",
+      "explanation": "テーマ = Tema"
     },
     {
       "id": 69,
-      "question": "「Bir」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ビール]」 ?",
       "options": [
-        "ビール",
-        "ガラス",
-        "焼きます（やきます）",
-        "クッキー"
+        "Kembali lagi",
+        "Bir",
+        "Selai",
+        "Jadwal"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ビール berarti bir."
+      "answer": 1,
+      "meaning": "Bir",
+      "explanation": "ビール = Bir"
     },
     {
       "id": 70,
-      "question": "「Kopi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[コーヒー]」 ?",
       "options": [
-        "コーヒー",
-        "オムレツ",
-        "チーズ",
-        "ドラマ"
+        "Tungku gas",
+        "Spageti",
+        "Kopi",
+        "Sekitar---"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "コーヒー berarti kopi."
+      "answer": 2,
+      "meaning": "Kopi",
+      "explanation": "コーヒー = Kopi"
     },
     {
       "id": 71,
-      "question": "「Sepatu karet」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ズック]」 ?",
       "options": [
-        "ズック",
-        "秒（びょう）",
-        "ステレオ",
-        "ゴム"
+        "Sepatu karet",
+        "Sponge cake",
+        "Pusat pelayanan gas",
+        "Kartu"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "ズック berarti sepatu karet."
+      "meaning": "Sepatu karet",
+      "explanation": "ズック = Sepatu karet"
     },
     {
       "id": 72,
-      "question": "「Kancing hak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ホック]」 ?",
       "options": [
-        "ゴム",
-        "どちらさまでしょうか",
-        "ホック",
-        "ピーマン"
+        "Ham",
+        "Bir",
+        "Celana",
+        "Kancing hak"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ホック berarti kancing hak."
+      "answer": 3,
+      "meaning": "Kancing hak",
+      "explanation": "ホック = Kancing hak"
     },
     {
       "id": 73,
-      "question": "「Pisau bedah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[メス]」 ?",
       "options": [
-        "メス",
-        "アトリエ",
-        "宅配便（たくはいびん）",
-        "ノイローゼ"
+        "Paduan suara",
+        "Studio",
+        "Roti",
+        "Pisau bedah"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "メス berarti pisau bedah."
+      "answer": 3,
+      "meaning": "Pisau bedah",
+      "explanation": "メス = Pisau bedah"
     },
     {
       "id": 74,
-      "question": "「Pinset」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ピンセット]」 ?",
       "options": [
-        "ピンセット",
-        "キーワード",
-        "帰って来ます（かえってきます）",
-        "ズック"
+        "Roti",
+        "Pinset",
+        "Suntikan",
+        "Sekitar---"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ピンセット berarti pinset."
+      "answer": 1,
+      "meaning": "Pinset",
+      "explanation": "ピンセット = Pinset"
     },
     {
       "id": 75,
-      "question": "「Karet」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ゴム]」 ?",
       "options": [
-        "コック",
-        "メス",
-        "ゴム",
-        "ノイローゼ"
+        "Melodi",
+        "Ham",
+        "Karet",
+        "Tema"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "ゴム berarti karet."
+      "meaning": "Karet",
+      "explanation": "ゴム = Karet"
     },
     {
       "id": 76,
-      "question": "「Cat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ペンキ]」 ?",
       "options": [
-        "向かいます（むかいます）",
-        "テーマ",
-        "コロッケ",
-        "ペンキ"
+        "Kulot",
+        "Celemek",
+        "Kesulitan",
+        "Cat"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "ペンキ berarti cat."
+      "meaning": "Cat",
+      "explanation": "ペンキ = Cat"
     },
     {
       "id": 77,
-      "question": "「Kaca」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ガラス]」 ?",
       "options": [
-        "どちらさまでしょうか",
-        "ハム",
-        "クッキー",
-        "ガラス"
+        "Detik",
+        "Kaca",
+        "Tisu",
+        "Sistem"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ガラス berarti kaca."
+      "answer": 1,
+      "meaning": "Kaca",
+      "explanation": "ガラス = Kaca"
     },
     {
       "id": 78,
-      "question": "「Koki」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[コック]」 ?",
       "options": [
-        "コック",
-        "宝庫（ほうこ）",
-        "～の所（～のところ）",
-        "向かいます（むかいます）"
+        "Koki",
+        "Tempat bermain ski",
+        "Kembali lagi",
+        "Drama"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "コック berarti koki."
+      "meaning": "Koki",
+      "explanation": "コック = Koki"
     },
     {
       "id": 79,
-      "question": "「Roti」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[パン]」 ?",
       "options": [
-        "出ます（でます）",
-        "ガスレンジ",
-        "パン",
-        "ガスサービスセンター"
+        "Celemek",
+        "Menuju ke",
+        "Roti",
+        "Maaf anda telah menunggu lama"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "パン berarti roti."
+      "meaning": "Roti",
+      "explanation": "パン = Roti"
     },
     {
       "id": 80,
-      "question": "「Sponge cake」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[カステラ]」 ?",
       "options": [
-        "レントゲン",
-        "焼きます（やきます）",
-        "カステラ",
-        "ストレス"
+        "Sponge cake",
+        "Kerja sambilan",
+        "Kesulitan",
+        "Membakar"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "カステラ berarti sponge cake."
+      "answer": 0,
+      "meaning": "Sponge cake",
+      "explanation": "カステラ = Sponge cake"
     },
     {
       "id": 81,
-      "question": "「Beludru」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[ビロード]」 ?",
       "options": [
-        "ビロード",
-        "留守（るす）",
-        "ガスレンジ",
-        "オペラ"
+        "Tungku gas",
+        "Bolehkah saya bicara sekarang",
+        "Flu",
+        "Beludru"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ビロード berarti beludru."
+      "answer": 3,
+      "meaning": "Beludru",
+      "explanation": "ビロード = Beludru"
     },
     {
       "id": 82,
-      "question": "「Rompi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[チョッキ]」 ?",
       "options": [
-        "ガスレンジ",
-        "ガスサービスセンター",
-        "チョッキ",
-        "ズック"
+        "Tema",
+        "Alergi",
+        "Sistem",
+        "Rompi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "チョッキ berarti rompi."
+      "answer": 3,
+      "meaning": "Rompi",
+      "explanation": "チョッキ = Rompi"
     },
     {
       "id": 83,
-      "question": "「Kartu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[カルタ]」 ?",
       "options": [
-        "コック",
-        "メルヘン",
-        "どちらさまでしょうか",
-        "カルタ"
+        "Kartu",
+        "Menuju ke",
+        "Badut",
+        "Mendapatkan (informasi)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "カルタ berarti kartu."
+      "answer": 0,
+      "meaning": "Kartu",
+      "explanation": "カルタ = Kartu"
     },
     {
       "id": 84,
-      "question": "「Makaroni」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[マカロニ]」 ?",
       "options": [
-        "ドラマ",
-        "メロディー",
-        "マカロニ",
-        "ランジェリー"
+        "Paprika",
+        "Sistem",
+        "Kerja sambilan",
+        "Makaroni"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "マカロニ berarti makaroni."
+      "answer": 3,
+      "meaning": "Makaroni",
+      "explanation": "マカロニ = Makaroni"
     },
     {
       "id": 85,
-      "question": "「Spageti」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[スパゲッティ]」 ?",
       "options": [
-        "スパゲッティ",
-        "コーラス",
-        "ビール",
-        "ズック"
+        "Spageti",
+        "Roti",
+        "Memasukkan",
+        "Menuju ke"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "スパゲッティ berarti spageti."
+      "meaning": "Spageti",
+      "explanation": "スパゲッティ = Spageti"
     },
     {
       "id": 86,
-      "question": "「Opera」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[オペラ]」 ?",
       "options": [
-        "オペラ",
-        "ゲレンデ",
-        "パン",
-        "テーマ"
+        "Sepatu karet",
+        "Opera",
+        "Waktu santai",
+        "Koki"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "オペラ berarti opera."
+      "answer": 1,
+      "meaning": "Opera",
+      "explanation": "オペラ = Opera"
     },
     {
       "id": 87,
-      "question": "「Ballerina」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 46",
+      "question": "Apa arti 「[バレリーナ]」 ?",
       "options": [
-        "シャンソン",
-        "レントゲン",
-        "パンフレット",
-        "バレリーナ"
+        "Paprika",
+        "Ballerina",
+        "Makaroni",
+        "Pusat pelayanan gas"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "バレリーナ berarti ballerina."
+      "answer": 1,
+      "meaning": "Ballerina",
+      "explanation": "バレリーナ = Ballerina"
     }
   ]
 }

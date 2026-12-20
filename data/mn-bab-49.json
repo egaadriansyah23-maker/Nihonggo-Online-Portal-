@@ -1,569 +1,612 @@
 {
-  "title": "Bab 49 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 49 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 49",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 49 (PDF)",
+  "source": "みんなのにほんごのことば だい49か",
   "totalQuestions": 43,
   "questions": [
     {
       "id": 1,
-      "question": "「Bekerja (untuk perusahaan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[つとめます（に）]」（努めます） ?",
       "options": [
-        "あいさつ",
-        "努めます（つとめます）",
-        "なさいます",
-        "お持ちです（おもちです）"
+        "Mengeluarkan (demam), menderita demam",
+        "Permisi (bentuk merendah しつれいします)",
+        "Bekerja (untuk perusahaan)",
+        "Ada,pergi,datang (bentuk hormat います、いきます、きます)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "努めます（つとめます） berarti bekerja (untuk perusahaan)."
+      "answer": 2,
+      "meaning": "Bekerja (untuk perusahaan)",
+      "explanation": "つとめます（に）（努めます） = Bekerja (untuk perusahaan)"
     },
     {
       "id": 2,
-      "question": "「Beristirahat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[やすみます]」（休みます） ?",
       "options": [
-        "失礼いたします（しつれいいたします）",
-        "休みます（やすみます）",
-        "バス停（バスてい）",
-        "よろしくおつたえてください"
+        "Anak laki-laki tertua",
+        "Mengatakan (bentuk hormat いいます)",
+        "Karya",
+        "Beristirahat"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "休みます（やすみます） berarti beristirahat."
+      "answer": 3,
+      "meaning": "Beristirahat",
+      "explanation": "やすみます（休みます） = Beristirahat"
     },
     {
       "id": 3,
-      "question": "「Duduk (di kursi)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[かけます（に）]」（掛けます） ?",
       "options": [
-        "貿易（ぼうえき）",
-        "バス停（バスてい）",
-        "たまに",
-        "掛けます（かけます）"
+        "Ada,pergi,datang (bentuk hormat います、いきます、きます)",
+        "Duduk (di kursi)",
+        "Kalau begitu (bentuk hormat じゃ)",
+        "Tempat pertemuan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "掛けます（かけます） berarti duduk (di kursi)."
+      "answer": 1,
+      "meaning": "Duduk (di kursi)",
+      "explanation": "かけます（に）（掛けます） = Duduk (di kursi)"
     },
     {
       "id": 4,
-      "question": "「Menghabiskan (waktu)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[すごします]」（過ごします） ?",
       "options": [
-        "いらっしゃいます",
-        "過ごします（すごします）",
-        "～でございます",
-        "～年～組（～ねん～くみ）"
+        "Penginapan ala jepang",
+        "Gubahan lagu, komposisi lagu",
+        "Menghabiskan (waktu)",
+        "Karya"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "過ごします（すごします） berarti menghabiskan (waktu)."
+      "answer": 2,
+      "meaning": "Menghabiskan (waktu)",
+      "explanation": "すごします（過ごします） = Menghabiskan (waktu)"
     },
     {
       "id": 5,
-      "question": "「Mampir (ke)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[よります（に）]」（寄ります） ?",
       "options": [
-        "寄ります（よります）",
-        "いらっしゃいます",
-        "お持ちです（おもちです）",
-        "失礼いたします（しつれいいたします）"
+        "Sesekali",
+        "Tanpa malu-malu",
+        "Mampir (ke)",
+        "Karya"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "寄ります（よります） berarti mampir (ke)."
+      "answer": 2,
+      "meaning": "Mampir (ke)",
+      "explanation": "よります（に）（寄ります） = Mampir (ke)"
     },
     {
       "id": 6,
-      "question": "「Ada,pergi,datang (bentuk hormat います、い」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[いらっしゃいます]」 ?",
       "options": [
-        "たまに",
-        "あいさつ",
-        "いらっしゃいます",
-        "貿易（ぼうえき）"
+        "Tanpa malu-malu",
+        "Rumah",
+        "Ada,pergi,datang (bentuk hormat います、いきます、きます)",
+        "Tempat pertemuan"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "いらっしゃいます berarti ada,pergi,datang (bentuk hormat います、い."
+      "meaning": "Ada,pergi,datang (bentuk hormat います、いきます、きます)",
+      "explanation": "いらっしゃいます = Ada,pergi,datang (bentuk hormat います、いきます、きます)"
     },
     {
       "id": 7,
-      "question": "「Makan,minum (bentuk hormat たべます、」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[めしあがります]」（召し上がります） ?",
       "options": [
-        "貿易（ぼうえき）",
-        "～ともうします",
-        "失礼いたします（しつれいいたします）",
-        "召し上がります（めしあがります）"
+        "Mengetahui,kenal (bentuk hormat しっています)",
+        "Kegiatan",
+        "Salam",
+        "Makan,minum (bentuk hormat たべます、のみます)"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "召し上がります（めしあがります） berarti makan,minum (bentuk hormat たべます、."
+      "meaning": "Makan,minum (bentuk hormat たべます、のみます)",
+      "explanation": "めしあがります（召し上がります） = Makan,minum (bentuk hormat たべます、のみます)"
     },
     {
       "id": 8,
-      "question": "「Mengatakan (bentuk hormat いいます)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[おっしゃいます]」 ?",
       "options": [
-        "おっしゃいます",
-        "ご存じです（ごぞんじです）",
-        "ちょっとも",
-        "～でいらっしゃいます"
+        "Sesekali",
+        "Karya",
+        "Mengatakan (bentuk hormat いいます)",
+        "Sama sekali (diikuti bentuk negatif)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "おっしゃいます berarti mengatakan (bentuk hormat いいます)."
+      "answer": 2,
+      "meaning": "Mengatakan (bentuk hormat いいます)",
+      "explanation": "おっしゃいます = Mengatakan (bentuk hormat いいます)"
     },
     {
       "id": 9,
-      "question": "「Melakukan (bentuk hormat します)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[なさいます]」 ?",
       "options": [
-        "なさいます",
-        "貿易（ぼうえき）",
-        "帰りに（かえりに）",
-        "作品（さくひん）"
+        "Kata sopan です",
+        "Karya",
+        "Perdagangan",
+        "Melakukan (bentuk hormat します)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "なさいます berarti melakukan (bentuk hormat します)."
+      "answer": 3,
+      "meaning": "Melakukan (bentuk hormat します)",
+      "explanation": "なさいます = Melakukan (bentuk hormat します)"
     },
     {
       "id": 10,
-      "question": "「Melihat (bentuk hormat みます)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[ごらんになります]」（ご覧になります） ?",
       "options": [
-        "寄ります（よります）",
-        "ご覧になります（ごらんになります）",
-        "出します（だします）",
-        "長男（ちょうなん）"
+        "Kata hormat です",
+        "Beristirahat",
+        "Kelas---,---",
+        "Melihat (bentuk hormat みます)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ご覧になります（ごらんになります） berarti melihat (bentuk hormat みます)."
+      "answer": 3,
+      "meaning": "Melihat (bentuk hormat みます)",
+      "explanation": "ごらんになります（ご覧になります） = Melihat (bentuk hormat みます)"
     },
     {
       "id": 11,
-      "question": "「Mengetahui,kenal (bentuk hormat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[ごぞんじです]」（ご存じです） ?",
       "options": [
-        "～年～組（～ねん～くみ）",
-        "ご存じです（ごぞんじです）",
-        "長男（ちょうなん）",
-        "受賞します（じゅしょうします）"
+        "Penginapan ala jepang",
+        "Kata hormat です",
+        "Melakukan (bentuk hormat します)",
+        "Mengetahui,kenal (bentuk hormat しっています)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ご存じです（ごぞんじです） berarti mengetahui,kenal (bentuk hormat."
+      "answer": 3,
+      "meaning": "Mengetahui,kenal (bentuk hormat しっています)",
+      "explanation": "ごぞんじです（ご存じです） = Mengetahui,kenal (bentuk hormat しっています)"
     },
     {
       "id": 12,
-      "question": "「Salam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[あいさつ]」 ?",
       "options": [
-        "召し上がります（めしあがります）",
-        "休みます（やすみます）",
-        "灰皿（はいざら）",
-        "あいさつ"
+        "Rumah",
+        "Kata merendah です",
+        "Salam",
+        "Perdagangan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "あいさつ berarti salam."
+      "answer": 2,
+      "meaning": "Salam",
+      "explanation": "あいさつ = Salam"
     },
     {
       "id": 13,
-      "question": "「Asbak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[はいざら]」（灰皿） ?",
       "options": [
-        "遠慮なく（えんりょなく）",
-        "召し上がります（めしあがります）",
-        "灰皿（はいざら）",
-        "出します（だします）"
+        "Salam",
+        "Makan,minum (bentuk hormat たべます、のみます)",
+        "Kegiatan",
+        "Asbak"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "灰皿（はいざら） berarti asbak."
+      "answer": 3,
+      "meaning": "Asbak",
+      "explanation": "はいざら（灰皿） = Asbak"
     },
     {
       "id": 14,
-      "question": "「Penginapan ala jepang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[りょかん]」（旅館） ?",
       "options": [
-        "過ごします（すごします）",
-        "～年～組（～ねん～くみ）",
-        "たまに",
-        "旅館（りょかん）"
+        "Tempat pertemuan",
+        "Asbak",
+        "Cacat",
+        "Penginapan ala jepang"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "旅館（りょかん） berarti penginapan ala jepang."
+      "meaning": "Penginapan ala jepang",
+      "explanation": "りょかん（旅館） = Penginapan ala jepang"
     },
     {
       "id": 15,
-      "question": "「Tempat pertemuan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[かいじょう]」（会場） ?",
       "options": [
-        "～ともうします",
-        "会場（かいじょう）",
-        "作品（さくひん）",
-        "長男（ちょうなん）"
+        "Tempat pertemuan",
+        "Melakukan (bentuk hormat します)",
+        "Duduk (di kursi)",
+        "Makan,minum (bentuk hormat たべます、のみます)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "会場（かいじょう） berarti tempat pertemuan."
+      "answer": 0,
+      "meaning": "Tempat pertemuan",
+      "explanation": "かいじょう（会場） = Tempat pertemuan"
     },
     {
       "id": 16,
-      "question": "「Halte bis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[バスてい]」（バス停） ?",
       "options": [
-        "受賞します（じゅしょうします）",
-        "作家（さっか）",
-        "バス停（バスてい）",
-        "いらっしゃいます"
+        "Kegiatan",
+        "Halte bis",
+        "Mampir (ke)",
+        "Karya"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "バス停（バスてい） berarti halte bis."
+      "answer": 1,
+      "meaning": "Halte bis",
+      "explanation": "バスてい（バス停） = Halte bis"
     },
     {
       "id": 17,
-      "question": "「Perdagangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[ぼうえき]」（貿易） ?",
       "options": [
-        "努めます（つとめます）",
-        "会場（かいじょう）",
-        "貿易（ぼうえき）",
-        "～ともうします"
+        "Pada waktu pulang",
+        "Menghabiskan (waktu)",
+        "Rumah",
+        "Perdagangan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "貿易（ぼうえき） berarti perdagangan."
+      "answer": 3,
+      "meaning": "Perdagangan",
+      "explanation": "ぼうえき（貿易） = Perdagangan"
     },
     {
       "id": 18,
-      "question": "「Kata hormat ～さん」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[～さま]」（～様） ?",
       "options": [
-        "貿易（ぼうえき）",
-        "講師（こうし）",
-        "～様（～さま）",
-        "休みます（やすみます）"
+        "Anak laki-laki tertua",
+        "Kata hormat ～さん",
+        "Cacat",
+        "Mempunyai (bentuk hormat もっています)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～様（～さま） berarti kata hormat ～さん."
+      "answer": 1,
+      "meaning": "Kata hormat ～さん",
+      "explanation": "～さま（～様） = Kata hormat ～さん"
     },
     {
       "id": 19,
-      "question": "「Pada waktu pulang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[かえりに]」（帰りに） ?",
       "options": [
-        "帰りに（かえりに）",
-        "たまに",
-        "障害（しょうがい）",
-        "おっしゃいます"
+        "Pada waktu pulang",
+        "Permisi (bentuk merendah しつれいします)",
+        "Sama sekali (diikuti bentuk negatif)",
+        "Anak laki-laki tertua"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "帰りに（かえりに） berarti pada waktu pulang."
+      "meaning": "Pada waktu pulang",
+      "explanation": "かえりに（帰りに） = Pada waktu pulang"
     },
     {
       "id": 20,
-      "question": "「Sesekali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[たまに]」 ?",
       "options": [
-        "～ともうします",
-        "たまに",
-        "～年～組（～ねん～くみ）",
-        "おっしゃいます"
+        "Seluruh dunia",
+        "Menghabiskan (waktu)",
+        "Sesekali",
+        "Menerima hadiah"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "たまに berarti sesekali."
+      "answer": 2,
+      "meaning": "Sesekali",
+      "explanation": "たまに = Sesekali"
     },
     {
       "id": 21,
-      "question": "「Sama sekali (diikuti bentuk negatif)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[ちょっとも]」 ?",
       "options": [
-        "失礼いたします（しつれいいたします）",
-        "作家（さっか）",
-        "ちょっとも",
-        "いらっしゃいます"
+        "Perdagangan",
+        "Rumah",
+        "Kata hormat ～さん",
+        "Sama sekali (diikuti bentuk negatif)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ちょっとも berarti sama sekali (diikuti bentuk negatif)."
+      "answer": 3,
+      "meaning": "Sama sekali (diikuti bentuk negatif)",
+      "explanation": "ちょっとも = Sama sekali (diikuti bentuk negatif)"
     },
     {
       "id": 22,
-      "question": "「Tanpa malu-malu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[えんりょなく]」（遠慮なく） ?",
       "options": [
-        "多くの（おおくの）",
-        "いらっしゃいます",
-        "活動（かつどう）",
-        "遠慮なく（えんりょなく）"
+        "Seluruh dunia",
+        "Tanpa malu-malu",
+        "Kegiatan",
+        "Kalau begitu (bentuk hormat じゃ)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "遠慮なく（えんりょなく） berarti tanpa malu-malu."
+      "answer": 1,
+      "meaning": "Tanpa malu-malu",
+      "explanation": "えんりょなく（遠慮なく） = Tanpa malu-malu"
     },
     {
       "id": 23,
-      "question": "「Kelas---,---」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[～ねん～くみ]」（～年～組） ?",
       "options": [
-        "～年～組（～ねん～くみ）",
-        "たまに",
-        "努めます（つとめます）",
-        "長男（ちょうなん）"
+        "Kelas---,---",
+        "Kegiatan",
+        "Banyak---",
+        "Seluruh dunia"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "～年～組（～ねん～くみ） berarti kelas---,---."
+      "meaning": "Kelas---,---",
+      "explanation": "～ねん～くみ（～年～組） = Kelas---,---"
     },
     {
       "id": 24,
-      "question": "「Kalau begitu (bentuk hormat じゃ)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[では]」 ?",
       "options": [
-        "たまに",
-        "では",
-        "長男（ちょうなん）",
-        "世界的に（せかいてきに）"
+        "Kalau begitu (bentuk hormat じゃ)",
+        "Anak laki-laki tertua",
+        "Seluruh dunia",
+        "Duduk (di kursi)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "では berarti kalau begitu (bentuk hormat じゃ)."
+      "answer": 0,
+      "meaning": "Kalau begitu (bentuk hormat じゃ)",
+      "explanation": "では = Kalau begitu (bentuk hormat じゃ)"
     },
     {
       "id": 25,
-      "question": "「Demam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[だします（を）]」（出します） ?",
       "options": [
-        "活動（かつどう）",
-        "灰皿（はいざら）",
-        "講師（こうし）",
-        "出します（だします）"
+        "Makan,minum (bentuk hormat たべます、のみます)",
+        "Halte bis",
+        "Mengeluarkan (demam), menderita demam",
+        "Tanpa malu-malu"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "出します（だします） berarti demam."
+      "answer": 2,
+      "meaning": "Mengeluarkan (demam), menderita demam",
+      "explanation": "だします（を）（出します） = Mengeluarkan (demam), menderita demam"
     },
     {
       "id": 26,
-      "question": "「Tolong sampaikan salam saya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[よろしくおつたえてください]」 ?",
       "options": [
-        "障害（しょうがい）",
-        "よろしくおつたえてください",
-        "～でございます",
-        "ちょっとも"
+        "Halte bis",
+        "Kegiatan",
+        "Banyak---",
+        "Tolong sampaikan salam saya"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "よろしくおつたえてください berarti tolong sampaikan salam saya."
+      "answer": 3,
+      "meaning": "Tolong sampaikan salam saya",
+      "explanation": "よろしくおつたえてください = Tolong sampaikan salam saya"
     },
     {
       "id": 27,
-      "question": "「Permisi (bentuk merendah しつれいします)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[しつれいいたします]」（失礼いたします） ?",
       "options": [
-        "それでは",
-        "失礼いたします（しつれいいたします）",
-        "世界的に（せかいてきに）",
-        "出します（だします）"
+        "Gubahan lagu, komposisi lagu",
+        "Permisi (bentuk merendah しつれいします)",
+        "Halte bis",
+        "Tempat pertemuan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "失礼いたします（しつれいいたします） berarti permisi (bentuk merendah しつれいします)."
+      "meaning": "Permisi (bentuk merendah しつれいします)",
+      "explanation": "しつれいいたします（失礼いたします） = Permisi (bentuk merendah しつれいします)"
     },
     {
       "id": 28,
-      "question": "「Pembicara」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[こうし]」（講師） ?",
       "options": [
-        "あいさつ",
-        "講師（こうし）",
-        "寄ります（よります）",
-        "活動（かつどう）"
+        "Beristirahat",
+        "Bekerja (untuk perusahaan)",
+        "Pembicara",
+        "Perdagangan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "講師（こうし） berarti pembicara."
+      "answer": 2,
+      "meaning": "Pembicara",
+      "explanation": "こうし（講師） = Pembicara"
     },
     {
       "id": 29,
-      "question": "「Banyak---」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[おおくの～]」（多くの～） ?",
       "options": [
-        "会場（かいじょう）",
-        "多くの（おおくの）",
-        "作家（さっか）",
-        "お持ちです（おもちです）"
+        "Banyak---",
+        "Gubahan lagu, komposisi lagu",
+        "Kata merendah です",
+        "Menerima hadiah"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "多くの（おおくの） berarti banyak---."
+      "answer": 0,
+      "meaning": "Banyak---",
+      "explanation": "おおくの～（多くの～） = Banyak---"
     },
     {
       "id": 30,
-      "question": "「Karya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[さくひん]」（作品） ?",
       "options": [
-        "～でいらっしゃいます",
-        "作品（さくひん）",
-        "ご覧になります（ごらんになります）",
-        "～年～組（～ねん～くみ）"
+        "Menerima hadiah",
+        "Mampir (ke)",
+        "Karya",
+        "Mempunyai (bentuk hormat もっています)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "作品（さくひん） berarti karya."
+      "answer": 2,
+      "meaning": "Karya",
+      "explanation": "さくひん（作品） = Karya"
     },
     {
       "id": 31,
-      "question": "「Menerima hadiah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[じゅしょうします]」（受賞します） ?",
       "options": [
-        "召し上がります（めしあがります）",
-        "受賞します（じゅしょうします）",
-        "多くの（おおくの）",
-        "おっしゃいます"
+        "Rumah",
+        "Menerima hadiah",
+        "Kata hormat ～さん",
+        "Tolong sampaikan salam saya"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "受賞します（じゅしょうします） berarti menerima hadiah."
+      "meaning": "Menerima hadiah",
+      "explanation": "じゅしょうします（受賞します） = Menerima hadiah"
     },
     {
       "id": 32,
-      "question": "「Seluruh dunia」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[せかいてきに]」（世界的に） ?",
       "options": [
-        "灰皿（はいざら）",
-        "作家（さっか）",
-        "世界的に（せかいてきに）",
-        "お宅（おたく）"
+        "Ada,pergi,datang (bentuk hormat います、いきます、きます)",
+        "Kalau begitu (bentuk hormat じゃ)",
+        "Seluruh dunia",
+        "Kegiatan"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "世界的に（せかいてきに） berarti seluruh dunia."
+      "meaning": "Seluruh dunia",
+      "explanation": "せかいてきに（世界的に） = Seluruh dunia"
     },
     {
       "id": 33,
-      "question": "「Pengarang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[さっか]」（作家） ?",
       "options": [
-        "～年～組（～ねん～くみ）",
-        "作家（さっか）",
-        "休みます（やすみます）",
-        "過ごします（すごします）"
+        "Tempat pertemuan",
+        "Tolong sampaikan salam saya",
+        "Kata sopan です",
+        "Pengarang"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "作家（さっか） berarti pengarang."
+      "answer": 3,
+      "meaning": "Pengarang",
+      "explanation": "さっか（作家） = Pengarang"
     },
     {
       "id": 34,
-      "question": "「Anak laki-laki tertua」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[ちょうなん]」（長男） ?",
       "options": [
-        "よろしくおつたえてください",
-        "講師（こうし）",
-        "長男（ちょうなん）",
-        "会場（かいじょう）"
+        "Pengarang",
+        "Banyak---",
+        "Anak laki-laki tertua",
+        "Mempunyai (bentuk hormat もっています)"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "長男（ちょうなん） berarti anak laki-laki tertua."
+      "meaning": "Anak laki-laki tertua",
+      "explanation": "ちょうなん（長男） = Anak laki-laki tertua"
     },
     {
       "id": 35,
-      "question": "「Cacat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[しょうがい]」（障害） ?",
       "options": [
-        "ちょっとも",
-        "作家（さっか）",
-        "障害（しょうがい）",
-        "では"
+        "Makan,minum (bentuk hormat たべます、のみます)",
+        "Mempunyai (bentuk hormat もっています)",
+        "Cacat",
+        "Sama sekali (diikuti bentuk negatif)"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "障害（しょうがい） berarti cacat."
+      "meaning": "Cacat",
+      "explanation": "しょうがい（障害） = Cacat"
     },
     {
       "id": 36,
-      "question": "「Mempunyai (bentuk hormat もっています)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[おもちです]」（お持ちです） ?",
       "options": [
-        "よろしくおつたえてください",
-        "お持ちです（おもちです）",
-        "作曲（さっきょく）",
-        "～でございます"
+        "Permisi (bentuk merendah しつれいします)",
+        "Duduk (di kursi)",
+        "Tempat pertemuan",
+        "Mempunyai (bentuk hormat もっています)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "お持ちです（おもちです） berarti mempunyai (bentuk hormat もっています)."
+      "answer": 3,
+      "meaning": "Mempunyai (bentuk hormat もっています)",
+      "explanation": "おもちです（お持ちです） = Mempunyai (bentuk hormat もっています)"
     },
     {
       "id": 37,
-      "question": "「Gubahan lagu, komposisi lagu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[さっきょく]」（作曲） ?",
       "options": [
-        "作曲（さっきょく）",
-        "努めます（つとめます）",
-        "過ごします（すごします）",
-        "帰りに（かえりに）"
+        "Cacat",
+        "Halte bis",
+        "Gubahan lagu, komposisi lagu",
+        "Penginapan ala jepang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "作曲（さっきょく） berarti gubahan lagu, komposisi lagu."
+      "answer": 2,
+      "meaning": "Gubahan lagu, komposisi lagu",
+      "explanation": "さっきょく（作曲） = Gubahan lagu, komposisi lagu"
     },
     {
       "id": 38,
-      "question": "「Kegiatan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[かつどう]」（活動） ?",
       "options": [
-        "作曲（さっきょく）",
-        "出します（だします）",
-        "活動（かつどう）",
-        "旅館（りょかん）"
+        "Kata merendah です",
+        "Kegiatan",
+        "Kata sopan です",
+        "Gubahan lagu, komposisi lagu"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "活動（かつどう） berarti kegiatan."
+      "answer": 1,
+      "meaning": "Kegiatan",
+      "explanation": "かつどう（活動） = Kegiatan"
     },
     {
       "id": 39,
-      "question": "「Baiklah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[それでは]」 ?",
       "options": [
-        "よろしくおつたえてください",
-        "それでは",
-        "帰りに（かえりに）",
-        "お持ちです（おもちです）"
+        "Kata hormat ～さん",
+        "Permisi (bentuk merendah しつれいします)",
+        "Baiklah",
+        "Pembicara"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "それでは berarti baiklah."
+      "answer": 2,
+      "meaning": "Baiklah",
+      "explanation": "それでは = Baiklah"
     },
     {
       "id": 40,
-      "question": "「Rumah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[おたく]」（お宅） ?",
       "options": [
-        "作曲（さっきょく）",
-        "あいさつ",
-        "お宅（おたく）",
-        "多くの（おおくの）"
+        "Baiklah",
+        "Kegiatan",
+        "Perdagangan",
+        "Rumah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "お宅（おたく） berarti rumah."
+      "answer": 3,
+      "meaning": "Rumah",
+      "explanation": "おたく（お宅） = Rumah"
     },
     {
       "id": 41,
-      "question": "「Kata sopan です」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[～でございます]」 ?",
       "options": [
-        "では",
-        "長男（ちょうなん）",
-        "ご存じです（ごぞんじです）",
-        "～でございます"
+        "Kata sopan です",
+        "Kegiatan",
+        "Kata merendah です",
+        "Kata hormat です"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "～でございます berarti kata sopan です."
+      "answer": 0,
+      "meaning": "Kata sopan です",
+      "explanation": "～でございます = Kata sopan です"
     },
     {
       "id": 42,
-      "question": "「Kata merendah です」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[～ともうします]」 ?",
       "options": [
-        "～ともうします",
-        "お宅（おたく）",
-        "～でいらっしゃいます",
-        "ちょっとも"
+        "Sesekali",
+        "Kata merendah です",
+        "Bekerja (untuk perusahaan)",
+        "Pengarang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "～ともうします berarti kata merendah です."
+      "answer": 1,
+      "meaning": "Kata merendah です",
+      "explanation": "～ともうします = Kata merendah です"
     },
     {
       "id": 43,
-      "question": "「Kata hormat です」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 49",
+      "question": "Apa arti 「[～でいらっしゃいます]」 ?",
       "options": [
-        "よろしくおつたえてください",
-        "～でいらっしゃいます",
-        "では",
-        "～様（～さま）"
+        "Mengatakan (bentuk hormat いいます)",
+        "Mengetahui,kenal (bentuk hormat しっています)",
+        "Kata hormat です",
+        "Melihat (bentuk hormat みます)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～でいらっしゃいます berarti kata hormat です."
+      "answer": 2,
+      "meaning": "Kata hormat です",
+      "explanation": "～でいらっしゃいます = Kata hormat です"
     }
   ]
 }

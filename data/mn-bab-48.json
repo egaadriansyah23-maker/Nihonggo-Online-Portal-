@@ -1,530 +1,570 @@
 {
-  "title": "Bab 48 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 48 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 48",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 48 (PDF)",
+  "source": "みんなのにほんごのことば だい48か",
   "totalQuestions": 40,
   "questions": [
     {
       "id": 1,
-      "question": "「Menurunkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[おろします]」（下ろします） ?",
       "options": [
-        "心（こころ）",
-        "下ろします（おろします）",
-        "楽しみます（たのしみます）",
-        "スピード"
+        "Menurunkan",
+        "Tidk apa-apa/boleh",
+        "Sukarelawan",
+        "Berpengalaman"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "下ろします（おろします） berarti menurunkan."
+      "answer": 0,
+      "meaning": "Menurunkan",
+      "explanation": "おろします（下ろします） = Menurunkan"
     },
     {
       "id": 2,
-      "question": "「Mengantarkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[とどけます]」（届けます） ?",
       "options": [
-        "届けます（とどけます）",
-        "経験をする（けいけんをする）",
-        "鍛える（きたえる）",
-        "厳しい（きびしい）"
+        "Jadwal,rencana,daftar",
+        "Dengan bebas",
+        "Sukarelawan",
+        "Mengantarkan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "届けます（とどけます） berarti mengantarkan."
+      "answer": 3,
+      "meaning": "Mengantarkan",
+      "explanation": "とどけます（届けます） = Mengantarkan"
     },
     {
       "id": 3,
-      "question": "「Mengurus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[せわをします]」（世話をします） ?",
       "options": [
-        "競走します（きょうそうします）",
-        "責任を持つ（せきにんをもつ）",
-        "者（もの）",
-        "世話をします（せわをします）"
+        "Orang (berhubungan dengan sanak,famili,bawahan)",
+        "Memiliki rasa tanggung jawab",
+        "Mengurus",
+        "Dasarnya"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "世話をします（せわをします） berarti mengurus."
+      "answer": 2,
+      "meaning": "Mengurus",
+      "explanation": "せわをします（世話をします） = Mengurus"
     },
     {
       "id": 4,
-      "question": "「Tak suka, tak diingini」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[いやな]」（嫌な） ?",
       "options": [
-        "嫌な（いやな）",
-        "者（もの）",
-        "参加する（さんかする）",
-        "スケジュール"
+        "Orang (berhubungan dengan sanak,famili,bawahan)",
+        "Visa masuk kembali",
+        "Keahlian",
+        "Tak suka, tak diingini"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "嫌な（いやな） berarti tak suka, tak diingini."
+      "answer": 3,
+      "meaning": "Tak suka, tak diingini",
+      "explanation": "いやな（嫌な） = Tak suka, tak diingini"
     },
     {
       "id": 5,
-      "question": "「Disiplin,galak,keras」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[きびしい]」（厳しい） ?",
       "options": [
-        "～間（～かん）",
-        "芸（げい）",
-        "厳しい（きびしい）",
-        "姿（すがた）"
+        "Sirkus",
+        "Bagi",
+        "Sukarelawan",
+        "Disiplin,galak,keras"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "厳しい（きびしい） berarti disiplin,galak,keras."
+      "answer": 3,
+      "meaning": "Disiplin,galak,keras",
+      "explanation": "きびしい（厳しい） = Disiplin,galak,keras"
     },
     {
       "id": 6,
-      "question": "「Les, kursus, bimbel」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[じゅく]」（塾） ?",
       "options": [
-        "スピード",
-        "塾（じゅく）",
-        "自由に（じゆうに）",
-        "それまでに"
+        "Dasarnya",
+        "Orang (berhubungan dengan sanak,famili,bawahan)",
+        "Les, kursus, bimbel",
+        "Orang tua"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "塾（じゅく） berarti les, kursus, bimbel."
+      "answer": 2,
+      "meaning": "Les, kursus, bimbel",
+      "explanation": "じゅく（塾） = Les, kursus, bimbel"
     },
     {
       "id": 7,
-      "question": "「Jadwal,rencana,daftar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[スケジュール]」 ?",
       "options": [
-        "厳しい（きびしい）",
-        "届けます（とどけます）",
-        "スケジュール",
-        "久しぶり（ひさしぶり）"
+        "Jadwal,rencana,daftar",
+        "Memiliki rasa tanggung jawab",
+        "Mengikuti",
+        "Selama---"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "スケジュール berarti jadwal,rencana,daftar."
+      "answer": 0,
+      "meaning": "Jadwal,rencana,daftar",
+      "explanation": "スケジュール = Jadwal,rencana,daftar"
     },
     {
       "id": 8,
-      "question": "「Murid」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[せいと]」（生徒） ?",
       "options": [
-        "厳しい（きびしい）",
-        "いいことですね",
-        "生徒（せいと）",
-        "自然（しぜん）"
+        "Berkesan",
+        "Murid",
+        "Les, kursus, bimbel",
+        "Bagi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "生徒（せいと） berarti murid."
+      "answer": 1,
+      "meaning": "Murid",
+      "explanation": "せいと（生徒） = Murid"
     },
     {
       "id": 9,
-      "question": "「Orang (berhubungan dengan sanak,famili,bawahan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[もの]」（者） ?",
       "options": [
-        "いいことですね",
-        "美しい（うつくしい）",
-        "世話をします（せわをします）",
-        "者（もの）"
+        "Alam",
+        "Bisnis, pemasaran",
+        "Orang (berhubungan dengan sanak,famili,bawahan)",
+        "Mengikuti"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "者（もの） berarti orang (berhubungan dengan sanak,famili,bawahan)."
+      "answer": 2,
+      "meaning": "Orang (berhubungan dengan sanak,famili,bawahan)",
+      "explanation": "もの（者） = Orang (berhubungan dengan sanak,famili,bawahan)"
     },
     {
       "id": 10,
-      "question": "「Kantor imigrasi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[にゅうかん]」（入管） ?",
       "options": [
-        "芸（げい）",
-        "入管（にゅうかん）",
-        "世話をします（せわをします）",
-        "嫌な（いやな）"
+        "Kantor imigrasi",
+        "Melatih kedisiplinan",
+        "Keahlian",
+        "Sirkus"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "入管（にゅうかん） berarti kantor imigrasi."
+      "answer": 0,
+      "meaning": "Kantor imigrasi",
+      "explanation": "にゅうかん（入管） = Kantor imigrasi"
     },
     {
       "id": 11,
-      "question": "「Visa masuk kembali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[さいにゅうこくビザ]」（再入国ビザ） ?",
       "options": [
-        "入管（にゅうかん）",
-        "自由に（じゆうに）",
-        "とらえます",
-        "再入国ビザ（さいにゅうこくビザ）"
+        "Sampai pada waktu itu",
+        "Sirkus",
+        "Dengan bebas",
+        "Visa masuk kembali"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "再入国ビザ（さいにゅうこくビザ） berarti visa masuk kembali."
+      "meaning": "Visa masuk kembali",
+      "explanation": "さいにゅうこくビザ（再入国ビザ） = Visa masuk kembali"
     },
     {
       "id": 12,
-      "question": "「Dengan bebas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[じゆうに]」（自由に） ?",
       "options": [
-        "自由に（じゆうに）",
-        "久しぶり（ひさしぶり）",
-        "～間（～かん）",
-        "代わりをします（かわりをします）"
+        "Dengan bebas",
+        "Tidk apa-apa/boleh",
+        "Jadwal,rencana,daftar",
+        "Sukarelawan"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "自由に（じゆうに） berarti dengan bebas."
+      "meaning": "Dengan bebas",
+      "explanation": "じゆうに（自由に） = Dengan bebas"
     },
     {
       "id": 13,
-      "question": "「Selama---」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[～かん]」（～間） ?",
       "options": [
-        "美しい（うつくしい）",
-        "責任を持つ（せきにんをもつ）",
-        "～間（～かん）",
-        "塾（じゅく）"
+        "Les, kursus, bimbel",
+        "Selama---",
+        "Indah",
+        "Menurunkan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～間（～かん） berarti selama---."
+      "answer": 1,
+      "meaning": "Selama---",
+      "explanation": "～かん（～間） = Selama---"
     },
     {
       "id": 14,
-      "question": "「Itu hal yang baik ya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[いいことですね]」 ?",
       "options": [
-        "ボランティア",
-        "参加する（さんかする）",
-        "かまいません",
-        "いいことですね"
+        "Mendidik",
+        "Sampai pada waktu itu",
+        "Itu hal yang baik ya",
+        "Bersabar"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "いいことですね berarti itu hal yang baik ya."
+      "answer": 2,
+      "meaning": "Itu hal yang baik ya",
+      "explanation": "いいことですね = Itu hal yang baik ya"
     },
     {
       "id": 15,
-      "question": "「Sudah lama tidak bertemu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[ひさしぶり]」（久しぶり） ?",
       "options": [
-        "～間（～かん）",
-        "入管（にゅうかん）",
-        "スピード",
-        "久しぶり（ひさしぶり）"
+        "Murid",
+        "Sudah lama tidak bertemu",
+        "Bagi",
+        "Disiplin,galak,keras"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "久しぶり（ひさしぶり） berarti sudah lama tidak bertemu."
+      "answer": 1,
+      "meaning": "Sudah lama tidak bertemu",
+      "explanation": "ひさしぶり（久しぶり） = Sudah lama tidak bertemu"
     },
     {
       "id": 16,
-      "question": "「Bisnis, pemasaran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[えいぎょう]」（営業） ?",
       "options": [
-        "営業（えいぎょう）",
-        "サーカス",
-        "～にとって",
-        "スピード"
+        "Bisnis, pemasaran",
+        "Visa masuk kembali",
+        "Sampai pada waktu itu",
+        "Disiplin,galak,keras"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "営業（えいぎょう） berarti bisnis, pemasaran."
+      "meaning": "Bisnis, pemasaran",
+      "explanation": "えいぎょう（営業） = Bisnis, pemasaran"
     },
     {
       "id": 17,
-      "question": "「Sampai pada waktu itu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[それまでに]」 ?",
       "options": [
-        "それまでに",
-        "者（もの）",
-        "いいことですね",
-        "責任を持つ（せきにんをもつ）"
+        "Sampai pada waktu itu",
+        "Les, kursus, bimbel",
+        "Mendidik",
+        "Tak suka, tak diingini"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "それまでに berarti sampai pada waktu itu."
+      "meaning": "Sampai pada waktu itu",
+      "explanation": "それまでに = Sampai pada waktu itu"
     },
     {
       "id": 18,
-      "question": "「Tidk apa-apa/boleh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[かまいません]」 ?",
       "options": [
-        "楽しみます（たのしみます）",
-        "かまいません",
-        "心（こころ）",
-        "姿（すがた）"
+        "Dengan bebas",
+        "Bisnis, pemasaran",
+        "Tidk apa-apa/boleh",
+        "Disiplin,galak,keras"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "かまいません berarti tidk apa-apa/boleh."
+      "answer": 2,
+      "meaning": "Tidk apa-apa/boleh",
+      "explanation": "かまいません = Tidk apa-apa/boleh"
     },
     {
       "id": 19,
-      "question": "「Menikmati, bersenang-senang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[たのしみます]」（楽しみます） ?",
       "options": [
-        "楽しみます（たのしみます）",
-        "営業（えいぎょう）",
-        "それまでに",
-        "美しい（うつくしい）"
+        "Penampilan",
+        "Bagi",
+        "Mengurus",
+        "Menikmati, bersenang-senang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "楽しみます（たのしみます） berarti menikmati, bersenang-senang."
+      "answer": 3,
+      "meaning": "Menikmati, bersenang-senang",
+      "explanation": "たのしみます（楽しみます） = Menikmati, bersenang-senang"
     },
     {
       "id": 20,
-      "question": "「Dasarnya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[もともと]」 ?",
       "options": [
-        "世話をします（せわをします）",
-        "もともと",
-        "とらえます",
-        "～にとって"
+        "Menurunkan",
+        "Mengantarkan",
+        "Percaya diri",
+        "Dasarnya"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "もともと berarti dasarnya."
+      "answer": 3,
+      "meaning": "Dasarnya",
+      "explanation": "もともと = Dasarnya"
     },
     {
       "id": 21,
-      "question": "「Menggantikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[かわりをします]」（代わりをします） ?",
       "options": [
-        "厳しい（きびしい）",
-        "世話をします（せわをします）",
-        "代わりをします（かわりをします）",
-        "姿（すがた）"
+        "Disiplin,galak,keras",
+        "Menggantikan",
+        "Menikmati, bersenang-senang",
+        "Kecepatan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "代わりをします（かわりをします） berarti menggantikan."
+      "answer": 1,
+      "meaning": "Menggantikan",
+      "explanation": "かわりをします（代わりをします） = Menggantikan"
     },
     {
       "id": 22,
-      "question": "「kecepatan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[スピード]」 ?",
       "options": [
-        "スピード",
-        "ボランティア",
-        "下ろします（おろします）",
-        "生徒（せいと）"
+        "Dasarnya",
+        "Les, kursus, bimbel",
+        "Kecepatan",
+        "Tidk apa-apa/boleh"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "スピード berarti kecepatan."
+      "answer": 2,
+      "meaning": "Kecepatan",
+      "explanation": "スピード = Kecepatan"
     },
     {
       "id": 23,
-      "question": "「Berlomba lari」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[きょうそうします]」（競走します） ?",
       "options": [
-        "入管（にゅうかん）",
-        "競走します（きょうそうします）",
-        "鍛える（きたえる）",
-        "心（こころ）"
+        "Bisnis, pemasaran",
+        "Les, kursus, bimbel",
+        "Kantor imigrasi",
+        "Berlomba lari"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "競走します（きょうそうします） berarti berlomba lari."
+      "answer": 3,
+      "meaning": "Berlomba lari",
+      "explanation": "きょうそうします（競走します） = Berlomba lari"
     },
     {
       "id": 24,
-      "question": "「Sirkus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[サーカス]」 ?",
       "options": [
-        "ボランティア",
-        "姿（すがた）",
-        "サーカス",
-        "営業（えいぎょう）"
+        "Sirkus",
+        "Visa masuk kembali",
+        "Tak suka, tak diingini",
+        "Disiplin,galak,keras"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "サーカス berarti sirkus."
+      "answer": 0,
+      "meaning": "Sirkus",
+      "explanation": "サーカス = Sirkus"
     },
     {
       "id": 25,
-      "question": "「Keahlian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[げい]」（芸） ?",
       "options": [
-        "～にとって",
-        "芸（げい）",
-        "営業（えいぎょう）",
-        "ボランティア"
+        "Alam",
+        "Mengurus",
+        "Bersabar",
+        "Keahlian"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "芸（げい） berarti keahlian."
+      "answer": 3,
+      "meaning": "Keahlian",
+      "explanation": "げい（芸） = Keahlian"
     },
     {
       "id": 26,
-      "question": "「Indah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[うつくしい]」（美しい） ?",
       "options": [
-        "者（もの）",
-        "お年寄り（おとしより）",
-        "参加する（さんかする）",
-        "美しい（うつくしい）"
+        "Sukarelawan",
+        "Mendidik",
+        "Visa masuk kembali",
+        "Indah"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "美しい（うつくしい） berarti indah."
+      "meaning": "Indah",
+      "explanation": "うつくしい（美しい） = Indah"
     },
     {
       "id": 27,
-      "question": "「Penampilan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[すがた]」（姿） ?",
       "options": [
-        "とらえます",
-        "姿（すがた）",
-        "世話をします（せわをします）",
-        "経験をする（けいけんをする）"
+        "Penampilan",
+        "Orang (berhubungan dengan sanak,famili,bawahan)",
+        "Itu hal yang baik ya",
+        "Keahlian"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "姿（すがた） berarti penampilan."
+      "answer": 0,
+      "meaning": "Penampilan",
+      "explanation": "すがた（姿） = Penampilan"
     },
     {
       "id": 28,
-      "question": "「Hati」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[こころ]」（心） ?",
       "options": [
-        "者（もの）",
-        "心（こころ）",
-        "～間（～かん）",
-        "生徒（せいと）"
+        "Visa masuk kembali",
+        "Menggantikan",
+        "Menurunkan",
+        "Hati"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "心（こころ） berarti hati."
+      "answer": 3,
+      "meaning": "Hati",
+      "explanation": "こころ（心） = Hati"
     },
     {
       "id": 29,
-      "question": "「Berkesan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[とらえます]」 ?",
       "options": [
-        "とらえます",
-        "もともと",
-        "いいことですね",
-        "入管（にゅうかん）"
+        "Berkesan",
+        "Mendidik",
+        "Sampai pada waktu itu",
+        "Memiliki rasa tanggung jawab"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "とらえます berarti berkesan."
+      "meaning": "Berkesan",
+      "explanation": "とらえます = Berkesan"
     },
     {
       "id": 30,
-      "question": "「Bagi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[～にとって]」 ?",
       "options": [
-        "経験をする（けいけんをする）",
-        "参加する（さんかする）",
-        "～にとって",
-        "サーカス"
+        "Bagi",
+        "Melatih kedisiplinan",
+        "Menurunkan",
+        "Mengurus"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～にとって berarti bagi."
+      "answer": 0,
+      "meaning": "Bagi",
+      "explanation": "～にとって = Bagi"
     },
     {
       "id": 31,
-      "question": "「Mendidik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[しつける]」 ?",
       "options": [
-        "とらえます",
-        "嫌な（いやな）",
-        "しつける",
-        "者（もの）"
+        "Mendidik",
+        "Melatih kedisiplinan",
+        "Visa masuk kembali",
+        "Penampilan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "しつける berarti mendidik."
+      "answer": 0,
+      "meaning": "Mendidik",
+      "explanation": "しつける = Mendidik"
     },
     {
       "id": 32,
-      "question": "「Melatih kedisiplinan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[きたえる]」（鍛える） ?",
       "options": [
-        "代わりをします（かわりをします）",
-        "もともと",
-        "鍛える（きたえる）",
-        "塾（じゅく）"
+        "Visa masuk kembali",
+        "Mengikuti",
+        "Melatih kedisiplinan",
+        "Alam"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "鍛える（きたえる） berarti melatih kedisiplinan."
+      "meaning": "Melatih kedisiplinan",
+      "explanation": "きたえる（鍛える） = Melatih kedisiplinan"
     },
     {
       "id": 33,
-      "question": "「Alam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[しぜん]」（自然） ?",
       "options": [
-        "もともと",
-        "自然（しぜん）",
-        "心（こころ）",
-        "厳しい（きびしい）"
+        "Alam",
+        "Kantor imigrasi",
+        "Tidk apa-apa/boleh",
+        "Bersabar"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "自然（しぜん） berarti alam."
+      "answer": 0,
+      "meaning": "Alam",
+      "explanation": "しぜん（自然） = Alam"
     },
     {
       "id": 34,
-      "question": "「Berpengalaman」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[けいけんをする]」（経験をする） ?",
       "options": [
-        "それまでに",
-        "者（もの）",
-        "ボランティア",
-        "経験をする（けいけんをする）"
+        "Penampilan",
+        "Dasarnya",
+        "Berpengalaman",
+        "Sudah lama tidak bertemu"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "経験をする（けいけんをする） berarti berpengalaman."
+      "answer": 2,
+      "meaning": "Berpengalaman",
+      "explanation": "けいけんをする（経験をする） = Berpengalaman"
     },
     {
       "id": 35,
-      "question": "「Orang tua」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[おとしより]」（お年寄り） ?",
       "options": [
-        "お年寄り（おとしより）",
-        "自由に（じゆうに）",
-        "届けます（とどけます）",
-        "鍛える（きたえる）"
+        "Menikmati, bersenang-senang",
+        "Tak suka, tak diingini",
+        "Orang tua",
+        "Disiplin,galak,keras"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "お年寄り（おとしより） berarti orang tua."
+      "answer": 2,
+      "meaning": "Orang tua",
+      "explanation": "おとしより（お年寄り） = Orang tua"
     },
     {
       "id": 36,
-      "question": "「Sukarelawan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[ボランティア]」 ?",
       "options": [
-        "～にとって",
-        "ボランティア",
-        "楽しみます（たのしみます）",
-        "美しい（うつくしい）"
+        "Bagi",
+        "Sukarelawan",
+        "Kantor imigrasi",
+        "Penampilan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "ボランティア berarti sukarelawan."
+      "meaning": "Sukarelawan",
+      "explanation": "ボランティア = Sukarelawan"
     },
     {
       "id": 37,
-      "question": "「Mengikuti」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[さんかする]」（参加する） ?",
       "options": [
-        "スピード",
-        "者（もの）",
-        "参加する（さんかする）",
-        "嫌な（いやな）"
+        "Indah",
+        "Mengikuti",
+        "Itu hal yang baik ya",
+        "Berpengalaman"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "参加する（さんかする） berarti mengikuti."
+      "answer": 1,
+      "meaning": "Mengikuti",
+      "explanation": "さんかする（参加する） = Mengikuti"
     },
     {
       "id": 38,
-      "question": "「Percaya diri」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[じしん]」（自身） ?",
       "options": [
-        "姿（すがた）",
-        "～間（～かん）",
-        "自由に（じゆうに）",
-        "自身（じしん）"
+        "Percaya diri",
+        "Indah",
+        "Dengan bebas",
+        "Berlomba lari"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "自身（じしん） berarti percaya diri."
+      "answer": 0,
+      "meaning": "Percaya diri",
+      "explanation": "じしん（自身） = Percaya diri"
     },
     {
       "id": 39,
-      "question": "「Memiliki rasa tanggung jawab」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[せきにんをもつ]」（責任を持つ） ?",
       "options": [
-        "経験をする（けいけんをする）",
-        "責任を持つ（せきにんをもつ）",
-        "姿（すがた）",
-        "～にとって"
+        "Mengantarkan",
+        "Berkesan",
+        "Memiliki rasa tanggung jawab",
+        "Kecepatan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "責任を持つ（せきにんをもつ） berarti memiliki rasa tanggung jawab."
+      "answer": 2,
+      "meaning": "Memiliki rasa tanggung jawab",
+      "explanation": "せきにんをもつ（責任を持つ） = Memiliki rasa tanggung jawab"
     },
     {
       "id": 40,
-      "question": "「Bersabar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 48",
+      "question": "Apa arti 「[がまんする]」（我慢する） ?",
       "options": [
-        "～にとって",
-        "いいことですね",
-        "もともと",
-        "我慢する（がまんする）"
+        "Hati",
+        "Melatih kedisiplinan",
+        "Les, kursus, bimbel",
+        "Bersabar"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "我慢する（がまんする） berarti bersabar."
+      "meaning": "Bersabar",
+      "explanation": "がまんする（我慢する） = Bersabar"
     }
   ]
 }

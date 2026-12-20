@@ -1,907 +1,976 @@
 {
-  "title": "Bab 33 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 33 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 33",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 33 (PDF)",
+  "source": "みんなのにほんごのことば だい33か",
   "totalQuestions": 69,
   "questions": [
     {
       "id": 1,
-      "question": "「Melarikan diri」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[にげます]」（逃げます） ?",
       "options": [
-        "定休日（ていきゅうび）",
-        "洗濯機（せんたくき）",
-        "お祝い（おいわい）",
-        "逃げます（にげます）"
+        "Tidak ～lagi (diikuti dengan bentuk negatif)",
+        "Tidak ada di rumah",
+        "Melarikan diri",
+        "Polisi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "逃げます（にげます） berarti melarikan diri."
+      "answer": 2,
+      "meaning": "Melarikan diri",
+      "explanation": "にげます（逃げます） = Melarikan diri"
     },
     {
       "id": 2,
-      "question": "「Berbuat gaduh, ribut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[さわぎます]」（騒ぎます） ?",
       "options": [
-        "あと",
-        "騒ぎます（さわぎます）",
-        "どういう",
-        "予約席（よやくせき）"
+        "Berbuat gaduh, ribut",
+        "Tinggal ～lagi",
+        "Dalam perbaikan",
+        "Menyampaikan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "騒ぎます（さわぎます） berarti berbuat gaduh, ribut."
+      "answer": 0,
+      "meaning": "Berbuat gaduh, ribut",
+      "explanation": "さわぎます（騒ぎます） = Berbuat gaduh, ribut"
     },
     {
       "id": 3,
-      "question": "「Menerima nasib, putus asa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[あきらめます]」 ?",
       "options": [
-        "ファイト",
-        "利用します（りようします）",
-        "あきらめます",
-        "例えば（たとえば）"
+        "Memperhatikan",
+        "Menerima nasib, putus asa",
+        "Tempat duduk bebas rokok",
+        "Dalam perbaikan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "あきらめます berarti menerima nasib, putus asa."
+      "answer": 1,
+      "meaning": "Menerima nasib, putus asa",
+      "explanation": "あきらめます = Menerima nasib, putus asa"
     },
     {
       "id": 4,
-      "question": "「Melempar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[なげます]」（投げます） ?",
       "options": [
-        "割れ物注意（われものちゅうい）",
-        "投げます（なげます）",
-        "～中（～ちゅう）",
-        "ドライクリーニング"
+        "Memakai,menggunakan",
+        "Dilarang masuk",
+        "Melempar",
+        "Sedang dipakai"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "投げます（なげます） berarti melempar."
+      "answer": 2,
+      "meaning": "Melempar",
+      "explanation": "なげます（投げます） = Melempar"
     },
     {
       "id": 5,
-      "question": "「Mematuhi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[まもります]」（守ります） ?",
       "options": [
-        "守ります（まもります）",
-        "火気厳禁（かきげんきん）",
-        "お祝い（おいわい）",
-        "注意します（ちゅういします）"
+        "Cuci dengan tangan",
+        "Hari libur tetap",
+        "Mematuhi",
+        "Pintu keluar"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "守ります（まもります） berarti mematuhi."
+      "answer": 2,
+      "meaning": "Mematuhi",
+      "explanation": "まもります（守ります） = Mematuhi"
     },
     {
       "id": 6,
-      "question": "「Menaikkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[あげます]」（上げます） ?",
       "options": [
-        "あと",
-        "上げます（あげます）",
-        "規則（きそく）",
-        "利用します（りようします）"
+        "Mesin cuci",
+        "Menaikkan",
+        "Tempat duduk bebas rokok",
+        "Dilarang masuk"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "上げます（あげます） berarti menaikkan."
+      "meaning": "Menaikkan",
+      "explanation": "あげます（上げます） = Menaikkan"
     },
     {
       "id": 7,
-      "question": "「Menurunkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[さげます]」（下げます） ?",
       "options": [
-        "下げます（さげます）",
-        "無料（むりょう）",
-        "また",
-        "割れ物注意（われものちゅうい）"
+        "Dan",
+        "Menurunkan",
+        "Penjaga rumah (ketika yang punya rumah bepergian)",
+        "Mengirim (telegram)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "下げます（さげます） berarti menurunkan."
+      "answer": 1,
+      "meaning": "Menurunkan",
+      "explanation": "さげます（下げます） = Menurunkan"
     },
     {
       "id": 8,
-      "question": "「Menyampaikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[つたえます]」（伝えます） ?",
       "options": [
-        "禁煙席（きんえんせき）",
-        "本日休業（ほんじつきゅうぎょう）",
-        "ドライクリーニング",
-        "伝えます（つたえます）"
+        "Berbuat gaduh, ribut",
+        "Hal itu",
+        "Menyampaikan",
+        "Kesedihan,rasa sedih"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "伝えます（つたえます） berarti menyampaikan."
+      "answer": 2,
+      "meaning": "Menyampaikan",
+      "explanation": "つたえます（伝えます） = Menyampaikan"
     },
     {
       "id": 9,
-      "question": "「Memperhatikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[ちゅういします（に）]」（注意します） ?",
       "options": [
-        "注意します（ちゅういします）",
-        "急用（きゅうよう）",
-        "留守番（るすばん）",
-        "運転初心者注意（うんてんしょしんしゃちゅうい）"
+        "Hari ini tutup",
+        "Apa ～/ bagaimana ～",
+        "Kesedihan,rasa sedih",
+        "Memperhatikan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "注意します（ちゅういします） berarti memperhatikan."
+      "answer": 3,
+      "meaning": "Memperhatikan",
+      "explanation": "ちゅういします（に）（注意します） = Memperhatikan"
     },
     {
       "id": 10,
-      "question": "「Tidak ada (ditempat)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[はずします（せきを）]」（外します） ?",
       "options": [
-        "外します（はずします）",
-        "キトク",
-        "駐車違反（ちゅうしゃいはん）",
-        "できるだけ"
+        "Misalnya,contohnya",
+        "Meninggal",
+        "Perayaan",
+        "Meninggalkan tempat (duduk)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "外します（はずします） berarti tidak ada (ditempat)."
+      "answer": 3,
+      "meaning": "Meninggalkan tempat (duduk)",
+      "explanation": "はずします（せきを）（外します） = Meninggalkan tempat (duduk)"
     },
     {
       "id": 11,
-      "question": "「Jangan,tidak boleh,tidak bisa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[だめな]」 ?",
       "options": [
-        "だめな",
-        "予約席（よやくせき）",
-        "営業中（えいぎょうちゅう）",
-        "駐車違反（ちゅうしゃいはん）"
+        "Misalnya,contohnya",
+        "Jangan,tidak boleh,tidak bisa",
+        "Telegram",
+        "Menaikkan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "だめな berarti jangan,tidak boleh,tidak bisa."
+      "answer": 1,
+      "meaning": "Jangan,tidak boleh,tidak bisa",
+      "explanation": "だめな = Jangan,tidak boleh,tidak bisa"
     },
     {
       "id": 12,
-      "question": "「Tempat duduk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[せき]」（席） ?",
       "options": [
-        "伝えます（つたえます）",
-        "席（せき）",
-        "電報（でんぽう）",
-        "あと"
+        "Awas barang pecah belah",
+        "Memperhatikan",
+        "Pintu darurat",
+        "Tempat duduk"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "席（せき） berarti tempat duduk."
+      "answer": 3,
+      "meaning": "Tempat duduk",
+      "explanation": "せき（席） = Tempat duduk"
     },
     {
       "id": 13,
-      "question": "「Berjuang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[ファイト]」 ?",
       "options": [
-        "ファイト",
-        "標識（ひょうしき）",
-        "非常口（ひじょうぐち）",
-        "駐車違反（ちゅうしゃいはん）"
+        "Meninggalkan tempat (duduk)",
+        "Berjuang",
+        "Tanda bagi pengemudi yang baru mendapatkan SIM",
+        "Dilarang pakai"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ファイト berarti berjuang."
+      "answer": 1,
+      "meaning": "Berjuang",
+      "explanation": "ファイト = Berjuang"
     },
     {
       "id": 14,
-      "question": "「Tanda」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[マーク]」 ?",
       "options": [
-        "マーク",
-        "ボール",
-        "急用（きゅうよう）",
-        "短く（みじかく）"
+        "Dan",
+        "Denda",
+        "Tanda",
+        "Tidak ada di rumah"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "マーク berarti tanda."
+      "answer": 2,
+      "meaning": "Tanda",
+      "explanation": "マーク = Tanda"
     },
     {
       "id": 15,
-      "question": "「Bola」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[ボール]」 ?",
       "options": [
-        "ボール",
-        "騒ぎます（さわぎます）",
-        "割れ物注意（われものちゅうい）",
-        "投げます（なげます）"
+        "Jangan,tidak boleh,tidak bisa",
+        "Sedang dipakai",
+        "Denda",
+        "Bola"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ボール berarti bola."
+      "answer": 3,
+      "meaning": "Bola",
+      "explanation": "ボール = Bola"
     },
     {
       "id": 16,
-      "question": "「Mesin cuci」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[せんたくき]」（洗濯機） ?",
       "options": [
-        "洗濯機（せんたくき）",
-        "逃げます（にげます）",
-        "マーク",
-        "そりゃあ"
+        "Petunjuk",
+        "Mesin ～",
+        "Sedang～/dalam ～",
+        "Mesin cuci"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "洗濯機（せんたくき） berarti mesin cuci."
+      "answer": 3,
+      "meaning": "Mesin cuci",
+      "explanation": "せんたくき（洗濯機） = Mesin cuci"
     },
     {
       "id": 17,
-      "question": "「Mesin ～」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[～き]」（～機） ?",
       "options": [
-        "マーク",
-        "利用します（りようします）",
-        "～機（～き）",
-        "～中（～ちゅう）"
+        "Awas barang pecah belah",
+        "Dilarang pakai",
+        "Mesin ～",
+        "Jangan gunakan pemutih"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "～機（～き） berarti mesin ～."
+      "meaning": "Mesin ～",
+      "explanation": "～き（～機） = Mesin ～"
     },
     {
       "id": 18,
-      "question": "「Peraturan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[きそく]」（規則） ?",
       "options": [
-        "罰金（ばっきん）",
-        "できるだけ",
-        "規則（きそく）",
-        "警察（けいさつ）"
+        "Misalnya,contohnya",
+        "Peraturan",
+        "Memakai,menggunakan",
+        "Menyampaikan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "規則（きそく） berarti peraturan."
+      "answer": 1,
+      "meaning": "Peraturan",
+      "explanation": "きそく（規則） = Peraturan"
     },
     {
       "id": 19,
-      "question": "「Dilarang pakai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[しようきんし]」（使用禁止） ?",
       "options": [
-        "どういう",
-        "使用禁止（しようきんし）",
-        "注意します（ちゅういします）",
-        "亡くなります（なくなります）"
+        "Hal itu",
+        "Meninggalkan tempat (duduk)",
+        "Dilarang pakai",
+        "Bola"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "使用禁止（しようきんし） berarti dilarang pakai."
+      "answer": 2,
+      "meaning": "Dilarang pakai",
+      "explanation": "しようきんし（使用禁止） = Dilarang pakai"
     },
     {
       "id": 20,
-      "question": "「Dilarang masuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[たちいりきんし]」（立入禁止） ?",
       "options": [
-        "守ります（まもります）",
-        "出口（でぐち）",
-        "打ちます（うちます）",
-        "立入禁止（たちいりきんし）"
+        "Dalam persiapan",
+        "Tidak ada di rumah",
+        "Dilarang masuk",
+        "Tinggal ～lagi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "立入禁止（たちいりきんし） berarti dilarang masuk."
+      "answer": 2,
+      "meaning": "Dilarang masuk",
+      "explanation": "たちいりきんし（立入禁止） = Dilarang masuk"
     },
     {
       "id": 21,
-      "question": "「Pintu masuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[いりぐち]」（入口） ?",
       "options": [
-        "非常口（ひじょうぐち）",
-        "マーク",
-        "入口（いりぐち）",
-        "～中（～ちゅう）"
+        "Tidak ada di rumah",
+        "Jangan,tidak boleh,tidak bisa",
+        "Besok",
+        "Pintu masuk"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "入口（いりぐち） berarti pintu masuk."
+      "answer": 3,
+      "meaning": "Pintu masuk",
+      "explanation": "いりぐち（入口） = Pintu masuk"
     },
     {
       "id": 22,
-      "question": "「Pintu keluar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[でぐち]」（出口） ?",
       "options": [
-        "出口（でぐち）",
-        "営業中（えいぎょうちゅう）",
-        "予約席（よやくせき）",
-        "非常口（ひじょうぐち）"
+        "Urusan/tugas mendadak",
+        "Dilarang masuk",
+        "Pintu keluar",
+        "Gratis"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "出口（でぐち） berarti pintu keluar."
+      "answer": 2,
+      "meaning": "Pintu keluar",
+      "explanation": "でぐち（出口） = Pintu keluar"
     },
     {
       "id": 23,
-      "question": "「Pintu darurat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[ひじょうぐち]」（非常口） ?",
       "options": [
-        "騒ぎます（さわぎます）",
-        "ボール",
-        "使用禁止（しようきんし）",
-        "非常口（ひじょうぐち）"
+        "Pintu darurat",
+        "Petunjuk",
+        "Jangan gunakan pemutih",
+        "Menaikkan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "非常口（ひじょうぐち） berarti pintu darurat."
+      "answer": 0,
+      "meaning": "Pintu darurat",
+      "explanation": "ひじょうぐち（非常口） = Pintu darurat"
     },
     {
       "id": 24,
-      "question": "「Gratis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[むりょう]」（無料） ?",
       "options": [
-        "無料（むりょう）",
-        "運転初心者注意（うんてんしょしんしゃちゅうい）",
-        "手洗い（てあらい）",
-        "短く（みじかく）"
+        "Gratis",
+        "Dalam persiapan",
+        "Tempat duduk bebas rokok",
+        "Berjuang"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "無料（むりょう） berarti gratis."
+      "meaning": "Gratis",
+      "explanation": "むりょう（無料） = Gratis"
     },
     {
       "id": 25,
-      "question": "「Hari ini tutup」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[ほんじつきゅうぎょう]」（本日休業） ?",
       "options": [
-        "規則（きそく）",
-        "火気厳禁（かきげんきん）",
-        "悲しみ（かなしみ）",
-        "本日休業（ほんじつきゅうぎょう）"
+        "Besok",
+        "Tinggal ～lagi",
+        "Denda",
+        "Hari ini tutup"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "本日休業（ほんじつきゅうぎょう） berarti hari ini tutup."
+      "meaning": "Hari ini tutup",
+      "explanation": "ほんじつきゅうぎょう（本日休業） = Hari ini tutup"
     },
     {
       "id": 26,
-      "question": "「Buka」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[えいぎょうちゅう]」（営業中） ?",
       "options": [
-        "重い病気（おもいびょうき）",
-        "外します（はずします）",
-        "営業中（えいぎょうちゅう）",
-        "～中（～ちゅう）"
+        "Kesedihan,rasa sedih",
+        "Berjuang",
+        "Buka",
+        "Tidak ～lagi (diikuti dengan bentuk negatif)"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "営業中（えいぎょうちゅう） berarti buka."
+      "meaning": "Buka",
+      "explanation": "えいぎょうちゅう（営業中） = Buka"
     },
     {
       "id": 27,
-      "question": "「Sedang dipakai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[しようちゅう]」（使用中） ?",
       "options": [
-        "短く（みじかく）",
-        "使用中（しようちゅう）",
-        "アイロン",
-        "準備中（じゅんびちゅう）"
+        "Menyampaikan",
+        "Sedang dipakai",
+        "Kamar kecil",
+        "Pelanggaran parkir"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "使用中（しようちゅう） berarti sedang dipakai."
+      "meaning": "Sedang dipakai",
+      "explanation": "しようちゅう（使用中） = Sedang dipakai"
     },
     {
       "id": 28,
-      "question": "「Sedang～/dalam ～」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[～ちゅう]」（～中） ?",
       "options": [
-        "～中（～ちゅう）",
-        "できるだけ",
-        "出口（でぐち）",
-        "また"
+        "Sebisa mungkin / sedapat mungkin",
+        "Tinggal ～lagi",
+        "Sedang～/dalam ～",
+        "Pintu keluar"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "～中（～ちゅう） berarti sedang～/dalam ～."
+      "answer": 2,
+      "meaning": "Sedang～/dalam ～",
+      "explanation": "～ちゅう（～中） = Sedang～/dalam ～"
     },
     {
       "id": 29,
-      "question": "「Apa ～/ bagaimana ～」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[どういう～]」 ?",
       "options": [
-        "席（せき）",
-        "閉店（へいてん）",
-        "どういう",
-        "利用します（りようします）"
+        "Hari ini tutup",
+        "Bola",
+        "Apa ～/ bagaimana ～",
+        "Dengan pendek/singkat"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "どういう berarti apa ～/ bagaimana ～."
+      "meaning": "Apa ～/ bagaimana ～",
+      "explanation": "どういう～ = Apa ～/ bagaimana ～"
     },
     {
       "id": 30,
-      "question": "「Tidak ～lagi (diikuti dengan bentuk negatif)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[もう]」 ?",
       "options": [
-        "人々（ひとびと）",
-        "あきらめます",
-        "もう",
-        "悲しみ（かなしみ）"
+        "Melempar",
+        "Gratis",
+        "Tidak ～lagi (diikuti dengan bentuk negatif)",
+        "Denda"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "もう berarti tidak ～lagi (diikuti dengan bentuk negatif)."
+      "meaning": "Tidak ～lagi (diikuti dengan bentuk negatif)",
+      "explanation": "もう = Tidak ～lagi (diikuti dengan bentuk negatif)"
     },
     {
       "id": 31,
-      "question": "「Tinggal ～lagi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[あと～]」 ?",
       "options": [
-        "無料（むりょう）",
-        "入口（いりぐち）",
-        "あと",
-        "予約席（よやくせき）"
+        "Mesin cuci",
+        "Mematuhi",
+        "Melempar",
+        "Tinggal ～lagi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "あと berarti tinggal ～lagi."
+      "answer": 3,
+      "meaning": "Tinggal ～lagi",
+      "explanation": "あと～ = Tinggal ～lagi"
     },
     {
       "id": 32,
-      "question": "「Pelanggaran parkir」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[ちゅうしゃいはん]」（駐車違反） ?",
       "options": [
-        "騒ぎます（さわぎます）",
-        "どういう",
-        "例えば（たとえば）",
-        "駐車違反（ちゅうしゃいはん）"
+        "Misalnya,contohnya",
+        "Sedang dipakai",
+        "Hanya untuk di dry cleaning",
+        "Pelanggaran parkir"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "駐車違反（ちゅうしゃいはん） berarti pelanggaran parkir."
+      "meaning": "Pelanggaran parkir",
+      "explanation": "ちゅうしゃいはん（駐車違反） = Pelanggaran parkir"
     },
     {
       "id": 33,
-      "question": "「Hal itu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[そりゃあ]」 ?",
       "options": [
-        "電報（でんぽう）",
-        "無料（むりょう）",
-        "明日（あす）",
-        "そりゃあ"
+        "Jangan,tidak boleh,tidak bisa",
+        "Tinggal ～lagi",
+        "Tempat duduk bebas rokok",
+        "Hal itu"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "そりゃあ berarti hal itu."
+      "meaning": "Hal itu",
+      "explanation": "そりゃあ = Hal itu"
     },
     {
       "id": 34,
-      "question": "「Dalam ～」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[～いない]」（～以内） ?",
       "options": [
-        "注意します（ちゅういします）",
-        "～以内（～いない）",
-        "例えば（たとえば）",
-        "留守番（るすばん）"
+        "Berbuat gaduh, ribut",
+        "Menaikkan",
+        "Tempat duduk bebas rokok",
+        "Dalam ～"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～以内（～いない） berarti dalam ～."
+      "answer": 3,
+      "meaning": "Dalam ～",
+      "explanation": "～いない（～以内） = Dalam ～"
     },
     {
       "id": 35,
-      "question": "「Polisi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[けいさつ]」（警察） ?",
       "options": [
-        "無料（むりょう）",
-        "そりゃあ",
-        "警察（けいさつ）",
-        "騒ぎます（さわぎます）"
+        "Polisi",
+        "Hari ini tutup",
+        "Menaikkan",
+        "Pelanggaran parkir"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "警察（けいさつ） berarti polisi."
+      "answer": 0,
+      "meaning": "Polisi",
+      "explanation": "けいさつ（警察） = Polisi"
     },
     {
       "id": 36,
-      "question": "「Denda」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[ばっきん]」（罰金） ?",
       "options": [
-        "罰金（ばっきん）",
-        "無料（むりょう）",
-        "手洗い（てあらい）",
-        "打ちます（うちます）"
+        "Buka",
+        "Denda",
+        "Pintu masuk",
+        "Pintu darurat"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "罰金（ばっきん） berarti denda."
+      "answer": 1,
+      "meaning": "Denda",
+      "explanation": "ばっきん（罰金） = Denda"
     },
     {
       "id": 37,
-      "question": "「Telegram」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[でんぽう]」（電報） ?",
       "options": [
-        "あと",
-        "電報（でんぽう）",
-        "下げます（さげます）",
-        "～以内（～いない）"
+        "Tempat duduk yang telah dipesan",
+        "Telegram",
+        "Jangan gunakan pemutih",
+        "Dalam perbaikan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "電報（でんぽう） berarti telegram."
+      "meaning": "Telegram",
+      "explanation": "でんぽう（電報） = Telegram"
     },
     {
       "id": 38,
-      "question": "「Orang-orang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[ひとびと]」（人々） ?",
       "options": [
-        "上げます（あげます）",
-        "罰金（ばっきん）",
-        "人々（ひとびと）",
-        "駐車違反（ちゅうしゃいはん）"
+        "Mematuhi",
+        "Orang-orang",
+        "Memperhatikan",
+        "Jangan,tidak boleh,tidak bisa"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "人々（ひとびと） berarti orang-orang."
+      "answer": 1,
+      "meaning": "Orang-orang",
+      "explanation": "ひとびと（人々） = Orang-orang"
     },
     {
       "id": 39,
-      "question": "「Urusan/tugas mendadak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[きゅうよう]」（急用） ?",
       "options": [
-        "どういう",
-        "工事中（こうじちゅう）",
-        "急用（きゅうよう）",
-        "お祝い（おいわい）"
+        "Urusan/tugas mendadak",
+        "Berbuat gaduh, ribut",
+        "Kamar kecil",
+        "Denda"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "急用（きゅうよう） berarti urusan/tugas mendadak."
+      "answer": 0,
+      "meaning": "Urusan/tugas mendadak",
+      "explanation": "きゅうよう（急用） = Urusan/tugas mendadak"
     },
     {
       "id": 40,
-      "question": "「Mengirim (telegram)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[うちます（を）]」（打ちます） ?",
       "options": [
-        "留守番（るすばん）",
-        "準備中（じゅんびちゅう）",
-        "警察（けいさつ）",
-        "打ちます（うちます）"
+        "Berjuang",
+        "Tanda bagi pengemudi yang baru mendapatkan SIM",
+        "Mengirim (telegram)",
+        "Pelanggaran parkir"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "打ちます（うちます） berarti mengirim (telegram)."
+      "answer": 2,
+      "meaning": "Mengirim (telegram)",
+      "explanation": "うちます（を）（打ちます） = Mengirim (telegram)"
     },
     {
       "id": 41,
-      "question": "「Biaya telegram」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[でんぽうだい]」（電報代） ?",
       "options": [
-        "亡くなります（なくなります）",
-        "電報代（でんぽうだい）",
-        "ドライクリーニング",
-        "投げます（なげます）"
+        "Kamar kecil",
+        "Biaya telegram",
+        "Dengan pendek/singkat",
+        "Hal itu"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "電報代（でんぽうだい） berarti biaya telegram."
+      "meaning": "Biaya telegram",
+      "explanation": "でんぽうだい（電報代） = Biaya telegram"
     },
     {
       "id": 42,
-      "question": "「Sebisa mungkin / sedapat mungkin」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[できるだけ]」 ?",
       "options": [
-        "また",
-        "できるだけ",
-        "どういう",
-        "逃げます（にげます）"
+        "Pintu masuk",
+        "Hanya untuk di dry cleaning",
+        "Sebisa mungkin / sedapat mungkin",
+        "Dalam ～"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "できるだけ berarti sebisa mungkin / sedapat mungkin."
+      "answer": 2,
+      "meaning": "Sebisa mungkin / sedapat mungkin",
+      "explanation": "できるだけ = Sebisa mungkin / sedapat mungkin"
     },
     {
       "id": 43,
-      "question": "「Dengan pendek/singkat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[みじかく]」（短く） ?",
       "options": [
-        "短く（みじかく）",
-        "そりゃあ",
-        "火気厳禁（かきげんきん）",
-        "禁煙席（きんえんせき）"
+        "Gratis",
+        "Denda",
+        "Dengan pendek/singkat",
+        "Cuci dengan tangan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "短く（みじかく） berarti dengan pendek/singkat."
+      "answer": 2,
+      "meaning": "Dengan pendek/singkat",
+      "explanation": "みじかく（短く） = Dengan pendek/singkat"
     },
     {
       "id": 44,
-      "question": "「Dan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[また]」 ?",
       "options": [
-        "また",
-        "できるだけ",
-        "塩素系漂白剤不可（えんそけいひょうはくざいふか）",
-        "電報代（でんぽうだい）"
+        "Dalam perbaikan",
+        "Memperhatikan",
+        "Dan",
+        "Apa ～/ bagaimana ～"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "また berarti dan."
+      "answer": 2,
+      "meaning": "Dan",
+      "explanation": "また = Dan"
     },
     {
       "id": 45,
-      "question": "「Misalnya,contohnya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[たとえば]」（例えば） ?",
       "options": [
-        "あと",
-        "標識（ひょうしき）",
-        "例えば（たとえば）",
-        "手洗い（てあらい）"
+        "Bola",
+        "Misalnya,contohnya",
+        "Dan",
+        "Buka"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "例えば（たとえば） berarti misalnya,contohnya."
+      "answer": 1,
+      "meaning": "Misalnya,contohnya",
+      "explanation": "たとえば（例えば） = Misalnya,contohnya"
     },
     {
       "id": 46,
-      "question": "「Yang gawat, koma」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[キトク]」 ?",
       "options": [
-        "化粧室（けしょうしつ）",
-        "手洗い（てあらい）",
-        "キトク",
-        "標識（ひょうしき）"
+        "Yang gawat, koma",
+        "Gratis",
+        "Tanda",
+        "Mesin ～"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "キトク berarti yang gawat, koma."
+      "answer": 0,
+      "meaning": "Yang gawat, koma",
+      "explanation": "キトク = Yang gawat, koma"
     },
     {
       "id": 47,
-      "question": "「Sakit keras/parah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[おもいびょうき]」（重い病気） ?",
       "options": [
-        "ボール",
-        "運転初心者注意（うんてんしょしんしゃちゅうい）",
-        "そりゃあ",
-        "重い病気（おもいびょうき）"
+        "Sakit keras/parah",
+        "Pintu darurat",
+        "Hari ini tutup",
+        "Berbuat gaduh, ribut"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "重い病気（おもいびょうき） berarti sakit keras/parah."
+      "answer": 0,
+      "meaning": "Sakit keras/parah",
+      "explanation": "おもいびょうき（重い病気） = Sakit keras/parah"
     },
     {
       "id": 48,
-      "question": "「Besok」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[あす]」（明日） ?",
       "options": [
-        "注意します（ちゅういします）",
-        "留守番（るすばん）",
-        "明日（あす）",
-        "上げます（あげます）"
+        "Tutup",
+        "Dalam ～",
+        "Besok",
+        "Dalam persiapan"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "明日（あす） berarti besok."
+      "meaning": "Besok",
+      "explanation": "あす（明日） = Besok"
     },
     {
       "id": 49,
-      "question": "「Tidak ada di rumah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[るす]」（留守） ?",
       "options": [
-        "ファイト",
-        "割れ物注意（われものちゅうい）",
-        "留守（るす）",
-        "電報代（でんぽうだい）"
+        "Dan",
+        "Menyampaikan",
+        "Tidak ada di rumah",
+        "Dalam perbaikan"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "留守（るす） berarti tidak ada di rumah."
+      "meaning": "Tidak ada di rumah",
+      "explanation": "るす（留守） = Tidak ada di rumah"
     },
     {
       "id": 50,
-      "question": "「Penjaga rumah (ketika yang punya rumah bepergian)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[るすばん]」（留守番） ?",
       "options": [
-        "明日（あす）",
-        "重い病気（おもいびょうき）",
-        "アイロン",
-        "留守番（るすばん）"
+        "Jangan,tidak boleh,tidak bisa",
+        "Menaikkan",
+        "Tempat duduk yang telah dipesan",
+        "Penjaga rumah (ketika yang punya rumah bepergian)"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "留守番（るすばん） berarti penjaga rumah (ketika yang punya rumah bepergian)."
+      "meaning": "Penjaga rumah (ketika yang punya rumah bepergian)",
+      "explanation": "るすばん（留守番） = Penjaga rumah (ketika yang punya rumah bepergian)"
     },
     {
       "id": 51,
-      "question": "「Perayaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[おいわい]」（お祝い） ?",
       "options": [
-        "定休日（ていきゅうび）",
-        "お祝い（おいわい）",
-        "運転初心者注意（うんてんしょしんしゃちゅうい）",
-        "ファイト"
+        "Dalam perbaikan",
+        "Sakit keras/parah",
+        "Perayaan",
+        "Besok"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "お祝い（おいわい） berarti perayaan."
+      "answer": 2,
+      "meaning": "Perayaan",
+      "explanation": "おいわい（お祝い） = Perayaan"
     },
     {
       "id": 52,
-      "question": "「Meninggal」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[なくなります]」（亡くなります） ?",
       "options": [
-        "使用中（しようちゅう）",
-        "守ります（まもります）",
-        "亡くなります（なくなります）",
-        "お祝い（おいわい）"
+        "Memakai,menggunakan",
+        "Dalam persiapan",
+        "Meninggal",
+        "Tidak ada di rumah"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "亡くなります（なくなります） berarti meninggal."
+      "meaning": "Meninggal",
+      "explanation": "なくなります（亡くなります） = Meninggal"
     },
     {
       "id": 53,
-      "question": "「Kesedihan,rasa sedih」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[かなしみ]」（悲しみ） ?",
       "options": [
-        "アイロン",
-        "悲しみ（かなしみ）",
-        "警察（けいさつ）",
-        "下げます（さげます）"
+        "Kamar kecil",
+        "Buka",
+        "Kesedihan,rasa sedih",
+        "Melarikan diri"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "悲しみ（かなしみ） berarti kesedihan,rasa sedih."
+      "answer": 2,
+      "meaning": "Kesedihan,rasa sedih",
+      "explanation": "かなしみ（悲しみ） = Kesedihan,rasa sedih"
     },
     {
       "id": 54,
-      "question": "「Memakai,menggunakan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[りようします]」（利用します） ?",
       "options": [
-        "使用禁止（しようきんし）",
-        "～以内（～いない）",
-        "短く（みじかく）",
-        "利用します（りようします）"
+        "Denda",
+        "Meninggalkan tempat (duduk)",
+        "Biaya telegram",
+        "Memakai,menggunakan"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "利用します（りようします） berarti memakai,menggunakan."
+      "meaning": "Memakai,menggunakan",
+      "explanation": "りようします（利用します） = Memakai,menggunakan"
     },
     {
       "id": 55,
-      "question": "「Petunjuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[ひょうしき]」（標識） ?",
       "options": [
-        "手洗い（てあらい）",
-        "標識（ひょうしき）",
-        "禁煙席（きんえんせき）",
-        "打ちます（うちます）"
+        "Petunjuk",
+        "Menaikkan",
+        "Tidak ada di rumah",
+        "Jangan,tidak boleh,tidak bisa"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "標識（ひょうしき） berarti petunjuk."
+      "answer": 0,
+      "meaning": "Petunjuk",
+      "explanation": "ひょうしき（標識） = Petunjuk"
     },
     {
       "id": 56,
-      "question": "「Dalam persiapan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[じゅんびちゅう]」（準備中） ?",
       "options": [
-        "外します（はずします）",
-        "準備中（じゅんびちゅう）",
-        "お祝い（おいわい）",
-        "割れ物注意（われものちゅうい）"
+        "Denda",
+        "Perayaan",
+        "Dalam persiapan",
+        "Pelanggaran parkir"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "準備中（じゅんびちゅう） berarti dalam persiapan."
+      "answer": 2,
+      "meaning": "Dalam persiapan",
+      "explanation": "じゅんびちゅう（準備中） = Dalam persiapan"
     },
     {
       "id": 57,
-      "question": "「Tutup」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[へいてん]」（閉店） ?",
       "options": [
-        "～中（～ちゅう）",
-        "出口（でぐち）",
-        "閉店（へいてん）",
-        "ボール"
+        "Tutup",
+        "Sakit keras/parah",
+        "Tempat duduk bebas rokok",
+        "Petunjuk"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "閉店（へいてん） berarti tutup."
+      "answer": 0,
+      "meaning": "Tutup",
+      "explanation": "へいてん（閉店） = Tutup"
     },
     {
       "id": 58,
-      "question": "「Hari libur tetap」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[ていきゅうび]」（定休日） ?",
       "options": [
-        "準備中（じゅんびちゅう）",
-        "留守（るす）",
-        "警察（けいさつ）",
-        "定休日（ていきゅうび）"
+        "Memperhatikan",
+        "Dengan pendek/singkat",
+        "Hari libur tetap",
+        "Tinggal ～lagi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "定休日（ていきゅうび） berarti hari libur tetap."
+      "answer": 2,
+      "meaning": "Hari libur tetap",
+      "explanation": "ていきゅうび（定休日） = Hari libur tetap"
     },
     {
       "id": 59,
-      "question": "「Kamar kecil」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[けしょうしつ]」（化粧室） ?",
       "options": [
-        "化粧室（けしょうしつ）",
-        "閉店（へいてん）",
-        "火気厳禁（かきげんきん）",
-        "また"
+        "Menaikkan",
+        "Memperhatikan",
+        "Penjaga rumah (ketika yang punya rumah bepergian)",
+        "Kamar kecil"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "化粧室（けしょうしつ） berarti kamar kecil."
+      "answer": 3,
+      "meaning": "Kamar kecil",
+      "explanation": "けしょうしつ（化粧室） = Kamar kecil"
     },
     {
       "id": 60,
-      "question": "「Tempat duduk bebas rokok」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[きんえんせき]」（禁煙席） ?",
       "options": [
-        "マーク",
-        "禁煙席（きんえんせき）",
-        "予約席（よやくせき）",
-        "注意します（ちゅういします）"
+        "Melempar",
+        "Menerima nasib, putus asa",
+        "Tempat duduk bebas rokok",
+        "Besok"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "禁煙席（きんえんせき） berarti tempat duduk bebas rokok."
+      "answer": 2,
+      "meaning": "Tempat duduk bebas rokok",
+      "explanation": "きんえんせき（禁煙席） = Tempat duduk bebas rokok"
     },
     {
       "id": 61,
-      "question": "「Tempat duduk yang telah dipesan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[よやくせき]」（予約席） ?",
       "options": [
-        "手洗い（てあらい）",
-        "運転初心者注意（うんてんしょしんしゃちゅうい）",
-        "予約席（よやくせき）",
-        "規則（きそく）"
+        "Tempat duduk yang telah dipesan",
+        "Yang gawat, koma",
+        "Petunjuk",
+        "Dalam ～"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "予約席（よやくせき） berarti tempat duduk yang telah dipesan."
+      "answer": 0,
+      "meaning": "Tempat duduk yang telah dipesan",
+      "explanation": "よやくせき（予約席） = Tempat duduk yang telah dipesan"
     },
     {
       "id": 62,
-      "question": "「Mudah terbakar, larangan menyalakan api」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[かきげんきん]」（火気厳禁） ?",
       "options": [
-        "火気厳禁（かきげんきん）",
-        "駐車違反（ちゅうしゃいはん）",
-        "どういう",
-        "入口（いりぐち）"
+        "Menaikkan",
+        "Gratis",
+        "Mudah terbakar, larangan menyalakan api",
+        "Sedang dipakai"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "火気厳禁（かきげんきん） berarti mudah terbakar, larangan menyalakan api."
+      "answer": 2,
+      "meaning": "Mudah terbakar, larangan menyalakan api",
+      "explanation": "かきげんきん（火気厳禁） = Mudah terbakar, larangan menyalakan api"
     },
     {
       "id": 63,
-      "question": "「Awas barang mudah pecah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[われものちゅうい]」 ?",
       "options": [
-        "運転初心者注意（うんてんしょしんしゃちゅうい）",
-        "割れ物注意（われものちゅうい）",
-        "お祝い（おいわい）",
-        "～機（～き）"
+        "Melarikan diri",
+        "Awas barang pecah belah",
+        "Dan",
+        "Mesin ～"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "割れ物注意（われものちゅうい） berarti awas barang mudah pecah."
+      "meaning": "Awas barang pecah belah",
+      "explanation": "われものちゅうい = Awas barang pecah belah"
     },
     {
       "id": 64,
-      "question": "「Tanda bagi pengemudi yang baru mendapatkan SIM」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[うんてんしょしんしゃちゅうい]」（運転初心者注意） ?",
       "options": [
-        "留守（るす）",
-        "～中（～ちゅう）",
-        "騒ぎます（さわぎます）",
-        "運転初心者注意（うんてんしょしんしゃちゅうい）"
+        "Tanda bagi pengemudi yang baru mendapatkan SIM",
+        "Hari libur tetap",
+        "Jangan,tidak boleh,tidak bisa",
+        "Kesedihan,rasa sedih"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "運転初心者注意（うんてんしょしんしゃちゅうい） berarti tanda bagi pengemudi yang baru mendapatkan sim."
+      "answer": 0,
+      "meaning": "Tanda bagi pengemudi yang baru mendapatkan SIM",
+      "explanation": "うんてんしょしんしゃちゅうい（運転初心者注意） = Tanda bagi pengemudi yang baru mendapatkan SIM"
     },
     {
       "id": 65,
-      "question": "「Dalam perbaikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[こうじちゅう]」（工事中） ?",
       "options": [
-        "例えば（たとえば）",
-        "工事中（こうじちゅう）",
-        "急用（きゅうよう）",
-        "マーク"
+        "Sedang dipakai",
+        "Dalam perbaikan",
+        "Mesin cuci",
+        "Memakai,menggunakan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "工事中（こうじちゅう） berarti dalam perbaikan."
+      "meaning": "Dalam perbaikan",
+      "explanation": "こうじちゅう（工事中） = Dalam perbaikan"
     },
     {
       "id": 66,
-      "question": "「Jangan gunakan pemutih」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[えんそけいひょうはくざいふか]」（塩素系漂白剤不可） ?",
       "options": [
-        "洗濯機（せんたくき）",
-        "マーク",
-        "塩素系漂白剤不可（えんそけいひょうはくざいふか）",
-        "手洗い（てあらい）"
+        "Pelanggaran parkir",
+        "Jangan gunakan pemutih",
+        "Menaikkan",
+        "Mengirim (telegram)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "塩素系漂白剤不可（えんそけいひょうはくざいふか） berarti jangan gunakan pemutih."
+      "answer": 1,
+      "meaning": "Jangan gunakan pemutih",
+      "explanation": "えんそけいひょうはくざいふか（塩素系漂白剤不可） = Jangan gunakan pemutih"
     },
     {
       "id": 67,
-      "question": "「Cuci dengan tangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[てあらい]」（手洗い） ?",
       "options": [
-        "～以内（～いない）",
-        "ボール",
-        "手洗い（てあらい）",
-        "人々（ひとびと）"
+        "Misalnya,contohnya",
+        "Memakai,menggunakan",
+        "Cuci dengan tangan",
+        "Polisi"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "手洗い（てあらい） berarti cuci dengan tangan."
+      "meaning": "Cuci dengan tangan",
+      "explanation": "てあらい（手洗い） = Cuci dengan tangan"
     },
     {
       "id": 68,
-      "question": "「Harus disetrika dalam suhu rendah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[アイロン（ていおん）]」（アイロン（低温）） ?",
       "options": [
-        "利用します（りようします）",
-        "アイロン",
-        "非常口（ひじょうぐち）",
-        "使用中（しようちゅう）"
+        "Harus disetrika dalam suhu rendah",
+        "Pintu keluar",
+        "Pintu masuk",
+        "Mudah terbakar, larangan menyalakan api"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "アイロン berarti harus disetrika dalam suhu rendah."
+      "answer": 0,
+      "meaning": "Harus disetrika dalam suhu rendah",
+      "explanation": "アイロン（ていおん）（アイロン（低温）） = Harus disetrika dalam suhu rendah"
     },
     {
       "id": 69,
-      "question": "「Hanya untuk di dry cleaning」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 33",
+      "question": "Apa arti 「[ドライクリーニング]」 ?",
       "options": [
-        "短く（みじかく）",
-        "ドライクリーニング",
-        "規則（きそく）",
-        "マーク"
+        "Besok",
+        "Melempar",
+        "Hanya untuk di dry cleaning",
+        "Buka"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ドライクリーニング berarti hanya untuk di dry cleaning."
+      "answer": 2,
+      "meaning": "Hanya untuk di dry cleaning",
+      "explanation": "ドライクリーニング = Hanya untuk di dry cleaning"
     }
   ]
 }

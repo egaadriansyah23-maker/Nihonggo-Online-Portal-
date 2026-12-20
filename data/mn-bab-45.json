@@ -1,751 +1,808 @@
 {
-  "title": "Bab 45 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 45 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 45",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 45 (PDF)",
+  "source": "みんなのにほんごのことば だい45か",
   "totalQuestions": 57,
   "questions": [
     {
       "id": 1,
-      "question": "「Meminta maaf」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[あやまります]」（謝ります） ?",
       "options": [
-        "中止（ちゅうし）",
-        "謝ります（あやまります）",
-        "用意します（よういします）",
-        "目覚まし時計（めざましとけい）"
+        "Camping, berkemah",
+        "Meminta maaf",
+        "Tempat mengungsi",
+        "Percaya"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "謝ります（あやまります） berarti meminta maaf."
+      "meaning": "Meminta maaf",
+      "explanation": "あやまります（謝ります） = Meminta maaf"
     },
     {
       "id": 2,
-      "question": "「Mendapat (kecelakaan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[あいます（に）]」 ?",
       "options": [
-        "非情の場合（ひじょうのばあい）",
-        "係員（かかりいん）",
-        "係（かかり）",
-        "あいます"
+        "Tugas, petugas",
+        "Menyiapkan",
+        "Tidur",
+        "Mendapat (kecelakaan)"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "あいます berarti mendapat (kecelakaan)."
+      "meaning": "Mendapat (kecelakaan)",
+      "explanation": "あいます（に） = Mendapat (kecelakaan)"
     },
     {
       "id": 3,
-      "question": "「Percaya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[しんじます]」（信じます） ?",
       "options": [
-        "緊急（きんきゅう）",
-        "信じます（しんじます）",
-        "家具（かぐ）",
-        "以上です（いじょうです）"
+        "Jam beker",
+        "Percaya",
+        "Meskipun demikian",
+        "Mengungsi"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "信じます（しんじます） berarti percaya."
+      "meaning": "Percaya",
+      "explanation": "しんじます（信じます） = Percaya"
     },
     {
       "id": 4,
-      "question": "「Mempersiapkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[よういします]」（用意します） ?",
       "options": [
-        "袋（ふくろ）",
-        "信じます（しんじます）",
-        "コース",
-        "用意します（よういします）"
+        "Tidur",
+        "Berebut",
+        "Mempersiapkan",
+        "Kwitansi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "用意します（よういします） berarti mempersiapkan."
+      "answer": 2,
+      "meaning": "Mempersiapkan",
+      "explanation": "よういします（用意します） = Mempersiapkan"
     },
     {
       "id": 5,
-      "question": "「Membatalkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[キャンセルします]」 ?",
       "options": [
-        "キャンセルします",
-        "鳴ります（なります）",
-        "すばやくひのしまつ",
-        "間違い電話（まちがいでんわ）"
+        "Akan senang sekali",
+        "Camping, berkemah",
+        "Membatalkan",
+        "Tanah longsor"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "キャンセルします berarti membatalkan."
+      "answer": 2,
+      "meaning": "Membatalkan",
+      "explanation": "キャンセルします = Membatalkan"
     },
     {
       "id": 6,
-      "question": "「Berhasil dengan baik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[うまくいきます]」 ?",
       "options": [
-        "うまくいきます",
-        "地域（ちいき）",
-        "あいます",
-        "用意します（よういします）"
+        "Berhasil dengan baik",
+        "Menyetel",
+        "Mempersiapkan",
+        "Tugas, petugas"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "うまくいきます berarti berhasil dengan baik."
+      "meaning": "Berhasil dengan baik",
+      "explanation": "うまくいきます = Berhasil dengan baik"
     },
     {
       "id": 7,
-      "question": "「Garansi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ほしょうしょ]」（保証書） ?",
       "options": [
-        "中止（ちゅうし）",
-        "貯える（たくわえる）",
-        "連絡先（れんらくさき）",
-        "保証書（ほしょうしょ）"
+        "Meminta maaf",
+        "Jam beker",
+        "Angka,skor",
+        "Garansi"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "保証書（ほしょうしょ） berarti garansi."
+      "meaning": "Garansi",
+      "explanation": "ほしょうしょ（保証書） = Garansi"
     },
     {
       "id": 8,
-      "question": "「Kwitansi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[りょうしゅうしょ]」（領収書） ?",
       "options": [
-        "信じます（しんじます）",
-        "領収書（りょうしゅうしょ）",
-        "決めます（きめます）",
-        "袋（ふくろ）"
+        "Garansi",
+        "Kwitansi",
+        "Berhasil dengan baik",
+        "Gempanya berhenti"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "領収書（りょうしゅうしょ） berarti kwitansi."
+      "meaning": "Kwitansi",
+      "explanation": "りょうしゅうしょ（領収書） = Kwitansi"
     },
     {
       "id": 9,
-      "question": "「Hadiah, memberikan hadiah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[おくりもの（を）します]」（贈り物） ?",
       "options": [
-        "領収書（りょうしゅうしょ）",
-        "贈り物（おくりもの します）",
-        "山崩れ（やまくずれ）",
-        "用意します（よういします）"
+        "Hadiah , memberikan hadiah",
+        "Gunung longsor",
+        "Kwitansi",
+        "Jam beker"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "贈り物（おくりもの します） berarti hadiah, memberikan hadiah."
+      "answer": 0,
+      "meaning": "Hadiah , memberikan hadiah",
+      "explanation": "おくりもの（を）します（贈り物） = Hadiah , memberikan hadiah"
     },
     {
       "id": 10,
-      "question": "「Salah sambung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[まちがいでんわ]」（間違い電話） ?",
       "options": [
-        "領収書（りょうしゅうしょ）",
-        "地域（ちいき）",
-        "間違い電話（まちがいでんわ）",
-        "～位（～い）"
+        "Kwitansi",
+        "Secara teratur",
+        "Keperluan darurat",
+        "Salah sambung"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "間違い電話（まちがいでんわ） berarti salah sambung."
+      "answer": 3,
+      "meaning": "Salah sambung",
+      "explanation": "まちがいでんわ（間違い電話） = Salah sambung"
     },
     {
       "id": 11,
-      "question": "「Camping, berkemah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[キャンプ]」 ?",
       "options": [
-        "回答（かいとう）",
-        "友人（ゆうじん）",
-        "緊急（きんきゅう）",
-        "キャンプ"
+        "Camping, berkemah",
+        "Menyetel",
+        "Tugas, petugas",
+        "Tidur"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "キャンプ berarti camping, berkemah."
+      "answer": 0,
+      "meaning": "Camping, berkemah",
+      "explanation": "キャンプ = Camping, berkemah"
     },
     {
       "id": 12,
-      "question": "「Tugas, petugas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[かかり]」（係） ?",
       "options": [
-        "キャンセルします",
-        "非常用（ひじょうよう）",
-        "すばやくひのしまつ",
-        "係（かかり）"
+        "Tugas, petugas",
+        "Perabotan",
+        "Kenalan",
+        "Menentukan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "係（かかり） berarti tugas, petugas."
+      "answer": 0,
+      "meaning": "Tugas, petugas",
+      "explanation": "かかり（係） = Tugas, petugas"
     },
     {
       "id": 13,
-      "question": "「Membatalkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ちゅうし]」（中止） ?",
       "options": [
-        "慌てて（あわてて）",
-        "保証書（ほしょうしょ）",
-        "セットします",
-        "中止（ちゅうし）"
+        "Persiapan",
+        "Membatalkan",
+        "Camping, berkemah",
+        "Berlindung"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "中止（ちゅうし） berarti membatalkan."
+      "answer": 1,
+      "meaning": "Membatalkan",
+      "explanation": "ちゅうし（中止） = Membatalkan"
     },
     {
       "id": 14,
-      "question": "「Angka,skor」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[てん]」（点） ?",
       "options": [
-        "目が覚めます（めがさめます）",
-        "悩み（なやみ）",
-        "備える（そなえる）",
-        "点（てん）"
+        "Kesusahan, kesulitan",
+        "Meskipun demikian",
+        "Teman",
+        "Angka,skor"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "点（てん） berarti angka,skor."
+      "meaning": "Angka,skor",
+      "explanation": "てん（点） = Angka,skor"
     },
     {
       "id": 15,
-      "question": "「Pengungkit, tuas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[レバー]」 ?",
       "options": [
-        "～札（～さつ）",
-        "レバー",
-        "袋（ふくろ）",
-        "家具（かぐ）"
+        "Tas",
+        "Mendapat (kecelakaan)",
+        "Pengungkit, tuas",
+        "Kenalan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "レバー berarti pengungkit, tuas."
+      "answer": 2,
+      "meaning": "Pengungkit, tuas",
+      "explanation": "レバー = Pengungkit, tuas"
     },
     {
       "id": 16,
-      "question": "「Lembaran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[～さつ]」（～札） ?",
       "options": [
-        "スタート",
-        "係員（かかりいん）",
-        "地域（ちいき）",
-        "～札（～さつ）"
+        "Start",
+        "Meskipun demikian",
+        "Lembaran",
+        "Menentukan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "～札（～さつ） berarti lembaran."
+      "answer": 2,
+      "meaning": "Lembaran",
+      "explanation": "～さつ（～札） = Lembaran"
     },
     {
       "id": 17,
-      "question": "「Secara teratur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ちゃんと]」 ?",
       "options": [
-        "キャンプ",
-        "地域（ちいき）",
-        "ちゃんと",
-        "決めます（きめます）"
+        "Mengungsi",
+        "Memastikan",
+        "Secara teratur",
+        "Ke— (urutan)"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "ちゃんと berarti secara teratur."
+      "meaning": "Secara teratur",
+      "explanation": "ちゃんと = Secara teratur"
     },
     {
       "id": 18,
-      "question": "「Akan senang sekali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[たのしみにしています]」 ?",
       "options": [
-        "確認します（かくにんします）",
-        "地域（ちいき）",
-        "間違い電話（まちがいでんわ）",
-        "たのしみにしています"
+        "Menyediakan/menyiapkan",
+        "Start",
+        "Tempat,lokasi",
+        "Akan senang sekali"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "たのしみにしています berarti akan senang sekali."
+      "meaning": "Akan senang sekali",
+      "explanation": "たのしみにしています = Akan senang sekali"
     },
     {
       "id": 19,
-      "question": "「Sekian, selesai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[いじょうです]」（以上です） ?",
       "options": [
-        "以上です（いじょうです）",
-        "慌てて（あわてて）",
-        "連絡先（れんらくさき）",
-        "点検する（てんけんする）"
+        "Berebut",
+        "Perabotan",
+        "Sekian, selesai",
+        "Persiapan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "以上です（いじょうです） berarti sekian, selesai."
+      "answer": 2,
+      "meaning": "Sekian, selesai",
+      "explanation": "いじょうです（以上です） = Sekian, selesai"
     },
     {
       "id": 20,
-      "question": "「Petugas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[かかりいん]」（係員） ?",
       "options": [
-        "係員（かかりいん）",
-        "たのしみにしています",
-        "間違い電話（まちがいでんわ）",
-        "回答（かいとう）"
+        "Teman",
+        "Pintu",
+        "Petugas",
+        "Tidur"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "係員（かかりいん） berarti petugas."
+      "answer": 2,
+      "meaning": "Petugas",
+      "explanation": "かかりいん（係員） = Petugas"
     },
     {
       "id": 21,
-      "question": "「Lintasan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[コース]」 ?",
       "options": [
-        "備える（そなえる）",
-        "ちゃんと",
-        "家具（かぐ）",
-        "コース"
+        "Angka,skor",
+        "Tidur",
+        "Lintasan",
+        "Berbunyi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "コース berarti lintasan."
+      "answer": 2,
+      "meaning": "Lintasan",
+      "explanation": "コース = Lintasan"
     },
     {
       "id": 22,
-      "question": "「Start」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[スタート]」 ?",
       "options": [
-        "非常用（ひじょうよう）",
-        "スタート",
-        "キャンセルします",
-        "レバー"
+        "Menyediakan/menyiapkan",
+        "Jawaban",
+        "Start",
+        "Perabotan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "スタート berarti start."
+      "answer": 2,
+      "meaning": "Start",
+      "explanation": "スタート = Start"
     },
     {
       "id": 23,
-      "question": "「Ke— (urutan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[～い]」（～位） ?",
       "options": [
-        "崖崩れ（がけくずれ）",
-        "～位（～い）",
-        "袋（ふくろ）",
-        "慌てて（あわてて）"
+        "Menyediakan/menyiapkan",
+        "Terbangun",
+        "Ke— (urutan)",
+        "Tidur"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～位（～い） berarti ke— (urutan)."
+      "answer": 2,
+      "meaning": "Ke— (urutan)",
+      "explanation": "～い（～位） = Ke— (urutan)"
     },
     {
       "id": 24,
-      "question": "「Menjadi juara」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ゆうしょうします]」（優勝します） ?",
       "options": [
-        "うまくいきます",
-        "優勝します（ゆうしょうします）",
-        "ちゃんと",
-        "保証書（ほしょうしょ）"
+        "Salah sambung",
+        "Menjadi juara",
+        "Berbunyi",
+        "Kenalan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "優勝します（ゆうしょうします） berarti menjadi juara."
+      "meaning": "Menjadi juara",
+      "explanation": "ゆうしょうします（優勝します） = Menjadi juara"
     },
     {
       "id": 25,
-      "question": "「Kesusahan, kesulitan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[なやみ]」（悩み） ?",
       "options": [
-        "たのしみにしています",
-        "袋（ふくろ）",
-        "間違い電話（まちがいでんわ）",
-        "悩み（なやみ）"
+        "Pintu",
+        "Kesusahan, kesulitan",
+        "Mendapat (kecelakaan)",
+        "Tempat,lokasi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "悩み（なやみ） berarti kesusahan, kesulitan."
+      "answer": 1,
+      "meaning": "Kesusahan, kesulitan",
+      "explanation": "なやみ（悩み） = Kesusahan, kesulitan"
     },
     {
       "id": 26,
-      "question": "「Jam beker」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[めざましとけい]」（目覚まし時計） ?",
       "options": [
-        "目覚まし時計（めざましとけい）",
-        "悩み（なやみ）",
-        "以上です（いじょうです）",
-        "点検する（てんけんする）"
+        "Memastikan",
+        "Tempat mengungsi",
+        "Jam beker",
+        "Garansi"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "目覚まし時計（めざましとけい） berarti jam beker."
+      "answer": 2,
+      "meaning": "Jam beker",
+      "explanation": "めざましとけい（目覚まし時計） = Jam beker"
     },
     {
       "id": 27,
-      "question": "「Tidur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ねむります]」（眠ります） ?",
       "options": [
-        "間違い電話（まちがいでんわ）",
-        "非常用（ひじょうよう）",
-        "コース",
-        "眠ります（ねむります）"
+        "Kenalan",
+        "Kesusahan, kesulitan",
+        "Membatalkan",
+        "Tidur"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "眠ります（ねむります） berarti tidur."
+      "meaning": "Tidur",
+      "explanation": "ねむります（眠ります） = Tidur"
     },
     {
       "id": 28,
-      "question": "「Terbangun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[めがさめます]」（目が覚めます） ?",
       "options": [
-        "崖崩れ（がけくずれ）",
-        "信じます（しんじます）",
-        "係員（かかりいん）",
-        "目が覚めます（めがさめます）"
+        "Keadaan darurat",
+        "Membatalkan",
+        "Angka,skor",
+        "Terbangun"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "目が覚めます（めがさめます） berarti terbangun."
+      "meaning": "Terbangun",
+      "explanation": "めがさめます（目が覚めます） = Terbangun"
     },
     {
       "id": 29,
-      "question": "「Jawaban」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[かいとう]」（回答） ?",
       "options": [
-        "地域（ちいき）",
-        "備え（そなえ）",
-        "～位（～い）",
-        "回答（かいとう）"
+        "Lembaran",
+        "Jawaban",
+        "Memeriksa , mengecek",
+        "Berbunyi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "回答（かいとう） berarti jawaban."
+      "answer": 1,
+      "meaning": "Jawaban",
+      "explanation": "かいとう（回答） = Jawaban"
     },
     {
       "id": 30,
-      "question": "「Berbunyi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[なります]」（鳴ります） ?",
       "options": [
-        "コース",
-        "備える（そなえる）",
-        "あいます",
-        "鳴ります（なります）"
+        "Alamat yang bisa dihubungi",
+        "Berbunyi",
+        "Meskipun demikian",
+        "Mempersiapkan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "鳴ります（なります） berarti berbunyi."
+      "answer": 1,
+      "meaning": "Berbunyi",
+      "explanation": "なります（鳴ります） = Berbunyi"
     },
     {
       "id": 31,
-      "question": "「Menyetel」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[セットします]」 ?",
       "options": [
-        "鳴ります（なります）",
-        "備え（そなえ）",
-        "セットします",
-        "崖崩れ（がけくずれ）"
+        "Persiapan",
+        "Start",
+        "Alat pemadam kebakaran",
+        "Menyetel"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "セットします berarti menyetel."
+      "answer": 3,
+      "meaning": "Menyetel",
+      "explanation": "セットします = Menyetel"
     },
     {
       "id": 32,
-      "question": "「Meskipun demikian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[それでも]」 ?",
       "options": [
-        "それでも",
-        "備える（そなえる）",
-        "袋（ふくろ）",
-        "非情の場合（ひじょうのばあい）"
+        "Camping, berkemah",
+        "Meskipun demikian",
+        "Percaya",
+        "Petugas"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "それでも berarti meskipun demikian."
+      "answer": 1,
+      "meaning": "Meskipun demikian",
+      "explanation": "それでも = Meskipun demikian"
     },
     {
       "id": 33,
-      "question": "「Keadaan gempa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ひじょうのばあい]」（非常の場合） ?",
       "options": [
-        "レバー",
-        "連絡先（れんらくさき）",
-        "非情の場合（ひじょうのばあい）",
-        "点（てん）"
+        "Alamat yang bisa dihubungi",
+        "Gunung longsor",
+        "Keadaan darurat (gempa)",
+        "Keadaan darurat"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "非情の場合（ひじょうのばあい） berarti keadaan gempa."
+      "meaning": "Keadaan darurat (gempa)",
+      "explanation": "ひじょうのばあい（非常の場合） = Keadaan darurat (gempa)"
     },
     {
       "id": 34,
-      "question": "「Persiapan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[そなえ]」（備え） ?",
       "options": [
-        "慌てて（あわてて）",
-        "備え（そなえ）",
-        "それでも",
-        "消火器（しょうかき）"
+        "Tanah longsor",
+        "Persiapan",
+        "Start",
+        "Garansi"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "備え（そなえ） berarti persiapan."
+      "meaning": "Persiapan",
+      "explanation": "そなえ（備え） = Persiapan"
     },
     {
       "id": 35,
-      "question": "「Menyediakan/menyiapkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[そなえる]」（備える） ?",
       "options": [
-        "以上です（いじょうです）",
-        "知人（ちじん）",
-        "キャンセルします",
-        "備える（そなえる）"
+        "Menyediakan/menyiapkan",
+        "Menentukan",
+        "Kesusahan, kesulitan",
+        "Berbunyi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "備える（そなえる） berarti menyediakan/menyiapkan."
+      "answer": 0,
+      "meaning": "Menyediakan/menyiapkan",
+      "explanation": "そなえる（備える） = Menyediakan/menyiapkan"
     },
     {
       "id": 36,
-      "question": "「Perabotan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[かぐ]」（家具） ?",
       "options": [
-        "家具（かぐ）",
-        "点検する（てんけんする）",
-        "非常用（ひじょうよう）",
-        "～位（～い）"
+        "Menjadi juara",
+        "Salah sambung",
+        "Perabotan",
+        "Tas"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "家具（かぐ） berarti perabotan."
+      "answer": 2,
+      "meaning": "Perabotan",
+      "explanation": "かぐ（家具） = Perabotan"
     },
     {
       "id": 37,
-      "question": "「Alat pemadam kebakaran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[しょうかき]」（消火器） ?",
       "options": [
-        "すばやくひのしまつ",
-        "それでも",
-        "あいます",
-        "消火器（しょうかき）"
+        "Menyetel",
+        "Tas",
+        "Alat pemadam kebakaran",
+        "Berhasil dengan baik"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "消火器（しょうかき） berarti alat pemadam kebakaran."
+      "answer": 2,
+      "meaning": "Alat pemadam kebakaran",
+      "explanation": "しょうかき（消火器） = Alat pemadam kebakaran"
     },
     {
       "id": 38,
-      "question": "「Menyiapkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[たくわえる]」（貯える） ?",
       "options": [
-        "回答（かいとう）",
-        "貯える（たくわえる）",
-        "地震が収まる（じしんがおさまる）",
-        "間違い電話（まちがいでんわ）"
+        "Tugas, petugas",
+        "Jam beker",
+        "Menyiapkan",
+        "Kesusahan, kesulitan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "貯える（たくわえる） berarti menyiapkan."
+      "answer": 2,
+      "meaning": "Menyiapkan",
+      "explanation": "たくわえる（貯える） = Menyiapkan"
     },
     {
       "id": 39,
-      "question": "「Keperluan darurat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ひじょうよう]」（非常用） ?",
       "options": [
-        "キャンセルします",
-        "目が覚めます（めがさめます）",
-        "非常用（ひじょうよう）",
-        "領収書（りょうしゅうしょ）"
+        "Keperluan darurat",
+        "Menyediakan/menyiapkan",
+        "Berhasil dengan baik",
+        "Mempersiapkan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "非常用（ひじょうよう） berarti keperluan darurat."
+      "answer": 0,
+      "meaning": "Keperluan darurat",
+      "explanation": "ひじょうよう（非常用） = Keperluan darurat"
     },
     {
       "id": 40,
-      "question": "「Tas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ふくろ]」（袋） ?",
       "options": [
-        "係員（かかりいん）",
-        "レバー",
-        "袋（ふくろ）",
-        "消火器（しょうかき）"
+        "Tas",
+        "Menentukan",
+        "Perabotan",
+        "Berhasil dengan baik"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "袋（ふくろ） berarti tas."
+      "answer": 0,
+      "meaning": "Tas",
+      "explanation": "ふくろ（袋） = Tas"
     },
     {
       "id": 41,
-      "question": "「Tempat,lokasi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ちいき]」（地域） ?",
       "options": [
-        "謝ります（あやまります）",
-        "地域（ちいき）",
-        "係（かかり）",
-        "備える（そなえる）"
+        "Percaya",
+        "Tempat,lokasi",
+        "Berbunyi",
+        "Tanah longsor"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "地域（ちいき） berarti tempat,lokasi."
+      "meaning": "Tempat,lokasi",
+      "explanation": "ちいき（地域） = Tempat,lokasi"
     },
     {
       "id": 42,
-      "question": "「Tempat mengungsi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ひなんばしょ]」（避難場所） ?",
       "options": [
-        "もぐる",
-        "～札（～さつ）",
-        "たのしみにしています",
-        "避難場所（ひなんばしょ）"
+        "Akan senang sekali",
+        "Mempersiapkan",
+        "Tempat mengungsi",
+        "Berlindung"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "避難場所（ひなんばしょ） berarti tempat mengungsi."
+      "answer": 2,
+      "meaning": "Tempat mengungsi",
+      "explanation": "ひなんばしょ（避難場所） = Tempat mengungsi"
     },
     {
       "id": 43,
-      "question": "「Mengungsi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ひなんする]」（避難する） ?",
       "options": [
-        "コース",
-        "悩み（なやみ）",
-        "避難する（ひなんする）",
-        "目覚まし時計（めざましとけい）"
+        "Mengungsi",
+        "Teman",
+        "Tidur",
+        "Keperluan darurat"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "避難する（ひなんする） berarti mengungsi."
+      "answer": 0,
+      "meaning": "Mengungsi",
+      "explanation": "ひなんする（避難する） = Mengungsi"
     },
     {
       "id": 44,
-      "question": "「Memastikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[かくにんします]」（確認します） ?",
       "options": [
-        "消火器（しょうかき）",
-        "確認します（かくにんします）",
-        "知人（ちじん）",
-        "謝ります（あやまります）"
+        "Memastikan",
+        "Hadiah , memberikan hadiah",
+        "Meminta maaf",
+        "Menyiapkan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "確認します（かくにんします） berarti memastikan."
+      "answer": 0,
+      "meaning": "Memastikan",
+      "explanation": "かくにんします（確認します） = Memastikan"
     },
     {
       "id": 45,
-      "question": "「Kenalan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ちじん]」（知人） ?",
       "options": [
-        "優勝します（ゆうしょうします）",
-        "知人（ちじん）",
-        "家具（かぐ）",
-        "うまくいきます"
+        "Kenalan",
+        "Memastikan",
+        "Angka,skor",
+        "Meminta maaf"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "知人（ちじん） berarti kenalan."
+      "answer": 0,
+      "meaning": "Kenalan",
+      "explanation": "ちじん（知人） = Kenalan"
     },
     {
       "id": 46,
-      "question": "「Teman」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[ゆうじん]」（友人） ?",
       "options": [
-        "備える（そなえる）",
-        "友人（ゆうじん）",
-        "眠ります（ねむります）",
-        "係員（かかりいん）"
+        "Alat pemadam kebakaran",
+        "Percaya",
+        "Mendapat (kecelakaan)",
+        "Teman"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "友人（ゆうじん） berarti teman."
+      "answer": 3,
+      "meaning": "Teman",
+      "explanation": "ゆうじん（友人） = Teman"
     },
     {
       "id": 47,
-      "question": "「alamat yang bisa dihubungi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[れんらくさき]」（連絡先） ?",
       "options": [
-        "眠ります（ねむります）",
-        "すばやくひのしまつ",
-        "連絡先（れんらくさき）",
-        "回答（かいとう）"
+        "Mempersiapkan",
+        "Tempat mengungsi",
+        "Alamat yang bisa dihubungi",
+        "Berbunyi"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "連絡先（れんらくさき） berarti alamat yang bisa dihubungi."
+      "meaning": "Alamat yang bisa dihubungi",
+      "explanation": "れんらくさき（連絡先） = Alamat yang bisa dihubungi"
     },
     {
       "id": 48,
-      "question": "「Menentukan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[きめます]」（決めます） ?",
       "options": [
-        "キャンセルします",
-        "贈り物（おくりもの します）",
-        "決めます（きめます）",
-        "保証書（ほしょうしょ）"
+        "Menentukan",
+        "Gunung longsor",
+        "Garansi",
+        "Memastikan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "決めます（きめます） berarti menentukan."
+      "answer": 0,
+      "meaning": "Menentukan",
+      "explanation": "きめます（決めます） = Menentukan"
     },
     {
       "id": 49,
-      "question": "「Cepat-cepat matikan api」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[すばやくひのしまつ]」 ?",
       "options": [
-        "うまくいきます",
-        "備え（そなえ）",
-        "友人（ゆうじん）",
-        "すばやくひのしまつ"
+        "Kesusahan, kesulitan",
+        "Cepat-cepat matikan api",
+        "Meminta maaf",
+        "Tempat mengungsi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "すばやくひのしまつ berarti cepat-cepat matikan api."
+      "answer": 1,
+      "meaning": "Cepat-cepat matikan api",
+      "explanation": "すばやくひのしまつ = Cepat-cepat matikan api"
     },
     {
       "id": 50,
-      "question": "「Pintu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[と]」（戸） ?",
       "options": [
-        "贈り物（おくりもの します）",
-        "戸（と）",
-        "優勝します（ゆうしょうします）",
-        "中止（ちゅうし）"
+        "Pintu",
+        "Kesusahan, kesulitan",
+        "Tanah longsor",
+        "Tas"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "戸（と） berarti pintu."
+      "answer": 0,
+      "meaning": "Pintu",
+      "explanation": "と（戸） = Pintu"
     },
     {
       "id": 51,
-      "question": "「Berebut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[あわてて]」（慌てて） ?",
       "options": [
-        "慌てて（あわてて）",
-        "ちゃんと",
-        "係（かかり）",
-        "領収書（りょうしゅうしょ）"
+        "Menyetel",
+        "Garansi",
+        "Berebut",
+        "Pintu"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "慌てて（あわてて） berarti berebut."
+      "answer": 2,
+      "meaning": "Berebut",
+      "explanation": "あわてて（慌てて） = Berebut"
     },
     {
       "id": 52,
-      "question": "「Berlindung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[もぐる]」 ?",
       "options": [
-        "コース",
-        "もぐる",
-        "鳴ります（なります）",
-        "悩み（なやみ）"
+        "Berlindung",
+        "Tempat,lokasi",
+        "Tidur",
+        "Cepat-cepat matikan api"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "もぐる berarti berlindung."
+      "answer": 0,
+      "meaning": "Berlindung",
+      "explanation": "もぐる = Berlindung"
     },
     {
       "id": 53,
-      "question": "「Gempanya berhenti」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[じしんがおさまる]」（地震が収まる） ?",
       "options": [
-        "地震が収まる（じしんがおさまる）",
-        "あいます",
-        "確認します（かくにんします）",
-        "回答（かいとう）"
+        "Gempanya berhenti",
+        "Lintasan",
+        "Kesusahan, kesulitan",
+        "Jawaban"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "地震が収まる（じしんがおさまる） berarti gempanya berhenti."
+      "meaning": "Gempanya berhenti",
+      "explanation": "じしんがおさまる（地震が収まる） = Gempanya berhenti"
     },
     {
       "id": 54,
-      "question": "「Tanah longsor」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[がけくずれ]」（崖崩れ） ?",
       "options": [
-        "回答（かいとう）",
-        "崖崩れ（がけくずれ）",
-        "戸（と）",
-        "点検する（てんけんする）"
+        "Percaya",
+        "Menyiapkan",
+        "Petugas",
+        "Tanah longsor"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "崖崩れ（がけくずれ） berarti tanah longsor."
+      "answer": 3,
+      "meaning": "Tanah longsor",
+      "explanation": "がけくずれ（崖崩れ） = Tanah longsor"
     },
     {
       "id": 55,
-      "question": "「Gunung longsor」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[やまくずれ]」（山崩れ） ?",
       "options": [
-        "慌てて（あわてて）",
-        "点（てん）",
-        "崖崩れ（がけくずれ）",
-        "山崩れ（やまくずれ）"
+        "Mempersiapkan",
+        "Lintasan",
+        "Membatalkan",
+        "Gunung longsor"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "山崩れ（やまくずれ） berarti gunung longsor."
+      "meaning": "Gunung longsor",
+      "explanation": "やまくずれ（山崩れ） = Gunung longsor"
     },
     {
       "id": 56,
-      "question": "「Memeriksa, mengecek」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[てんけんする]」（点検する） ?",
       "options": [
-        "もぐる",
-        "鳴ります（なります）",
-        "点検する（てんけんする）",
-        "慌てて（あわてて）"
+        "Alamat yang bisa dihubungi",
+        "Keadaan darurat (gempa)",
+        "Pengungkit, tuas",
+        "Memeriksa , mengecek"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "点検する（てんけんする） berarti memeriksa, mengecek."
+      "answer": 3,
+      "meaning": "Memeriksa , mengecek",
+      "explanation": "てんけんする（点検する） = Memeriksa , mengecek"
     },
     {
       "id": 57,
-      "question": "「Keadaan darurat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 45",
+      "question": "Apa arti 「[きんきゅう]」（緊急） ?",
       "options": [
-        "緊急（きんきゅう）",
-        "家具（かぐ）",
-        "～札（～さつ）",
-        "ちゃんと"
+        "Jawaban",
+        "Hadiah , memberikan hadiah",
+        "Keadaan darurat",
+        "Memastikan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "緊急（きんきゅう） berarti keadaan darurat."
+      "answer": 2,
+      "meaning": "Keadaan darurat",
+      "explanation": "きんきゅう（緊急） = Keadaan darurat"
     }
   ]
 }

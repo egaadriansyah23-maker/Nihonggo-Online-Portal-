@@ -1,1024 +1,1102 @@
 {
-  "title": "Bab 31 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 31 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 31",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 31 (PDF)",
+  "source": "みんなのにほんごのことば だい31か",
   "totalQuestions": 78,
   "questions": [
     {
       "id": 1,
-      "question": "「Mulai, dimulai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[はじまります（が）]」（始まります） ?",
       "options": [
-        "始まります（はじまります）",
-        "コンピューターこうがく",
-        "展覧会（てんらんかい）",
-        "数学（すうがく）"
+        "Mulai, dimulai",
+        "Elektronika",
+        "Keindahan, keunggulan",
+        "Geografi"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "始まります（はじまります） berarti mulai, dimulai."
+      "meaning": "Mulai, dimulai",
+      "explanation": "はじまります（が）（始まります） = Mulai, dimulai"
     },
     {
       "id": 2,
-      "question": "「Meneruskan, melanjutkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[つづけます]」（続けます） ?",
       "options": [
-        "続けます（つづけます）",
-        "卒業します（そつぎょうします）",
-        "自然（しぜん）",
-        "入学します（にゅうがくします）"
+        "Meneruskan, melanjutkan",
+        "Genetika",
+        "Mulai, dimulai",
+        "Sastra"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "続けます（つづけます） berarti meneruskan, melanjutkan."
+      "meaning": "Meneruskan, melanjutkan",
+      "explanation": "つづけます（続けます） = Meneruskan, melanjutkan"
     },
     {
       "id": 3,
-      "question": "「Menemukan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[みつけます]」（見つけます） ?",
       "options": [
-        "機械工学（きかいこうがく）",
-        "インターネット",
-        "見つけます（みつけます）",
-        "国際関係学（こくさいかんけいがく）"
+        "Manajemen bisnis",
+        "Alam",
+        "Teknik mesin",
+        "Menemukan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "見つけます（みつけます） berarti menemukan."
+      "answer": 3,
+      "meaning": "Menemukan",
+      "explanation": "みつけます（見つけます） = Menemukan"
     },
     {
       "id": 4,
-      "question": "「Menempuh, mengikuti (ujian)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[うけます（を）]」（受けます） ?",
       "options": [
-        "機械工学（きかいこうがく）",
-        "医学（いがく）",
-        "受けます（うけます）",
-        "入学します（にゅうがくします）"
+        "Kantor pusat",
+        "Hari-hari libur yang berurutan",
+        "Pendidikan jasmani",
+        "Menempuh , mengikuti (ujian)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "受けます（うけます） berarti menempuh, mengikuti (ujian)."
+      "answer": 3,
+      "meaning": "Menempuh , mengikuti (ujian)",
+      "explanation": "うけます（を）（受けます） = Menempuh , mengikuti (ujian)"
     },
     {
       "id": 5,
-      "question": "「Masuk (universitas)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[にゅうがくします（に）]」（入学します） ?",
       "options": [
-        "入学します（にゅうがくします）",
-        "展覧会（てんらんかい）",
-        "作文（さくぶん）",
-        "教会（きょうかい）"
+        "Masuk (universitas)",
+        "Sastra",
+        "Pendidikan jasmani",
+        "Kantor pusat"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "入学します（にゅうがくします） berarti masuk (universitas)."
+      "meaning": "Masuk (universitas)",
+      "explanation": "にゅうがくします（に）（入学します） = Masuk (universitas)"
     },
     {
       "id": 6,
-      "question": "「Lulus (universitas)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[そつぎょうします（を）]」（卒業します） ?",
       "options": [
-        "体育学（たいいくがく）",
-        "社会学（しゃかいがく）",
-        "卒業します（そつぎょうします）",
-        "休憩します（きゅうけいします）"
+        "Biokimia",
+        "Pendidikan jasmani",
+        "Filsafat",
+        "Lulus (universitas)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "卒業します（そつぎょうします） berarti lulus (universitas)."
+      "answer": 3,
+      "meaning": "Lulus (universitas)",
+      "explanation": "そつぎょうします（を）（卒業します） = Lulus (universitas)"
     },
     {
       "id": 7,
-      "question": "「Menghadiri」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[しゅっせきします（に）]」（出席します） ?",
       "options": [
-        "出席します（しゅっせきします）",
-        "作文（さくぶん）",
-        "連休（れんきゅう）",
-        "お客（おきゃく）"
+        "Teknik",
+        "Menyadari",
+        "Menghadiri",
+        "Alam"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "出席します（しゅっせきします） berarti menghadiri."
+      "answer": 2,
+      "meaning": "Menghadiri",
+      "explanation": "しゅっせきします（に）（出席します） = Menghadiri"
     },
     {
       "id": 8,
-      "question": "「Beristirahat, istirahat sebentar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[きゅうけいします]」（休憩します） ?",
       "options": [
-        "集まります（あつまります）",
-        "休憩します（きゅうけいします）",
-        "文学（ぶんがく）",
-        "映画館（えいがかん）"
+        "Ilmu politik",
+        "Teknik mesin",
+        "Beristirahat, istirahat sebentar",
+        "Astronomi"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "休憩します（きゅうけいします） berarti beristirahat, istirahat sebentar."
+      "answer": 2,
+      "meaning": "Beristirahat, istirahat sebentar",
+      "explanation": "きゅうけいします（休憩します） = Beristirahat, istirahat sebentar"
     },
     {
       "id": 9,
-      "question": "「Hari-hari libur yang berurutan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[れんきゅう]」（連休） ?",
       "options": [
-        "機械工学（きかいこうがく）",
-        "作文（さくぶん）",
-        "土木工学（どぼくこうがく）",
-        "連休（れんきゅう）"
+        "Anak-anak",
+        "Hari-hari libur yang berurutan",
+        "Karangan",
+        "Menutup, memejamkan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "連休（れんきゅう） berarti hari-hari libur yang berurutan."
+      "answer": 1,
+      "meaning": "Hari-hari libur yang berurutan",
+      "explanation": "れんきゅう（連休） = Hari-hari libur yang berurutan"
     },
     {
       "id": 10,
-      "question": "「Karangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[さくぶん]」（作文） ?",
       "options": [
-        "子供たち（こどもたち）",
-        "都会（とかい）",
-        "作文（さくぶん）",
-        "美しい（うつくしい）"
+        "Alam",
+        "Karangan",
+        "Upacara perkawinan",
+        "Hubungan internasional"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "作文（さくぶん） berarti karangan."
+      "answer": 1,
+      "meaning": "Karangan",
+      "explanation": "さくぶん（作文） = Karangan"
     },
     {
       "id": 11,
-      "question": "「Pameran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[てんらんかい]」（展覧会） ?",
       "options": [
-        "物理学（ぶつりがく）",
-        "化学（かがく）",
-        "展覧会（てんらんかい）",
-        "地理学（ちりがく）"
+        "Kantor pusat",
+        "Teknik",
+        "Pameran",
+        "Anak-anak"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "展覧会（てんらんかい） berarti pameran."
+      "meaning": "Pameran",
+      "explanation": "てんらんかい（展覧会） = Pameran"
     },
     {
       "id": 12,
-      "question": "「Upacara perkawinan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[けっこんしき]」（結婚式） ?",
       "options": [
-        "動物園（どうぶつえん）",
-        "結婚式（けっこんしき）",
-        "～の（～のほう）",
-        "映画館（えいがかん）"
+        "Upacara perkawinan",
+        "Geologi",
+        "Biologi",
+        "Tamu, langganan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "結婚式（けっこんしき） berarti upacara perkawinan."
+      "answer": 0,
+      "meaning": "Upacara perkawinan",
+      "explanation": "けっこんしき（結婚式） = Upacara perkawinan"
     },
     {
       "id": 13,
-      "question": "「Upacara kematian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[おそうしき]」（お葬式） ?",
       "options": [
-        "コンピューターこうがく",
-        "お葬式（おそうしき）",
-        "物理学（ぶつりがく）",
-        "美しい（うつくしい）"
+        "Tinggal, sisa",
+        "Teknik sipil",
+        "Kimia",
+        "Upacara kematian"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "お葬式（おそうしき） berarti upacara kematian."
+      "answer": 3,
+      "meaning": "Upacara kematian",
+      "explanation": "おそうしき（お葬式） = Upacara kematian"
     },
     {
       "id": 14,
-      "question": "「Upacara」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[しき]」（式） ?",
       "options": [
-        "式（しき）",
-        "電気工学（でんきこうがく）",
-        "気が付きます（きがつきます）",
-        "映画館（えいがかん）"
+        "Ekonomi",
+        "Matematika",
+        "Hukum",
+        "Upacara"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "式（しき） berarti upacara."
+      "answer": 3,
+      "meaning": "Upacara",
+      "explanation": "しき（式） = Upacara"
     },
     {
       "id": 15,
-      "question": "「Kantor pusat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[ほんしゃ]」（本社） ?",
       "options": [
-        "教会（きょうかい）",
-        "建築学（けんちくがく）",
-        "閉じます（とじます）",
-        "本社（ほんしゃ）"
+        "Internet",
+        "Kampung, desa",
+        "Kantor pusat",
+        "Mulai, dimulai"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "本社（ほんしゃ） berarti kantor pusat."
+      "answer": 2,
+      "meaning": "Kantor pusat",
+      "explanation": "ほんしゃ（本社） = Kantor pusat"
     },
     {
       "id": 16,
-      "question": "「Kantor cabang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[してん]」（支店） ?",
       "options": [
-        "コンピューターこうがく",
-        "続けます（つづけます）",
-        "農学（のうがく）",
-        "支店（してん）"
+        "Upacara kematian",
+        "Menemukan",
+        "Kantor cabang",
+        "Biokimia"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "支店（してん） berarti kantor cabang."
+      "answer": 2,
+      "meaning": "Kantor cabang",
+      "explanation": "してん（支店） = Kantor cabang"
     },
     {
       "id": 17,
-      "question": "「Gereja」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[きょうかい]」（教会） ?",
       "options": [
-        "空（そら）",
-        "美術（びじゅつ）",
-        "始まります（はじまります）",
-        "教会（きょうかい）"
+        "Tamu, langganan",
+        "Alam",
+        "Gereja",
+        "Kependidikan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "教会（きょうかい） berarti gereja."
+      "answer": 2,
+      "meaning": "Gereja",
+      "explanation": "きょうかい（教会） = Gereja"
     },
     {
       "id": 18,
-      "question": "「Pasca sarjana」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[だいがくいん]」（大学院） ?",
       "options": [
-        "工学（こうがく）",
-        "電気工学（でんきこうがく）",
-        "大学院（だいがくいん）",
-        "都会（とかい）"
+        "Beristirahat, istirahat sebentar",
+        "Pasca sarjana",
+        "Indah",
+        "Hubungan internasional"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "大学院（だいがくいん） berarti pasca sarjana."
+      "answer": 1,
+      "meaning": "Pasca sarjana",
+      "explanation": "だいがくいん（大学院） = Pasca sarjana"
     },
     {
       "id": 19,
-      "question": "「Kebun binatang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[どうぶつえん]」（動物園） ?",
       "options": [
-        "展覧会（てんらんかい）",
-        "コンピューターこうがく",
-        "動物園（どうぶつえん）",
-        "生化学（せいかがく）"
+        "Kebun binatang",
+        "Berkumpul",
+        "Upacara perkawinan",
+        "Seluruh dunia"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "動物園（どうぶつえん） berarti kebun binatang."
+      "answer": 0,
+      "meaning": "Kebun binatang",
+      "explanation": "どうぶつえん（動物園） = Kebun binatang"
     },
     {
       "id": 20,
-      "question": "「Sumber air panas, pemandian air panas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[おんせん]」（温泉） ?",
       "options": [
-        "温泉（おんせん）",
-        "お客（おきゃく）",
-        "政治学（せいじがく）",
-        "受けます（うけます）"
+        "Sumber air panas, pemandian air panas",
+        "Farmasi",
+        "Manajemen bisnis",
+        "Kependidikan"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "温泉（おんせん） berarti sumber air panas, pemandian air panas."
+      "meaning": "Sumber air panas, pemandian air panas",
+      "explanation": "おんせん（温泉） = Sumber air panas, pemandian air panas"
     },
     {
       "id": 21,
-      "question": "「Tamu, langganan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[おきゃく]」（お客） ?",
       "options": [
-        "天文学（てんもんがく）",
-        "お客（おきゃく）",
-        "自由に（じゆうに）",
-        "医学（いがく）"
+        "Teknik listrik",
+        "Tamu, langganan",
+        "Hubungan internasional",
+        "Pertanian"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "お客（おきゃく） berarti tamu, langganan."
+      "meaning": "Tamu, langganan",
+      "explanation": "おきゃく（お客） = Tamu, langganan"
     },
     {
       "id": 22,
-      "question": "「Seseorang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[だれか]」 ?",
       "options": [
-        "連休（れんきゅう）",
-        "だれか",
-        "都会（とかい）",
-        "展覧会（てんらんかい）"
+        "Linguistik",
+        "Menempuh , mengikuti (ujian)",
+        "Seseorang",
+        "Ilmu politik"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "だれか berarti seseorang."
+      "answer": 2,
+      "meaning": "Seseorang",
+      "explanation": "だれか = Seseorang"
     },
     {
       "id": 23,
-      "question": "「(tempat duduk) bagian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[～のほう]」（～の方） ?",
       "options": [
-        "都会（とかい）",
-        "本社（ほんしゃ）",
-        "～の（～のほう）",
-        "電子工学（でんしこうがく）"
+        "Kampung, desa",
+        "(tempat duduk) bagian",
+        "Mulai, dimulai",
+        "Teknik"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～の（～のほう） berarti (tempat duduk) bagian."
+      "answer": 1,
+      "meaning": "(tempat duduk) bagian",
+      "explanation": "～のほう（～の方） = (tempat duduk) bagian"
     },
     {
       "id": 24,
-      "question": "「Terus menerus, selamanya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[ずっと]」 ?",
       "options": [
-        "ずっと",
-        "経営学（けいえいがく）",
-        "芸術（げいじゅつ）",
-        "経済学（けいざいがく）"
+        "Tamu, langganan",
+        "Terus menerus, selamanya",
+        "Sosiologi",
+        "Karangan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ずっと berarti terus menerus, selamanya."
+      "answer": 1,
+      "meaning": "Terus menerus, selamanya",
+      "explanation": "ずっと = Terus menerus, selamanya"
     },
     {
       "id": 25,
-      "question": "「Tinggal, sisa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[のこります]」（残ります） ?",
       "options": [
-        "言語学（げんごがく）",
-        "残ります（のこります）",
-        "気が付きます（きがつきます）",
-        "環境科学（かんきょうかがく）"
+        "Menempuh , mengikuti (ujian)",
+        "Sebulan",
+        "Terus menerus, selamanya",
+        "Tinggal, sisa"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "残ります（のこります） berarti tinggal, sisa."
+      "answer": 3,
+      "meaning": "Tinggal, sisa",
+      "explanation": "のこります（残ります） = Tinggal, sisa"
     },
     {
       "id": 26,
-      "question": "「Sebulan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[つきに]」（月に） ?",
       "options": [
-        "農学（のうがく）",
-        "月に（つきに）",
-        "美術（びじゅつ）",
-        "卒業します（そつぎょうします）"
+        "Teknik mesin",
+        "Matematika",
+        "Sebulan",
+        "Tamu, langganan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "月に（つきに） berarti sebulan."
+      "answer": 2,
+      "meaning": "Sebulan",
+      "explanation": "つきに（月に） = Sebulan"
     },
     {
       "id": 27,
-      "question": "「Umum, biasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[ふつうの]」（普通の） ?",
       "options": [
-        "普通の（ふつうの）",
-        "出席します（しゅっせきします）",
-        "コンピューターこうがく",
-        "インターネット"
+        "Matematika",
+        "Ekonomi",
+        "Alam",
+        "Umum, biasa"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "普通の（ふつうの） berarti umum, biasa."
+      "answer": 3,
+      "meaning": "Umum, biasa",
+      "explanation": "ふつうの（普通の） = Umum, biasa"
     },
     {
       "id": 28,
-      "question": "「Internet」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[インターネット]」 ?",
       "options": [
-        "生物学（せいぶつがく）",
-        "インターネット",
-        "お客（おきゃく）",
-        "月に（つきに）"
+        "Kedokteran",
+        "Internet",
+        "Gereja",
+        "Tamu, langganan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "インターネット berarti internet."
+      "meaning": "Internet",
+      "explanation": "インターネット = Internet"
     },
     {
       "id": 29,
-      "question": "「Kampung, desa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[むら]」（村） ?",
       "options": [
-        "子供たち（こどもたち）",
-        "電気工学（でんきこうがく）",
-        "村（むら）",
-        "受けます（うけます）"
+        "Mulai, dimulai",
+        "Menemukan",
+        "Kampung, desa",
+        "Manajemen bisnis"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "村（むら） berarti kampung, desa."
+      "meaning": "Kampung, desa",
+      "explanation": "むら（村） = Kampung, desa"
     },
     {
       "id": 30,
-      "question": "「Gedung bioskop」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[えいがかん]」（映画館） ?",
       "options": [
-        "宗教学（しゅうきょうがく）",
-        "映画館（えいがかん）",
-        "専門（せんもん）",
-        "自然（しぜん）"
+        "Elektronika",
+        "Manajemen bisnis",
+        "Gedung bioskop",
+        "Alam"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "映画館（えいがかん） berarti gedung bioskop."
+      "answer": 2,
+      "meaning": "Gedung bioskop",
+      "explanation": "えいがかん（映画館） = Gedung bioskop"
     },
     {
       "id": 31,
-      "question": "「Langit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[そら]」（空） ?",
       "options": [
-        "美しい（うつくしい）",
-        "本社（ほんしゃ）",
-        "空（そら）",
-        "機械工学（きかいこうがく）"
+        "Lulus (universitas)",
+        "Langit",
+        "Pendidikan jasmani",
+        "Genetika"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "空（そら） berarti langit."
+      "answer": 1,
+      "meaning": "Langit",
+      "explanation": "そら（空） = Langit"
     },
     {
       "id": 32,
-      "question": "「Menutup, memejamkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[とじます]」（閉じます） ?",
       "options": [
-        "空（そら）",
-        "すばらしさ",
-        "閉じます（とじます）",
-        "連休（れんきゅう）"
+        "Menutup, memejamkan",
+        "Astronomi",
+        "Langit",
+        "Anak-anak"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "閉じます（とじます） berarti menutup, memejamkan."
+      "answer": 0,
+      "meaning": "Menutup, memejamkan",
+      "explanation": "とじます（閉じます） = Menutup, memejamkan"
     },
     {
       "id": 33,
-      "question": "「Kota」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[とかい]」（都会） ?",
       "options": [
-        "コンピューターこうがく",
-        "都会（とかい）",
-        "始まります（はじまります）",
-        "休憩します（きゅうけいします）"
+        "Berkumpul",
+        "Seluruh dunia",
+        "Linguistik",
+        "Kota"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "都会（とかい） berarti kota."
+      "answer": 3,
+      "meaning": "Kota",
+      "explanation": "とかい（都会） = Kota"
     },
     {
       "id": 34,
-      "question": "「Anak-anak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[こどもたち]」（子供たち） ?",
       "options": [
-        "生化学（せいかがく）",
-        "映画館（えいがかん）",
-        "教育学（きょういくがく）",
-        "子供たち（こどもたち）"
+        "Informatika",
+        "Anak-anak",
+        "Hukum",
+        "Sebulan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "子供たち（こどもたち） berarti anak-anak."
+      "answer": 1,
+      "meaning": "Anak-anak",
+      "explanation": "こどもたち（子供たち） = Anak-anak"
     },
     {
       "id": 35,
-      "question": "「Dengan bebas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[じゆうに]」（自由に） ?",
       "options": [
-        "国際関係学（こくさいかんけいがく）",
-        "出席します（しゅっせきします）",
-        "自由に（じゆうに）",
-        "作文（さくぶん）"
+        "Kantor pusat",
+        "Dengan bebas",
+        "Linguistik",
+        "Teknik mesin"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "自由に（じゆうに） berarti dengan bebas."
+      "answer": 1,
+      "meaning": "Dengan bebas",
+      "explanation": "じゆうに（自由に） = Dengan bebas"
     },
     {
       "id": 36,
-      "question": "「Seluruh dunia」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[せかいじゅう]」（世界中） ?",
       "options": [
-        "生物学（せいぶつがく）",
-        "生化学（せいかがく）",
-        "医学（いがく）",
-        "世界中（せかいじゅう）"
+        "Umum, biasa",
+        "Teologi",
+        "(tempat duduk) bagian",
+        "Seluruh dunia"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "世界中（せかいじゅう） berarti seluruh dunia."
+      "meaning": "Seluruh dunia",
+      "explanation": "せかいじゅう（世界中） = Seluruh dunia"
     },
     {
       "id": 37,
-      "question": "「Berkumpul」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[あつまります]」（集まります） ?",
       "options": [
-        "集まります（あつまります）",
-        "機械工学（きかいこうがく）",
-        "残ります（のこります）",
-        "温泉（おんせん）"
+        "Gereja",
+        "Sastra",
+        "Berkumpul",
+        "Meneruskan, melanjutkan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "集まります（あつまります） berarti berkumpul."
+      "answer": 2,
+      "meaning": "Berkumpul",
+      "explanation": "あつまります（集まります） = Berkumpul"
     },
     {
       "id": 38,
-      "question": "「Indah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[うつくしい]」（美しい） ?",
       "options": [
-        "美しい（うつくしい）",
-        "美術（びじゅつ）",
-        "教育学（きょういくがく）",
-        "入学します（にゅうがくします）"
+        "Indah",
+        "Mulai, dimulai",
+        "Langit",
+        "Dengan bebas"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "美しい（うつくしい） berarti indah."
+      "meaning": "Indah",
+      "explanation": "うつくしい（美しい） = Indah"
     },
     {
       "id": 39,
-      "question": "「Alam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[しぜん]」（自然） ?",
       "options": [
-        "自然（しぜん）",
-        "経営学（けいえいがく）",
-        "化学（かがく）",
-        "支店（してん）"
+        "Alam",
+        "Kimia",
+        "Geologi",
+        "Arsitektur"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "自然（しぜん） berarti alam."
+      "meaning": "Alam",
+      "explanation": "しぜん（自然） = Alam"
     },
     {
       "id": 40,
-      "question": "「Kebaikan,kenijakan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[すばらしさ]」 ?",
       "options": [
-        "集まります（あつまります）",
-        "天文学（てんもんがく）",
-        "すばらしさ",
-        "見つけます（みつけます）"
+        "Tamu, langganan",
+        "Astronomi",
+        "Ekonomi",
+        "Keindahan, keunggulan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "すばらしさ berarti kebaikan,kenijakan."
+      "answer": 3,
+      "meaning": "Keindahan, keunggulan",
+      "explanation": "すばらしさ = Keindahan, keunggulan"
     },
     {
       "id": 41,
-      "question": "「Menyadari」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[きがつきます]」（気が付きます） ?",
       "options": [
-        "教会（きょうかい）",
-        "気が付きます（きがつきます）",
-        "芸術（げいじゅつ）",
-        "月に（つきに）"
+        "Internet",
+        "Kantor cabang",
+        "Menyadari",
+        "Pertanian"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "気が付きます（きがつきます） berarti menyadari."
+      "answer": 2,
+      "meaning": "Menyadari",
+      "explanation": "きがつきます（気が付きます） = Menyadari"
     },
     {
       "id": 42,
-      "question": "「Bidang keilmuan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[せんもん]」（専門） ?",
       "options": [
-        "閉じます（とじます）",
-        "見つけます（みつけます）",
-        "法律学（ほうりつがく）",
-        "専門（せんもん）"
+        "Pasca sarjana",
+        "Bidang keilmuan",
+        "Linguistik",
+        "Kebun binatang"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "専門（せんもん） berarti bidang keilmuan."
+      "answer": 1,
+      "meaning": "Bidang keilmuan",
+      "explanation": "せんもん（専門） = Bidang keilmuan"
     },
     {
       "id": 43,
-      "question": "「Kedokteran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[いがく]」（医学） ?",
       "options": [
-        "医学（いがく）",
-        "すばらしさ",
-        "環境科学（かんきょうかがく）",
-        "残ります（のこります）"
+        "Farmasi",
+        "(tempat duduk) bagian",
+        "Geologi",
+        "Kedokteran"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "医学（いがく） berarti kedokteran."
+      "answer": 3,
+      "meaning": "Kedokteran",
+      "explanation": "いがく（医学） = Kedokteran"
     },
     {
       "id": 44,
-      "question": "「Farmasi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[やくがく]」（薬学） ?",
       "options": [
-        "薬学（やくがく）",
-        "専門（せんもん）",
-        "入学します（にゅうがくします）",
-        "社会学（しゃかいがく）"
+        "Menyadari",
+        "Elektronika",
+        "Farmasi",
+        "Pertanian"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "薬学（やくがく） berarti farmasi."
+      "answer": 2,
+      "meaning": "Farmasi",
+      "explanation": "やくがく（薬学） = Farmasi"
     },
     {
       "id": 45,
-      "question": "「Kimia」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[かがく]」（化学） ?",
       "options": [
-        "物理学（ぶつりがく）",
-        "環境科学（かんきょうかがく）",
-        "気が付きます（きがつきます）",
-        "化学（かがく）"
+        "Kimia",
+        "Pertanian",
+        "Pameran",
+        "Dengan bebas"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "化学（かがく） berarti kimia."
+      "answer": 0,
+      "meaning": "Kimia",
+      "explanation": "かがく（化学） = Kimia"
     },
     {
       "id": 46,
-      "question": "「Biokimia」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[せいかがく]」（生化学） ?",
       "options": [
-        "卒業します（そつぎょうします）",
-        "工学（こうがく）",
-        "生化学（せいかがく）",
-        "教会（きょうかい）"
+        "Seni murni",
+        "Biokimia",
+        "Upacara perkawinan",
+        "Kependidikan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "生化学（せいかがく） berarti biokimia."
+      "answer": 1,
+      "meaning": "Biokimia",
+      "explanation": "せいかがく（生化学） = Biokimia"
     },
     {
       "id": 47,
-      "question": "「Biologi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[せいぶつがく]」（生物学） ?",
       "options": [
-        "始まります（はじまります）",
-        "入学します（にゅうがくします）",
-        "本社（ほんしゃ）",
-        "生物学（せいぶつがく）"
+        "Ilmu tata lingkungan",
+        "Biologi",
+        "Mulai, dimulai",
+        "Bidang keilmuan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "生物学（せいぶつがく） berarti biologi."
+      "answer": 1,
+      "meaning": "Biologi",
+      "explanation": "せいぶつがく（生物学） = Biologi"
     },
     {
       "id": 48,
-      "question": "「Pertanian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[のうがく]」（農学） ?",
       "options": [
-        "土木工学（どぼくこうがく）",
-        "結婚式（けっこんしき）",
-        "専門（せんもん）",
-        "農学（のうがく）"
+        "Arsitektur",
+        "Pertanian",
+        "Matematika",
+        "Teknik"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "農学（のうがく） berarti pertanian."
+      "answer": 1,
+      "meaning": "Pertanian",
+      "explanation": "のうがく（農学） = Pertanian"
     },
     {
       "id": 49,
-      "question": "「Geologi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[ちがく]」（地学） ?",
       "options": [
-        "式（しき）",
-        "教会（きょうかい）",
-        "地学（ちがく）",
-        "教育学（きょういくがく）"
+        "Alam",
+        "Indah",
+        "Sosiologi",
+        "Geologi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "地学（ちがく） berarti geologi."
+      "answer": 3,
+      "meaning": "Geologi",
+      "explanation": "ちがく（地学） = Geologi"
     },
     {
       "id": 50,
-      "question": "「Geografi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[ちりがく]」（地理学） ?",
       "options": [
-        "本社（ほんしゃ）",
-        "地理学（ちりがく）",
-        "卒業します（そつぎょうします）",
-        "環境科学（かんきょうかがく）"
+        "Filsafat",
+        "Keindahan, keunggulan",
+        "Geografi",
+        "Upacara"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "地理学（ちりがく） berarti geografi."
+      "answer": 2,
+      "meaning": "Geografi",
+      "explanation": "ちりがく（地理学） = Geografi"
     },
     {
       "id": 51,
-      "question": "「Matematika」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[すうがく]」（数学） ?",
       "options": [
-        "天文学（てんもんがく）",
-        "数学（すうがく）",
-        "閉じます（とじます）",
-        "月に（つきに）"
+        "Biokimia",
+        "Pasca sarjana",
+        "Matematika",
+        "Geografi"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "数学（すうがく） berarti matematika."
+      "answer": 2,
+      "meaning": "Matematika",
+      "explanation": "すうがく（数学） = Matematika"
     },
     {
       "id": 52,
-      "question": "「Fisika」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[ぶつりがく]」（物理学） ?",
       "options": [
-        "教会（きょうかい）",
-        "物理学（ぶつりがく）",
-        "農学（のうがく）",
-        "支店（してん）"
+        "Karangan",
+        "Sebulan",
+        "Menyadari",
+        "Fisika"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "物理学（ぶつりがく） berarti fisika."
+      "answer": 3,
+      "meaning": "Fisika",
+      "explanation": "ぶつりがく（物理学） = Fisika"
     },
     {
       "id": 53,
-      "question": "「Teknik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[こうがく]」（工学） ?",
       "options": [
-        "天文学（てんもんがく）",
-        "建築学（けんちくがく）",
-        "工学（こうがく）",
-        "温泉（おんせん）"
+        "Teknik",
+        "Internet",
+        "Gedung bioskop",
+        "Teknik mesin"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "工学（こうがく） berarti teknik."
+      "answer": 0,
+      "meaning": "Teknik",
+      "explanation": "こうがく（工学） = Teknik"
     },
     {
       "id": 54,
-      "question": "「Teknik sipil」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[どぼくこうがく]」（土木工学） ?",
       "options": [
-        "休憩します（きゅうけいします）",
-        "自由に（じゆうに）",
-        "土木工学（どぼくこうがく）",
-        "映画館（えいがかん）"
+        "Teknik sipil",
+        "Kantor cabang",
+        "Farmasi",
+        "Karangan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "土木工学（どぼくこうがく） berarti teknik sipil."
+      "answer": 0,
+      "meaning": "Teknik sipil",
+      "explanation": "どぼくこうがく（土木工学） = Teknik sipil"
     },
     {
       "id": 55,
-      "question": "「Elektronika」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[でんしこうがく]」（電子工学） ?",
       "options": [
-        "電子工学（でんしこうがく）",
-        "気が付きます（きがつきます）",
-        "空（そら）",
-        "専門（せんもん）"
+        "Berkumpul",
+        "Ekonomi",
+        "Sebulan",
+        "Elektronika"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "電子工学（でんしこうがく） berarti elektronika."
+      "answer": 3,
+      "meaning": "Elektronika",
+      "explanation": "でんしこうがく（電子工学） = Elektronika"
     },
     {
       "id": 56,
-      "question": "「Teknik listrik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[でんきこうがく]」（電気工学） ?",
       "options": [
-        "電気工学（でんきこうがく）",
-        "集まります（あつまります）",
-        "土木工学（どぼくこうがく）",
-        "世界中（せかいじゅう）"
+        "Teknik listrik",
+        "Ilmu politik",
+        "Seseorang",
+        "Beristirahat, istirahat sebentar"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "電気工学（でんきこうがく） berarti teknik listrik."
+      "meaning": "Teknik listrik",
+      "explanation": "でんきこうがく（電気工学） = Teknik listrik"
     },
     {
       "id": 57,
-      "question": "「Teknik mesin」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[きかいこうがく]」（機械工学） ?",
       "options": [
-        "医学（いがく）",
-        "お葬式（おそうしき）",
-        "社会学（しゃかいがく）",
-        "機械工学（きかいこうがく）"
+        "Kantor cabang",
+        "Teknik mesin",
+        "Biokimia",
+        "Meneruskan, melanjutkan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "機械工学（きかいこうがく） berarti teknik mesin."
+      "answer": 1,
+      "meaning": "Teknik mesin",
+      "explanation": "きかいこうがく（機械工学） = Teknik mesin"
     },
     {
       "id": 58,
-      "question": "「Informatika」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[コンピューターこうがく]」 ?",
       "options": [
-        "電子工学（でんしこうがく）",
-        "結婚式（けっこんしき）",
-        "支店（してん）",
-        "コンピューターこうがく"
+        "Kantor cabang",
+        "Psikologi",
+        "Teknik sipil",
+        "Informatika"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "コンピューターこうがく berarti informatika."
+      "meaning": "Informatika",
+      "explanation": "コンピューターこうがく = Informatika"
     },
     {
       "id": 59,
-      "question": "「Genetika」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[いでんしこうがく]」（遺伝子工学） ?",
       "options": [
-        "結婚式（けっこんしき）",
-        "遺伝子工学（いでんしこうがく）",
-        "お葬式（おそうしき）",
-        "気が付きます（きがつきます）"
+        "Elektronika",
+        "Genetika",
+        "Ekonomi",
+        "Umum, biasa"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "遺伝子工学（いでんしこうがく） berarti genetika."
+      "meaning": "Genetika",
+      "explanation": "いでんしこうがく（遺伝子工学） = Genetika"
     },
     {
       "id": 60,
-      "question": "「Arsitektur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[けんちくがく]」（建築学） ?",
       "options": [
-        "始まります（はじまります）",
-        "教育学（きょういくがく）",
-        "建築学（けんちくがく）",
-        "だれか"
+        "Menghadiri",
+        "Pendidikan jasmani",
+        "Kantor pusat",
+        "Arsitektur"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "建築学（けんちくがく） berarti arsitektur."
+      "answer": 3,
+      "meaning": "Arsitektur",
+      "explanation": "けんちくがく（建築学） = Arsitektur"
     },
     {
       "id": 61,
-      "question": "「Astronomi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[てんもんがく]」（天文学） ?",
       "options": [
-        "閉じます（とじます）",
-        "天文学（てんもんがく）",
-        "村（むら）",
-        "専門（せんもん）"
+        "Astronomi",
+        "Geografi",
+        "Sastra",
+        "Ilmu tata lingkungan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "天文学（てんもんがく） berarti astronomi."
+      "answer": 0,
+      "meaning": "Astronomi",
+      "explanation": "てんもんがく（天文学） = Astronomi"
     },
     {
       "id": 62,
-      "question": "「Ilmu tata lingkungan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[かんきょうかがく]」（環境科学） ?",
       "options": [
-        "受けます（うけます）",
-        "支店（してん）",
-        "休憩します（きゅうけいします）",
-        "環境科学（かんきょうかがく）"
+        "Ilmu tata lingkungan",
+        "Pasca sarjana",
+        "Sumber air panas, pemandian air panas",
+        "Keindahan, keunggulan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "環境科学（かんきょうかがく） berarti ilmu tata lingkungan."
+      "answer": 0,
+      "meaning": "Ilmu tata lingkungan",
+      "explanation": "かんきょうかがく（環境科学） = Ilmu tata lingkungan"
     },
     {
       "id": 63,
-      "question": "「Ilmu politik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[せいじがく]」（政治学） ?",
       "options": [
-        "政治学（せいじがく）",
-        "生化学（せいかがく）",
-        "お葬式（おそうしき）",
-        "都会（とかい）"
+        "Anak-anak",
+        "Lulus (universitas)",
+        "Fisika",
+        "Ilmu politik"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "政治学（せいじがく） berarti ilmu politik."
+      "answer": 3,
+      "meaning": "Ilmu politik",
+      "explanation": "せいじがく（政治学） = Ilmu politik"
     },
     {
       "id": 64,
-      "question": "「Hubungan internasional」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[こくさいかんけいがく]」（国際関係学） ?",
       "options": [
-        "残ります（のこります）",
-        "ずっと",
-        "お客（おきゃく）",
-        "国際関係学（こくさいかんけいがく）"
+        "Pertanian",
+        "Tinggal, sisa",
+        "Menempuh , mengikuti (ujian)",
+        "Hubungan internasional"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "国際関係学（こくさいかんけいがく） berarti hubungan internasional."
+      "meaning": "Hubungan internasional",
+      "explanation": "こくさいかんけいがく（国際関係学） = Hubungan internasional"
     },
     {
       "id": 65,
-      "question": "「Hukum」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[ほうりつがく]」（法律学） ?",
       "options": [
-        "農学（のうがく）",
-        "法律学（ほうりつがく）",
-        "美しい（うつくしい）",
-        "地理学（ちりがく）"
+        "Beristirahat, istirahat sebentar",
+        "Gedung bioskop",
+        "Sebulan",
+        "Hukum"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "法律学（ほうりつがく） berarti hukum."
+      "answer": 3,
+      "meaning": "Hukum",
+      "explanation": "ほうりつがく（法律学） = Hukum"
     },
     {
       "id": 66,
-      "question": "「Ekonomi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[けいざいがく]」（経済学） ?",
       "options": [
-        "法律学（ほうりつがく）",
-        "音楽（おんがく）",
-        "経済学（けいざいがく）",
-        "宗教学（しゅうきょうがく）"
+        "Kebun binatang",
+        "Informatika",
+        "Menutup, memejamkan",
+        "Ekonomi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "経済学（けいざいがく） berarti ekonomi."
+      "answer": 3,
+      "meaning": "Ekonomi",
+      "explanation": "けいざいがく（経済学） = Ekonomi"
     },
     {
       "id": 67,
-      "question": "「Manajemen bisnis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[けいえいがく]」（経営学） ?",
       "options": [
-        "連休（れんきゅう）",
-        "動物園（どうぶつえん）",
-        "経営学（けいえいがく）",
-        "機械工学（きかいこうがく）"
+        "Gedung bioskop",
+        "Seseorang",
+        "Manajemen bisnis",
+        "Teologi"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "経営学（けいえいがく） berarti manajemen bisnis."
+      "meaning": "Manajemen bisnis",
+      "explanation": "けいえいがく（経営学） = Manajemen bisnis"
     },
     {
       "id": 68,
-      "question": "「Sosiologi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[しゃかいがく]」（社会学） ?",
       "options": [
-        "閉じます（とじます）",
-        "入学します（にゅうがくします）",
-        "社会学（しゃかいがく）",
-        "すばらしさ"
+        "Sosiologi",
+        "Kedokteran",
+        "Tinggal, sisa",
+        "Terus menerus, selamanya"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "社会学（しゃかいがく） berarti sosiologi."
+      "answer": 0,
+      "meaning": "Sosiologi",
+      "explanation": "しゃかいがく（社会学） = Sosiologi"
     },
     {
       "id": 69,
-      "question": "「Kependidikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[きょういくがく]」（教育学） ?",
       "options": [
-        "残ります（のこります）",
-        "地理学（ちりがく）",
-        "生物学（せいぶつがく）",
-        "教育学（きょういくがく）"
+        "Seni",
+        "Seni musik",
+        "Kependidikan",
+        "Genetika"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "教育学（きょういくがく） berarti kependidikan."
+      "answer": 2,
+      "meaning": "Kependidikan",
+      "explanation": "きょういくがく（教育学） = Kependidikan"
     },
     {
       "id": 70,
-      "question": "「Sastra」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[ぶんがく]」（文学） ?",
       "options": [
-        "文学（ぶんがく）",
-        "気が付きます（きがつきます）",
-        "建築学（けんちくがく）",
-        "大学院（だいがくいん）"
+        "Kependidikan",
+        "Lulus (universitas)",
+        "Astronomi",
+        "Sastra"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "文学（ぶんがく） berarti sastra."
+      "answer": 3,
+      "meaning": "Sastra",
+      "explanation": "ぶんがく（文学） = Sastra"
     },
     {
       "id": 71,
-      "question": "「Linguistik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[げんごがく]」（言語学） ?",
       "options": [
-        "閉じます（とじます）",
-        "都会（とかい）",
-        "言語学（げんごがく）",
-        "連休（れんきゅう）"
+        "Genetika",
+        "Gereja",
+        "Teknik mesin",
+        "Linguistik"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "言語学（げんごがく） berarti linguistik."
+      "answer": 3,
+      "meaning": "Linguistik",
+      "explanation": "げんごがく（言語学） = Linguistik"
     },
     {
       "id": 72,
-      "question": "「Psikologi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[しんりがく]」（心理学） ?",
       "options": [
-        "入学します（にゅうがくします）",
-        "閉じます（とじます）",
-        "映画館（えいがかん）",
-        "心理学（しんりがく）"
+        "Teknik sipil",
+        "Arsitektur",
+        "Upacara",
+        "Psikologi"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "心理学（しんりがく） berarti psikologi."
+      "meaning": "Psikologi",
+      "explanation": "しんりがく（心理学） = Psikologi"
     },
     {
       "id": 73,
-      "question": "「Filsafat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[てつがく]」（哲学） ?",
       "options": [
-        "卒業します（そつぎょうします）",
-        "哲学（てつがく）",
-        "社会学（しゃかいがく）",
-        "見つけます（みつけます）"
+        "Umum, biasa",
+        "Teknik sipil",
+        "Filsafat",
+        "Kependidikan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "哲学（てつがく） berarti filsafat."
+      "answer": 2,
+      "meaning": "Filsafat",
+      "explanation": "てつがく（哲学） = Filsafat"
     },
     {
       "id": 74,
-      "question": "「Teologi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[しゅうきょうがく]」（宗教学） ?",
       "options": [
-        "教会（きょうかい）",
-        "月に（つきに）",
-        "だれか",
-        "宗教学（しゅうきょうがく）"
+        "Keindahan, keunggulan",
+        "Teologi",
+        "Menutup, memejamkan",
+        "Pameran"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "宗教学（しゅうきょうがく） berarti teologi."
+      "answer": 1,
+      "meaning": "Teologi",
+      "explanation": "しゅうきょうがく（宗教学） = Teologi"
     },
     {
       "id": 75,
-      "question": "「Seni」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[げいじゅつ]」（芸術） ?",
       "options": [
-        "都会（とかい）",
-        "芸術（げいじゅつ）",
-        "美術（びじゅつ）",
-        "建築学（けんちくがく）"
+        "Bidang keilmuan",
+        "Pameran",
+        "Kantor pusat",
+        "Seni"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "芸術（げいじゅつ） berarti seni."
+      "answer": 3,
+      "meaning": "Seni",
+      "explanation": "げいじゅつ（芸術） = Seni"
     },
     {
       "id": 76,
-      "question": "「Seni murni」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[びじゅつ]」（美術） ?",
       "options": [
-        "お葬式（おそうしき）",
-        "美術（びじゅつ）",
-        "国際関係学（こくさいかんけいがく）",
-        "遺伝子工学（いでんしこうがく）"
+        "Kebun binatang",
+        "Seni murni",
+        "Geografi",
+        "Upacara kematian"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "美術（びじゅつ） berarti seni murni."
+      "meaning": "Seni murni",
+      "explanation": "びじゅつ（美術） = Seni murni"
     },
     {
       "id": 77,
-      "question": "「Seni musik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[おんがく]」（音楽） ?",
       "options": [
-        "インターネット",
-        "物理学（ぶつりがく）",
-        "哲学（てつがく）",
-        "音楽（おんがく）"
+        "Seni musik",
+        "Kependidikan",
+        "Bidang keilmuan",
+        "Karangan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "音楽（おんがく） berarti seni musik."
+      "answer": 0,
+      "meaning": "Seni musik",
+      "explanation": "おんがく（音楽） = Seni musik"
     },
     {
       "id": 78,
-      "question": "「Pendidikan jasmani」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 31",
+      "question": "Apa arti 「[たいいくがく]」（体育学） ?",
       "options": [
-        "大学院（だいがくいん）",
-        "集まります（あつまります）",
-        "政治学（せいじがく）",
-        "体育学（たいいくがく）"
+        "Elektronika",
+        "Pendidikan jasmani",
+        "Geografi",
+        "Keindahan, keunggulan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "体育学（たいいくがく） berarti pendidikan jasmani."
+      "answer": 1,
+      "meaning": "Pendidikan jasmani",
+      "explanation": "たいいくがく（体育学） = Pendidikan jasmani"
     }
   ]
 }

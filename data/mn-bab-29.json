@@ -1,777 +1,836 @@
 {
-  "title": "Bab 29 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 29 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 29",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 29 (PDF)",
+  "source": "みんなのにほんごのことば だい29か",
   "totalQuestions": 59,
   "questions": [
     {
       "id": 1,
-      "question": "「Terbuka」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[あきます（が）]」（開きます） ?",
       "options": [
-        "壁（かべ）",
-        "へこんでいる",
-        "お皿（おさら）",
-        "開きます（あきます）"
+        "Menunjukkan",
+        "Terbuka",
+        "Berlubang",
+        "Berbuat salah, keliru"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "開きます（あきます） berarti terbuka."
+      "answer": 1,
+      "meaning": "Terbuka",
+      "explanation": "あきます（が）（開きます） = Terbuka"
     },
     {
       "id": 2,
-      "question": "「Tertutup」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[しまります]」（閉まります） ?",
       "options": [
-        "開きます（あきます）",
-        "西（にし）",
-        "消えます（きえます）",
-        "閉まります（しまります）"
+        "Gembung",
+        "Silakan duluan",
+        "Sekitar ~",
+        "Tertutup"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "閉まります（しまります） berarti tertutup."
+      "meaning": "Tertutup",
+      "explanation": "しまります（閉まります） = Tertutup"
     },
     {
       "id": 3,
-      "question": "「Menyala」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[つきます]」 ?",
       "options": [
-        "この辺（このへん）",
-        "よかった",
-        "つきます",
-        "倒れます（たおれます）"
+        "Sekitar ~",
+        "Kaca",
+        "Menyala",
+        "Sekitar sini"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "つきます berarti menyala."
+      "meaning": "Menyala",
+      "explanation": "つきます = Menyala"
     },
     {
       "id": 4,
-      "question": "「Mati,padam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[きえます]」（消えます） ?",
       "options": [
-        "ねじれている",
-        "忘れ物（わすれもの）",
-        "消えます（きえます）",
-        "割れます（われます）"
+        "Menyala",
+        "Berbuat salah, keliru",
+        "Mati,padam",
+        "Gempa bumi"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "消えます（きえます） berarti mati,padam."
+      "meaning": "Mati,padam",
+      "explanation": "きえます（消えます） = Mati,padam"
     },
     {
       "id": 5,
-      "question": "「Ramai, macet」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[こみます]」（込みます） ?",
       "options": [
-        "針（はり）",
-        "～側（～がわ）",
-        "倒れます（たおれます）",
-        "込みます（こみます）"
+        "Menjadi kotor",
+        "Kalau tidak salah, pasti",
+        "Berhenti",
+        "Ramai, macet"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "込みます（こみます） berarti ramai, macet."
+      "meaning": "Ramai, macet",
+      "explanation": "こみます（込みます） = Ramai, macet"
     },
     {
       "id": 6,
-      "question": "「Sepi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[すきます]」 ?",
       "options": [
-        "腐っている（くさっている）",
-        "すきます",
-        "忘れ物（わすれもの）",
-        "財布（さいふ）"
+        "Silakan duluan",
+        "Sepi",
+        "Terbuka",
+        "Menjatuhkan, kehilangan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "すきます berarti sepi."
+      "meaning": "Sepi",
+      "explanation": "すきます = Sepi"
     },
     {
       "id": 7,
-      "question": "「Rusak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[こわれます]」（壊れます） ?",
       "options": [
-        "この辺（このへん）",
-        "壊れます（こわれます）",
-        "やせている",
-        "おちゃわん"
+        "Saku",
+        "Beku",
+        "Rusak",
+        "Mencong"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "壊れます（こわれます） berarti rusak."
+      "answer": 2,
+      "meaning": "Rusak",
+      "explanation": "こわれます（壊れます） = Rusak"
     },
     {
       "id": 8,
-      "question": "「Pecah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[われます]」（割れます） ?",
       "options": [
-        "割れます（われます）",
-        "～辺（～へん）",
-        "つきます",
-        "状態（じょうたい）"
+        "Pecah",
+        "Pegawai stasiun",
+        "Terbuka",
+        "Berhenti"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "割れます（われます） berarti pecah."
+      "meaning": "Pecah",
+      "explanation": "われます（割れます） = Pecah"
     },
     {
       "id": 9,
-      "question": "「Patah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[おれます]」（折れます） ?",
       "options": [
-        "ゆがんでいる",
-        "折れます（おれます）",
-        "様子（ようす）",
-        "このくらい"
+        "Patah",
+        "Ramai, macet",
+        "Mati,padam",
+        "Sebelah~"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "折れます（おれます） berarti patah."
+      "answer": 0,
+      "meaning": "Patah",
+      "explanation": "おれます（折れます） = Patah"
     },
     {
       "id": 10,
-      "question": "「Sobek」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[やぶれます]」（破れます） ?",
       "options": [
-        "間違えます（まちがえます）",
-        "針（はり）",
-        "破れます（やぶれます）",
-        "～側（～がわ）"
+        "Sobek",
+        "Sekitar sini",
+        "Cabang, ranting pohon",
+        "Terbuka"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "破れます（やぶれます） berarti sobek."
+      "answer": 0,
+      "meaning": "Sobek",
+      "explanation": "やぶれます（破れます） = Sobek"
     },
     {
       "id": 11,
-      "question": "「Menjadi kotor」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[よごれます]」（汚れます） ?",
       "options": [
-        "汚れます（よごれます）",
-        "破れます（やぶれます）",
-        "込みます（こみます）",
-        "倒れます（たおれます）"
+        "Jatuh,roboh",
+        "Penampilan",
+        "Patah",
+        "Menjadi kotor"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "汚れます（よごれます） berarti menjadi kotor."
+      "answer": 3,
+      "meaning": "Menjadi kotor",
+      "explanation": "よごれます（汚れます） = Menjadi kotor"
     },
     {
       "id": 12,
-      "question": "「Ada」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[つきます（が）]」（付きます） ?",
       "options": [
-        "付きます（つきます）",
-        "掛かります（かかります）",
-        "ぬれている",
-        "駅前（えきまえ）"
+        "Kering",
+        "Dompet",
+        "Ada",
+        "Cabang, ranting pohon"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "付きます（つきます） berarti ada."
+      "answer": 2,
+      "meaning": "Ada",
+      "explanation": "つきます（が）（付きます） = Ada"
     },
     {
       "id": 13,
-      "question": "「Terbuka」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[はずれます（が）]」（外れます） ?",
       "options": [
-        "外れます（はずれます）",
-        "指します（さします）",
-        "地震（じしん）",
-        "付きます（つきます）"
+        "Penyok",
+        "Saku",
+        "Rusak",
+        "Terbuka"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "外れます（はずれます） berarti terbuka."
+      "answer": 3,
+      "meaning": "Terbuka",
+      "explanation": "はずれます（が）（外れます） = Terbuka"
     },
     {
       "id": 14,
-      "question": "「Berhenti」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[とまります（が）]」（止まります） ?",
       "options": [
-        "西（にし）",
-        "付きます（つきます）",
-        "止まれます（とまります）",
-        "凍っている（こおっている）"
+        "Menunjukkan",
+        "Kaca",
+        "Berhenti",
+        "Berlubang"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "止まれます（とまります） berarti berhenti."
+      "meaning": "Berhenti",
+      "explanation": "とまります（が）（止まります） = Berhenti"
     },
     {
       "id": 15,
-      "question": "「Berbuat salah, keliru」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[まちがえます]」（間違えます） ?",
       "options": [
-        "針（はり）",
-        "間違えます（まちがえます）",
-        "倒れます（たおれます）",
-        "網棚（あみだな）"
+        "Terbuka",
+        "Berbuat salah, keliru",
+        "Busuk",
+        "Kalau tidak salah, pasti"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "間違えます（まちがえます） berarti berbuat salah, keliru."
+      "meaning": "Berbuat salah, keliru",
+      "explanation": "まちがえます（間違えます） = Berbuat salah, keliru"
     },
     {
       "id": 16,
-      "question": "「Menjatuhkan, kehilangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[おとします]」（落とします） ?",
       "options": [
-        "凍っている（こおっている）",
-        "枝（えだ）",
-        "落とします（おとします）",
-        "込みます（こみます）"
+        "Menjatuhkan, kehilangan",
+        "Basah",
+        "Sepi",
+        "Retak"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "落とします（おとします） berarti menjatuhkan, kehilangan."
+      "answer": 0,
+      "meaning": "Menjatuhkan, kehilangan",
+      "explanation": "おとします（落とします） = Menjatuhkan, kehilangan"
     },
     {
       "id": 17,
-      "question": "「Terkunci」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[かかります（が）]」（掛かります） ?",
       "options": [
-        "間違えます（まちがえます）",
-        "枝（えだ）",
-        "掛かります（かかります）",
-        "凍っている（こおっている）"
+        "Berbuat salah, keliru",
+        "Jarum",
+        "Menunjukkan",
+        "Terkunci"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "掛かります（かかります） berarti terkunci."
+      "answer": 3,
+      "meaning": "Terkunci",
+      "explanation": "かかります（が）（掛かります） = Terkunci"
     },
     {
       "id": 18,
-      "question": "「Piring」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[おさら]」（お皿） ?",
       "options": [
-        "込みます（こみます）",
-        "お先にどうぞ（おさきにどうぞ）",
-        "お皿（おさら）",
-        "西（にし）"
+        "Kantong",
+        "Piring",
+        "Kering",
+        "Tertutup"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "お皿（おさら） berarti piring."
+      "answer": 1,
+      "meaning": "Piring",
+      "explanation": "おさら（お皿） = Piring"
     },
     {
       "id": 19,
-      "question": "「Mangkuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[おちゃわん]」 ?",
       "options": [
-        "ガラス",
-        "込みます（こみます）",
-        "忘れ物（わすれもの）",
-        "おちゃわん"
+        "Sobek",
+        "Sekitar sini",
+        "Mangkuk",
+        "Tertutup"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "おちゃわん berarti mangkuk."
+      "answer": 2,
+      "meaning": "Mangkuk",
+      "explanation": "おちゃわん = Mangkuk"
     },
     {
       "id": 20,
-      "question": "「Gelas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[コップ]」 ?",
       "options": [
-        "コップ",
-        "網棚（あみだな）",
-        "太ってる（ふとってる）",
-        "このくらい"
+        "Berhenti",
+        "Menjadi kotor",
+        "Basah",
+        "Gelas"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "コップ berarti gelas."
+      "answer": 3,
+      "meaning": "Gelas",
+      "explanation": "コップ = Gelas"
     },
     {
       "id": 21,
-      "question": "「Kaca」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[ガラス]」 ?",
       "options": [
-        "よかった",
-        "落とします（おとします）",
-        "凍っている（こおっている）",
-        "ガラス"
+        "Beku",
+        "Kaca",
+        "Syukurlah",
+        "Kantong"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ガラス berarti kaca."
+      "answer": 1,
+      "meaning": "Kaca",
+      "explanation": "ガラス = Kaca"
     },
     {
       "id": 22,
-      "question": "「Kantong」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[ふくろ]」（袋） ?",
       "options": [
-        "袋（ふくろ）",
-        "様子（ようす）",
-        "汚れます（よごれます）",
-        "～辺（～へん）"
+        "Penampilan",
+        "Gelas",
+        "Terbuka",
+        "Kantong"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "袋（ふくろ） berarti kantong."
+      "answer": 3,
+      "meaning": "Kantong",
+      "explanation": "ふくろ（袋） = Kantong"
     },
     {
       "id": 23,
-      "question": "「Dompet」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[さいふ]」（財布） ?",
       "options": [
-        "開きます（あきます）",
-        "駅前（えきまえ）",
-        "ぬれている",
-        "財布（さいふ）"
+        "Retak",
+        "Mangkuk",
+        "Gelas",
+        "Dompet"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "財布（さいふ） berarti dompet."
+      "meaning": "Dompet",
+      "explanation": "さいふ（財布） = Dompet"
     },
     {
       "id": 24,
-      "question": "「Cabang, ranting pohon」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[えだ]」（枝） ?",
       "options": [
-        "やせている",
-        "開きます（あきます）",
-        "付きます（つきます）",
-        "枝（えだ）"
+        "Cabang, ranting pohon",
+        "Mati,padam",
+        "Rusak",
+        "Pegawai stasiun"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "枝（えだ） berarti cabang, ranting pohon."
+      "answer": 0,
+      "meaning": "Cabang, ranting pohon",
+      "explanation": "えだ（枝） = Cabang, ranting pohon"
     },
     {
       "id": 25,
-      "question": "「Pegawai stasiun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[えきいん]」（駅員） ?",
       "options": [
-        "割れます（われます）",
-        "お先にどうぞ（おさきにどうぞ）",
-        "駅員（えきいん）",
-        "財布（さいふ）"
+        "Kira-kira sebesar ini",
+        "Sepi",
+        "Pegawai stasiun",
+        "Dompet"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "駅員（えきいん） berarti pegawai stasiun."
+      "meaning": "Pegawai stasiun",
+      "explanation": "えきいん（駅員） = Pegawai stasiun"
     },
     {
       "id": 26,
-      "question": "「Sekitar sini」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[このへん]」（この辺） ?",
       "options": [
-        "よかった",
-        "壁（かべ）",
-        "この辺（このへん）",
-        "すきます"
+        "Sekitar sini",
+        "Terkunci",
+        "Penampilan",
+        "Basah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "この辺（このへん） berarti sekitar sini."
+      "answer": 0,
+      "meaning": "Sekitar sini",
+      "explanation": "このへん（この辺） = Sekitar sini"
     },
     {
       "id": 27,
-      "question": "「Sekitar ~」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[～へん]」（～辺） ?",
       "options": [
-        "消えます（きえます）",
-        "お皿（おさら）",
-        "～辺（～へん）",
-        "汚れます（よごれます）"
+        "Sekitar ~",
+        "Patah",
+        "Kurus",
+        "Menyala"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～辺（～へん） berarti sekitar ~."
+      "answer": 0,
+      "meaning": "Sekitar ~",
+      "explanation": "～へん（～辺） = Sekitar ~"
     },
     {
       "id": 28,
-      "question": "「Kira-kira sebesar ini」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[このくらい]」 ?",
       "options": [
-        "～辺（～へん）",
-        "袋（ふくろ）",
-        "このくらい",
-        "落とします（おとします）"
+        "Kira-kira sebesar ini",
+        "Menjadi kotor",
+        "Menyala",
+        "Menunjukkan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "このくらい berarti kira-kira sebesar ini."
+      "answer": 0,
+      "meaning": "Kira-kira sebesar ini",
+      "explanation": "このくらい = Kira-kira sebesar ini"
     },
     {
       "id": 29,
-      "question": "「Silakan duluan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[おさきにどうぞ]」（お先にどうぞ） ?",
       "options": [
-        "お先にどうぞ（おさきにどうぞ）",
-        "ぬれている",
-        "落とします（おとします）",
-        "ゆがんでいる"
+        "Silakan duluan",
+        "Busuk",
+        "Depan stasiun",
+        "Arah"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "お先にどうぞ（おさきにどうぞ） berarti silakan duluan."
+      "meaning": "Silakan duluan",
+      "explanation": "おさきにどうぞ（お先にどうぞ） = Silakan duluan"
     },
     {
       "id": 30,
-      "question": "「Syukurlah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[よかった]」 ?",
       "options": [
-        "止まれます（とまります）",
-        "よかった",
-        "ひびがはいっている",
-        "開きます（あきます）"
+        "Dompet",
+        "Syukurlah",
+        "Berhenti",
+        "Kalau tidak salah, pasti"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "よかった berarti syukurlah."
+      "meaning": "Syukurlah",
+      "explanation": "よかった = Syukurlah"
     },
     {
       "id": 31,
-      "question": "「Barang yang ketinggalan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[わすれもの]」（忘れ物） ?",
       "options": [
-        "おちゃわん",
-        "忘れ物（わすれもの）",
-        "割れます（われます）",
-        "外れます（はずれます）"
+        "Patah",
+        "Barang yang ketinggalan",
+        "Syukurlah",
+        "Sekitar sini"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "忘れ物（わすれもの） berarti barang yang ketinggalan."
+      "meaning": "Barang yang ketinggalan",
+      "explanation": "わすれもの（忘れ物） = Barang yang ketinggalan"
     },
     {
       "id": 32,
-      "question": "「Sebelah~」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[～がわ]」（～側） ?",
       "options": [
-        "袋（ふくろ）",
-        "よかった",
-        "～側（～がわ）",
-        "折れます（おれます）"
+        "Silakan duluan",
+        "Gelas",
+        "Sekitar ~",
+        "Sebelah~"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～側（～がわ） berarti sebelah~."
+      "answer": 3,
+      "meaning": "Sebelah~",
+      "explanation": "～がわ（～側） = Sebelah~"
     },
     {
       "id": 33,
-      "question": "「Saku」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[ポケット]」 ?",
       "options": [
-        "凍っている（こおっている）",
-        "～辺（～へん）",
-        "方（ほう）",
-        "ポケット"
+        "Ramai, macet",
+        "Saku",
+        "Penampilan",
+        "Kantong"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ポケット berarti saku."
+      "answer": 1,
+      "meaning": "Saku",
+      "explanation": "ポケット = Saku"
     },
     {
       "id": 34,
-      "question": "「Rak (dalam kereta api)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[あみだな]」（網棚） ?",
       "options": [
-        "駅員（えきいん）",
-        "折れます（おれます）",
-        "網棚（あみだな）",
-        "おちゃわん"
+        "Gemuk",
+        "Menjadi kotor",
+        "Rak (dalam kereta api)",
+        "Piring"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "網棚（あみだな） berarti rak (dalam kereta api)."
+      "meaning": "Rak (dalam kereta api)",
+      "explanation": "あみだな（網棚） = Rak (dalam kereta api)"
     },
     {
       "id": 35,
-      "question": "「Kalau tidak salah, pasti」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[たしか]」（確か） ?",
       "options": [
-        "込みます（こみます）",
-        "すきます",
-        "地震（じしん）",
-        "確か（たしか）"
+        "Jarum",
+        "Beku",
+        "Dompet",
+        "Kalau tidak salah, pasti"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "確か（たしか） berarti kalau tidak salah, pasti."
+      "meaning": "Kalau tidak salah, pasti",
+      "explanation": "たしか（確か） = Kalau tidak salah, pasti"
     },
     {
       "id": 36,
-      "question": "「Gempa bumi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[じしん]」（地震） ?",
       "options": [
-        "地震（じしん）",
-        "つきます",
-        "確か（たしか）",
-        "枝（えだ）"
+        "Dinding",
+        "Sobek",
+        "Gempa bumi",
+        "Kering"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "地震（じしん） berarti gempa bumi."
+      "answer": 2,
+      "meaning": "Gempa bumi",
+      "explanation": "じしん（地震） = Gempa bumi"
     },
     {
       "id": 37,
-      "question": "「Dinding」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[かべ]」（壁） ?",
       "options": [
-        "壁（かべ）",
-        "ねじれている",
-        "かけている",
-        "様子（ようす）"
+        "Berhenti",
+        "Silakan duluan",
+        "Dinding",
+        "Kurus"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "壁（かべ） berarti dinding."
+      "answer": 2,
+      "meaning": "Dinding",
+      "explanation": "かべ（壁） = Dinding"
     },
     {
       "id": 38,
-      "question": "「Jarum」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[はり]」（針） ?",
       "options": [
-        "指します（さします）",
-        "破れます（やぶれます）",
-        "針（はり）",
-        "コップ"
+        "Kurus",
+        "Keadaan",
+        "Sobek",
+        "Jarum"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "針（はり） berarti jarum."
+      "answer": 3,
+      "meaning": "Jarum",
+      "explanation": "はり（針） = Jarum"
     },
     {
       "id": 39,
-      "question": "「Menunjukkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[さします]」（指します） ?",
       "options": [
-        "付きます（つきます）",
-        "確か（たしか）",
-        "お先にどうぞ（おさきにどうぞ）",
-        "指します（さします）"
+        "Menunjukkan",
+        "Jatuh,roboh",
+        "Berbelit",
+        "Terbuka"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "指します（さします） berarti menunjukkan."
+      "answer": 0,
+      "meaning": "Menunjukkan",
+      "explanation": "さします（指します） = Menunjukkan"
     },
     {
       "id": 40,
-      "question": "「Depan stasiun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[えきまえ]」（駅前） ?",
       "options": [
-        "太ってる（ふとってる）",
-        "駅前（えきまえ）",
-        "確か（たしか）",
-        "つきます"
+        "Depan stasiun",
+        "Mangkuk",
+        "Berlubang",
+        "Ada"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "駅前（えきまえ） berarti depan stasiun."
+      "answer": 0,
+      "meaning": "Depan stasiun",
+      "explanation": "えきまえ（駅前） = Depan stasiun"
     },
     {
       "id": 41,
-      "question": "「Jatuh,roboh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[たおれます]」（倒れます） ?",
       "options": [
-        "方（ほう）",
-        "～辺（～へん）",
-        "倒れます（たおれます）",
-        "袋（ふくろ）"
+        "Jatuh,roboh",
+        "Pecah pinggirnya",
+        "Gempa bumi",
+        "Menjadi kotor"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "倒れます（たおれます） berarti jatuh,roboh."
+      "answer": 0,
+      "meaning": "Jatuh,roboh",
+      "explanation": "たおれます（倒れます） = Jatuh,roboh"
     },
     {
       "id": 42,
-      "question": "「Barat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[にし]」（西） ?",
       "options": [
-        "西（にし）",
-        "腐っている（くさっている）",
-        "乾いている（かわいている）",
-        "汚れます（よごれます）"
+        "Busuk",
+        "Barat",
+        "Sobek",
+        "Sekitar sini"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "西（にし） berarti barat."
+      "answer": 1,
+      "meaning": "Barat",
+      "explanation": "にし（西） = Barat"
     },
     {
       "id": 43,
-      "question": "「Arah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[ほう]」（方） ?",
       "options": [
-        "針（はり）",
-        "破れます（やぶれます）",
-        "やせている",
-        "方（ほう）"
+        "Ada",
+        "Arah",
+        "Berhenti",
+        "Gembung"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "方（ほう） berarti arah."
+      "answer": 1,
+      "meaning": "Arah",
+      "explanation": "ほう（方） = Arah"
     },
     {
       "id": 44,
-      "question": "「Keadaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[じょうたい]」（状態） ?",
       "options": [
-        "掛かります（かかります）",
-        "状態（じょうたい）",
-        "確か（たしか）",
-        "閉まります（しまります）"
+        "Gelas",
+        "Keadaan",
+        "Busuk",
+        "Menjadi kotor"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "状態（じょうたい） berarti keadaan."
+      "meaning": "Keadaan",
+      "explanation": "じょうたい（状態） = Keadaan"
     },
     {
       "id": 45,
-      "question": "「Penampilan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[ようす]」（様子） ?",
       "options": [
-        "この辺（このへん）",
-        "様子（ようす）",
-        "込みます（こみます）",
-        "～辺（～へん）"
+        "Arah",
+        "Mangkuk",
+        "Terbuka",
+        "Penampilan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "様子（ようす） berarti penampilan."
+      "answer": 3,
+      "meaning": "Penampilan",
+      "explanation": "ようす（様子） = Penampilan"
     },
     {
       "id": 46,
-      "question": "「Gemuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[ふとってる]」（太ってる） ?",
       "options": [
-        "お先にどうぞ（おさきにどうぞ）",
-        "～辺（～へん）",
-        "落とします（おとします）",
-        "太ってる（ふとってる）"
+        "Kira-kira sebesar ini",
+        "Kaca",
+        "Gemuk",
+        "Terbuka"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "太ってる（ふとってる） berarti gemuk."
+      "answer": 2,
+      "meaning": "Gemuk",
+      "explanation": "ふとってる（太ってる） = Gemuk"
     },
     {
       "id": 47,
-      "question": "「Kurus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[やせている]」 ?",
       "options": [
-        "腐っている（くさっている）",
-        "様子（ようす）",
-        "やせている",
-        "この辺（このへん）"
+        "Kering",
+        "Kurus",
+        "Kaca",
+        "Basah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "やせている berarti kurus."
+      "answer": 1,
+      "meaning": "Kurus",
+      "explanation": "やせている = Kurus"
     },
     {
       "id": 48,
-      "question": "「Gembung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[ふくらんでいる]」（膨らんでいる） ?",
       "options": [
-        "込みます（こみます）",
-        "ひびがはいっている",
-        "膨らんでいる（ふくらんでいる）",
-        "コップ"
+        "Ada",
+        "Saku",
+        "Berhenti",
+        "Gembung"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "膨らんでいる（ふくらんでいる） berarti gembung."
+      "answer": 3,
+      "meaning": "Gembung",
+      "explanation": "ふくらんでいる（膨らんでいる） = Gembung"
     },
     {
       "id": 49,
-      "question": "「Berlubang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[あながあいている]」（穴が開いている） ?",
       "options": [
-        "財布（さいふ）",
-        "枝（えだ）",
-        "倒れます（たおれます）",
-        "穴が開いている（あながあいている）"
+        "Berlubang",
+        "Cabang, ranting pohon",
+        "Silakan duluan",
+        "Berbuat salah, keliru"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "穴が開いている（あながあいている） berarti berlubang."
+      "answer": 0,
+      "meaning": "Berlubang",
+      "explanation": "あながあいている（穴が開いている） = Berlubang"
     },
     {
       "id": 50,
-      "question": "「Bengkok」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[まがっている]」（曲がっている） ?",
       "options": [
-        "忘れ物（わすれもの）",
-        "コップ",
-        "曲がっている（まがっている）",
-        "袋（ふくろ）"
+        "Gelas",
+        "Menunjukkan",
+        "Kantong",
+        "Bengkok"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "曲がっている（まがっている） berarti bengkok."
+      "answer": 3,
+      "meaning": "Bengkok",
+      "explanation": "まがっている（曲がっている） = Bengkok"
     },
     {
       "id": 51,
-      "question": "「Mencong」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[ゆがんでいる]」 ?",
       "options": [
-        "外れます（はずれます）",
-        "へこんでいる",
-        "ぬれている",
-        "ゆがんでいる"
+        "Dompet",
+        "Mencong",
+        "Kering",
+        "Dinding"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ゆがんでいる berarti mencong."
+      "answer": 1,
+      "meaning": "Mencong",
+      "explanation": "ゆがんでいる = Mencong"
     },
     {
       "id": 52,
-      "question": "「Penyok」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[へこんでいる]」 ?",
       "options": [
-        "折れます（おれます）",
-        "へこんでいる",
-        "方（ほう）",
-        "忘れ物（わすれもの）"
+        "Kalau tidak salah, pasti",
+        "Dinding",
+        "Patah",
+        "Penyok"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "へこんでいる berarti penyok."
+      "answer": 3,
+      "meaning": "Penyok",
+      "explanation": "へこんでいる = Penyok"
     },
     {
       "id": 53,
-      "question": "「Berbelit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[ねじれている]」 ?",
       "options": [
-        "ねじれている",
-        "外れます（はずれます）",
-        "間違えます（まちがえます）",
-        "割れます（われます）"
+        "Ada",
+        "Menjadi kotor",
+        "Berbelit",
+        "Sebelah~"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ねじれている berarti berbelit."
+      "answer": 2,
+      "meaning": "Berbelit",
+      "explanation": "ねじれている = Berbelit"
     },
     {
       "id": 54,
-      "question": "「Pecah pinggirnya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[かけている]」 ?",
       "options": [
-        "かけている",
-        "袋（ふくろ）",
-        "壊れます（こわれます）",
-        "状態（じょうたい）"
+        "Pecah pinggirnya",
+        "Cabang, ranting pohon",
+        "Gembung",
+        "Depan stasiun"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "かけている berarti pecah pinggirnya."
+      "meaning": "Pecah pinggirnya",
+      "explanation": "かけている = Pecah pinggirnya"
     },
     {
       "id": 55,
-      "question": "「Retak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[ひびがはいっている]」 ?",
       "options": [
-        "よかった",
-        "太ってる（ふとってる）",
-        "ひびがはいっている",
-        "つきます"
+        "Ramai, macet",
+        "Busuk",
+        "Sepi",
+        "Retak"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ひびがはいっている berarti retak."
+      "answer": 3,
+      "meaning": "Retak",
+      "explanation": "ひびがはいっている = Retak"
     },
     {
       "id": 56,
-      "question": "「Busuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[くさっている]」（腐っている） ?",
       "options": [
-        "ねじれている",
-        "おちゃわん",
-        "込みます（こみます）",
-        "腐っている（くさっている）"
+        "Beku",
+        "Menjatuhkan, kehilangan",
+        "Ramai, macet",
+        "Busuk"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "腐っている（くさっている） berarti busuk."
+      "meaning": "Busuk",
+      "explanation": "くさっている（腐っている） = Busuk"
     },
     {
       "id": 57,
-      "question": "「Kering」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[かわいている]」（乾いている） ?",
       "options": [
-        "ガラス",
-        "このくらい",
-        "乾いている（かわいている）",
-        "外れます（はずれます）"
+        "Berhenti",
+        "Jarum",
+        "Kering",
+        "Sepi"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "乾いている（かわいている） berarti kering."
+      "meaning": "Kering",
+      "explanation": "かわいている（乾いている） = Kering"
     },
     {
       "id": 58,
-      "question": "「Basah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[ぬれている]」 ?",
       "options": [
-        "網棚（あみだな）",
-        "込みます（こみます）",
-        "ぬれている",
-        "へこんでいる"
+        "Pecah pinggirnya",
+        "Saku",
+        "Gelas",
+        "Basah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ぬれている berarti basah."
+      "answer": 3,
+      "meaning": "Basah",
+      "explanation": "ぬれている = Basah"
     },
     {
       "id": 59,
-      "question": "「Beku」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 29",
+      "question": "Apa arti 「[こおっている]」（凍っている） ?",
       "options": [
-        "ねじれている",
-        "凍っている（こおっている）",
-        "ゆがんでいる",
-        "落とします（おとします）"
+        "Gembung",
+        "Beku",
+        "Sekitar ~",
+        "Ramai, macet"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "凍っている（こおっている） berarti beku."
+      "meaning": "Beku",
+      "explanation": "こおっている（凍っている） = Beku"
     }
   ]
 }

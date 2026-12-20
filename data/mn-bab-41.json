@@ -1,673 +1,724 @@
 {
-  "title": "Bab 41 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 41 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 41",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 41 (PDF)",
+  "source": "みんなのにほんごのことば だい41か",
   "totalQuestions": 51,
   "questions": [
     {
       "id": 1,
-      "question": "「Menerima (kata merendah dari もらいます)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[いただきます]」 ?",
       "options": [
-        "いただきます",
-        "猿（さる）",
-        "ドライバー",
-        "かわいい"
+        "Sesuatu -",
+        "Menerima (kata merendah dari もらいます)",
+        "Kartu pos bergambar",
+        "Putih sekali"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "いただきます berarti menerima (kata merendah dari もらいます)."
+      "answer": 1,
+      "meaning": "Menerima (kata merendah dari もらいます)",
+      "explanation": "いただきます = Menerima (kata merendah dari もらいます)"
     },
     {
       "id": 2,
-      "question": "「Memberi (kata hormat untuk くれます)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[くださいます]」 ?",
       "options": [
-        "かわいい",
-        "絵はがき（えはがき）",
-        "お城（おしろ）",
-        "くださいます"
+        "Kemudian, lalu",
+        "Memberi (kata hormat untuk くれます)",
+        "Nenek (sendiri)",
+        "Memangil"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "くださいます berarti memberi (kata hormat untuk くれます)."
+      "answer": 1,
+      "meaning": "Memberi (kata hormat untuk くれます)",
+      "explanation": "くださいます = Memberi (kata hormat untuk くれます)"
     },
     {
       "id": 3,
-      "question": "「Memberikan (bawahan,binatang,tanaman)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[やります]」 ?",
       "options": [
-        "陸（りく）",
-        "すると",
-        "やります",
-        "興味（きょうみ）"
+        "Sarung tangan",
+        "Hidup",
+        "Memberikan (bawahan,binatang,tanaman)",
+        "Menerima (kata merendah dari もらいます)"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "やります berarti memberikan (bawahan,binatang,tanaman)."
+      "meaning": "Memberikan (bawahan,binatang,tanaman)",
+      "explanation": "やります = Memberikan (bawahan,binatang,tanaman)"
     },
     {
       "id": 4,
-      "question": "「Memangil」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[よびます]」（呼びます） ?",
       "options": [
-        "助けます（たすけます）",
-        "靴下（くつした）",
-        "呼びます（よびます）",
-        "バッグ"
+        "Memangil",
+        "Cincin",
+        "Tas",
+        "Memberikan (bawahan,binatang,tanaman)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "呼びます（よびます） berarti memangil."
+      "answer": 0,
+      "meaning": "Memangil",
+      "explanation": "よびます（呼びます） = Memangil"
     },
     {
       "id": 5,
-      "question": "「Mengganti, menukar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[とりかえます]」（取り替えます） ?",
       "options": [
-        "取り替えます（とりかえます）",
-        "お姫様（おひめさま）",
-        "親切にします（しんせつにします）",
-        "楽しく（たのしく）"
+        "Makanan hewan",
+        "Besuk, menengok orang sakit",
+        "Memberikan (bawahan,binatang,tanaman)",
+        "Mengganti, menukar"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "取り替えます（とりかえます） berarti mengganti, menukar."
+      "answer": 3,
+      "meaning": "Mengganti, menukar",
+      "explanation": "とりかえます（取り替えます） = Mengganti, menukar"
     },
     {
       "id": 6,
-      "question": "「Bersikap ramah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[しんせつにします]」（親切にします） ?",
       "options": [
-        "煙（けむり）",
-        "手袋（てぶくろ）",
-        "お見舞い（おみまい）",
-        "親切にします（しんせつにします）"
+        "Menyakiti, menyiksa",
+        "Memberi (kata hormat untuk くれます)",
+        "Bersikap ramah",
+        "Asap"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "親切にします（しんせつにします） berarti bersikap ramah."
+      "answer": 2,
+      "meaning": "Bersikap ramah",
+      "explanation": "しんせつにします（親切にします） = Bersikap ramah"
     },
     {
       "id": 7,
-      "question": "「Manis (wajah), cantik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[かわいい]」 ?",
       "options": [
-        "お年玉（おとしだま）",
-        "かわいい",
-        "バッグ",
-        "助かります（たすかります）"
+        "Beberapa hari yang lalu",
+        "Manis (wajah), cantik",
+        "Tas",
+        "Cincin"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "かわいい berarti manis (wajah), cantik."
+      "meaning": "Manis (wajah), cantik",
+      "explanation": "かわいい = Manis (wajah), cantik"
     },
     {
       "id": 8,
-      "question": "「Perayaan, hadiah, merayakan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[おいわい（を）します]」（お祝い） ?",
       "options": [
-        "お祝い（おいわい します）",
-        "興味（きょうみ）",
-        "親切にします（しんせつにします）",
-        "くださいます"
+        "Obeng",
+        "Menyakiti, menyiksa",
+        "Cucu",
+        "Perayaan , hadiah , merayakan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "お祝い（おいわい します） berarti perayaan, hadiah, merayakan."
+      "answer": 3,
+      "meaning": "Perayaan , hadiah , merayakan",
+      "explanation": "おいわい（を）します（お祝い） = Perayaan , hadiah , merayakan"
     },
     {
       "id": 9,
-      "question": "「Hadiah uang di tahun baru」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[おとしだま]」（お年玉） ?",
       "options": [
-        "おじ",
-        "お年玉（おとしだま）",
-        "情報（じょうほう）",
-        "煙（けむり）"
+        "Cerita zaman dahulu",
+        "Sarung tangan",
+        "Paman (sendiri)",
+        "Hadiah uang di tahun baru"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "お年玉（おとしだま） berarti hadiah uang di tahun baru."
+      "answer": 3,
+      "meaning": "Hadiah uang di tahun baru",
+      "explanation": "おとしだま（お年玉） = Hadiah uang di tahun baru"
     },
     {
       "id": 10,
-      "question": "「Besuk, menengok orang sakit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[おみまい]」（お見舞い） ?",
       "options": [
-        "お見舞い（おみまい）",
-        "靴下（くつした）",
-        "すると",
-        "孫（まご）"
+        "Menerima (kata merendah dari もらいます)",
+        "Bibi (orang lain)",
+        "Besuk, menengok orang sakit",
+        "Mainan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "お見舞い（おみまい） berarti besuk, menengok orang sakit."
+      "answer": 2,
+      "meaning": "Besuk, menengok orang sakit",
+      "explanation": "おみまい（お見舞い） = Besuk, menengok orang sakit"
     },
     {
       "id": 11,
-      "question": "「Minat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[きょうみ]」（興味） ?",
       "options": [
-        "楽しく（たのしく）",
-        "昔話（むかしはなし）",
-        "興味（きょうみ）",
-        "絵はがき（えはがき）"
+        "Paman (sendiri)",
+        "Minat",
+        "Mainan",
+        "Cucu"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "興味（きょうみ） berarti minat."
+      "answer": 1,
+      "meaning": "Minat",
+      "explanation": "きょうみ（興味） = Minat"
     },
     {
       "id": 12,
-      "question": "「Penerangan, informasi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[じょうほう]」（情報） ?",
       "options": [
-        "情報（じょうほう）",
-        "おばさん",
-        "ある",
-        "バッグ"
+        "Cincin",
+        "Penerangan, informasi",
+        "Daratan",
+        "2 tahun yang lalu"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "情報（じょうほう） berarti penerangan, informasi."
+      "answer": 1,
+      "meaning": "Penerangan, informasi",
+      "explanation": "じょうほう（情報） = Penerangan, informasi"
     },
     {
       "id": 13,
-      "question": "「Tata bahasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[ぶんぽう]」（文法） ?",
       "options": [
-        "文法（ぶんぽう）",
-        "呼びます（よびます）",
-        "興味（きょうみ）",
-        "おば"
+        "Makanan hewan",
+        "Cincin",
+        "Tata bahasa",
+        "Cerita zaman dahulu"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "文法（ぶんぽう） berarti tata bahasa."
+      "answer": 2,
+      "meaning": "Tata bahasa",
+      "explanation": "ぶんぽう（文法） = Tata bahasa"
     },
     {
       "id": 14,
-      "question": "「Ucapan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[はつおん]」（発音） ?",
       "options": [
-        "発音（はつおん）",
-        "暮らします（くらします）",
-        "指輪（ゆびわ）",
-        "お姫様（おひめさま）"
+        "Kastil, istana",
+        "Obeng",
+        "Daratan",
+        "Ucapan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "発音（はつおん） berarti ucapan."
+      "answer": 3,
+      "meaning": "Ucapan",
+      "explanation": "はつおん（発音） = Ucapan"
     },
     {
       "id": 15,
-      "question": "「Monyet」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[さる]」（猿） ?",
       "options": [
-        "ある",
-        "お年玉（おとしだま）",
-        "猿（さる）",
-        "真っ白な（まっしろな）"
+        "Mainan",
+        "Monyet",
+        "Menerima (kata merendah dari もらいます)",
+        "Putih sekali"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "猿（さる） berarti monyet."
+      "answer": 1,
+      "meaning": "Monyet",
+      "explanation": "さる（猿） = Monyet"
     },
     {
       "id": 16,
-      "question": "「Makanan hewan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[えさ]」 ?",
       "options": [
-        "お姫様（おひめさま）",
-        "えさ",
-        "取り替えます（とりかえます）",
-        "先日（せんじつ）"
+        "Cucu",
+        "Kura-kura",
+        "Makanan hewan",
+        "Bersikap ramah"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "えさ berarti makanan hewan."
+      "answer": 2,
+      "meaning": "Makanan hewan",
+      "explanation": "えさ = Makanan hewan"
     },
     {
       "id": 17,
-      "question": "「Mainan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[おもちゃ]」 ?",
       "options": [
-        "靴下（くつした）",
-        "お年玉（おとしだま）",
-        "楽しく（たのしく）",
-        "おもちゃ"
+        "Mainan",
+        "Nenek (sendiri)",
+        "Obeng",
+        "Paman (sendiri)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "おもちゃ berarti mainan."
+      "answer": 0,
+      "meaning": "Mainan",
+      "explanation": "おもちゃ = Mainan"
     },
     {
       "id": 18,
-      "question": "「Buku bergambar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[えほん]」（絵本） ?",
       "options": [
-        "おじさん",
-        "祖父（そふ）",
-        "絵本（えほん）",
-        "えさ"
+        "Memangil",
+        "Buku bergambar",
+        "Kura-kura",
+        "Besuk, menengok orang sakit"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "絵本（えほん） berarti buku bergambar."
+      "answer": 1,
+      "meaning": "Buku bergambar",
+      "explanation": "えほん（絵本） = Buku bergambar"
     },
     {
       "id": 19,
-      "question": "「Kartu pos bergambar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[えはがき]」（絵はがき） ?",
       "options": [
-        "お姫様（おひめさま）",
-        "お祝い（おいわい します）",
-        "絵はがき（えはがき）",
-        "助けます（たすけます）"
+        "Paman (orang kain)",
+        "Kartu pos bergambar",
+        "Bibi (sendiri)",
+        "Putih sekali"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "絵はがき（えはがき） berarti kartu pos bergambar."
+      "answer": 1,
+      "meaning": "Kartu pos bergambar",
+      "explanation": "えはがき（絵はがき） = Kartu pos bergambar"
     },
     {
       "id": 20,
-      "question": "「Obeng」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[ドライバー]」 ?",
       "options": [
-        "ドライバー",
-        "呼びます（よびます）",
-        "お年玉（おとしだま）",
-        "取り替えます（とりかえます）"
+        "Kaos kaki",
+        "Sapu tangan",
+        "Obeng",
+        "Monyet"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ドライバー berarti obeng."
+      "answer": 2,
+      "meaning": "Obeng",
+      "explanation": "ドライバー = Obeng"
     },
     {
       "id": 21,
-      "question": "「Sapu tangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[ハンカチ]」 ?",
       "options": [
-        "呼びます（よびます）",
-        "いただきます",
-        "絵本（えほん）",
-        "ハンカチ"
+        "Monyet",
+        "Sapu tangan",
+        "Maaf",
+        "Ucapan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ハンカチ berarti sapu tangan."
+      "answer": 1,
+      "meaning": "Sapu tangan",
+      "explanation": "ハンカチ = Sapu tangan"
     },
     {
       "id": 22,
-      "question": "「Kaos kaki」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[くつした]」（靴下） ?",
       "options": [
-        "中身（なかみ）",
-        "絵はがき（えはがき）",
-        "靴下（くつした）",
-        "いじめます"
+        "Kakek ( sendiri)",
+        "Kaos kaki",
+        "Hadiah uang di tahun baru",
+        "Cerita zaman dahulu"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "靴下（くつした） berarti kaos kaki."
+      "answer": 1,
+      "meaning": "Kaos kaki",
+      "explanation": "くつした（靴下） = Kaos kaki"
     },
     {
       "id": 23,
-      "question": "「Sarung tangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[てぶくろ]」（手袋） ?",
       "options": [
-        "手袋（てぶくろ）",
-        "やります",
-        "おじさん",
-        "暮らします（くらします）"
+        "Bibi (orang lain)",
+        "Sarung tangan",
+        "Tata bahasa",
+        "Mengganti, menukar"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "手袋（てぶくろ） berarti sarung tangan."
+      "answer": 1,
+      "meaning": "Sarung tangan",
+      "explanation": "てぶくろ（手袋） = Sarung tangan"
     },
     {
       "id": 24,
-      "question": "「Cincin」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[ゆびわ]」（指輪） ?",
       "options": [
-        "おじさん",
-        "指輪（ゆびわ）",
-        "楽しく（たのしく）",
-        "バッグ"
+        "Kakek ( sendiri)",
+        "Beberapa hari yang lalu",
+        "Cincin",
+        "Putri raja"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "指輪（ゆびわ） berarti cincin."
+      "answer": 2,
+      "meaning": "Cincin",
+      "explanation": "ゆびわ（指輪） = Cincin"
     },
     {
       "id": 25,
-      "question": "「Tas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[バッグ]」 ?",
       "options": [
-        "真っ白な（まっしろな）",
-        "預かります（あずかります）",
-        "バッグ",
-        "ある"
+        "Menerima (kata merendah dari もらいます)",
+        "Asap",
+        "Memberikan (bawahan,binatang,tanaman)",
+        "Tas"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "バッグ berarti tas."
+      "answer": 3,
+      "meaning": "Tas",
+      "explanation": "バッグ = Tas"
     },
     {
       "id": 26,
-      "question": "「Kakek ( sendiri)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[そふ]」（祖父） ?",
       "options": [
-        "手袋（てぶくろ）",
-        "煙（けむり）",
-        "祖父（そふ）",
-        "絵はがき（えはがき）"
+        "Daratan",
+        "Kakek ( sendiri)",
+        "Manis (wajah), cantik",
+        "Tertolong"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "祖父（そふ） berarti kakek ( sendiri)."
+      "answer": 1,
+      "meaning": "Kakek ( sendiri)",
+      "explanation": "そふ（祖父） = Kakek ( sendiri)"
     },
     {
       "id": 27,
-      "question": "「Nenek (sendiri)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[そぼ]」（祖母） ?",
       "options": [
-        "祖母（そぼ）",
-        "お城（おしろ）",
-        "煙（けむり）",
-        "発音（はつおん）"
+        "Perayaan , hadiah , merayakan",
+        "Bibi (orang lain)",
+        "Nenek (sendiri)",
+        "Ucapan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "祖母（そぼ） berarti nenek (sendiri)."
+      "answer": 2,
+      "meaning": "Nenek (sendiri)",
+      "explanation": "そぼ（祖母） = Nenek (sendiri)"
     },
     {
       "id": 28,
-      "question": "「Cucu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[まご]」（孫） ?",
       "options": [
-        "孫（まご）",
-        "真っ白な（まっしろな）",
-        "情報（じょうほう）",
-        "陸（りく）"
+        "Kakek ( sendiri)",
+        "Cucu",
+        "Paman (orang kain)",
+        "Hidup"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "孫（まご） berarti cucu."
+      "answer": 1,
+      "meaning": "Cucu",
+      "explanation": "まご（孫） = Cucu"
     },
     {
       "id": 29,
-      "question": "「Paman (sendiri)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[おじ]」 ?",
       "options": [
-        "おもちゃ",
-        "おじ",
-        "祖父（そふ）",
-        "絵本（えほん）"
+        "Paman (sendiri)",
+        "Hadiah uang di tahun baru",
+        "Menjagakan sesuatu, menitipkan",
+        "Sesuatu -"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "おじ berarti paman (sendiri)."
+      "answer": 0,
+      "meaning": "Paman (sendiri)",
+      "explanation": "おじ = Paman (sendiri)"
     },
     {
       "id": 30,
-      "question": "「Paman (orang kain)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[おじさん]」 ?",
       "options": [
-        "ドライバー",
-        "指輪（ゆびわ）",
-        "すると",
-        "おじさん"
+        "Paman (orang kain)",
+        "Perayaan , hadiah , merayakan",
+        "Bersikap ramah",
+        "Putri raja"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "おじさん berarti paman (orang kain)."
+      "answer": 0,
+      "meaning": "Paman (orang kain)",
+      "explanation": "おじさん = Paman (orang kain)"
     },
     {
       "id": 31,
-      "question": "「Bibi (sendiri)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[おば]」 ?",
       "options": [
-        "先日（せんじつ）",
-        "おば",
-        "煙（けむり）",
-        "預かります（あずかります）"
+        "Daratan",
+        "Memberikan (bawahan,binatang,tanaman)",
+        "Bibi (sendiri)",
+        "Manis (wajah), cantik"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "おば berarti bibi (sendiri)."
+      "answer": 2,
+      "meaning": "Bibi (sendiri)",
+      "explanation": "おば = Bibi (sendiri)"
     },
     {
       "id": 32,
-      "question": "「Bibi (orang lain)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[おばさん]」 ?",
       "options": [
-        "指輪（ゆびわ）",
-        "お城（おしろ）",
-        "おばさん",
-        "バッグ"
+        "Kastil, istana",
+        "Bibi (orang lain)",
+        "Memberikan (bawahan,binatang,tanaman)",
+        "Bibi (sendiri)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "おばさん berarti bibi (orang lain)."
+      "answer": 1,
+      "meaning": "Bibi (orang lain)",
+      "explanation": "おばさん = Bibi (orang lain)"
     },
     {
       "id": 33,
-      "question": "「2 tahun yang lalu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[おととし]」 ?",
       "options": [
-        "おば",
-        "猿（さる）",
-        "お年玉（おとしだま）",
-        "おととし"
+        "Menolong",
+        "Sapu tangan",
+        "2 tahun yang lalu",
+        "Bibi (orang lain)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "おととし berarti 2 tahun yang lalu."
+      "answer": 2,
+      "meaning": "2 tahun yang lalu",
+      "explanation": "おととし = 2 tahun yang lalu"
     },
     {
       "id": 34,
-      "question": "「Maaf」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[もうしわけありません]」（申し訳ありません） ?",
       "options": [
-        "孫（まご）",
-        "祖父（そふ）",
-        "暮らします（くらします）",
-        "申し訳ありません（もうしわけありません）"
+        "Daratan",
+        "Maaf",
+        "Kakek ( sendiri)",
+        "Obeng"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "申し訳ありません（もうしわけありません） berarti maaf."
+      "answer": 1,
+      "meaning": "Maaf",
+      "explanation": "もうしわけありません（申し訳ありません） = Maaf"
     },
     {
       "id": 35,
-      "question": "「Menjagakan sesuatu, menitipkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[あずかります]」（預かります） ?",
       "options": [
-        "えさ",
-        "暮らします（くらします）",
-        "いじめます",
-        "預かります（あずかります）"
+        "Ucapan",
+        "Beberapa hari yang lalu",
+        "Menjagakan sesuatu, menitipkan",
+        "Hidup"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "預かります（あずかります） berarti menjagakan sesuatu, menitipkan."
+      "answer": 2,
+      "meaning": "Menjagakan sesuatu, menitipkan",
+      "explanation": "あずかります（預かります） = Menjagakan sesuatu, menitipkan"
     },
     {
       "id": 36,
-      "question": "「Beberapa hari yang lalu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[せんじつ]」（先日） ?",
       "options": [
-        "おばさん",
-        "お城（おしろ）",
-        "先日（せんじつ）",
-        "孫（まご）"
+        "Beberapa hari yang lalu",
+        "Sarung tangan",
+        "Kakek ( sendiri)",
+        "Menyakiti, menyiksa"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "先日（せんじつ） berarti beberapa hari yang lalu."
+      "answer": 0,
+      "meaning": "Beberapa hari yang lalu",
+      "explanation": "せんじつ（先日） = Beberapa hari yang lalu"
     },
     {
       "id": 37,
-      "question": "「Tertolong」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[たすかります]」（助かります） ?",
       "options": [
-        "やります",
-        "おもちゃ",
-        "助かります（たすかります）",
-        "おととし"
+        "Tertolong",
+        "Sesuatu -",
+        "Memberikan (bawahan,binatang,tanaman)",
+        "Paman (orang kain)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "助かります（たすかります） berarti tertolong."
+      "answer": 0,
+      "meaning": "Tertolong",
+      "explanation": "たすかります（助かります） = Tertolong"
     },
     {
       "id": 38,
-      "question": "「Cerita zaman dahulu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[むかしはなし]」（昔話） ?",
       "options": [
-        "いただきます",
-        "昔話（むかしはなし）",
-        "預かります（あずかります）",
-        "絵はがき（えはがき）"
+        "Obeng",
+        "Nenek (sendiri)",
+        "Buku bergambar",
+        "Cerita zaman dahulu"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "昔話（むかしはなし） berarti cerita zaman dahulu."
+      "answer": 3,
+      "meaning": "Cerita zaman dahulu",
+      "explanation": "むかしはなし（昔話） = Cerita zaman dahulu"
     },
     {
       "id": 39,
-      "question": "「Sesuatu -」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[ある～]」 ?",
       "options": [
-        "ある",
-        "くださいます",
-        "楽しく（たのしく）",
-        "えさ"
+        "Sesuatu -",
+        "Memberikan (bawahan,binatang,tanaman)",
+        "Dengan gembira",
+        "Sarung tangan"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "ある berarti sesuatu -."
+      "meaning": "Sesuatu -",
+      "explanation": "ある～ = Sesuatu -"
     },
     {
       "id": 40,
-      "question": "「Menyakiti, menyiksa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[いじめます]」 ?",
       "options": [
-        "バッグ",
-        "いじめます",
-        "えさ",
-        "祖母（そぼ）"
+        "Bibi (orang lain)",
+        "Menyakiti, menyiksa",
+        "Hadiah uang di tahun baru",
+        "Sesuatu -"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "いじめます berarti menyakiti, menyiksa."
+      "meaning": "Menyakiti, menyiksa",
+      "explanation": "いじめます = Menyakiti, menyiksa"
     },
     {
       "id": 41,
-      "question": "「Kura-kura」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[かめ]」 ?",
       "options": [
-        "興味（きょうみ）",
-        "指輪（ゆびわ）",
-        "かめ",
-        "中身（なかみ）"
+        "Mainan",
+        "Buku bergambar",
+        "Kura-kura",
+        "2 tahun yang lalu"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "かめ berarti kura-kura."
+      "meaning": "Kura-kura",
+      "explanation": "かめ = Kura-kura"
     },
     {
       "id": 42,
-      "question": "「Menolong」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[たすけます]」（助けます） ?",
       "options": [
-        "おととし",
-        "発音（はつおん）",
-        "お城（おしろ）",
-        "助けます（たすけます）"
+        "Kastil, istana",
+        "Menolong",
+        "Memberikan (bawahan,binatang,tanaman)",
+        "Putri raja"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "助けます（たすけます） berarti menolong."
+      "answer": 1,
+      "meaning": "Menolong",
+      "explanation": "たすけます（助けます） = Menolong"
     },
     {
       "id": 43,
-      "question": "「Kastil, istana」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[おしろ]」（お城） ?",
       "options": [
-        "手袋（てぶくろ）",
-        "すると",
-        "おじ",
-        "お城（おしろ）"
+        "Daratan",
+        "Kastil, istana",
+        "Besuk, menengok orang sakit",
+        "Sapu tangan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "お城（おしろ） berarti kastil, istana."
+      "answer": 1,
+      "meaning": "Kastil, istana",
+      "explanation": "おしろ（お城） = Kastil, istana"
     },
     {
       "id": 44,
-      "question": "「Putri raja」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[おひめさま]」（お姫様） ?",
       "options": [
-        "おばさん",
-        "お祝い（おいわい します）",
-        "お姫様（おひめさま）",
-        "絵本（えほん）"
+        "Sarung tangan",
+        "Kakek ( sendiri)",
+        "Putri raja",
+        "Tata bahasa"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "お姫様（おひめさま） berarti putri raja."
+      "meaning": "Putri raja",
+      "explanation": "おひめさま（お姫様） = Putri raja"
     },
     {
       "id": 45,
-      "question": "「Dengan gembira」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[たのしく]」（楽しく） ?",
       "options": [
-        "祖父（そふ）",
-        "楽しく（たのしく）",
-        "おもちゃ",
-        "バッグ"
+        "Tata bahasa",
+        "Mengganti, menukar",
+        "Penerangan, informasi",
+        "Dengan gembira"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "楽しく（たのしく） berarti dengan gembira."
+      "answer": 3,
+      "meaning": "Dengan gembira",
+      "explanation": "たのしく（楽しく） = Dengan gembira"
     },
     {
       "id": 46,
-      "question": "「Hidup」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[くらします]」（暮らします） ?",
       "options": [
-        "おととし",
-        "取り替えます（とりかえます）",
-        "くださいます",
-        "暮らします（くらします）"
+        "Dengan gembira",
+        "Cerita zaman dahulu",
+        "Hidup",
+        "Besuk, menengok orang sakit"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "暮らします（くらします） berarti hidup."
+      "answer": 2,
+      "meaning": "Hidup",
+      "explanation": "くらします（暮らします） = Hidup"
     },
     {
       "id": 47,
-      "question": "「Daratan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[りく]」（陸） ?",
       "options": [
-        "助かります（たすかります）",
-        "おじ",
-        "陸（りく）",
-        "発音（はつおん）"
+        "Memangil",
+        "Mainan",
+        "Obeng",
+        "Daratan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "陸（りく） berarti daratan."
+      "answer": 3,
+      "meaning": "Daratan",
+      "explanation": "りく（陸） = Daratan"
     },
     {
       "id": 48,
-      "question": "「Kemudian, lalu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[すると]」 ?",
       "options": [
-        "すると",
-        "おじさん",
-        "助けます（たすけます）",
-        "かわいい"
+        "Paman (sendiri)",
+        "Kemudian, lalu",
+        "Menyakiti, menyiksa",
+        "Dengan gembira"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "すると berarti kemudian, lalu."
+      "answer": 1,
+      "meaning": "Kemudian, lalu",
+      "explanation": "すると = Kemudian, lalu"
     },
     {
       "id": 49,
-      "question": "「Asap」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[けむり]」（煙） ?",
       "options": [
-        "煙（けむり）",
-        "おととし",
-        "ある",
-        "すると"
+        "Asap",
+        "Menerima (kata merendah dari もらいます)",
+        "Sarung tangan",
+        "Putih sekali"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "煙（けむり） berarti asap."
+      "meaning": "Asap",
+      "explanation": "けむり（煙） = Asap"
     },
     {
       "id": 50,
-      "question": "「Putih sekali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[まっしろな]」（真っ白な） ?",
       "options": [
-        "猿（さる）",
-        "かめ",
-        "親切にします（しんせつにします）",
-        "真っ白な（まっしろな）"
+        "Putih sekali",
+        "Menjagakan sesuatu, menitipkan",
+        "Tata bahasa",
+        "Makanan hewan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "真っ白な（まっしろな） berarti putih sekali."
+      "answer": 0,
+      "meaning": "Putih sekali",
+      "explanation": "まっしろな（真っ白な） = Putih sekali"
     },
     {
       "id": 51,
-      "question": "「Isi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 41",
+      "question": "Apa arti 「[なかみ]」（中身） ?",
       "options": [
-        "祖母（そぼ）",
-        "中身（なかみ）",
-        "絵はがき（えはがき）",
-        "取り替えます（とりかえます）"
+        "Hidup",
+        "Kemudian, lalu",
+        "Minat",
+        "Isi"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "中身（なかみ） berarti isi."
+      "answer": 3,
+      "meaning": "Isi",
+      "explanation": "なかみ（中身） = Isi"
     }
   ]
 }

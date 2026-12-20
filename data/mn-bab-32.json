@@ -1,933 +1,1004 @@
 {
-  "title": "Bab 32 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 32 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 32",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 32 (PDF)",
+  "source": "みんなのにほんごのことば だい32か",
   "totalQuestions": 71,
   "questions": [
     {
       "id": 1,
-      "question": "「Berolahraga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[うんどうします]」（運動します） ?",
       "options": [
-        "運動します（うんどうします）",
-        "最低気温（さいていきおん）",
-        "さわやかな",
-        "お金持ち（おかねもち）"
+        "Bertiup(angin)",
+        "Berolahraga",
+        "Suhu terendah",
+        "Lotre"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "運動します（うんどうします） berarti berolahraga."
+      "answer": 1,
+      "meaning": "Berolahraga",
+      "explanation": "うんどうします（運動します） = Berolahraga"
     },
     {
       "id": 2,
-      "question": "「Berhasil」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[せいこうします]」（成功します） ?",
       "options": [
-        "牡牛座（おうしざ）",
-        "天気予報（てんきよほう）",
-        "当たります（あたります）",
-        "成功します（せいこうします）"
+        "Menang (lotre) , nembus (lotre)",
+        "Suhu terendah",
+        "Cerah kemudian berawan",
+        "Berhasil"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "成功します（せいこうします） berarti berhasil."
+      "meaning": "Berhasil",
+      "explanation": "せいこうします（成功します） = Berhasil"
     },
     {
       "id": 3,
-      "question": "「Mengalami kegagalan /gagal」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[しっぱいします（に）]」（失敗します） ?",
       "options": [
-        "失敗します（しっぱいします）",
-        "成功します（せいこうします）",
-        "うるさい",
-        "インフルエンザ"
+        "Berhenti (hujan)",
+        "Sehat",
+        "Stress",
+        "Mengalami kegagalan /gagal"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "失敗します（しっぱいします） berarti mengalami kegagalan /gagal."
+      "answer": 3,
+      "meaning": "Mengalami kegagalan /gagal",
+      "explanation": "しっぱいします（に）（失敗します） = Mengalami kegagalan /gagal"
     },
     {
       "id": 4,
-      "question": "「Lulus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[ごうかくします（に）]」（合格します） ?",
       "options": [
-        "もしかしたら",
-        "遅く（おそく）",
-        "合格します（ごうかくします）",
-        "最高気温（さいこうきおん）"
+        "Utara",
+        "Prakiraan cuaca",
+        "Kembali",
+        "Lulus"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "合格します（ごうかくします） berarti lulus."
+      "answer": 3,
+      "meaning": "Lulus",
+      "explanation": "ごうかくします（に）（合格します） = Lulus"
     },
     {
       "id": 5,
-      "question": "「Kembali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[もどります]」（戻ります） ?",
       "options": [
-        "さわやかな",
-        "戻ります（もどります）",
-        "水道（すいどう）",
-        "月（つき）"
+        "Segar",
+        "Kemungkinan hujan",
+        "Lucu, aneh",
+        "Kembali"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "戻ります（もどります） berarti kembali."
+      "answer": 3,
+      "meaning": "Kembali",
+      "explanation": "もどります（戻ります） = Kembali"
     },
     {
       "id": 6,
-      "question": "「Berhenti (hujan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[やみます（が）]」 ?",
       "options": [
-        "やみます",
-        "さわやかな",
-        "けが します",
-        "合格します（ごうかくします）"
+        "Wilayah",
+        "Berhenti (hujan)",
+        "Sore",
+        "Bertiup(angin)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "やみます berarti berhenti (hujan)."
+      "answer": 1,
+      "meaning": "Berhenti (hujan)",
+      "explanation": "やみます（が） = Berhenti (hujan)"
     },
     {
       "id": 7,
-      "question": "「Menjadi cerah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[はれます]」（晴れます） ?",
       "options": [
-        "合格します（ごうかくします）",
-        "月（つき）",
-        "うるさい",
-        "晴れます（はれます）"
+        "Menjadi cerah",
+        "Air ledeng",
+        "Orang kaya",
+        "Hujan mendadak"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "晴れます（はれます） berarti menjadi cerah."
+      "answer": 0,
+      "meaning": "Menjadi cerah",
+      "explanation": "はれます（晴れます） = Menjadi cerah"
     },
     {
       "id": 8,
-      "question": "「Menjadi mendung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[くもります]」（曇ります） ?",
       "options": [
-        "曇ります（くもります）",
-        "さわやかな",
-        "もしかしたら",
-        "東（ひがし）"
+        "Kemungkinan hujan",
+        "Panas lembab",
+        "Luka bakar",
+        "Menjadi mendung"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "曇ります（くもります） berarti menjadi mendung."
+      "answer": 3,
+      "meaning": "Menjadi mendung",
+      "explanation": "くもります（曇ります） = Menjadi mendung"
     },
     {
       "id": 9,
-      "question": "「Bertiup(angin)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[ふきます（が）]」（吹きます） ?",
       "options": [
-        "吹きます（ふきます）",
-        "まえ",
-        "地方（ちほう）",
-        "そんな"
+        "Orang kaya",
+        "Prakiraan cuaca",
+        "Beristirahat",
+        "Bertiup(angin)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "吹きます（ふきます） berarti bertiup(angin)."
+      "answer": 3,
+      "meaning": "Bertiup(angin)",
+      "explanation": "ふきます（が）（吹きます） = Bertiup(angin)"
     },
     {
       "id": 10,
-      "question": "「Sembuh (dari penyakit)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[なおります（が）]」（治ります） ?",
       "options": [
-        "夕方（ゆうがた）",
-        "さわやかな",
-        "治ります（なおります）",
-        "困ります（こまります）"
+        "Mendinginkan",
+        "Sembuh (dari penyakit)",
+        "Berawan dan hujan di beberapa tempat",
+        "Tim"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "治ります（なおります） berarti sembuh (dari penyakit)."
+      "answer": 1,
+      "meaning": "Sembuh (dari penyakit)",
+      "explanation": "なおります（が）（治ります） = Sembuh (dari penyakit)"
     },
     {
       "id": 11,
-      "question": "「Diperbaiki (mesin)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[なおります（が）]」（直ります） ?",
       "options": [
-        "無理をします（むりをします）",
-        "台風（たいふう）",
-        "直ります（なおります）",
-        "胃（い）"
+        "Diperbaiki (mesin)",
+        "Terlalu banyak bekerja",
+        "Berisik, cerewet",
+        "Langit"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "直ります（なおります） berarti diperbaiki (mesin)."
+      "answer": 0,
+      "meaning": "Diperbaiki (mesin)",
+      "explanation": "なおります（が）（直ります） = Diperbaiki (mesin)"
     },
     {
       "id": 12,
-      "question": "「Berlanjut (demam)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[つづきます（が）]」（続きます） ?",
       "options": [
-        "曇り所によって雨（くもりところによってあめ）",
-        "健康（けんこう）",
-        "続きます（つづきます）",
-        "湿度（しつど）"
+        "Topan",
+        "Lotre",
+        "Tim",
+        "Berlanjut (demam)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "続きます（つづきます） berarti berlanjut (demam)."
+      "answer": 3,
+      "meaning": "Berlanjut (demam)",
+      "explanation": "つづきます（が）（続きます） = Berlanjut (demam)"
     },
     {
       "id": 13,
-      "question": "「Masuk angin」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[ひきます（を）]」 ?",
       "options": [
-        "ストレス",
-        "直ります（なおります）",
-        "うるさい",
-        "ひきます"
+        "Topan",
+        "Masuk angin",
+        "Seperti itu",
+        "Panas lembab"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ひきます berarti masuk angin."
+      "answer": 1,
+      "meaning": "Masuk angin",
+      "explanation": "ひきます（を） = Masuk angin"
     },
     {
       "id": 14,
-      "question": "「Mendinginkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[ひやします]」（冷やします） ?",
       "options": [
-        "風（かぜ）",
-        "冷やします（ひやします）",
-        "吹きます（ふきます）",
-        "治ります（なおります）"
+        "Luka,cedera",
+        "Mendinginkan",
+        "Segar",
+        "Lulus"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "冷やします（ひやします） berarti mendinginkan."
+      "meaning": "Mendinginkan",
+      "explanation": "ひやします（冷やします） = Mendinginkan"
     },
     {
       "id": 15,
-      "question": "「Khawatir」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[しんぱいな]」（心配な） ?",
       "options": [
-        "宝くじ（たからくじ）",
-        "心配な（しんぱいな）",
-        "夕方（ゆうがた）",
-        "十分な（じゅうぶんな）"
+        "Bulan",
+        "Khawatir",
+        "Barat",
+        "Segar"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "心配な（しんぱいな） berarti khawatir."
+      "meaning": "Khawatir",
+      "explanation": "しんぱいな（心配な） = Khawatir"
     },
     {
       "id": 16,
-      "question": "「Cukup」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[じゅうぶんな]」（十分な） ?",
       "options": [
-        "雷（かみなり）",
-        "十分な（じゅうぶんな）",
-        "もしかしたら",
-        "夕方（ゆうがた）"
+        "Berhasil",
+        "Topan",
+        "Lucu, aneh",
+        "Cukup"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "十分な（じゅうぶんな） berarti cukup."
+      "answer": 3,
+      "meaning": "Cukup",
+      "explanation": "じゅうぶんな（十分な） = Cukup"
     },
     {
       "id": 17,
-      "question": "「Lucu, aneh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[おかしい]」 ?",
       "options": [
-        "やみます",
-        "胃（い）",
-        "エンジン",
-        "おかしい"
+        "Lucu, aneh",
+        "Batuk",
+        "Prakiraan cuaca",
+        "Sehat"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "おかしい berarti lucu, aneh."
+      "answer": 0,
+      "meaning": "Lucu, aneh",
+      "explanation": "おかしい = Lucu, aneh"
     },
     {
       "id": 18,
-      "question": "「Berisik, cerewet」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[うるさい]」 ?",
       "options": [
-        "うるさい",
-        "困ります（こまります）",
-        "働きすぎ（はたらきすぎ）",
-        "胃（い）"
+        "Terlalu banyak bekerja",
+        "Berisik, cerewet",
+        "Khawatir",
+        "Mendinginkan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "うるさい berarti berisik, cerewet."
+      "answer": 1,
+      "meaning": "Berisik, cerewet",
+      "explanation": "うるさい = Berisik, cerewet"
     },
     {
       "id": 19,
-      "question": "「Luka bakar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[やけど（を）します]」 ?",
       "options": [
-        "吹きます（ふきます）",
-        "やけど します",
-        "あんな",
-        "夕方（ゆうがた）"
+        "Mendinginkan",
+        "Lotre",
+        "Bertiup(angin)",
+        "Luka bakar"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "やけど します berarti luka bakar."
+      "answer": 3,
+      "meaning": "Luka bakar",
+      "explanation": "やけど（を）します = Luka bakar"
     },
     {
       "id": 20,
-      "question": "「Luka,cedera」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[けが（を）します]」 ?",
       "options": [
-        "治ります（なおります）",
-        "けが します",
-        "空（そら）",
-        "健康（けんこう）"
+        "Berhenti (hujan)",
+        "Berawan dan hujan di beberapa tempat",
+        "Luka,cedera",
+        "Selatan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "けが します berarti luka,cedera."
+      "answer": 2,
+      "meaning": "Luka,cedera",
+      "explanation": "けが（を）します = Luka,cedera"
     },
     {
       "id": 21,
-      "question": "「Batuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[せき（が）でます]」 ?",
       "options": [
-        "冷やします（ひやします）",
-        "運動します（うんどうします）",
-        "星（ほし）",
-        "せき でます"
+        "Hujan mendadak",
+        "Terlalu banyak bekerja",
+        "Batuk",
+        "Bulan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "せき でます berarti batuk."
+      "answer": 2,
+      "meaning": "Batuk",
+      "explanation": "せき（が）でます = Batuk"
     },
     {
       "id": 22,
-      "question": "「Influenza」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[インフルエンザ]」 ?",
       "options": [
-        "蒸し暑い（むしあつい）",
-        "インフルエンザ",
-        "降水確率（こうすいかくりつ）",
-        "台風（たいふう）"
+        "Kembali",
+        "Cukup",
+        "Sembuh (dari penyakit)",
+        "Influenza"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "インフルエンザ berarti influenza."
+      "answer": 3,
+      "meaning": "Influenza",
+      "explanation": "インフルエンザ = Influenza"
     },
     {
       "id": 23,
-      "question": "「Langit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[そら]」（空） ?",
       "options": [
-        "無理をします（むりをします）",
-        "空（そら）",
-        "蒸し暑い（むしあつい）",
-        "戻ります（もどります）"
+        "Langit",
+        "Dipaksakan",
+        "Seperti itu",
+        "Stress"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "空（そら） berarti langit."
+      "answer": 0,
+      "meaning": "Langit",
+      "explanation": "そら（空） = Langit"
     },
     {
       "id": 24,
-      "question": "「Matahari」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[たいよう]」（太陽） ?",
       "options": [
-        "太陽（たいよう）",
-        "直ります（なおります）",
-        "おかしい",
-        "天気予報（てんきよほう）"
+        "Matahari",
+        "Angin",
+        "Sore",
+        "Utara"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "太陽（たいよう） berarti matahari."
+      "meaning": "Matahari",
+      "explanation": "たいよう（太陽） = Matahari"
     },
     {
       "id": 25,
-      "question": "「Bintang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[ほし]」（星） ?",
       "options": [
-        "おかしい",
-        "南（みなみ）",
-        "湿度（しつど）",
-        "星（ほし）"
+        "Seperti ini",
+        "Bintang",
+        "Air ledeng",
+        "Bulan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "星（ほし） berarti bintang."
+      "answer": 1,
+      "meaning": "Bintang",
+      "explanation": "ほし（星） = Bintang"
     },
     {
       "id": 26,
-      "question": "「Bulan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[つき]」（月） ?",
       "options": [
-        "星占い（ほしうらない）",
-        "月（つき）",
-        "北（きた）",
-        "蒸し暑い（むしあつい）"
+        "Kembali",
+        "Matahari",
+        "Bulan",
+        "Kemungkinannya"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "月（つき） berarti bulan."
+      "answer": 2,
+      "meaning": "Bulan",
+      "explanation": "つき（月） = Bulan"
     },
     {
       "id": 27,
-      "question": "「Angin」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[かぜ]」（風） ?",
       "options": [
-        "地方（ちほう）",
-        "冷やします（ひやします）",
-        "そんな",
-        "風（かぜ）"
+        "Diperbaiki (mesin)",
+        "Kelembaban",
+        "Angin",
+        "Sembuh (dari penyakit)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "風（かぜ） berarti angin."
+      "answer": 2,
+      "meaning": "Angin",
+      "explanation": "かぜ（風） = Angin"
     },
     {
       "id": 28,
-      "question": "「Utara」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[きた]」（北） ?",
       "options": [
-        "降水確率（こうすいかくりつ）",
-        "夕方（ゆうがた）",
-        "エンジン",
-        "北（きた）"
+        "Dipaksakan",
+        "Selatan",
+        "Utara",
+        "Mendinginkan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "北（きた） berarti utara."
+      "answer": 2,
+      "meaning": "Utara",
+      "explanation": "きた（北） = Utara"
     },
     {
       "id": 29,
-      "question": "「Selatan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[みなみ]」（南） ?",
       "options": [
-        "東（ひがし）",
-        "もしかしたら",
-        "運動します（うんどうします）",
-        "南（みなみ）"
+        "Sebelumnya",
+        "Selatan",
+        "Suhu terendah",
+        "Seperti itu"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "南（みなみ） berarti selatan."
+      "answer": 1,
+      "meaning": "Selatan",
+      "explanation": "みなみ（南） = Selatan"
     },
     {
       "id": 30,
-      "question": "「Barat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[にし]」（西） ?",
       "options": [
-        "西（にし）",
-        "北（きた）",
-        "おかしい",
-        "元気（げんき）"
+        "Barat",
+        "Orang kaya",
+        "Matahari",
+        "Langit"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "西（にし） berarti barat."
+      "meaning": "Barat",
+      "explanation": "にし（西） = Barat"
     },
     {
       "id": 31,
-      "question": "「Timur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[ひがし]」（東） ?",
       "options": [
-        "湿度（しつど）",
-        "健康（けんこう）",
-        "胃（い）",
-        "東（ひがし）"
+        "Mengalami kesulitan",
+        "Timur",
+        "Seperti itu",
+        "Diperbaiki (mesin)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "東（ひがし） berarti timur."
+      "answer": 1,
+      "meaning": "Timur",
+      "explanation": "ひがし（東） = Timur"
     },
     {
       "id": 32,
-      "question": "「Air ledeng」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[すいどう]」（水道） ?",
       "options": [
-        "胃（い）",
-        "水道（すいどう）",
-        "そんな",
-        "曇ります（くもります）"
+        "Air ledeng",
+        "Menjadi cerah",
+        "Tim",
+        "Berhenti (hujan)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "水道（すいどう） berarti air ledeng."
+      "answer": 0,
+      "meaning": "Air ledeng",
+      "explanation": "すいどう（水道） = Air ledeng"
     },
     {
       "id": 33,
-      "question": "「Mesin,motor」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[エンジン]」 ?",
       "options": [
-        "蒸し暑い（むしあつい）",
-        "エンジン",
-        "東（ひがし）",
-        "うるさい"
+        "Malam sekali/telat",
+        "Prakiraan cuaca",
+        "Mesin,motor",
+        "Kasihan ya."
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "エンジン berarti mesin,motor."
+      "answer": 2,
+      "meaning": "Mesin,motor",
+      "explanation": "エンジン = Mesin,motor"
     },
     {
       "id": 34,
-      "question": "「Tim」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[チーム]」 ?",
       "options": [
-        "遅く（おそく）",
-        "インフルエンザ",
-        "チーム",
-        "そんな"
+        "Suhu tertinggi",
+        "Tim",
+        "Sehat",
+        "Menjadi cerah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "チーム berarti tim."
+      "answer": 1,
+      "meaning": "Tim",
+      "explanation": "チーム = Tim"
     },
     {
       "id": 35,
-      "question": "「Malam ini」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[こんや]」（今夜） ?",
       "options": [
-        "冷やします（ひやします）",
-        "続きます（つづきます）",
-        "今夜（こんや）",
-        "西（にし）"
+        "Luka,cedera",
+        "Malam ini",
+        "Hujan mendadak",
+        "Berlanjut (demam)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "今夜（こんや） berarti malam ini."
+      "answer": 1,
+      "meaning": "Malam ini",
+      "explanation": "こんや（今夜） = Malam ini"
     },
     {
       "id": 36,
-      "question": "「Sore」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[ゆうがた]」（夕方） ?",
       "options": [
-        "ストレス",
-        "無理をします（むりをします）",
-        "夕方（ゆうがた）",
-        "月（つき）"
+        "Bintang taurus",
+        "Berisik, cerewet",
+        "Sore",
+        "Hujan mendadak"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "夕方（ゆうがた） berarti sore."
+      "meaning": "Sore",
+      "explanation": "ゆうがた（夕方） = Sore"
     },
     {
       "id": 37,
-      "question": "「Sebelumnya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[まえ]」 ?",
       "options": [
-        "まえ",
-        "東（ひがし）",
-        "降水確率（こうすいかくりつ）",
-        "お金持ち（おかねもち）"
+        "Sebelumnya",
+        "Kelembaban",
+        "Seperti ini",
+        "Bintang taurus"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "まえ berarti sebelumnya."
+      "meaning": "Sebelumnya",
+      "explanation": "まえ = Sebelumnya"
     },
     {
       "id": 38,
-      "question": "「Malam sekali/telat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[おそく]」（遅く） ?",
       "options": [
-        "遅く（おそく）",
-        "風（かぜ）",
-        "吹きます（ふきます）",
-        "心配な（しんぱいな）"
+        "Seperti ini",
+        "Menang (lotre) , nembus (lotre)",
+        "Malam sekali/telat",
+        "Prakiraan cuaca"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "遅く（おそく） berarti malam sekali/telat."
+      "answer": 2,
+      "meaning": "Malam sekali/telat",
+      "explanation": "おそく（遅く） = Malam sekali/telat"
     },
     {
       "id": 39,
-      "question": "「Seperti ini」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[こんな]」 ?",
       "options": [
-        "ストレス",
-        "やみます",
-        "そんな",
-        "こんな"
+        "Lulus",
+        "Seperti ini",
+        "Influenza",
+        "Bertiup(angin)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "こんな berarti seperti ini."
+      "answer": 1,
+      "meaning": "Seperti ini",
+      "explanation": "こんな = Seperti ini"
     },
     {
       "id": 40,
-      "question": "「Seperti itu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[そんな]」 ?",
       "options": [
-        "曇ります（くもります）",
-        "心配な（しんぱいな）",
-        "そんな",
-        "晴れます（はれます）"
+        "Berolahraga",
+        "Kasihan ya.",
+        "Orang kaya",
+        "Seperti itu"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "そんな berarti seperti itu."
+      "answer": 3,
+      "meaning": "Seperti itu",
+      "explanation": "そんな = Seperti itu"
     },
     {
       "id": 41,
-      "question": "「Seperti itu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[あんな]」 ?",
       "options": [
-        "それはいけませんね",
-        "あんな",
-        "ゆっくりします",
-        "最高気温（さいこうきおん）"
+        "Seperti itu",
+        "Suhu tertinggi",
+        "Tim",
+        "Malam sekali/telat"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "あんな berarti seperti itu."
+      "answer": 0,
+      "meaning": "Seperti itu",
+      "explanation": "あんな = Seperti itu"
     },
     {
       "id": 42,
-      "question": "「Kemungkinannya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[もしかしたら]」 ?",
       "options": [
-        "直ります（なおります）",
-        "水道（すいどう）",
-        "もしかしたら",
-        "働きすぎ（はたらきすぎ）"
+        "Khawatir",
+        "Kelembaban",
+        "Kemungkinannya",
+        "Kemungkinan hujan"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "もしかしたら berarti kemungkinannya."
+      "meaning": "Kemungkinannya",
+      "explanation": "もしかしたら = Kemungkinannya"
     },
     {
       "id": 43,
-      "question": "「Kasihan ya.」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[それはいけませんね]」 ?",
       "options": [
-        "空（そら）",
-        "合格します（ごうかくします）",
-        "それはいけませんね",
-        "戻ります（もどります）"
+        "Lulus",
+        "Kasihan ya.",
+        "Berisik, cerewet",
+        "Sore"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "それはいけませんね berarti kasihan ya.."
+      "answer": 1,
+      "meaning": "Kasihan ya.",
+      "explanation": "それはいけませんね = Kasihan ya."
     },
     {
       "id": 44,
-      "question": "「Sehat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[げんき]」（元気） ?",
       "options": [
-        "南（みなみ）",
-        "元気（げんき）",
-        "成功します（せいこうします）",
-        "エンジン"
+        "Berhasil",
+        "Sehat",
+        "Bulan",
+        "Pelangi"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "元気（げんき） berarti sehat."
+      "meaning": "Sehat",
+      "explanation": "げんき（元気） = Sehat"
     },
     {
       "id": 45,
-      "question": "「Lambung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[い]」（胃） ?",
       "options": [
-        "遅く（おそく）",
-        "十分な（じゅうぶんな）",
-        "元気（げんき）",
-        "胃（い）"
+        "Air ledeng",
+        "Lambung",
+        "Influenza",
+        "Sore"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "胃（い） berarti lambung."
+      "answer": 1,
+      "meaning": "Lambung",
+      "explanation": "い（胃） = Lambung"
     },
     {
       "id": 46,
-      "question": "「Terlalu banyak bekerja」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[はたらきすぎ]」（働きすぎ） ?",
       "options": [
-        "直ります（なおります）",
-        "西（にし）",
-        "心配な（しんぱいな）",
-        "働きすぎ（はたらきすぎ）"
+        "Menjadi mendung",
+        "Cerah kemudian berawan",
+        "Terlalu banyak bekerja",
+        "Langit"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "働きすぎ（はたらきすぎ） berarti terlalu banyak bekerja."
+      "answer": 2,
+      "meaning": "Terlalu banyak bekerja",
+      "explanation": "はたらきすぎ（働きすぎ） = Terlalu banyak bekerja"
     },
     {
       "id": 47,
-      "question": "「Stress」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[ストレス]」 ?",
       "options": [
-        "曇り所によって雨（くもりところによってあめ）",
-        "けが します",
-        "無理をします（むりをします）",
-        "ストレス"
+        "Berolahraga",
+        "Stress",
+        "Timur",
+        "Petir"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ストレス berarti stress."
+      "answer": 1,
+      "meaning": "Stress",
+      "explanation": "ストレス = Stress"
     },
     {
       "id": 48,
-      "question": "「Dipaksakan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[むりをします]」（無理をします） ?",
       "options": [
-        "降水確率（こうすいかくりつ）",
-        "働きすぎ（はたらきすぎ）",
-        "無理をします（むりをします）",
-        "エンジン"
+        "Primbon, ramalan zodiak",
+        "Dipaksakan",
+        "Suhu terendah",
+        "Sehat"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "無理をします（むりをします） berarti dipaksakan."
+      "answer": 1,
+      "meaning": "Dipaksakan",
+      "explanation": "むりをします（無理をします） = Dipaksakan"
     },
     {
       "id": 49,
-      "question": "「Beristirahat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[ゆっくりします]」 ?",
       "options": [
-        "もしかしたら",
-        "そんな",
-        "冷やします（ひやします）",
-        "ゆっくりします"
+        "Malam ini",
+        "Beristirahat",
+        "Terlalu banyak bekerja",
+        "Mengalami kegagalan /gagal"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ゆっくりします berarti beristirahat."
+      "answer": 1,
+      "meaning": "Beristirahat",
+      "explanation": "ゆっくりします = Beristirahat"
     },
     {
       "id": 50,
-      "question": "「Primbon, ramalan zodiak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[ほしうらない]」（星占い） ?",
       "options": [
-        "合格します（ごうかくします）",
-        "星占い（ほしうらない）",
-        "遅く（おそく）",
-        "牡牛座（おうしざ）"
+        "Kembali",
+        "Stress",
+        "Primbon, ramalan zodiak",
+        "Sebelumnya"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "星占い（ほしうらない） berarti primbon, ramalan zodiak."
+      "answer": 2,
+      "meaning": "Primbon, ramalan zodiak",
+      "explanation": "ほしうらない（星占い） = Primbon, ramalan zodiak"
     },
     {
       "id": 51,
-      "question": "「Bintang taurus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[おうしざ]」（牡牛座） ?",
       "options": [
-        "降水確率（こうすいかくりつ）",
-        "困ります（こまります）",
-        "曇り所によって雨（くもりところによってあめ）",
-        "牡牛座（おうしざ）"
+        "Lotre",
+        "Bintang taurus",
+        "Suhu tertinggi",
+        "Sebelumnya"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "牡牛座（おうしざ） berarti bintang taurus."
+      "answer": 1,
+      "meaning": "Bintang taurus",
+      "explanation": "おうしざ（牡牛座） = Bintang taurus"
     },
     {
       "id": 52,
-      "question": "「Mengalami kesulitan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[こまります]」（困ります） ?",
       "options": [
-        "健康（けんこう）",
-        "曇り所によって雨（くもりところによってあめ）",
-        "こんな",
-        "困ります（こまります）"
+        "Orang kaya",
+        "Berhenti (hujan)",
+        "Cukup",
+        "Mengalami kesulitan"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "困ります（こまります） berarti mengalami kesulitan."
+      "meaning": "Mengalami kesulitan",
+      "explanation": "こまります（困ります） = Mengalami kesulitan"
     },
     {
       "id": 53,
-      "question": "「Lotre」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[たからくじ]」（宝くじ） ?",
       "options": [
-        "宝くじ（たからくじ）",
-        "健康（けんこう）",
-        "風（かぜ）",
-        "無理をします（むりをします）"
+        "Kembali",
+        "Hujan mendadak",
+        "Lotre",
+        "Cukup"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "宝くじ（たからくじ） berarti lotre."
+      "answer": 2,
+      "meaning": "Lotre",
+      "explanation": "たからくじ（宝くじ） = Lotre"
     },
     {
       "id": 54,
-      "question": "「Menang (lotre), nembus (lotre)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[あたります（が）]」（当たります） ?",
       "options": [
-        "直ります（なおります）",
-        "降水確率（こうすいかくりつ）",
-        "吹きます（ふきます）",
-        "当たります（あたります）"
+        "Berawan dan hujan di beberapa tempat",
+        "Kasihan ya.",
+        "Tim",
+        "Menang (lotre) , nembus (lotre)"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "当たります（あたります） berarti menang (lotre), nembus (lotre)."
+      "meaning": "Menang (lotre) , nembus (lotre)",
+      "explanation": "あたります（が）（当たります） = Menang (lotre) , nembus (lotre)"
     },
     {
       "id": 55,
-      "question": "「Kesehatan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[けんこう]」（健康） ?",
       "options": [
-        "うるさい",
-        "健康（けんこう）",
-        "水道（すいどう）",
-        "心配な（しんぱいな）"
+        "Kemungkinan hujan",
+        "Petir",
+        "Terlalu banyak bekerja",
+        "Kesehatan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "健康（けんこう） berarti kesehatan."
+      "answer": 3,
+      "meaning": "Kesehatan",
+      "explanation": "けんこう（健康） = Kesehatan"
     },
     {
       "id": 56,
-      "question": "「Percintaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[れんあい]」（恋愛） ?",
       "options": [
-        "恋愛（れんあい）",
-        "さわやかな",
-        "月（つき）",
-        "吹きます（ふきます）"
+        "Percintaan",
+        "Seperti itu",
+        "Sehat",
+        "Matahari"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "恋愛（れんあい） berarti percintaan."
+      "meaning": "Percintaan",
+      "explanation": "れんあい（恋愛） = Percintaan"
     },
     {
       "id": 57,
-      "question": "「Orang kaya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[おかねもち]」（お金持ち） ?",
       "options": [
-        "お金持ち（おかねもち）",
-        "あんな",
-        "牡牛座（おうしざ）",
-        "今夜（こんや）"
+        "Berhenti (hujan)",
+        "Orang kaya",
+        "Pelangi",
+        "Kelembaban"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "お金持ち（おかねもち） berarti orang kaya."
+      "answer": 1,
+      "meaning": "Orang kaya",
+      "explanation": "おかねもち（お金持ち） = Orang kaya"
     },
     {
       "id": 58,
-      "question": "「Prakiraan cuaca」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[てんきよほう]」（天気予報） ?",
       "options": [
-        "降水確率（こうすいかくりつ）",
-        "虹（にじ）",
-        "天気予報（てんきよほう）",
-        "今夜（こんや）"
+        "Stress",
+        "Matahari",
+        "Seperti ini",
+        "Prakiraan cuaca"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "天気予報（てんきよほう） berarti prakiraan cuaca."
+      "answer": 3,
+      "meaning": "Prakiraan cuaca",
+      "explanation": "てんきよほう（天気予報） = Prakiraan cuaca"
     },
     {
       "id": 59,
-      "question": "「Kemungkinan hujan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[こうすいかくりつ]」（降水確率） ?",
       "options": [
-        "エンジン",
-        "失敗します（しっぱいします）",
-        "無理をします（むりをします）",
-        "降水確率（こうすいかくりつ）"
+        "Stress",
+        "Kemungkinan hujan",
+        "Bintang",
+        "Percintaan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "降水確率（こうすいかくりつ） berarti kemungkinan hujan."
+      "answer": 1,
+      "meaning": "Kemungkinan hujan",
+      "explanation": "こうすいかくりつ（降水確率） = Kemungkinan hujan"
     },
     {
       "id": 60,
-      "question": "「Suhu tertinggi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[さいこうきおん]」（最高気温） ?",
       "options": [
-        "晴れのち曇り（はれのちくもり）",
-        "ストレス",
-        "最高気温（さいこうきおん）",
-        "さわやかな"
+        "Berolahraga",
+        "Angin",
+        "Mesin,motor",
+        "Suhu tertinggi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "最高気温（さいこうきおん） berarti suhu tertinggi."
+      "answer": 3,
+      "meaning": "Suhu tertinggi",
+      "explanation": "さいこうきおん（最高気温） = Suhu tertinggi"
     },
     {
       "id": 61,
-      "question": "「Suhu terendah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[さいていきおん]」（最低気温） ?",
       "options": [
-        "恋愛（れんあい）",
-        "最低気温（さいていきおん）",
-        "胃（い）",
-        "ひきます"
+        "Malam sekali/telat",
+        "Beristirahat",
+        "Angin",
+        "Suhu terendah"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "最低気温（さいていきおん） berarti suhu terendah."
+      "answer": 3,
+      "meaning": "Suhu terendah",
+      "explanation": "さいていきおん（最低気温） = Suhu terendah"
     },
     {
       "id": 62,
-      "question": "「Cerah kemudian berawan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[はれのちくもり]」（晴れのち曇り） ?",
       "options": [
-        "晴れます（はれます）",
-        "お金持ち（おかねもち）",
-        "晴れのち曇り（はれのちくもり）",
-        "風（かぜ）"
+        "Malam sekali/telat",
+        "Cerah kemudian berawan",
+        "Pelangi",
+        "Sehat"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "晴れのち曇り（はれのちくもり） berarti cerah kemudian berawan."
+      "answer": 1,
+      "meaning": "Cerah kemudian berawan",
+      "explanation": "はれのちくもり（晴れのち曇り） = Cerah kemudian berawan"
     },
     {
       "id": 63,
-      "question": "「Berawan dan hujan di beberapa tempat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[くもりところによってあめ]」（曇り所によって雨） ?",
       "options": [
-        "曇り所によって雨（くもりところによってあめ）",
-        "そんな",
-        "にわか雨（にわかあめ）",
-        "成功します（せいこうします）"
+        "Angin",
+        "Berawan dan hujan di beberapa tempat",
+        "Pelangi",
+        "Lucu, aneh"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "曇り所によって雨（くもりところによってあめ） berarti berawan dan hujan di beberapa tempat."
+      "answer": 1,
+      "meaning": "Berawan dan hujan di beberapa tempat",
+      "explanation": "くもりところによってあめ（曇り所によって雨） = Berawan dan hujan di beberapa tempat"
     },
     {
       "id": 64,
-      "question": "「Wilayah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[ちほう]」（地方） ?",
       "options": [
-        "地方（ちほう）",
-        "牡牛座（おうしざ）",
-        "エンジン",
-        "雷（かみなり）"
+        "Pelangi",
+        "Kesehatan",
+        "Wilayah",
+        "Malam ini"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "地方（ちほう） berarti wilayah."
+      "answer": 2,
+      "meaning": "Wilayah",
+      "explanation": "ちほう（地方） = Wilayah"
     },
     {
       "id": 65,
-      "question": "「Hujan mendadak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[にわかあめ／ゆうだち]」（にわか雨／夕立） ?",
       "options": [
-        "ひきます",
-        "にわか雨（にわかあめ）",
-        "冷やします（ひやします）",
-        "晴れます（はれます）"
+        "Kemungkinannya",
+        "Sembuh (dari penyakit)",
+        "Prakiraan cuaca",
+        "Hujan mendadak"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "にわか雨（にわかあめ） berarti hujan mendadak."
+      "answer": 3,
+      "meaning": "Hujan mendadak",
+      "explanation": "にわかあめ／ゆうだち（にわか雨／夕立） = Hujan mendadak"
     },
     {
       "id": 66,
-      "question": "「Topan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[たいふう]」（台風） ?",
       "options": [
-        "太陽（たいよう）",
-        "当たります（あたります）",
-        "失敗します（しっぱいします）",
-        "台風（たいふう）"
+        "Bintang",
+        "Topan",
+        "Lambung",
+        "Kasihan ya."
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "台風（たいふう） berarti topan."
+      "answer": 1,
+      "meaning": "Topan",
+      "explanation": "たいふう（台風） = Topan"
     },
     {
       "id": 67,
-      "question": "「Pelangi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[にじ]」（虹） ?",
       "options": [
-        "ストレス",
-        "虹（にじ）",
-        "宝くじ（たからくじ）",
-        "元気（げんき）"
+        "Timur",
+        "Kasihan ya.",
+        "Berhenti (hujan)",
+        "Pelangi"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "虹（にじ） berarti pelangi."
+      "answer": 3,
+      "meaning": "Pelangi",
+      "explanation": "にじ（虹） = Pelangi"
     },
     {
       "id": 68,
-      "question": "「Kelembaban」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[しつど]」（湿度） ?",
       "options": [
-        "星占い（ほしうらない）",
-        "湿度（しつど）",
-        "西（にし）",
-        "そんな"
+        "Tim",
+        "Kelembaban",
+        "Wilayah",
+        "Kesehatan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "湿度（しつど） berarti kelembaban."
+      "meaning": "Kelembaban",
+      "explanation": "しつど（湿度） = Kelembaban"
     },
     {
       "id": 69,
-      "question": "「Panas lembab」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[むしあつい]」（蒸し暑い） ?",
       "options": [
-        "恋愛（れんあい）",
-        "水道（すいどう）",
-        "蒸し暑い（むしあつい）",
-        "成功します（せいこうします）"
+        "Kesehatan",
+        "Seperti ini",
+        "Panas lembab",
+        "Lulus"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "蒸し暑い（むしあつい） berarti panas lembab."
+      "meaning": "Panas lembab",
+      "explanation": "むしあつい（蒸し暑い） = Panas lembab"
     },
     {
       "id": 70,
-      "question": "「Segar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[さわやかな]」 ?",
       "options": [
-        "けが します",
-        "それはいけませんね",
-        "湿度（しつど）",
-        "さわやかな"
+        "Kemungkinannya",
+        "Segar",
+        "Lambung",
+        "Barat"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "さわやかな berarti segar."
+      "answer": 1,
+      "meaning": "Segar",
+      "explanation": "さわやかな = Segar"
     },
     {
       "id": 71,
-      "question": "「Petir」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 32",
+      "question": "Apa arti 「[かみなり]」（雷） ?",
       "options": [
-        "インフルエンザ",
-        "エンジン",
-        "ゆっくりします",
-        "雷（かみなり）"
+        "Petir",
+        "Utara",
+        "Prakiraan cuaca",
+        "Seperti ini"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "雷（かみなり） berarti petir."
+      "answer": 0,
+      "meaning": "Petir",
+      "explanation": "かみなり（雷） = Petir"
     }
   ]
 }

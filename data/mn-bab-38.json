@@ -1,660 +1,710 @@
 {
-  "title": "Bab 38 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 38 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 38",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 38 (PDF)",
+  "source": "みんなのにほんごのことば だい38か",
   "totalQuestions": 50,
   "questions": [
     {
       "id": 1,
-      "question": "「Memelihara, membesarkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[そだてます]」（育てます） ?",
       "options": [
-        "けんかします",
-        "小学校（しょうがっこう）",
-        "あ",
-        "育てます（そだてます）"
+        "Merapikan",
+        "Memelihara, membesarkan",
+        "Mirip, menyerupai",
+        "Jijik, merasa tidak enak"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "育てます（そだてます） berarti memelihara, membesarkan."
+      "answer": 1,
+      "meaning": "Memelihara, membesarkan",
+      "explanation": "そだてます（育てます） = Memelihara, membesarkan"
     },
     {
       "id": 2,
-      "question": "「Membawa, mengangkut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[はこびます]」（運びます） ?",
       "options": [
-        "姉妹（しまい）",
-        "うそ",
-        "運びます（はこびます）",
-        "大きな（おおきな）"
+        "Edaran",
+        "Sifat, tabiat",
+        "Membawa, mengangkut",
+        "Tahun baru"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "運びます（はこびます） berarti membawa, mengangkut."
+      "meaning": "Membawa, mengangkut",
+      "explanation": "はこびます（運びます） = Membawa, mengangkut"
     },
     {
       "id": 3,
-      "question": "「Meninggal (hormat)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[なくなります]」（亡くなります） ?",
       "options": [
-        "海岸（かいがん）",
-        "入れます（いれます）",
-        "亡くなります（なくなります）",
-        "切ります（きります）"
+        "Festival anak perempuan",
+        "Meninggal (hormat)",
+        "Dokumen , surat",
+        "Kelas 5"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "亡くなります（なくなります） berarti meninggal (hormat)."
+      "answer": 1,
+      "meaning": "Meninggal (hormat)",
+      "explanation": "なくなります（亡くなります） = Meninggal (hormat)"
     },
     {
       "id": 4,
-      "question": "「Masuk rumah sakit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[にゅういんします]」（入院します） ?",
       "options": [
-        "小学校（しょうがっこう）",
-        "お先に失礼します（おさきにしつれいします）",
-        "入院します（にゅういんします）",
-        "クラス"
+        "Sifat, tabiat",
+        "Masuk rumah sakit",
+        "Cap/stempel",
+        "Depan stasiun"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "入院します（にゅういんします） berarti masuk rumah sakit."
+      "answer": 1,
+      "meaning": "Masuk rumah sakit",
+      "explanation": "にゅういんします（入院します） = Masuk rumah sakit"
     },
     {
       "id": 5,
-      "question": "「Keluar dari rumah sakit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[たいいんします]」（退院します） ?",
       "options": [
-        "お先に失礼します（おさきにしつれいします）",
-        "退院します（たいいんします）",
-        "はんこ",
-        "時間がたちます（じかんがたちます）"
+        "Bayi",
+        "Keluar dari rumah sakit",
+        "Mengurus",
+        "Aduh celaka (dipakai saat keliru/gagal)"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "退院します（たいいんします） berarti keluar dari rumah sakit."
+      "meaning": "Keluar dari rumah sakit",
+      "explanation": "たいいんします（退院します） = Keluar dari rumah sakit"
     },
     {
       "id": 6,
-      "question": "「Menghidupkan (aliran listrik)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[いれます（を）]」（入れます） ?",
       "options": [
-        "姉妹（しまい）",
-        "きちんと",
-        "入れます（いれます）",
-        "掛けます（かけます）"
+        "Memelihara, membesarkan",
+        "Menghidupkan (aliran listrik)",
+        "Buatan -",
+        "Bertengkar, berkelahi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "入れます（いれます） berarti menghidupkan (aliran listrik)."
+      "answer": 1,
+      "meaning": "Menghidupkan (aliran listrik)",
+      "explanation": "いれます（を）（入れます） = Menghidupkan (aliran listrik)"
     },
     {
       "id": 7,
-      "question": "「Mematikan (aliran listrik)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[きります（を）]」（切ります） ?",
       "options": [
-        "気持ちが悪い（きもちがわるい）",
-        "駅前（えきまえ）",
-        "似ています（にています）",
-        "切ります（きります）"
+        "Kelas 5",
+        "Buatan -",
+        "Mematikan (aliran listrik)",
+        "Sifat, tabiat"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "切ります（きります） berarti mematikan (aliran listrik)."
+      "answer": 2,
+      "meaning": "Mematikan (aliran listrik)",
+      "explanation": "きります（を）（切ります） = Mematikan (aliran listrik)"
     },
     {
       "id": 8,
-      "question": "「Mengunci」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[かけます（を）]」（掛けます） ?",
       "options": [
-        "時間がたちます（じかんがたちます）",
-        "掛けます（かけます）",
-        "七夕（たなばた）",
-        "小学校（しょうがっこう）"
+        "Pantai",
+        "Mengunci",
+        "Ruang penelitian",
+        "Depan stasiun"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "掛けます（かけます） berarti mengunci."
+      "meaning": "Mengunci",
+      "explanation": "かけます（を）（掛けます） = Mengunci"
     },
     {
       "id": 9,
-      "question": "「Senang, merasa enak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[きもちがいい]」（気持ちがいい） ?",
       "options": [
-        "大好きな（だいすきな）",
-        "中学校（ちゅうがっこう）",
-        "整理します（せいりします）",
-        "気持ちがいい（きもちがいい）"
+        "Saya permisi duluan",
+        "Masuk rumah sakit",
+        "Senang, merasa enak",
+        "Aliran listrik"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "気持ちがいい（きもちがいい） berarti senang, merasa enak."
+      "answer": 2,
+      "meaning": "Senang, merasa enak",
+      "explanation": "きもちがいい（気持ちがいい） = Senang, merasa enak"
     },
     {
       "id": 10,
-      "question": "「Jijik, merasa tidak enak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[きもちがわるい]」（気持ちが悪い） ?",
       "options": [
-        "気持ちが悪い（きもちがわるい）",
-        "似ています（にています）",
-        "大好きな（だいすきな）",
-        "～点（～てん）"
+        "Bayi",
+        "Jijik, merasa tidak enak",
+        "Tahun baru",
+        "Hari terakhir tahun"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "気持ちが悪い（きもちがわるい） berarti jijik, merasa tidak enak."
+      "answer": 1,
+      "meaning": "Jijik, merasa tidak enak",
+      "explanation": "きもちがわるい（気持ちが悪い） = Jijik, merasa tidak enak"
     },
     {
       "id": 11,
-      "question": "「Besar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[おおきな～]」（大きな～） ?",
       "options": [
-        "大きな（おおきな）",
-        "５年生（５ねんせい）",
-        "入院します（にゅういんします）",
-        "入れます（いれます）"
+        "Kembar",
+        "Bohong, kebohongan",
+        "Masuk rumah sakit",
+        "Besar"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "大きな（おおきな） berarti besar."
+      "answer": 3,
+      "meaning": "Besar",
+      "explanation": "おおきな～（大きな～） = Besar"
     },
     {
       "id": 12,
-      "question": "「Kecil」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[ちいさな～]」（小さな～） ?",
       "options": [
-        "回覧（かいらん）",
-        "赤ちゃん（あかちゃん）",
-        "小さな（ちいさな）",
-        "お盆（おぼん）"
+        "Meninggal (hormat)",
+        "Festival bintang",
+        "Kecil",
+        "Festival anak perempuan"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "小さな（ちいさな） berarti kecil."
+      "meaning": "Kecil",
+      "explanation": "ちいさな～（小さな～） = Kecil"
     },
     {
       "id": 13,
-      "question": "「Bayi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[あかちゃん]」（赤ちゃん） ?",
       "options": [
-        "赤ちゃん（あかちゃん）",
-        "大みそか（おおみそか）",
-        "回覧（かいらん）",
-        "～点（～てん）"
+        "Menghidupkan (aliran listrik)",
+        "Sifat, tabiat",
+        "Kecil",
+        "Bayi"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "赤ちゃん（あかちゃん） berarti bayi."
+      "answer": 3,
+      "meaning": "Bayi",
+      "explanation": "あかちゃん（赤ちゃん） = Bayi"
     },
     {
       "id": 14,
-      "question": "「SD」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[しょうがっこう]」（小学校） ?",
       "options": [
-        "研究室（けんきゅうしつ）",
-        "小学校（しょうがっこう）",
-        "気持ちが悪い（きもちがわるい）",
-        "姉妹（しまい）"
+        "Aliran listrik",
+        "SD",
+        "Dokumen , surat",
+        "Sifat, tabiat"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "小学校（しょうがっこう） berarti sd."
+      "meaning": "SD",
+      "explanation": "しょうがっこう（小学校） = SD"
     },
     {
       "id": 15,
-      "question": "「SMP」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[ちゅうがっこう]」（中学校） ?",
       "options": [
-        "姉妹（しまい）",
-        "～冊（～さつ）",
-        "中学校（ちゅうがっこう）",
-        "きちんと"
+        "SD",
+        "Membawa, mengangkut",
+        "SMP",
+        "Festival bon"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "中学校（ちゅうがっこう） berarti smp."
+      "meaning": "SMP",
+      "explanation": "ちゅうがっこう（中学校） = SMP"
     },
     {
       "id": 16,
-      "question": "「Depan stasiun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[えきまえ]」（駅前） ?",
       "options": [
-        "けんかします",
-        "お正月（おしょうがつ）",
-        "駅前（えきまえ）",
-        "お盆（おぼん）"
+        "Kelas 5",
+        "Depan stasiun",
+        "Membawa, mengangkut",
+        "SMP"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "駅前（えきまえ） berarti depan stasiun."
+      "answer": 1,
+      "meaning": "Depan stasiun",
+      "explanation": "えきまえ（駅前） = Depan stasiun"
     },
     {
       "id": 17,
-      "question": "「Pantai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[かいがん]」（海岸） ?",
       "options": [
-        "海岸（かいがん）",
-        "入れます（いれます）",
-        "～点（～てん）",
-        "～冊（～さつ）"
+        "Dengan rapi",
+        "Bertengkar, berkelahi",
+        "Pantai",
+        "Festival bon"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "海岸（かいがん） berarti pantai."
+      "answer": 2,
+      "meaning": "Pantai",
+      "explanation": "かいがん（海岸） = Pantai"
     },
     {
       "id": 18,
-      "question": "「Bohong, kebohongan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[うそ]」 ?",
       "options": [
-        "掛けます（かけます）",
-        "世話をします（せわをします）",
-        "入院します（にゅういんします）",
-        "うそ"
+        "Aduh celaka (dipakai saat keliru/gagal)",
+        "Bohong, kebohongan",
+        "Merapikan",
+        "Edaran"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "うそ berarti bohong, kebohongan."
+      "answer": 1,
+      "meaning": "Bohong, kebohongan",
+      "explanation": "うそ = Bohong, kebohongan"
     },
     {
       "id": 19,
-      "question": "「Dokumen, surat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[しょるい]」（書類） ?",
       "options": [
-        "入院します（にゅういんします）",
-        "書類（しょるい）",
-        "海岸（かいがん）",
-        "時間がたちます（じかんがたちます）"
+        "Festival anak perempuan",
+        "Dokumen , surat",
+        "Memelihara, membesarkan",
+        "Kelas"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "書類（しょるい） berarti dokumen, surat."
+      "meaning": "Dokumen , surat",
+      "explanation": "しょるい（書類） = Dokumen , surat"
     },
     {
       "id": 20,
-      "question": "「Aliran listrik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[でんげん]」（電源） ?",
       "options": [
-        "小さな（ちいさな）",
-        "回覧（かいらん）",
-        "電源（でんげん）",
-        "掛けます（かけます）"
+        "Aliran listrik",
+        "Meninggal (hormat)",
+        "Cap/stempel",
+        "Tahun baru"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "電源（でんげん） berarti aliran listrik."
+      "answer": 0,
+      "meaning": "Aliran listrik",
+      "explanation": "でんげん（電源） = Aliran listrik"
     },
     {
       "id": 21,
-      "question": "「Buatan -」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[～せい]」（～製） ?",
       "options": [
-        "～製（～せい）",
-        "双子（ふたご）",
-        "大好きな（だいすきな）",
-        "性格（せいかく）"
+        "Buatan -",
+        "Cap/stempel",
+        "Pantai",
+        "SMP"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "～製（～せい） berarti buatan -."
+      "meaning": "Buatan -",
+      "explanation": "～せい（～製） = Buatan -"
     },
     {
       "id": 22,
-      "question": "「Aduh celaka (dipakai saat keliru/gagal)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[あ、いけない]」 ?",
       "options": [
-        "小さな（ちいさな）",
-        "書類（しょるい）",
-        "うそ",
-        "あ"
+        "Jijik, merasa tidak enak",
+        "Aduh celaka (dipakai saat keliru/gagal)",
+        "Pantai",
+        "Ruang penelitian"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "あ berarti aduh celaka (dipakai saat keliru/gagal)."
+      "answer": 1,
+      "meaning": "Aduh celaka (dipakai saat keliru/gagal)",
+      "explanation": "あ、いけない = Aduh celaka (dipakai saat keliru/gagal)"
     },
     {
       "id": 23,
-      "question": "「Saya permisi duluan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[おさきにしつれいします]」（お先に失礼します） ?",
       "options": [
-        "大好きな（だいすきな）",
-        "お先に失礼します（おさきにしつれいします）",
-        "運びます（はこびます）",
-        "お正月（おしょうがつ）"
+        "Angka- , skor -",
+        "Keluar dari rumah sakit",
+        "Saya permisi duluan",
+        "Edaran"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "お先に失礼します（おさきにしつれいします） berarti saya permisi duluan."
+      "answer": 2,
+      "meaning": "Saya permisi duluan",
+      "explanation": "おさきにしつれいします（お先に失礼します） = Saya permisi duluan"
     },
     {
       "id": 24,
-      "question": "「Edaran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[かいらん]」（回覧） ?",
       "options": [
-        "時間がたちます（じかんがたちます）",
-        "小さな（ちいさな）",
-        "姉妹（しまい）",
-        "回覧（かいらん）"
+        "Luar biasa, aneh",
+        "Bertengkar, berkelahi",
+        "Edaran",
+        "Aduh celaka (dipakai saat keliru/gagal)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "回覧（かいらん） berarti edaran."
+      "answer": 2,
+      "meaning": "Edaran",
+      "explanation": "かいらん（回覧） = Edaran"
     },
     {
       "id": 25,
-      "question": "「Ruang penelitian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[けんきゅうしつ]」（研究室） ?",
       "options": [
-        "海岸（かいがん）",
-        "性格（せいかく）",
-        "切ります（きります）",
-        "研究室（けんきゅうしつ）"
+        "Festival anak perempuan",
+        "Ruang penelitian",
+        "Waktu berlalu",
+        "Bayi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "研究室（けんきゅうしつ） berarti ruang penelitian."
+      "answer": 1,
+      "meaning": "Ruang penelitian",
+      "explanation": "けんきゅうしつ（研究室） = Ruang penelitian"
     },
     {
       "id": 26,
-      "question": "「Dengan rapi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[きちんと]」 ?",
       "options": [
-        "七夕（たなばた）",
-        "大好きな（だいすきな）",
-        "きちんと",
-        "退院します（たいいんします）"
+        "Dengan rapi",
+        "Saya permisi duluan",
+        "Aduh celaka (dipakai saat keliru/gagal)",
+        "Mencap/menyetempel"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "きちんと berarti dengan rapi."
+      "answer": 0,
+      "meaning": "Dengan rapi",
+      "explanation": "きちんと = Dengan rapi"
     },
     {
       "id": 27,
-      "question": "「Merapikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[せいりします]」（整理します） ?",
       "options": [
-        "気持ちがいい（きもちがいい）",
-        "大好きな（だいすきな）",
-        "運びます（はこびます）",
-        "整理します（せいりします）"
+        "Mengurus",
+        "Kelas",
+        "Sifat, tabiat",
+        "Merapikan"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "整理します（せいりします） berarti merapikan."
+      "meaning": "Merapikan",
+      "explanation": "せいりします（整理します） = Merapikan"
     },
     {
       "id": 28,
-      "question": "「Buah (satuan untuk buku)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[～さつ]」（～冊） ?",
       "options": [
-        "中学校（ちゅうがっこう）",
-        "小さな（ちいさな）",
-        "駅前（えきまえ）",
-        "～冊（～さつ）"
+        "Buah (satuan untuk buku)",
+        "Menghidupkan (aliran listrik)",
+        "Cap/stempel",
+        "Kelas 5"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "～冊（～さつ） berarti buah (satuan untuk buku)."
+      "answer": 0,
+      "meaning": "Buah (satuan untuk buku)",
+      "explanation": "～さつ（～冊） = Buah (satuan untuk buku)"
     },
     {
       "id": 29,
-      "question": "「Cap/stempel」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[はんこ]」 ?",
       "options": [
-        "中学校（ちゅうがっこう）",
-        "似ています（にています）",
-        "はんこ",
-        "お先に失礼します（おさきにしつれいします）"
+        "Cap/stempel",
+        "Saudara perempuan",
+        "Mengunci",
+        "Tahun baru"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "はんこ berarti cap/stempel."
+      "answer": 0,
+      "meaning": "Cap/stempel",
+      "explanation": "はんこ = Cap/stempel"
     },
     {
       "id": 30,
-      "question": "「Mencap/menyetempel」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[おします（を）]」（押します） ?",
       "options": [
-        "運びます（はこびます）",
-        "研究室（けんきゅうしつ）",
-        "中学校（ちゅうがっこう）",
-        "押します（おします）"
+        "Mencap/menyetempel",
+        "Saudara perempuan",
+        "Bertengkar, berkelahi",
+        "Angka- , skor -"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "押します（おします） berarti mencap/menyetempel."
+      "answer": 0,
+      "meaning": "Mencap/menyetempel",
+      "explanation": "おします（を）（押します） = Mencap/menyetempel"
     },
     {
       "id": 31,
-      "question": "「Kembar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[ふたご]」（双子） ?",
       "options": [
-        "お盆（おぼん）",
-        "研究室（けんきゅうしつ）",
-        "うそ",
-        "双子（ふたご）"
+        "Kembar",
+        "Aduh celaka (dipakai saat keliru/gagal)",
+        "Mirip, menyerupai",
+        "Kecil"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "双子（ふたご） berarti kembar."
+      "answer": 0,
+      "meaning": "Kembar",
+      "explanation": "ふたご（双子） = Kembar"
     },
     {
       "id": 32,
-      "question": "「Saudara perempuan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[しまい]」（姉妹） ?",
       "options": [
-        "中学校（ちゅうがっこう）",
-        "時間がたちます（じかんがたちます）",
-        "きちんと",
-        "姉妹（しまい）"
+        "Kelas",
+        "Aduh celaka (dipakai saat keliru/gagal)",
+        "Saudara perempuan",
+        "Kelas 5"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "姉妹（しまい） berarti saudara perempuan."
+      "answer": 2,
+      "meaning": "Saudara perempuan",
+      "explanation": "しまい（姉妹） = Saudara perempuan"
     },
     {
       "id": 33,
-      "question": "「Kelas 5」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[５ねんせい]」（５年生） ?",
       "options": [
-        "５年生（５ねんせい）",
-        "きちんと",
-        "育てます（そだてます）",
-        "似ています（にています）"
+        "Aduh celaka (dipakai saat keliru/gagal)",
+        "Kelas 5",
+        "Keluar dari rumah sakit",
+        "Mematikan (aliran listrik)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "５年生（５ねんせい） berarti kelas 5."
+      "answer": 1,
+      "meaning": "Kelas 5",
+      "explanation": "５ねんせい（５年生） = Kelas 5"
     },
     {
       "id": 34,
-      "question": "「Mirip, menyerupai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[にています]」（似ています） ?",
       "options": [
-        "けんかします",
-        "掛けます（かけます）",
-        "気持ちが悪い（きもちがわるい）",
-        "似ています（にています）"
+        "Angka- , skor -",
+        "Pendiam, patuh",
+        "Mirip, menyerupai",
+        "SD"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "似ています（にています） berarti mirip, menyerupai."
+      "answer": 2,
+      "meaning": "Mirip, menyerupai",
+      "explanation": "にています（似ています） = Mirip, menyerupai"
     },
     {
       "id": 35,
-      "question": "「Sifat, tabiat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[せいかく]」（性格） ?",
       "options": [
-        "性格（せいかく）",
-        "はんこ",
-        "～製（～せい）",
-        "不思議な（ふしぎな）"
+        "Keluar dari rumah sakit",
+        "Saudara perempuan",
+        "Sifat, tabiat",
+        "Luar biasa, aneh"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "性格（せいかく） berarti sifat, tabiat."
+      "answer": 2,
+      "meaning": "Sifat, tabiat",
+      "explanation": "せいかく（性格） = Sifat, tabiat"
     },
     {
       "id": 36,
-      "question": "「Pendiam, patuh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[おとなしい]」 ?",
       "options": [
-        "小さな（ちいさな）",
-        "双子（ふたご）",
-        "おとなしい",
-        "書類（しょるい）"
+        "Masuk rumah sakit",
+        "SD",
+        "Pendiam, patuh",
+        "Tahun baru"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "おとなしい berarti pendiam, patuh."
+      "meaning": "Pendiam, patuh",
+      "explanation": "おとなしい = Pendiam, patuh"
     },
     {
       "id": 37,
-      "question": "「Mengurus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[せわをします]」（世話をします） ?",
       "options": [
-        "世話をします（せわをします）",
-        "小学校（しょうがっこう）",
-        "～製（～せい）",
-        "大みそか（おおみそか）"
+        "Angka- , skor -",
+        "Edaran",
+        "Mengurus",
+        "Memandang bulan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "世話をします（せわをします） berarti mengurus."
+      "answer": 2,
+      "meaning": "Mengurus",
+      "explanation": "せわをします（世話をします） = Mengurus"
     },
     {
       "id": 38,
-      "question": "「Waktu berlalu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[じかんがたちます]」（時間がたちます） ?",
       "options": [
-        "姉妹（しまい）",
-        "～冊（～さつ）",
-        "時間がたちます（じかんがたちます）",
-        "掛けます（かけます）"
+        "Angka- , skor -",
+        "Waktu berlalu",
+        "Pantai",
+        "Kembar"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "時間がたちます（じかんがたちます） berarti waktu berlalu."
+      "answer": 1,
+      "meaning": "Waktu berlalu",
+      "explanation": "じかんがたちます（時間がたちます） = Waktu berlalu"
     },
     {
       "id": 39,
-      "question": "「Suka sekali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[だいすきな]」（大好きな） ?",
       "options": [
-        "はんこ",
-        "気持ちがいい（きもちがいい）",
-        "うそ",
-        "大好きな（だいすきな）"
+        "Suka sekali",
+        "Masuk rumah sakit",
+        "Mencap/menyetempel",
+        "Bertengkar, berkelahi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "大好きな（だいすきな） berarti suka sekali."
+      "answer": 0,
+      "meaning": "Suka sekali",
+      "explanation": "だいすきな（大好きな） = Suka sekali"
     },
     {
       "id": 40,
-      "question": "「Angka-, skor -」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[～てん]」（～点） ?",
       "options": [
-        "～点（～てん）",
-        "お盆（おぼん）",
-        "育てます（そだてます）",
-        "小さな（ちいさな）"
+        "Festival bon",
+        "Dokumen , surat",
+        "Angka- , skor -",
+        "Sifat, tabiat"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "～点（～てん） berarti angka-, skor -."
+      "answer": 2,
+      "meaning": "Angka- , skor -",
+      "explanation": "～てん（～点） = Angka- , skor -"
     },
     {
       "id": 41,
-      "question": "「Kelas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[クラス]」 ?",
       "options": [
-        "気持ちがいい（きもちがいい）",
-        "クラス",
-        "性格（せいかく）",
-        "書類（しょるい）"
+        "Ruang penelitian",
+        "Edaran",
+        "Kelas",
+        "Angka- , skor -"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "クラス berarti kelas."
+      "answer": 2,
+      "meaning": "Kelas",
+      "explanation": "クラス = Kelas"
     },
     {
       "id": 42,
-      "question": "「Bertengkar, berkelahi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[けんかします]」 ?",
       "options": [
-        "入れます（いれます）",
-        "入院します（にゅういんします）",
-        "おとなしい",
-        "けんかします"
+        "SD",
+        "Besar",
+        "Festival anak perempuan",
+        "Bertengkar, berkelahi"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "けんかします berarti bertengkar, berkelahi."
+      "meaning": "Bertengkar, berkelahi",
+      "explanation": "けんかします = Bertengkar, berkelahi"
     },
     {
       "id": 43,
-      "question": "「Luar biasa, aneh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[ふしぎな]」（不思議な） ?",
       "options": [
-        "大好きな（だいすきな）",
-        "不思議な（ふしぎな）",
-        "気持ちが悪い（きもちがわるい）",
-        "育てます（そだてます）"
+        "Bayi",
+        "Luar biasa, aneh",
+        "Aliran listrik",
+        "Memandang bulan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "不思議な（ふしぎな） berarti luar biasa, aneh."
+      "meaning": "Luar biasa, aneh",
+      "explanation": "ふしぎな（不思議な） = Luar biasa, aneh"
     },
     {
       "id": 44,
-      "question": "「Acara tahunan di jepang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[ねんちゅうぎょうじ]」（年中行事） ?",
       "options": [
-        "掛けます（かけます）",
-        "退院します（たいいんします）",
-        "押します（おします）",
-        "年中行事（ねんちゅうぎょうじ）"
+        "Acara tahunan di jepang",
+        "Memelihara, membesarkan",
+        "Jijik, merasa tidak enak",
+        "Tahun baru"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "年中行事（ねんちゅうぎょうじ） berarti acara tahunan di jepang."
+      "answer": 0,
+      "meaning": "Acara tahunan di jepang",
+      "explanation": "ねんちゅうぎょうじ（年中行事） = Acara tahunan di jepang"
     },
     {
       "id": 45,
-      "question": "「Tahun baru」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[おしょうがつ]」（お正月） ?",
       "options": [
-        "時間がたちます（じかんがたちます）",
-        "七夕（たなばた）",
-        "駅前（えきまえ）",
-        "お正月（おしょうがつ）"
+        "Menghidupkan (aliran listrik)",
+        "Membawa, mengangkut",
+        "Tahun baru",
+        "Aliran listrik"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "お正月（おしょうがつ） berarti tahun baru."
+      "answer": 2,
+      "meaning": "Tahun baru",
+      "explanation": "おしょうがつ（お正月） = Tahun baru"
     },
     {
       "id": 46,
-      "question": "「Festival anak perempuan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[ひなまつり]」 ?",
       "options": [
-        "きちんと",
-        "ひなまつり",
-        "クラス",
-        "～冊（～さつ）"
+        "Aduh celaka (dipakai saat keliru/gagal)",
+        "Kelas 5",
+        "Festival anak perempuan",
+        "Merapikan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ひなまつり berarti festival anak perempuan."
+      "answer": 2,
+      "meaning": "Festival anak perempuan",
+      "explanation": "ひなまつり = Festival anak perempuan"
     },
     {
       "id": 47,
-      "question": "「Festival bintang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[たなばた]」（七夕） ?",
       "options": [
-        "ひなまつり",
-        "書類（しょるい）",
-        "七夕（たなばた）",
-        "姉妹（しまい）"
+        "Menghidupkan (aliran listrik)",
+        "Festival bintang",
+        "Bohong, kebohongan",
+        "Pantai"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "七夕（たなばた） berarti festival bintang."
+      "answer": 1,
+      "meaning": "Festival bintang",
+      "explanation": "たなばた（七夕） = Festival bintang"
     },
     {
       "id": 48,
-      "question": "「Festival bon」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[おぼん]」（お盆） ?",
       "options": [
-        "気持ちがいい（きもちがいい）",
-        "似ています（にています）",
-        "お盆（おぼん）",
-        "ひなまつり"
+        "Bertengkar, berkelahi",
+        "Menghidupkan (aliran listrik)",
+        "Aliran listrik",
+        "Festival bon"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "お盆（おぼん） berarti festival bon."
+      "answer": 3,
+      "meaning": "Festival bon",
+      "explanation": "おぼん（お盆） = Festival bon"
     },
     {
       "id": 49,
-      "question": "「Memandang bulan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[おつきみ]」（お月見） ?",
       "options": [
-        "お月見（おつきみ）",
-        "似ています（にています）",
-        "退院します（たいいんします）",
-        "うそ"
+        "Pendiam, patuh",
+        "Memelihara, membesarkan",
+        "Memandang bulan",
+        "Angka- , skor -"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "お月見（おつきみ） berarti memandang bulan."
+      "answer": 2,
+      "meaning": "Memandang bulan",
+      "explanation": "おつきみ（お月見） = Memandang bulan"
     },
     {
       "id": 50,
-      "question": "「Hari terakhir tahun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 38",
+      "question": "Apa arti 「[おおみそか]」（大みそか） ?",
       "options": [
-        "お盆（おぼん）",
-        "育てます（そだてます）",
-        "退院します（たいいんします）",
-        "大みそか（おおみそか）"
+        "Dokumen , surat",
+        "Hari terakhir tahun",
+        "Kelas",
+        "Buah (satuan untuk buku)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "大みそか（おおみそか） berarti hari terakhir tahun."
+      "answer": 1,
+      "meaning": "Hari terakhir tahun",
+      "explanation": "おおみそか（大みそか） = Hari terakhir tahun"
     }
   ]
 }

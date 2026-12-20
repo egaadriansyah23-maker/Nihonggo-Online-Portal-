@@ -1,751 +1,808 @@
 {
-  "title": "Bab 44 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 44 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 44",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 44 (PDF)",
+  "source": "みんなのにほんごのことば だい44か",
   "totalQuestions": 57,
   "questions": [
     {
       "id": 1,
-      "question": "「Menangis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[なきます]」（泣きます） ?",
       "options": [
-        "丁寧な（ていねいな）",
-        "～倍（～ばい）",
-        "泣きます（なきます）",
-        "セット"
+        "- kali",
+        "Menangis",
+        "Membawa sial",
+        "Lauk pauk"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "泣きます（なきます） berarti menangis."
+      "answer": 1,
+      "meaning": "Menangis",
+      "explanation": "なきます（泣きます） = Menangis"
     },
     {
       "id": 2,
-      "question": "「Tertawa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[わらいます]」（笑います） ?",
       "options": [
-        "嫌がります（いやがります）",
-        "笑います（わらいます）",
-        "乾きます（かわきます）",
-        "ソバージュ"
+        "Kecil, receh",
+        "Tertawa",
+        "Sopan,hati-hati,rapi",
+        "Potong (rambut)"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "笑います（わらいます） berarti tertawa."
+      "meaning": "Tertawa",
+      "explanation": "わらいます（笑います） = Tertawa"
     },
     {
       "id": 3,
-      "question": "「Mengeringkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[かわきます]」（乾きます） ?",
       "options": [
-        "美容院（びよういん）",
-        "濃い（こい）",
-        "乾きます（かわきます）",
-        "～みたいにしてください"
+        "Jumlah, kuantitas",
+        "Terpeleset",
+        "Mengeringkan",
+        "Encer (rasa), muda (warna)"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "乾きます（かわきます） berarti mengeringkan."
+      "meaning": "Mengeringkan",
+      "explanation": "かわきます（乾きます） = Mengeringkan"
     },
     {
       "id": 4,
-      "question": "「Basah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ぬれます]」 ?",
       "options": [
-        "ソバージュ",
-        "量（りょう）",
-        "ショート",
-        "ぬれます"
+        "Rambut panjang",
+        "Tidak berbahaya, aman",
+        "Tolong buat seperti ----",
+        "Basah"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "ぬれます berarti basah."
+      "meaning": "Basah",
+      "explanation": "ぬれます = Basah"
     },
     {
       "id": 5,
-      "question": "「Terpeleset」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[すべります]」（滑ります） ?",
       "options": [
-        "滑ります（すべります）",
-        "トリートメント",
-        "ショート",
-        "～みたいにしてください"
+        "Anda mau bagaimana ?",
+        "Terpeleset",
+        "Merasa keberatan",
+        "Lemari"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "滑ります（すべります） berarti terpeleset."
+      "answer": 1,
+      "meaning": "Terpeleset",
+      "explanation": "すべります（滑ります） = Terpeleset"
     },
     {
       "id": 6,
-      "question": "「Terjadi (kecelakaan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[おきます（が）]」（起きます） ?",
       "options": [
-        "起きます（おきます）",
-        "理由（りゆう）",
-        "調節します（ちょうせつします）",
-        "量（りょう）"
+        "Urutan",
+        "Terjadi (kecelakaan)",
+        "Ditrap/dipotong trap",
+        "Kata-kata ini"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "起きます（おきます） berarti terjadi (kecelakaan)."
+      "answer": 1,
+      "meaning": "Terjadi (kecelakaan)",
+      "explanation": "おきます（が）（起きます） = Terjadi (kecelakaan)"
     },
     {
       "id": 7,
-      "question": "「Mencocokkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ちょうせつします]」（調節します） ?",
       "options": [
-        "理由（りゆう）",
-        "安全な（あんぜんな）",
-        "縁起が悪い（えんぎがわるい）",
-        "調節します（ちょうせつします）"
+        "Cepak",
+        "Setengah",
+        "Bob",
+        "Mencocokkan"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "調節します（ちょうせつします） berarti mencocokkan."
+      "meaning": "Mencocokkan",
+      "explanation": "ちょうせつします（調節します） = Mencocokkan"
     },
     {
       "id": 8,
-      "question": "「Tidak berbahaya, aman」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[あんぜんな]」（安全な） ?",
       "options": [
-        "安全な（あんぜんな）",
-        "どうなさいますか",
-        "リンス",
-        "～みたいにしてください"
+        "Tidak berbahaya, aman",
+        "Perawatan rambut",
+        "Potongan jambul",
+        "Potong (rambut)"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "安全な（あんぜんな） berarti tidak berbahaya, aman."
+      "meaning": "Tidak berbahaya, aman",
+      "explanation": "あんぜんな（安全な） = Tidak berbahaya, aman"
     },
     {
       "id": 9,
-      "question": "「Sopan,hati-hati,rapi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ていねいな]」（丁寧な） ?",
       "options": [
-        "ぬれます",
-        "理髪店（りはつてん）",
-        "丁寧な（ていねいな）",
-        "理由（りゆう）"
+        "Sopan,hati-hati,rapi",
+        "Basah",
+        "Tata rambut (sanggul dll)",
+        "Membelah (rambut)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "丁寧な（ていねいな） berarti sopan,hati-hati,rapi."
+      "answer": 0,
+      "meaning": "Sopan,hati-hati,rapi",
+      "explanation": "ていねいな（丁寧な） = Sopan,hati-hati,rapi"
     },
     {
       "id": 10,
-      "question": "「Kecil, receh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[こまかい]」（細かい） ?",
       "options": [
-        "細かい（こまかい）",
-        "ヘアダイ",
-        "量（りょう）",
-        "シングル"
+        "Makanan jepang",
+        "Ditrap/dipotong trap",
+        "Anda mau bagaimana ?",
+        "Kecil, receh"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "細かい（こまかい） berarti kecil, receh."
+      "answer": 3,
+      "meaning": "Kecil, receh",
+      "explanation": "こまかい（細かい） = Kecil, receh"
     },
     {
       "id": 11,
-      "question": "「Kental (rasa), tua (warna)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[こい]」（濃い） ?",
       "options": [
-        "洗濯物（せんたくもの）",
-        "シングル",
-        "ヘアダイ",
-        "濃い（こい）"
+        "Kental (rasa), tua (warna)",
+        "Terpeleset",
+        "Mengeringkan",
+        "Basah"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "濃い（こい） berarti kental (rasa), tua (warna)."
+      "answer": 0,
+      "meaning": "Kental (rasa), tua (warna)",
+      "explanation": "こい（濃い） = Kental (rasa), tua (warna)"
     },
     {
       "id": 12,
-      "question": "「Encer (rasa), tua (warna)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[うすい]」（薄い） ?",
       "options": [
-        "薄い（うすい）",
-        "どうなさいますか",
-        "順序（じゅんじょ）",
-        "洗濯物（せんたくもの）"
+        "Bob",
+        "Encer (rasa), muda (warna)",
+        "Pewarna rambut",
+        "Lemari"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "薄い（うすい） berarti encer (rasa), tua (warna)."
+      "answer": 1,
+      "meaning": "Encer (rasa), muda (warna)",
+      "explanation": "うすい（薄い） = Encer (rasa), muda (warna)"
     },
     {
       "id": 13,
-      "question": "「Udara」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[くうき]」（空気） ?",
       "options": [
-        "どういうふうになさいますか",
-        "空気（くうき）",
-        "丸刈り（まるがり）",
-        "～みたいにしてください"
+        "Tata rambut (sanggul dll)",
+        "- kali",
+        "Ditrap/dipotong trap",
+        "Udara"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "空気（くうき） berarti udara."
+      "answer": 3,
+      "meaning": "Udara",
+      "explanation": "くうき（空気） = Udara"
     },
     {
       "id": 14,
-      "question": "「Air mata」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[なみだ]」（涙） ?",
       "options": [
-        "涙（なみだ）",
-        "洗濯物（せんたくもの）",
-        "これでよろしいでしょうか",
-        "安全な（あんぜんな）"
+        "Air mata",
+        "Cucian",
+        "Kamar untuk seorang (di hotel)",
+        "Menangis"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "涙（なみだ） berarti air mata."
+      "meaning": "Air mata",
+      "explanation": "なみだ（涙） = Air mata"
     },
     {
       "id": 15,
-      "question": "「Makanan jepang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[わしょく]」（和食） ?",
       "options": [
-        "和食（わしょく）",
-        "縁起が悪い（えんぎがわるい）",
-        "ブロー",
-        "セット"
+        "Pangkas rambut",
+        "Blow",
+        "Terpeleset",
+        "Makanan jepang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "和食（わしょく） berarti makanan jepang."
+      "answer": 3,
+      "meaning": "Makanan jepang",
+      "explanation": "わしょく（和食） = Makanan jepang"
     },
     {
       "id": 16,
-      "question": "「Makanan barat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ようしょく]」（洋食） ?",
       "options": [
-        "洋食（ようしょく）",
-        "たんす",
-        "縁起が悪い（えんぎがわるい）",
-        "起きます（おきます）"
+        "Setengah",
+        "Urutan",
+        "Anda mau bagaimana ?",
+        "Makanan barat"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "洋食（ようしょく） berarti makanan barat."
+      "answer": 3,
+      "meaning": "Makanan barat",
+      "explanation": "ようしょく（洋食） = Makanan barat"
     },
     {
       "id": 17,
-      "question": "「Lauk pauk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[おかず]」 ?",
       "options": [
-        "理髪店（りはつてん）",
-        "おかず",
-        "丁寧な（ていねいな）",
-        "ショート"
+        "Ungkapan",
+        "Terpeleset",
+        "Lauk pauk",
+        "Tolong buat seperti ----"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "おかず berarti lauk pauk."
+      "answer": 2,
+      "meaning": "Lauk pauk",
+      "explanation": "おかず = Lauk pauk"
     },
     {
       "id": 18,
-      "question": "「Jumlah, kuantitas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[りょう]」（量） ?",
       "options": [
-        "笑います（わらいます）",
-        "パーマ",
-        "量（りょう）",
-        "涙（なみだ）"
+        "Potongan jambul",
+        "Jumlah, kuantitas",
+        "Tidak berbahaya, aman",
+        "Basah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "量（りょう） berarti jumlah, kuantitas."
+      "answer": 1,
+      "meaning": "Jumlah, kuantitas",
+      "explanation": "りょう（量） = Jumlah, kuantitas"
     },
     {
       "id": 19,
-      "question": "「- kali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[～ばい]」（～倍） ?",
       "options": [
-        "～倍（～ばい）",
-        "量（りょう）",
-        "ソバージュ",
-        "乾きます（かわきます）"
+        "Kental (rasa), tua (warna)",
+        "- kali",
+        "Rambut panjang",
+        "Makanan jepang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "～倍（～ばい） berarti - kali."
+      "answer": 1,
+      "meaning": "- kali",
+      "explanation": "～ばい（～倍） = - kali"
     },
     {
       "id": 20,
-      "question": "「Setengah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[はんぶん]」（半分） ?",
       "options": [
-        "半分（はんぶん）",
-        "どうなさいますか",
-        "涙（なみだ）",
-        "トリートメント"
+        "Setengah",
+        "Conditioner",
+        "Ungkapan",
+        "Makanan jepang"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "半分（はんぶん） berarti setengah."
+      "meaning": "Setengah",
+      "explanation": "はんぶん（半分） = Setengah"
     },
     {
       "id": 21,
-      "question": "「Kamar untuk seorang (di hotel)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[シングル]」 ?",
       "options": [
-        "シングル",
-        "セット",
-        "丁寧な（ていねいな）",
-        "濃い（こい）"
+        "Kamar untuk seorang (di hotel)",
+        "Air mata",
+        "Bagaimana modelnya?/mau model apa?",
+        "Potongan jambul"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "シングル berarti kamar untuk seorang (di hotel)."
+      "meaning": "Kamar untuk seorang (di hotel)",
+      "explanation": "シングル = Kamar untuk seorang (di hotel)"
     },
     {
       "id": 22,
-      "question": "「Kamar untuk dua orang (di hotel)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ツイン]」 ?",
       "options": [
-        "カット",
-        "三つ編み（みつあみ）",
-        "ツイン",
-        "丁寧な（ていねいな）"
+        "Perawatan rambut",
+        "Kamar untuk dua orang (di hotel)",
+        "Begini cocok ?",
+        "Menangis"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ツイン berarti kamar untuk dua orang (di hotel)."
+      "answer": 1,
+      "meaning": "Kamar untuk dua orang (di hotel)",
+      "explanation": "ツイン = Kamar untuk dua orang (di hotel)"
     },
     {
       "id": 23,
-      "question": "「Lemari」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[たんす]」 ?",
       "options": [
-        "トリートメント",
-        "ポニーテール",
-        "たんす",
-        "涙（なみだ）"
+        "Conditioner",
+        "Lemari",
+        "Berpisah",
+        "Alasan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "たんす berarti lemari."
+      "answer": 1,
+      "meaning": "Lemari",
+      "explanation": "たんす = Lemari"
     },
     {
       "id": 24,
-      "question": "「Cucian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[せんたくもの]」（洗濯物） ?",
       "options": [
-        "涙（なみだ）",
-        "たんす",
-        "洗濯物（せんたくもの）",
-        "美容院（びよういん）"
+        "Sopan,hati-hati,rapi",
+        "Kamar untuk dua orang (di hotel)",
+        "Terpeleset",
+        "Cucian"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "洗濯物（せんたくもの） berarti cucian."
+      "answer": 3,
+      "meaning": "Cucian",
+      "explanation": "せんたくもの（洗濯物） = Cucian"
     },
     {
       "id": 25,
-      "question": "「Alasan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[りゆう]」（理由） ?",
       "options": [
-        "長髪（ちょうはつ）",
-        "起きます（おきます）",
-        "理由（りゆう）",
-        "ポニーテール"
+        "- kali",
+        "Alasan",
+        "Mengeringkan",
+        "Pewarna rambut"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "理由（りゆう） berarti alasan."
+      "answer": 1,
+      "meaning": "Alasan",
+      "explanation": "りゆう（理由） = Alasan"
     },
     {
       "id": 26,
-      "question": "「Anda mau bagaimana ?」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[どうなさいますか]」 ?",
       "options": [
-        "どうなさいますか",
-        "リンス",
-        "泣きます（なきます）",
-        "丁寧な（ていねいな）"
+        "Terpeleset",
+        "Makanan barat",
+        "Anda mau bagaimana ?",
+        "Pewarna rambut"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "どうなさいますか berarti anda mau bagaimana ?."
+      "answer": 2,
+      "meaning": "Anda mau bagaimana ?",
+      "explanation": "どうなさいますか = Anda mau bagaimana ?"
     },
     {
       "id": 27,
-      "question": "「Potong (rambut)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[カット]」 ?",
       "options": [
-        "カット",
-        "三つ編み（みつあみ）",
-        "順序（じゅんじょ）",
-        "丁寧な（ていねいな）"
+        "Bagaimana modelnya?/mau model apa?",
+        "Cepak",
+        "Potong (rambut)",
+        "Kamar untuk dua orang (di hotel)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "カット berarti potong (rambut)."
+      "answer": 2,
+      "meaning": "Potong (rambut)",
+      "explanation": "カット = Potong (rambut)"
     },
     {
       "id": 28,
-      "question": "「Shampo」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[シャンプー]」 ?",
       "options": [
-        "起きます（おきます）",
-        "量（りょう）",
-        "シャンプー",
-        "乾きます（かわきます）"
+        "Udara",
+        "Shampo",
+        "Rambut panjang",
+        "Terjadi (kecelakaan)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "シャンプー berarti shampo."
+      "answer": 1,
+      "meaning": "Shampo",
+      "explanation": "シャンプー = Shampo"
     },
     {
       "id": 29,
-      "question": "「Bagaimana modelnya?/mau model apa?」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[どういうふうになさいますか]」 ?",
       "options": [
-        "どういうふうになさいますか",
-        "量（りょう）",
-        "シャンプー",
-        "わける"
+        "Potong (rambut)",
+        "Keriting",
+        "Bagaimana modelnya?/mau model apa?",
+        "Setengah"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "どういうふうになさいますか berarti bagaimana modelnya?/mau model apa?."
+      "answer": 2,
+      "meaning": "Bagaimana modelnya?/mau model apa?",
+      "explanation": "どういうふうになさいますか = Bagaimana modelnya?/mau model apa?"
     },
     {
       "id": 30,
-      "question": "「Potong pendek」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ショート]」 ?",
       "options": [
-        "ショート",
-        "細かい（こまかい）",
-        "どうなさいますか",
-        "～みたいにしてください"
+        "Kata-kata ini",
+        "Kamar untuk dua orang (di hotel)",
+        "Lemari",
+        "Potong pendek"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ショート berarti potong pendek."
+      "answer": 3,
+      "meaning": "Potong pendek",
+      "explanation": "ショート = Potong pendek"
     },
     {
       "id": 31,
-      "question": "「Tolong buat seperti ----」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[～みたいにしてください]」 ?",
       "options": [
-        "～みたいにしてください",
-        "滑ります（すべります）",
-        "ポニーテール",
-        "セット"
+        "Makanan jepang",
+        "Tertawa",
+        "Tolong buat seperti ----",
+        "Bob"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "～みたいにしてください berarti tolong buat seperti ----."
+      "answer": 2,
+      "meaning": "Tolong buat seperti ----",
+      "explanation": "～みたいにしてください = Tolong buat seperti ----"
     },
     {
       "id": 32,
-      "question": "「Begini cocok ?」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[これでよろしいでしょうか]」 ?",
       "options": [
-        "濃い（こい）",
-        "レイヤーカット",
-        "これでよろしいでしょうか",
-        "～倍（～ばい）"
+        "Begini cocok ?",
+        "Pangkas rambut",
+        "Terpeleset",
+        "Terjadi (kecelakaan)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "これでよろしいでしょうか berarti begini cocok ?."
+      "answer": 0,
+      "meaning": "Begini cocok ?",
+      "explanation": "これでよろしいでしょうか = Begini cocok ?"
     },
     {
       "id": 33,
-      "question": "「Merasa keberatan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[いやがります]」（嫌がります） ?",
       "options": [
-        "シャンプー",
-        "濃い（こい）",
-        "嫌がります（いやがります）",
-        "～倍（～ばい）"
+        "Merasa keberatan",
+        "Begini cocok ?",
+        "Blow",
+        "Kental (rasa), tua (warna)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "嫌がります（いやがります） berarti merasa keberatan."
+      "answer": 0,
+      "meaning": "Merasa keberatan",
+      "explanation": "いやがります（嫌がります） = Merasa keberatan"
     },
     {
       "id": 34,
-      "question": "「Urutan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[じゅんじょ]」（順序） ?",
       "options": [
-        "笑います（わらいます）",
-        "順序（じゅんじょ）",
-        "嫌がります（いやがります）",
-        "シングル"
+        "Urutan",
+        "Potong pendek",
+        "Tertawa",
+        "Air mata"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "順序（じゅんじょ） berarti urutan."
+      "answer": 0,
+      "meaning": "Urutan",
+      "explanation": "じゅんじょ（順序） = Urutan"
     },
     {
       "id": 35,
-      "question": "「Ungkapan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ひょうげん]」（表現） ?",
       "options": [
-        "ポニーテール",
-        "どういうふうになさいますか",
-        "表現（ひょうげん）",
-        "空気（くうき）"
+        "Cepak",
+        "Ungkapan",
+        "Salon",
+        "Makanan jepang"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "表現（ひょうげん） berarti ungkapan."
+      "answer": 1,
+      "meaning": "Ungkapan",
+      "explanation": "ひょうげん（表現） = Ungkapan"
     },
     {
       "id": 36,
-      "question": "「Berpisah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[わかれます]」（別れます） ?",
       "options": [
-        "涙（なみだ）",
-        "別れます（わかれます）",
-        "どういうふうになさいますか",
-        "笑います（わらいます）"
+        "Potong pendek",
+        "Berpisah",
+        "Blow",
+        "Potongan jambul"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "別れます（わかれます） berarti berpisah."
+      "meaning": "Berpisah",
+      "explanation": "わかれます（別れます） = Berpisah"
     },
     {
       "id": 37,
-      "question": "「Kata-kata ini」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[これら]」 ?",
       "options": [
-        "これら",
-        "洋食（ようしょく）",
-        "おかっぽ",
-        "順序（じゅんじょ）"
+        "Kata-kata ini",
+        "Perawatan rambut",
+        "Urutan",
+        "Makanan barat"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "これら berarti kata-kata ini."
+      "meaning": "Kata-kata ini",
+      "explanation": "これら = Kata-kata ini"
     },
     {
       "id": 38,
-      "question": "「Membawa sial」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[えんぎがわるい]」（縁起が悪い） ?",
       "options": [
-        "表現（ひょうげん）",
-        "起きます（おきます）",
-        "縁起が悪い（えんぎがわるい）",
-        "どうなさいますか"
+        "Kamar untuk dua orang (di hotel)",
+        "Merasa keberatan",
+        "Terpeleset",
+        "Membawa sial"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "縁起が悪い（えんぎがわるい） berarti membawa sial."
+      "answer": 3,
+      "meaning": "Membawa sial",
+      "explanation": "えんぎがわるい（縁起が悪い） = Membawa sial"
     },
     {
       "id": 39,
-      "question": "「Salon」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[びよういん]」（美容院） ?",
       "options": [
-        "空気（くうき）",
-        "順序（じゅんじょ）",
-        "セット",
-        "美容院（びよういん）"
+        "Salon",
+        "Conditioner",
+        "Cucian",
+        "Rambut panjang"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "美容院（びよういん） berarti salon."
+      "answer": 0,
+      "meaning": "Salon",
+      "explanation": "びよういん（美容院） = Salon"
     },
     {
       "id": 40,
-      "question": "「Pangkas rambut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[りはつてん]」（理髪店） ?",
       "options": [
-        "涙（なみだ）",
-        "理髪店（りはつてん）",
-        "三つ編み（みつあみ）",
-        "ボブ"
+        "Rambut panjang",
+        "Alasan",
+        "Pangkas rambut",
+        "Membelah (rambut)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "理髪店（りはつてん） berarti pangkas rambut."
+      "answer": 2,
+      "meaning": "Pangkas rambut",
+      "explanation": "りはつてん（理髪店） = Pangkas rambut"
     },
     {
       "id": 41,
-      "question": "「Keriting」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[パーマ]」 ?",
       "options": [
-        "パーマ",
-        "～みたいにしてください",
-        "起きます（おきます）",
-        "順序（じゅんじょ）"
+        "Berpisah",
+        "Alasan",
+        "Keriting",
+        "- kali"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "パーマ berarti keriting."
+      "answer": 2,
+      "meaning": "Keriting",
+      "explanation": "パーマ = Keriting"
     },
     {
       "id": 42,
-      "question": "「Tata rambut (sanggul dll)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[セット]」 ?",
       "options": [
-        "和食（わしょく）",
-        "ぬれます",
-        "セット",
-        "ボブ"
+        "Setengah",
+        "Tata rambut (sanggul dll)",
+        "Lemari",
+        "Potong (rambut)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "セット berarti tata rambut (sanggul dll)."
+      "answer": 1,
+      "meaning": "Tata rambut (sanggul dll)",
+      "explanation": "セット = Tata rambut (sanggul dll)"
     },
     {
       "id": 43,
-      "question": "「Conditioner」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[リンス]」 ?",
       "options": [
-        "泣きます（なきます）",
-        "和食（わしょく）",
-        "リンス",
-        "調節します（ちょうせつします）"
+        "Jumlah, kuantitas",
+        "Mencocokkan",
+        "Conditioner",
+        "Merasa keberatan"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "リンス berarti conditioner."
+      "meaning": "Conditioner",
+      "explanation": "リンス = Conditioner"
     },
     {
       "id": 44,
-      "question": "「Perawatan rambut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[トリートメント]」 ?",
       "options": [
-        "トリートメント",
-        "ボブ",
-        "空気（くうき）",
-        "ショート"
+        "- kali",
+        "Perawatan rambut",
+        "Bob",
+        "Tolong buat seperti ----"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "トリートメント berarti perawatan rambut."
+      "answer": 1,
+      "meaning": "Perawatan rambut",
+      "explanation": "トリートメント = Perawatan rambut"
     },
     {
       "id": 45,
-      "question": "「Blow」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ブロー]」 ?",
       "options": [
-        "ポニーテール",
-        "おかっぽ",
-        "安全な（あんぜんな）",
-        "ブロー"
+        "Makanan barat",
+        "Rambut panjang",
+        "Ungkapan",
+        "Blow"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "ブロー berarti blow."
+      "meaning": "Blow",
+      "explanation": "ブロー = Blow"
     },
     {
       "id": 46,
-      "question": "「Pewarna rambut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ヘアダイ]」 ?",
       "options": [
-        "ヘアダイ",
-        "レイヤーカット",
-        "ボブ",
-        "どういうふうになさいますか"
+        "Keriting",
+        "Pewarna rambut",
+        "Lauk pauk",
+        "Keriting spiral"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ヘアダイ berarti pewarna rambut."
+      "answer": 1,
+      "meaning": "Pewarna rambut",
+      "explanation": "ヘアダイ = Pewarna rambut"
     },
     {
       "id": 47,
-      "question": "「Mencukur (jenggot/kumis)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[そる]」 ?",
       "options": [
-        "美容院（びよういん）",
-        "そる",
-        "どういうふうになさいますか",
-        "細かい（こまかい）"
+        "Bob lurus",
+        "Mencukur (jenggot/kumis)",
+        "Cepak",
+        "Mencocokkan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "そる berarti mencukur (jenggot/kumis)."
+      "meaning": "Mencukur (jenggot/kumis)",
+      "explanation": "そる = Mencukur (jenggot/kumis)"
     },
     {
       "id": 48,
-      "question": "「Membelah (rambut)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[わける]」 ?",
       "options": [
-        "わける",
-        "長髪（ちょうはつ）",
-        "ツイン",
-        "シングル"
+        "Membelah (rambut)",
+        "Conditioner",
+        "Pangkas rambut",
+        "Membawa sial"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "わける berarti membelah (rambut)."
+      "meaning": "Membelah (rambut)",
+      "explanation": "わける = Membelah (rambut)"
     },
     {
       "id": 49,
-      "question": "「Bob」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ボブ]」 ?",
       "options": [
-        "ボブ",
-        "トリートメント",
-        "シングル",
-        "空気（くうき）"
+        "Bagaimana modelnya?/mau model apa?",
+        "Blow",
+        "Cucian",
+        "Bob"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ボブ berarti bob."
+      "answer": 3,
+      "meaning": "Bob",
+      "explanation": "ボブ = Bob"
     },
     {
       "id": 50,
-      "question": "「Ditrap/dipotong trap」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[レイヤーカット]」 ?",
       "options": [
-        "カット",
-        "そる",
-        "～みたいにしてください",
-        "レイヤーカット"
+        "Kamar untuk dua orang (di hotel)",
+        "Ditrap/dipotong trap",
+        "Membelah (rambut)",
+        "Mencocokkan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "レイヤーカット berarti ditrap/dipotong trap."
+      "answer": 1,
+      "meaning": "Ditrap/dipotong trap",
+      "explanation": "レイヤーカット = Ditrap/dipotong trap"
     },
     {
       "id": 51,
-      "question": "「Keriting spiral」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ソバージュ]」 ?",
       "options": [
-        "起きます（おきます）",
-        "ツイン",
-        "ソバージュ",
-        "量（りょう）"
+        "Keriting spiral",
+        "Menangis",
+        "Terjadi (kecelakaan)",
+        "Bagaimana modelnya?/mau model apa?"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ソバージュ berarti keriting spiral."
+      "answer": 0,
+      "meaning": "Keriting spiral",
+      "explanation": "ソバージュ = Keriting spiral"
     },
     {
       "id": 52,
-      "question": "「Bob lurus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[おかっぽ]」 ?",
       "options": [
-        "おかっぽ",
-        "丸刈り（まるがり）",
-        "起きます（おきます）",
-        "安全な（あんぜんな）"
+        "Kecil, receh",
+        "Bob lurus",
+        "Ditrap/dipotong trap",
+        "Salon"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "おかっぽ berarti bob lurus."
+      "answer": 1,
+      "meaning": "Bob lurus",
+      "explanation": "おかっぽ = Bob lurus"
     },
     {
       "id": 53,
-      "question": "「Kepang tiga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[みつあみ]」（三つ編み） ?",
       "options": [
-        "三つ編み（みつあみ）",
-        "セット",
-        "これでよろしいでしょうか",
-        "濃い（こい）"
+        "Mengeringkan",
+        "Rambut panjang",
+        "Kamar untuk seorang (di hotel)",
+        "Kepang tiga"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "三つ編み（みつあみ） berarti kepang tiga."
+      "answer": 3,
+      "meaning": "Kepang tiga",
+      "explanation": "みつあみ（三つ編み） = Kepang tiga"
     },
     {
       "id": 54,
-      "question": "「Buntut kuda」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ポニーテール]」 ?",
       "options": [
-        "シングル",
-        "おかっぽ",
-        "セット",
-        "ポニーテール"
+        "Potongan jambul",
+        "Buntut kuda",
+        "Kepang tiga",
+        "Membawa sial"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ポニーテール berarti buntut kuda."
+      "answer": 1,
+      "meaning": "Buntut kuda",
+      "explanation": "ポニーテール = Buntut kuda"
     },
     {
       "id": 55,
-      "question": "「Cepak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[まるがり]」（丸刈り） ?",
       "options": [
-        "笑います（わらいます）",
-        "丸刈り（まるがり）",
-        "これでよろしいでしょうか",
-        "長髪（ちょうはつ）"
+        "Begini cocok ?",
+        "Pewarna rambut",
+        "Ungkapan",
+        "Cepak"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "丸刈り（まるがり） berarti cepak."
+      "answer": 3,
+      "meaning": "Cepak",
+      "explanation": "まるがり（丸刈り） = Cepak"
     },
     {
       "id": 56,
-      "question": "「Rambut panjang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[ちょうはつ]」（長髪） ?",
       "options": [
-        "長髪（ちょうはつ）",
-        "丁寧な（ていねいな）",
-        "わける",
-        "ぬれます"
+        "Rambut panjang",
+        "Mencocokkan",
+        "Potong pendek",
+        "Kental (rasa), tua (warna)"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "長髪（ちょうはつ） berarti rambut panjang."
+      "meaning": "Rambut panjang",
+      "explanation": "ちょうはつ（長髪） = Rambut panjang"
     },
     {
       "id": 57,
-      "question": "「Potongan jambul」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 44",
+      "question": "Apa arti 「[リーゼント]」 ?",
       "options": [
-        "乾きます（かわきます）",
-        "リーゼント",
-        "丸刈り（まるがり）",
-        "ブロー"
+        "Mencocokkan",
+        "Kecil, receh",
+        "Potongan jambul",
+        "Salon"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "リーゼント berarti potongan jambul."
+      "answer": 2,
+      "meaning": "Potongan jambul",
+      "explanation": "リーゼント = Potongan jambul"
     }
   ]
 }

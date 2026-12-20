@@ -1,985 +1,1060 @@
 {
-  "title": "Bab 27 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 27 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 27",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 27 (PDF)",
+  "source": "みんなのにほんごのことば だい27か",
   "totalQuestions": 75,
   "questions": [
     {
       "id": 1,
-      "question": "「Memelihara (binatang)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[かいます]」（飼います） ?",
       "options": [
-        "走ります（はしります）",
-        "サービスサイズ",
-        "昔（むかし）",
-        "飼います（かいます）"
+        "Binatu",
+        "Memelihara (binatang)",
+        "Waktu siang",
+        "Hampir"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "飼います（かいます） berarti memelihara (binatang)."
+      "answer": 1,
+      "meaning": "Memelihara (binatang)",
+      "explanation": "かいます（飼います） = Memelihara (binatang)"
     },
     {
       "id": 2,
-      "question": "「Membangun, mendirikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[たてます]」（建てます） ?",
       "options": [
-        "道具（どうぐ）",
-        "景色（けしき）",
-        "建てます（たてます）",
-        "焼き増し（やきまし）"
+        "Membangun, mendirikan",
+        "Cetak tambah",
+        "Slide",
+        "Hanya"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "建てます（たてます） berarti membangun, mendirikan."
+      "answer": 0,
+      "meaning": "Membangun, mendirikan",
+      "explanation": "たてます（建てます） = Membangun, mendirikan"
     },
     {
       "id": 3,
-      "question": "「Berlari」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[はしります（を）]」（走ります） ?",
       "options": [
-        "昔（むかし）",
-        "付けます（つけます）",
-        "走ります（はしります）",
-        "開きます（ひらきます）"
+        "Pembayaran rekening listrik,air ledeng,telpon,tarif jasa-jasa pemerintah dll",
+        "Pemandangan",
+        "Berlari",
+        "Membuka (kursus)"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "走ります（はしります） berarti berlari."
+      "meaning": "Berlari",
+      "explanation": "はしります（を）（走ります） = Berlari"
     },
     {
       "id": 4,
-      "question": "「Mengambil, cuti」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[とります（を）]」（取ります） ?",
       "options": [
-        "昼間（ひるま）",
-        "防水加工（ぼうすいかこう）",
-        "漫画（まんが）",
-        "取ります（とります）"
+        "Penjualan tiket konser",
+        "Mengambil, cuti",
+        "Saku, kantong",
+        "Tempat/ruang untuk pesta"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "取ります（とります） berarti mengambil, cuti."
+      "answer": 1,
+      "meaning": "Mengambil, cuti",
+      "explanation": "とります（を）（取ります） = Mengambil, cuti"
     },
     {
       "id": 5,
-      "question": "「Kelihatan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[みえます（が）]」（見えます） ?",
       "options": [
-        "スライド",
-        "昔（むかし）",
-        "見えます（みえます）",
-        "自動販売機（じどうはんばいき）"
+        "Mesin penjual otomatis",
+        "Mimpi, impian",
+        "Perkakas, alat",
+        "Kelihatan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "見えます（みえます） berarti kelihatan."
+      "answer": 3,
+      "meaning": "Kelihatan",
+      "explanation": "みえます（が）（見えます） = Kelihatan"
     },
     {
       "id": 6,
-      "question": "「Kedengaran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[きこえます（が）]」（聞こえます） ?",
       "options": [
-        "昼間（ひるま）",
-        "将来（しょうらい）",
-        "引き伸ばし（ひきのばし）",
-        "聞こえます（きこえます）"
+        "Dengan bebas",
+        "Klise",
+        "Peran utama, tokoh utama",
+        "Kedengaran"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "聞こえます（きこえます） berarti kedengaran."
+      "meaning": "Kedengaran",
+      "explanation": "きこえます（が）（聞こえます） = Kedengaran"
     },
     {
       "id": 7,
-      "question": "「Rampung, sudah jadi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[できます]」 ?",
       "options": [
-        "将来（しょうらい）",
-        "例えば（たとえば）",
-        "現像（げんぞう）",
-        "できます"
+        "Mencuci",
+        "Rampung, sudah jadi",
+        "Berlari",
+        "Hanya"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "できます berarti rampung, sudah jadi."
+      "answer": 1,
+      "meaning": "Rampung, sudah jadi",
+      "explanation": "できます = Rampung, sudah jadi"
     },
     {
       "id": 8,
-      "question": "「Membuka (kursus)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ひらきます（を）]」（開きます） ?",
       "options": [
-        "自動販売機（じどうはんばいき）",
-        "ペット",
-        "開きます（ひらきます）",
-        "～しか"
+        "Cetak",
+        "Suka sekali",
+        "Membuka (kursus)",
+        "Klise"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "開きます（ひらきます） berarti membuka (kursus)."
+      "meaning": "Membuka (kursus)",
+      "explanation": "ひらきます（を）（開きます） = Membuka (kursus)"
     },
     {
       "id": 9,
-      "question": "「Binatang peliharaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ペット]」 ?",
       "options": [
-        "大好きな（だいすきな）",
-        "本棚（ほんだな）",
-        "クリーニング",
-        "ペット"
+        "Masa lampau, dahulu kala",
+        "Misalnya, contohnya",
+        "Pemandangan",
+        "Binatang peliharaan"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "ペット berarti binatang peliharaan."
+      "meaning": "Binatang peliharaan",
+      "explanation": "ペット = Binatang peliharaan"
     },
     {
       "id": 10,
-      "question": "「Burung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[とり]」（鳥） ?",
       "options": [
-        "伸びる（のびる）",
-        "鳥（とり）",
-        "空（そら）",
-        "写真屋（しゃしんや）"
+        "Ombak",
+        "Membuka (kursus)",
+        "Burung",
+        "Mesin penjual otomatis"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "鳥（とり） berarti burung."
+      "answer": 2,
+      "meaning": "Burung",
+      "explanation": "とり（鳥） = Burung"
     },
     {
       "id": 11,
-      "question": "「Suara」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[こえ]」（声） ?",
       "options": [
-        "コピー",
-        "パノラマサイズ",
-        "声（こえ）",
-        "クリーニング屋（クリーニングや）"
+        "Bentuk",
+        "Saku, kantong",
+        "Menyusut",
+        "Suara"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "声（こえ） berarti suara."
+      "answer": 3,
+      "meaning": "Suara",
+      "explanation": "こえ（声） = Suara"
     },
     {
       "id": 12,
-      "question": "「Ombak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[なみ]」（波） ?",
       "options": [
-        "じぶん（自分）",
-        "クリーニング",
-        "～後（～ご）",
-        "波（なみ）"
+        "Ukuran servis",
+        "Cetak perbesar",
+        "Langit",
+        "Ombak"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "波（なみ） berarti ombak."
+      "meaning": "Ombak",
+      "explanation": "なみ（波） = Ombak"
     },
     {
       "id": 13,
-      "question": "「Kembang api」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[はなび]」（花火） ?",
       "options": [
-        "花火（はなび）",
-        "空（そら）",
-        "ほかの",
-        "本棚（ほんだな）"
+        "Lemari buku",
+        "Kembang api",
+        "Rumah",
+        "Mencuci"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "花火（はなび） berarti kembang api."
+      "answer": 1,
+      "meaning": "Kembang api",
+      "explanation": "はなび（花火） = Kembang api"
     },
     {
       "id": 14,
-      "question": "「Pemandangan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[けしき]」（景色） ?",
       "options": [
-        "マンション",
-        "付けます（つけます）",
-        "水洗い（みずあらい）",
-        "景色（けしき）"
+        "Rampung, sudah jadi",
+        "Robot",
+        "Pemandangan",
+        "Tahan air"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "景色（けしき） berarti pemandangan."
+      "answer": 2,
+      "meaning": "Pemandangan",
+      "explanation": "けしき（景色） = Pemandangan"
     },
     {
       "id": 15,
-      "question": "「Waktu siang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ひるま]」（昼間） ?",
       "options": [
-        "主人公（しゅじんこう）",
-        "走ります（はしります）",
-        "昼間（ひるま）",
-        "はっきり"
+        "Waktu siang",
+        "Sedudah, setelah",
+        "Anak-anak",
+        "Lain"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "昼間（ひるま） berarti waktu siang."
+      "answer": 0,
+      "meaning": "Waktu siang",
+      "explanation": "ひるま（昼間） = Waktu siang"
     },
     {
       "id": 16,
-      "question": "「Masa lampau, dahulu kala」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[むかし]」（昔） ?",
       "options": [
-        "写真現像（しゃしんげんぞう）",
-        "昔（むかし）",
-        "ほかの",
-        "取ります（とります）"
+        "Mengambil, cuti",
+        "Sangat menarik,cemerlang,hebat",
+        "Masa lampau, dahulu kala",
+        "Kelihatan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "昔（むかし） berarti masa lampau, dahulu kala."
+      "answer": 2,
+      "meaning": "Masa lampau, dahulu kala",
+      "explanation": "むかし（昔） = Masa lampau, dahulu kala"
     },
     {
       "id": 17,
-      "question": "「Perkakas, alat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[どうぐ]」（道具） ?",
       "options": [
-        "ポケット",
-        "ファックス",
-        "建てます（たてます）",
-        "道具（どうぐ）"
+        "Perkakas, alat",
+        "Cuci film",
+        "Bentuk",
+        "Mimpi, impian"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "道具（どうぐ） berarti perkakas, alat."
+      "answer": 0,
+      "meaning": "Perkakas, alat",
+      "explanation": "どうぐ（道具） = Perkakas, alat"
     },
     {
       "id": 18,
-      "question": "「Mesin penjual otomatis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[じどうはんばいき]」（自動販売機） ?",
       "options": [
-        "道具（どうぐ）",
-        "自動販売機（じどうはんばいき）",
-        "染み抜き（しみぬき）",
-        "花火（はなび）"
+        "Mesin penjual otomatis",
+        "Anak-anak",
+        "Cetak perbesar",
+        "Tempat cuci cetak foto"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "自動販売機（じどうはんばいき） berarti mesin penjual otomatis."
+      "answer": 0,
+      "meaning": "Mesin penjual otomatis",
+      "explanation": "じどうはんばいき（自動販売機） = Mesin penjual otomatis"
     },
     {
       "id": 19,
-      "question": "「Penjualan memalui pos」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[つうしんはんばい]」（通信販売） ?",
       "options": [
-        "漫画（まんが）",
-        "本棚（ほんだな）",
-        "不思議な（ふしぎな）",
-        "通信販売（つうしんはんばい）"
+        "Slide",
+        "Menyematkan, memakai,memasang",
+        "Lain",
+        "Penjualan memalui pos"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "通信販売（つうしんはんばい） berarti penjualan memalui pos."
+      "meaning": "Penjualan memalui pos",
+      "explanation": "つうしんはんばい（通信販売） = Penjualan memalui pos"
     },
     {
       "id": 20,
-      "question": "「Pembersihan,pencucian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[クリーニング]」 ?",
       "options": [
-        "景色（けしき）",
-        "写真現像（しゃしんげんぞう）",
-        "クリーニング",
-        "ほかの"
+        "Terbang",
+        "Suara",
+        "Masa depan",
+        "Pembersihan,pencucian"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "クリーニング berarti pembersihan,pencucian."
+      "answer": 3,
+      "meaning": "Pembersihan,pencucian",
+      "explanation": "クリーニング = Pembersihan,pencucian"
     },
     {
       "id": 21,
-      "question": "「Kondominium, apartemen」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[マンション]」 ?",
       "options": [
-        "不思議な（ふしぎな）",
-        "ロボット",
-        "マンション",
-        "公共料金振り込み（こうきょうりょうきんふりこみ）"
+        "Binatang peliharaan",
+        "Penjualan tiket konser",
+        "Mencuci",
+        "Kondominium, apartemen"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "マンション berarti kondominium, apartemen."
+      "answer": 3,
+      "meaning": "Kondominium, apartemen",
+      "explanation": "マンション = Kondominium, apartemen"
     },
     {
       "id": 22,
-      "question": "「Dapur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[だいどころ]」（台所） ?",
       "options": [
-        "台所（だいどころ）",
-        "取ります（とります）",
-        "パーティールーム",
-        "空（そら）"
+        "Menyematkan, memakai,memasang",
+        "Dapur",
+        "Tahan air",
+        "Cuci film"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "台所（だいどころ） berarti dapur."
+      "answer": 1,
+      "meaning": "Dapur",
+      "explanation": "だいどころ（台所） = Dapur"
     },
     {
       "id": 23,
-      "question": "「Kursus ~」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[～きょうしつ]」（～教室） ?",
       "options": [
-        "ポケット",
-        "見えます（みえます）",
-        "～教室（～きょうしつ）",
-        "景色（けしき）"
+        "Dengan bebas",
+        "Binatu",
+        "Penjualan kartu pos dan perangko",
+        "Kursus ~"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "～教室（～きょうしつ） berarti kursus ~."
+      "answer": 3,
+      "meaning": "Kursus ~",
+      "explanation": "～きょうしつ（～教室） = Kursus ~"
     },
     {
       "id": 24,
-      "question": "「Tempat/ruang untuk pesta」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[パーティールーム]」 ?",
       "options": [
-        "縮む（ちぢむ）",
-        "子供たち（こどもたち）",
-        "パーティールーム",
-        "通信販売（つうしんはんばい）"
+        "Faks",
+        "Cetak",
+        "Tempat/ruang untuk pesta",
+        "Mencuci"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "パーティールーム berarti tempat/ruang untuk pesta."
+      "meaning": "Tempat/ruang untuk pesta",
+      "explanation": "パーティールーム = Tempat/ruang untuk pesta"
     },
     {
       "id": 25,
-      "question": "「Sedudah, setelah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[～ご]」（～後） ?",
       "options": [
-        "～後（～ご）",
-        "日曜大工（にちようだいく）",
-        "波（なみ）",
-        "ポケット"
+        "Burung",
+        "Sedudah, setelah",
+        "Melebar",
+        "Menyusut"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "～後（～ご） berarti sedudah, setelah."
+      "answer": 1,
+      "meaning": "Sedudah, setelah",
+      "explanation": "～ご（～後） = Sedudah, setelah"
     },
     {
       "id": 26,
-      "question": "「Hanya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[～しか]」 ?",
       "options": [
-        "主人公（しゅじんこう）",
-        "ファックス",
-        "クリーニング屋（クリーニングや）",
-        "～しか"
+        "Cuci film",
+        "Binatang peliharaan",
+        "Hanya",
+        "Binatu"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "～しか berarti hanya."
+      "answer": 2,
+      "meaning": "Hanya",
+      "explanation": "～しか = Hanya"
     },
     {
       "id": 27,
-      "question": "「Lain」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ほかの]」 ?",
       "options": [
-        "波（なみ）",
-        "道具（どうぐ）",
-        "ほかの",
-        "見えます（みえます）"
+        "Tempat cuci cetak foto",
+        "Rampung, sudah jadi",
+        "Lain",
+        "Hanya"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "ほかの berarti lain."
+      "meaning": "Lain",
+      "explanation": "ほかの = Lain"
     },
     {
       "id": 28,
-      "question": "「Dengan jelas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[はっきり]」 ?",
       "options": [
-        "はっきり",
-        "聞こえます（きこえます）",
-        "防水加工（ぼうすいかこう）",
-        "走ります（はしります）"
+        "Membangun, mendirikan",
+        "Pembayaran rekening listrik,air ledeng,telpon,tarif jasa-jasa pemerintah dll",
+        "Ombak",
+        "Dengan jelas"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "はっきり berarti dengan jelas."
+      "answer": 3,
+      "meaning": "Dengan jelas",
+      "explanation": "はっきり = Dengan jelas"
     },
     {
       "id": 29,
-      "question": "「Hampir」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ほとんど]」 ?",
       "options": [
-        "じぶん（自分）",
-        "飛びます（とびます）",
-        "ほとんど",
-        "～教室（～きょうしつ）"
+        "Komik,kartun",
+        "Kursus ~",
+        "Hampir",
+        "Sedudah, setelah"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "ほとんど berarti hampir."
+      "meaning": "Hampir",
+      "explanation": "ほとんど = Hampir"
     },
     {
       "id": 30,
-      "question": "「Bertukang dihari minggu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[にちようだいく]」（日曜大工） ?",
       "options": [
-        "パーティールーム",
-        "ペット",
-        "日曜大工（にちようだいく）",
-        "はっきり"
+        "Kembang api",
+        "Dengan jelas",
+        "Perbaikan ukuran",
+        "Bertukang dihari minggu"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "日曜大工（にちようだいく） berarti bertukang dihari minggu."
+      "answer": 3,
+      "meaning": "Bertukang dihari minggu",
+      "explanation": "にちようだいく（日曜大工） = Bertukang dihari minggu"
     },
     {
       "id": 31,
-      "question": "「Lemari buku」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ほんだな]」（本棚） ?",
       "options": [
-        "本棚（ほんだな）",
-        "走ります（はしります）",
-        "夢（ゆめ）",
-        "ロボット"
+        "Hanya",
+        "Lemari buku",
+        "Anak-anak",
+        "Kondominium, apartemen"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "本棚（ほんだな） berarti lemari buku."
+      "answer": 1,
+      "meaning": "Lemari buku",
+      "explanation": "ほんだな（本棚） = Lemari buku"
     },
     {
       "id": 32,
-      "question": "「Mimpi, impian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ゆめ]」（夢） ?",
       "options": [
-        "通信販売（つうしんはんばい）",
-        "公共料金振り込み（こうきょうりょうきんふりこみ）",
-        "水洗い（みずあらい）",
-        "夢（ゆめ）"
+        "Masa lampau, dahulu kala",
+        "Mimpi, impian",
+        "Dengan jelas",
+        "Ukuran servis"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "夢（ゆめ） berarti mimpi, impian."
+      "answer": 1,
+      "meaning": "Mimpi, impian",
+      "explanation": "ゆめ（夢） = Mimpi, impian"
     },
     {
       "id": 33,
-      "question": "「Suatu saat, suatu hari,kapan-kapan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[いつか]」 ?",
       "options": [
-        "いつか",
-        "公共料金振り込み（こうきょうりょうきんふりこみ）",
-        "自動販売機（じどうはんばいき）",
-        "～後（～ご）"
+        "Dengan jelas",
+        "Suatu saat, suatu hari,kapan-kapan",
+        "Cetak tambah",
+        "Robot"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "いつか berarti suatu saat, suatu hari,kapan-kapan."
+      "answer": 1,
+      "meaning": "Suatu saat, suatu hari,kapan-kapan",
+      "explanation": "いつか = Suatu saat, suatu hari,kapan-kapan"
     },
     {
       "id": 34,
-      "question": "「Rumah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[いえ]」（家） ?",
       "options": [
-        "引き伸ばし（ひきのばし）",
-        "家（いえ）",
-        "サービスサイズ",
-        "染み抜き（しみぬき）"
+        "Binatang peliharaan",
+        "Cuci film",
+        "Rumah",
+        "Kedengaran"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "家（いえ） berarti rumah."
+      "answer": 2,
+      "meaning": "Rumah",
+      "explanation": "いえ（家） = Rumah"
     },
     {
       "id": 35,
-      "question": "「Sangat menarik,cemerlang,hebat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[すばらしい]」 ?",
       "options": [
-        "すばらしい",
-        "ファックス",
-        "ポケット",
-        "伸びる（のびる）"
+        "Cetak perbesar",
+        "Sangat menarik,cemerlang,hebat",
+        "Membangun, mendirikan",
+        "Slide"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "すばらしい berarti sangat menarik,cemerlang,hebat."
+      "answer": 1,
+      "meaning": "Sangat menarik,cemerlang,hebat",
+      "explanation": "すばらしい = Sangat menarik,cemerlang,hebat"
     },
     {
       "id": 36,
-      "question": "「Anak-anak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[こどもたち]」（子供たち） ?",
       "options": [
-        "すばらしい",
-        "本棚（ほんだな）",
-        "公共料金振り込み（こうきょうりょうきんふりこみ）",
-        "子供たち（こどもたち）"
+        "Anak-anak",
+        "Menghilangkan noda",
+        "Dengan bebas",
+        "Tempat cuci cetak foto"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "子供たち（こどもたち） berarti anak-anak."
+      "answer": 0,
+      "meaning": "Anak-anak",
+      "explanation": "こどもたち（子供たち） = Anak-anak"
     },
     {
       "id": 37,
-      "question": "「Suka sekali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[だいすきな]」（大好きな） ?",
       "options": [
-        "～後（～ご）",
-        "コピー",
-        "付けます（つけます）",
-        "大好きな（だいすきな）"
+        "Binatang peliharaan",
+        "Dry cleaning",
+        "Masa lampau, dahulu kala",
+        "Suka sekali"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "大好きな（だいすきな） berarti suka sekali."
+      "meaning": "Suka sekali",
+      "explanation": "だいすきな（大好きな） = Suka sekali"
     },
     {
       "id": 38,
-      "question": "「Komik,kartun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[まんが]」（漫画） ?",
       "options": [
-        "サイズ直し（サイズなおし）",
-        "漫画（まんが）",
-        "～教室（～きょうしつ）",
-        "宅配便の受付（たくはいびんのうけつけ）"
+        "Langit",
+        "Perkakas, alat",
+        "Komik,kartun",
+        "Kursus ~"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "漫画（まんが） berarti komik,kartun."
+      "answer": 2,
+      "meaning": "Komik,kartun",
+      "explanation": "まんが（漫画） = Komik,kartun"
     },
     {
       "id": 39,
-      "question": "「Peran utama, tokoh utama」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[しゅじんこう]」（主人公） ?",
       "options": [
-        "主人公（しゅじんこう）",
-        "コンサートチケットのはんばい",
-        "大好きな（だいすきな）",
-        "公共料金振り込み（こうきょうりょうきんふりこみ）"
+        "Peran utama, tokoh utama",
+        "Hanya",
+        "Kelihatan",
+        "Perkakas, alat"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "主人公（しゅじんこう） berarti peran utama, tokoh utama."
+      "meaning": "Peran utama, tokoh utama",
+      "explanation": "しゅじんこう（主人公） = Peran utama, tokoh utama"
     },
     {
       "id": 40,
-      "question": "「Bentuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[かたち]」（形） ?",
       "options": [
-        "形（かたち）",
-        "はっきり",
-        "通信販売（つうしんはんばい）",
-        "～後（～ご）"
+        "Bentuk",
+        "Penjualan tiket konser",
+        "Pemandangan",
+        "Hampir"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "形（かたち） berarti bentuk."
+      "meaning": "Bentuk",
+      "explanation": "かたち（形） = Bentuk"
     },
     {
       "id": 41,
-      "question": "「Robot」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ロボット]」 ?",
       "options": [
-        "形（かたち）",
-        "本棚（ほんだな）",
-        "コピー",
-        "ロボット"
+        "Sedudah, setelah",
+        "Misalnya, contohnya",
+        "Robot",
+        "Dengan bebas"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ロボット berarti robot."
+      "answer": 2,
+      "meaning": "Robot",
+      "explanation": "ロボット = Robot"
     },
     {
       "id": 42,
-      "question": "「Luar biasa, aneh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ふしぎな]」（不思議な） ?",
       "options": [
-        "すばらしい",
-        "不思議な（ふしぎな）",
-        "～後（～ご）",
-        "クリーニング屋（クリーニングや）"
+        "Luar biasa, aneh",
+        "Jasa pengantaran barang/paket",
+        "Menghilangkan noda",
+        "Waktu siang"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "不思議な（ふしぎな） berarti luar biasa, aneh."
+      "answer": 0,
+      "meaning": "Luar biasa, aneh",
+      "explanation": "ふしぎな（不思議な） = Luar biasa, aneh"
     },
     {
       "id": 43,
-      "question": "「Saku, kantong」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ポケット]」 ?",
       "options": [
-        "飼います（かいます）",
-        "子供たち（こどもたち）",
-        "ポケット",
-        "不思議な（ふしぎな）"
+        "Peran utama, tokoh utama",
+        "Saku, kantong",
+        "Cetak tambah",
+        "Suka sekali"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ポケット berarti saku, kantong."
+      "answer": 1,
+      "meaning": "Saku, kantong",
+      "explanation": "ポケット = Saku, kantong"
     },
     {
       "id": 44,
-      "question": "「Misalnya, contohnya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[たとえば]」（例えば） ?",
       "options": [
-        "すばらしい",
-        "子供たち（こどもたち）",
-        "例えば（たとえば）",
-        "将来（しょうらい）"
+        "Binatang peliharaan",
+        "Kursus ~",
+        "Misalnya, contohnya",
+        "Sedudah, setelah"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "例えば（たとえば） berarti misalnya, contohnya."
+      "meaning": "Misalnya, contohnya",
+      "explanation": "たとえば（例えば） = Misalnya, contohnya"
     },
     {
       "id": 45,
-      "question": "「Menyematkan, memakai,memasang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[つけます]」（付けます） ?",
       "options": [
-        "昔（むかし）",
-        "縮む（ちぢむ）",
-        "付けます（つけます）",
-        "パノラマサイズ"
+        "Menyematkan, memakai,memasang",
+        "Tempat cuci cetak foto",
+        "Misalnya, contohnya",
+        "Pembersihan,pencucian"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "付けます（つけます） berarti menyematkan, memakai,memasang."
+      "answer": 0,
+      "meaning": "Menyematkan, memakai,memasang",
+      "explanation": "つけます（付けます） = Menyematkan, memakai,memasang"
     },
     {
       "id": 46,
-      "question": "「Dengan bebas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[じゆうに]」（自由に） ?",
       "options": [
-        "自由に（じゆうに）",
-        "夢（ゆめ）",
-        "飼います（かいます）",
-        "大好きな（だいすきな）"
+        "Berlari",
+        "Peran utama, tokoh utama",
+        "Dengan bebas",
+        "Membuka (kursus)"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "自由に（じゆうに） berarti dengan bebas."
+      "answer": 2,
+      "meaning": "Dengan bebas",
+      "explanation": "じゆうに（自由に） = Dengan bebas"
     },
     {
       "id": 47,
-      "question": "「Langit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[そら]」（空） ?",
       "options": [
-        "現像（げんぞう）",
-        "宅配便の受付（たくはいびんのうけつけ）",
-        "空（そら）",
-        "通信販売（つうしんはんばい）"
+        "Langit",
+        "Lain",
+        "Ukuran servis",
+        "Komik,kartun"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "空（そら） berarti langit."
+      "answer": 0,
+      "meaning": "Langit",
+      "explanation": "そら（空） = Langit"
     },
     {
       "id": 48,
-      "question": "「Terbang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[とびます]」（飛びます） ?",
       "options": [
-        "できます",
-        "飛びます（とびます）",
-        "道具（どうぐ）",
-        "サービスサイズ"
+        "Mimpi, impian",
+        "Burung",
+        "Terbang",
+        "Lain"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "飛びます（とびます） berarti terbang."
+      "answer": 2,
+      "meaning": "Terbang",
+      "explanation": "とびます（飛びます） = Terbang"
     },
     {
       "id": 49,
-      "question": "「Sendiri」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[じぶん]」（自分） ?",
       "options": [
-        "すばらしい",
-        "例えば（たとえば）",
-        "じぶん（自分）",
-        "焼き増し（やきまし）"
+        "Tempat/ruang untuk pesta",
+        "Bertukang dihari minggu",
+        "Ombak",
+        "Sendiri"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "じぶん（自分） berarti sendiri."
+      "answer": 3,
+      "meaning": "Sendiri",
+      "explanation": "じぶん（自分） = Sendiri"
     },
     {
       "id": 50,
-      "question": "「Masa depan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[しょうらい]」（将来） ?",
       "options": [
-        "ペット",
-        "将来（しょうらい）",
-        "昔（むかし）",
-        "ほとんど"
+        "Kursus ~",
+        "Misalnya, contohnya",
+        "Masa depan",
+        "Anak-anak"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "将来（しょうらい） berarti masa depan."
+      "answer": 2,
+      "meaning": "Masa depan",
+      "explanation": "しょうらい（将来） = Masa depan"
     },
     {
       "id": 51,
-      "question": "「Tempat cuci cetak foto」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[しゃしんや]」（写真屋） ?",
       "options": [
-        "サイズ直し（サイズなおし）",
-        "写真屋（しゃしんや）",
-        "サービスサイズ",
-        "～教室（～きょうしつ）"
+        "Misalnya, contohnya",
+        "Tempat cuci cetak foto",
+        "Lain",
+        "Lemari buku"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "写真屋（しゃしんや） berarti tempat cuci cetak foto."
+      "meaning": "Tempat cuci cetak foto",
+      "explanation": "しゃしんや（写真屋） = Tempat cuci cetak foto"
     },
     {
       "id": 52,
-      "question": "「Cuci film」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[げんぞう]」（現像） ?",
       "options": [
-        "いつか",
-        "現像（げんぞう）",
-        "聞こえます（きこえます）",
-        "はがき"
+        "Cuci film",
+        "Sedudah, setelah",
+        "Mesin penjual otomatis",
+        "Rumah"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "現像（げんぞう） berarti cuci film."
+      "answer": 0,
+      "meaning": "Cuci film",
+      "explanation": "げんぞう（現像） = Cuci film"
     },
     {
       "id": 53,
-      "question": "「Cetak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[プリント]」 ?",
       "options": [
-        "宅配便の受付（たくはいびんのうけつけ）",
-        "ほとんど",
-        "プリント",
-        "形（かたち）"
+        "Pemandangan",
+        "Cetak",
+        "Sendiri",
+        "Burung"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "プリント berarti cetak."
+      "answer": 1,
+      "meaning": "Cetak",
+      "explanation": "プリント = Cetak"
     },
     {
       "id": 54,
-      "question": "「Cetak tambah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[やきまし]」（焼き増し） ?",
       "options": [
-        "～後（～ご）",
-        "写真現像（しゃしんげんぞう）",
-        "焼き増し（やきまし）",
-        "子供たち（こどもたち）"
+        "Cetak tambah",
+        "Jasa pengantaran barang/paket",
+        "Kelihatan",
+        "Binatang peliharaan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "焼き増し（やきまし） berarti cetak tambah."
+      "answer": 0,
+      "meaning": "Cetak tambah",
+      "explanation": "やきまし（焼き増し） = Cetak tambah"
     },
     {
       "id": 55,
-      "question": "「Cetak perbesar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ひきのばし]」（引き伸ばし） ?",
       "options": [
-        "付けます（つけます）",
-        "サイズ直し（サイズなおし）",
-        "コピー",
-        "引き伸ばし（ひきのばし）"
+        "Pemandangan",
+        "Cetak perbesar",
+        "Menyusut",
+        "Anak-anak"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "引き伸ばし（ひきのばし） berarti cetak perbesar."
+      "answer": 1,
+      "meaning": "Cetak perbesar",
+      "explanation": "ひきのばし（引き伸ばし） = Cetak perbesar"
     },
     {
       "id": 56,
-      "question": "「Klise」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ネガ]」 ?",
       "options": [
-        "染み抜き（しみぬき）",
-        "ネガ",
-        "夢（ゆめ）",
-        "コピー"
+        "Klise",
+        "Suatu saat, suatu hari,kapan-kapan",
+        "Bentuk",
+        "Waktu siang"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ネガ berarti klise."
+      "answer": 0,
+      "meaning": "Klise",
+      "explanation": "ネガ = Klise"
     },
     {
       "id": 57,
-      "question": "「Slide」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[スライド]」 ?",
       "options": [
-        "写真屋（しゃしんや）",
-        "プリント",
-        "例えば（たとえば）",
-        "スライド"
+        "Rumah",
+        "Kembang api",
+        "Dengan bebas",
+        "Slide"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "スライド berarti slide."
+      "meaning": "Slide",
+      "explanation": "スライド = Slide"
     },
     {
       "id": 58,
-      "question": "「Ukuran servis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[サービスサイズ]」 ?",
       "options": [
-        "サービスサイズ",
-        "パノラマサイズ",
-        "クリーニング屋（クリーニングや）",
-        "はっきり"
+        "Penjualan memalui pos",
+        "Penjualan kartu pos dan perangko",
+        "Ukuran servis",
+        "Faks"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "サービスサイズ berarti ukuran servis."
+      "answer": 2,
+      "meaning": "Ukuran servis",
+      "explanation": "サービスサイズ = Ukuran servis"
     },
     {
       "id": 59,
-      "question": "「Ukuran panorama」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[パノラマサイズ]」 ?",
       "options": [
-        "引き伸ばし（ひきのばし）",
-        "パノラマサイズ",
-        "焼き増し（やきまし）",
-        "主人公（しゅじんこう）"
+        "Binatang peliharaan",
+        "Ukuran panorama",
+        "Bertukang dihari minggu",
+        "Slide"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "パノラマサイズ berarti ukuran panorama."
+      "meaning": "Ukuran panorama",
+      "explanation": "パノラマサイズ = Ukuran panorama"
     },
     {
       "id": 60,
-      "question": "「Binatu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[クリーニングや]」（クリーニング屋） ?",
       "options": [
-        "宅配便の受付（たくはいびんのうけつけ）",
-        "走ります（はしります）",
-        "クリーニング屋（クリーニングや）",
-        "ロボット"
+        "Binatu",
+        "Menyusut",
+        "Klise",
+        "Membuka (kursus)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "クリーニング屋（クリーニングや） berarti binatu."
+      "answer": 0,
+      "meaning": "Binatu",
+      "explanation": "クリーニングや（クリーニング屋） = Binatu"
     },
     {
       "id": 61,
-      "question": "「Dry cleaning」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ドライクリーニング]」 ?",
       "options": [
-        "ポケット",
-        "例えば（たとえば）",
-        "ドライクリーニング",
-        "自動販売機（じどうはんばいき）"
+        "Dry cleaning",
+        "Komik,kartun",
+        "Bertukang dihari minggu",
+        "Rumah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ドライクリーニング berarti dry cleaning."
+      "answer": 0,
+      "meaning": "Dry cleaning",
+      "explanation": "ドライクリーニング = Dry cleaning"
     },
     {
       "id": 62,
-      "question": "「Mencuci」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[みずあらい]」（水洗い） ?",
       "options": [
-        "水洗い（みずあらい）",
-        "家（いえ）",
-        "コピー",
-        "公共料金振り込み（こうきょうりょうきんふりこみ）"
+        "Faks",
+        "Ukuran servis",
+        "Mencuci",
+        "Binatang peliharaan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "水洗い（みずあらい） berarti mencuci."
+      "answer": 2,
+      "meaning": "Mencuci",
+      "explanation": "みずあらい（水洗い） = Mencuci"
     },
     {
       "id": 63,
-      "question": "「Menghilangkan noda」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[しみぬき]」（染み抜き） ?",
       "options": [
-        "主人公（しゅじんこう）",
-        "染み抜き（しみぬき）",
-        "形（かたち）",
-        "伸びる（のびる）"
+        "Menghilangkan noda",
+        "Ombak",
+        "Luar biasa, aneh",
+        "Kelihatan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "染み抜き（しみぬき） berarti menghilangkan noda."
+      "answer": 0,
+      "meaning": "Menghilangkan noda",
+      "explanation": "しみぬき（染み抜き） = Menghilangkan noda"
     },
     {
       "id": 64,
-      "question": "「Tahan air」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ぼうすいかこう]」（防水加工） ?",
       "options": [
-        "写真現像（しゃしんげんぞう）",
-        "～後（～ご）",
-        "ドライクリーニング",
-        "防水加工（ぼうすいかこう）"
+        "Kedengaran",
+        "Menyusut",
+        "Tahan air",
+        "Cuci film"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "防水加工（ぼうすいかこう） berarti tahan air."
+      "answer": 2,
+      "meaning": "Tahan air",
+      "explanation": "ぼうすいかこう（防水加工） = Tahan air"
     },
     {
       "id": 65,
-      "question": "「Perbaikan ukuran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[サイズなおし]」（サイズ直し） ?",
       "options": [
-        "昔（むかし）",
-        "ほかの",
-        "サイズ直し（サイズなおし）",
-        "すばらしい"
+        "Anak-anak",
+        "Perbaikan ukuran",
+        "Bertukang dihari minggu",
+        "Mesin penjual otomatis"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "サイズ直し（サイズなおし） berarti perbaikan ukuran."
+      "answer": 1,
+      "meaning": "Perbaikan ukuran",
+      "explanation": "サイズなおし（サイズ直し） = Perbaikan ukuran"
     },
     {
       "id": 66,
-      "question": "「Menyusut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ちぢむ]」（縮む） ?",
       "options": [
-        "昼間（ひるま）",
-        "付けます（つけます）",
-        "現像（げんぞう）",
-        "縮む（ちぢむ）"
+        "Menyusut",
+        "Ukuran servis",
+        "Memelihara (binatang)",
+        "Bertukang dihari minggu"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "縮む（ちぢむ） berarti menyusut."
+      "answer": 0,
+      "meaning": "Menyusut",
+      "explanation": "ちぢむ（縮む） = Menyusut"
     },
     {
       "id": 67,
-      "question": "「Melebar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[のびる]」（伸びる） ?",
       "options": [
-        "できます",
-        "伸びる（のびる）",
-        "ロボット",
-        "サービスサイズ"
+        "Cetak perbesar",
+        "Masa depan",
+        "Memelihara (binatang)",
+        "Melebar"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "伸びる（のびる） berarti melebar."
+      "answer": 3,
+      "meaning": "Melebar",
+      "explanation": "のびる（伸びる） = Melebar"
     },
     {
       "id": 68,
-      "question": "「Minimarket」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[コンビニ]」 ?",
       "options": [
-        "大好きな（だいすきな）",
-        "コンビニ",
-        "台所（だいどころ）",
-        "例えば（たとえば）"
+        "Membangun, mendirikan",
+        "Sendiri",
+        "Minimarket",
+        "Kelihatan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "コンビニ berarti minimarket."
+      "answer": 2,
+      "meaning": "Minimarket",
+      "explanation": "コンビニ = Minimarket"
     },
     {
       "id": 69,
-      "question": "「Jasa pengantaran barang/paket」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[たくはいびんのうけつけ]」（宅配便の受付） ?",
       "options": [
-        "付けます（つけます）",
-        "家（いえ）",
-        "宅配便の受付（たくはいびんのうけつけ）",
-        "飛びます（とびます）"
+        "Komik,kartun",
+        "Jasa pengantaran barang/paket",
+        "Peran utama, tokoh utama",
+        "Cetak tambah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "宅配便の受付（たくはいびんのうけつけ） berarti jasa pengantaran barang/paket."
+      "answer": 1,
+      "meaning": "Jasa pengantaran barang/paket",
+      "explanation": "たくはいびんのうけつけ（宅配便の受付） = Jasa pengantaran barang/paket"
     },
     {
       "id": 70,
-      "question": "「Cuci cetak foto」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[しゃしんげんぞう]」（写真現像） ?",
       "options": [
-        "コンサートチケットのはんばい",
-        "写真現像（しゃしんげんぞう）",
-        "スライド",
-        "鳥（とり）"
+        "Sangat menarik,cemerlang,hebat",
+        "Menyusut",
+        "Sedudah, setelah",
+        "Cuci cetak foto"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "写真現像（しゃしんげんぞう） berarti cuci cetak foto."
+      "answer": 3,
+      "meaning": "Cuci cetak foto",
+      "explanation": "しゃしんげんぞう（写真現像） = Cuci cetak foto"
     },
     {
       "id": 71,
-      "question": "「Pembayaran rekening listrik,air ledeng,telpon,tarif jasa-jasa pemerintah dll」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[こうきょうりょうきんふりこみ]」（公共料金振り込み） ?",
       "options": [
-        "写真屋（しゃしんや）",
-        "公共料金振り込み（こうきょうりょうきんふりこみ）",
-        "見えます（みえます）",
-        "できます"
+        "Menyematkan, memakai,memasang",
+        "Tempat/ruang untuk pesta",
+        "Pembayaran rekening listrik,air ledeng,telpon,tarif jasa-jasa pemerintah dll",
+        "Terbang"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "公共料金振り込み（こうきょうりょうきんふりこみ） berarti pembayaran rekening listrik,air ledeng,telpon,tarif jasa-jasa pemerintah dll."
+      "answer": 2,
+      "meaning": "Pembayaran rekening listrik,air ledeng,telpon,tarif jasa-jasa pemerintah dll",
+      "explanation": "こうきょうりょうきんふりこみ（公共料金振り込み） = Pembayaran rekening listrik,air ledeng,telpon,tarif jasa-jasa pemerintah dll"
     },
     {
       "id": 72,
-      "question": "「Fotocopi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[コピー]」 ?",
       "options": [
-        "コピー",
-        "現像（げんぞう）",
-        "ネガ",
-        "声（こえ）"
+        "Tempat/ruang untuk pesta",
+        "Binatu",
+        "Fotocopi",
+        "Sedudah, setelah"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "コピー berarti fotocopi."
+      "answer": 2,
+      "meaning": "Fotocopi",
+      "explanation": "コピー = Fotocopi"
     },
     {
       "id": 73,
-      "question": "「Faks」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[ファックス]」 ?",
       "options": [
-        "コンビニ",
-        "空（そら）",
-        "ファックス",
-        "付けます（つけます）"
+        "Mencuci",
+        "Saku, kantong",
+        "Faks",
+        "Kedengaran"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "ファックス berarti faks."
+      "meaning": "Faks",
+      "explanation": "ファックス = Faks"
     },
     {
       "id": 74,
-      "question": "「Penjualan kartu pos dan perangko」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[はがき、きってのはんばい]」（はがき、切手の販売） ?",
       "options": [
-        "日曜大工（にちようだいく）",
-        "家（いえ）",
-        "はがき",
-        "サイズ直し（サイズなおし）"
+        "Cetak perbesar",
+        "Waktu siang",
+        "Faks",
+        "Penjualan kartu pos dan perangko"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "はがき berarti penjualan kartu pos dan perangko."
+      "answer": 3,
+      "meaning": "Penjualan kartu pos dan perangko",
+      "explanation": "はがき、きってのはんばい（はがき、切手の販売） = Penjualan kartu pos dan perangko"
     },
     {
       "id": 75,
-      "question": "「Penjualan tiket konser」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 27",
+      "question": "Apa arti 「[コンサートチケットのはんばい]」 ?",
       "options": [
-        "コンサートチケットのはんばい",
-        "昔（むかし）",
-        "サイズ直し（サイズなおし）",
-        "コピー"
+        "Cetak",
+        "Mesin penjual otomatis",
+        "Penjualan kartu pos dan perangko",
+        "Penjualan tiket konser"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "コンサートチケットのはんばい berarti penjualan tiket konser."
+      "answer": 3,
+      "meaning": "Penjualan tiket konser",
+      "explanation": "コンサートチケットのはんばい = Penjualan tiket konser"
     }
   ]
 }

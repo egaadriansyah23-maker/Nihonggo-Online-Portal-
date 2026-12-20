@@ -1,842 +1,906 @@
 {
-  "title": "Bab 37 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 37 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 37",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 37 (PDF)",
+  "source": "みんなのにほんごのことば だい37か",
   "totalQuestions": 64,
   "questions": [
     {
       "id": 1,
-      "question": "「Memuji」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ほめます]」（褒めます） ?",
       "options": [
-        "褒めます（ほめます）",
-        "一生懸命（いっしょうけんめい）",
-        "衝突する（しょうとつする）",
-        "ねずみ"
+        "Tikus",
+        "Menabrak dari belakang",
+        "Mengundang",
+        "Memuji"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "褒めます（ほめます） berarti memuji."
+      "answer": 3,
+      "meaning": "Memuji",
+      "explanation": "ほめます（褒めます） = Memuji"
     },
     {
       "id": 2,
-      "question": "「Memarahi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[しかります]」 ?",
       "options": [
-        "騒音（そうおん）",
-        "泥棒（どろぼう）",
-        "彫ります（ほります）",
-        "しかります"
+        "Oleh -",
+        "Abad -",
+        "Memarahi",
+        "Mengundang"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "しかります berarti memarahi."
+      "answer": 2,
+      "meaning": "Memarahi",
+      "explanation": "しかります = Memarahi"
     },
     {
       "id": 3,
-      "question": "「Mengajak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[さそいます]」（誘います） ?",
       "options": [
-        "泥棒（どろぼう）",
-        "彫刻（ちょうこく）",
-        "誘います（さそいます）",
-        "発明します（はつめいします）"
+        "Menimbun, menimbuni",
+        "Menggigit",
+        "Mengajak",
+        "Seni ukir, seni pahat"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "誘います（さそいます） berarti mengajak."
+      "meaning": "Mengajak",
+      "explanation": "さそいます（誘います） = Mengajak"
     },
     {
       "id": 4,
-      "question": "「Membangunkan (orang)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[おこします]」（起こします） ?",
       "options": [
-        "起こします（おこします）",
-        "世界中（せかいじゅう）",
-        "衝突する（しょうとつする）",
-        "ひく"
+        "Kucing tidur",
+        "Membangunkan (orang)",
+        "Polisi",
+        "Mengekspor"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "起こします（おこします） berarti membangunkan (orang)."
+      "answer": 1,
+      "meaning": "Membangunkan (orang)",
+      "explanation": "おこします（起こします） = Membangunkan (orang)"
     },
     {
       "id": 5,
-      "question": "「Mengundang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[しょうたいします]」（招待します） ?",
       "options": [
-        "麦（むぎ）",
-        "刺す（さす）",
-        "招待します（しょうたいします）",
-        "土地（とち）"
+        "Menggigit",
+        "Mengundang",
+        "Memberi peringatan,memperingatkan",
+        "Suara bising"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "招待します（しょうたいします） berarti mengundang."
+      "answer": 1,
+      "meaning": "Mengundang",
+      "explanation": "しょうたいします（招待します） = Mengundang"
     },
     {
       "id": 6,
-      "question": "「Meminta」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[たのみます]」（頼みます） ?",
       "options": [
-        "頼みます（たのみます）",
-        "発明します（はつめいします）",
-        "沈没する（ちんぼつする）",
-        "衝突する（しょうとつする）"
+        "Menusuk",
+        "Minyak tanah",
+        "Meminta",
+        "Pencuri"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "頼みます（たのみます） berarti meminta."
+      "answer": 2,
+      "meaning": "Meminta",
+      "explanation": "たのみます（頼みます） = Meminta"
     },
     {
       "id": 7,
-      "question": "「Memberi peringatan,memperingatkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ちゅういします]」（注意します） ?",
       "options": [
-        "注意します（ちゅういします）",
-        "招待します（しょうたいします）",
-        "石油（せきゆ）",
-        "はねる"
+        "Memberi peringatan,memperingatkan",
+        "Meminta",
+        "Menusuk",
+        "Gandum"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "注意します（ちゅういします） berarti memberi peringatan,memperingatkan."
+      "meaning": "Memberi peringatan,memperingatkan",
+      "explanation": "ちゅういします（注意します） = Memberi peringatan,memperingatkan"
     },
     {
       "id": 8,
-      "question": "「Mencuri」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[とります]」 ?",
       "options": [
-        "ハイジャックする",
-        "運ぶ（はこぶ）",
-        "とります",
-        "警官（けいかん）"
+        "Megah",
+        "Oleh -",
+        "Mencuri",
+        "Memakai, memanfaatkan"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "とります berarti mencuri."
+      "meaning": "Mencuri",
+      "explanation": "とります = Mencuri"
     },
     {
       "id": 9,
-      "question": "「Menginjak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ふみます]」（踏みます） ?",
       "options": [
-        "そのあと",
-        "建築家（けんちくか）",
-        "漫画（まんが）",
-        "踏みます（ふみます）"
+        "Tidur",
+        "Menginjak",
+        "Menimbun, menimbuni",
+        "Mengimpor"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "踏みます（ふみます） berarti menginjak."
+      "answer": 1,
+      "meaning": "Menginjak",
+      "explanation": "ふみます（踏みます） = Menginjak"
     },
     {
       "id": 10,
-      "question": "「Memecahkan,merusakkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[こわします]」（壊します） ?",
       "options": [
-        "衝突する（しょうとつする）",
-        "しかります",
-        "技術（ぎじゅつ）",
-        "壊します（こわします）"
+        "Merancang, mendesain",
+        "Kucing tidur",
+        "Memecahkan,merusakkan",
+        "Megah"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "壊します（こわします） berarti memecahkan,merusakkan."
+      "answer": 2,
+      "meaning": "Memecahkan,merusakkan",
+      "explanation": "こわします（壊します） = Memecahkan,merusakkan"
     },
     {
       "id": 11,
-      "question": "「Mengotori」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[よごします]」（汚します） ?",
       "options": [
-        "汚します（よごします）",
-        "しかります",
-        "ねずみ",
-        "運ぶ（はこぶ）"
+        "Arsitek",
+        "Tidur",
+        "Mengotori",
+        "Menemukan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "汚します（よごします） berarti mengotori."
+      "answer": 2,
+      "meaning": "Mengotori",
+      "explanation": "よごします（汚します） = Mengotori"
     },
     {
       "id": 12,
-      "question": "「Mengadakan, melangsungkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[おこないます]」（行います） ?",
       "options": [
-        "行います（おこないます）",
-        "沈没する（ちんぼつする）",
-        "助ける（たすける）",
-        "埋め立てます（うめたてます）"
+        "Komik, kartun",
+        "Pencuri",
+        "Menemukan",
+        "Mengadakan, melangsungkan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "行います（おこないます） berarti mengadakan, melangsungkan."
+      "answer": 3,
+      "meaning": "Mengadakan, melangsungkan",
+      "explanation": "おこないます（行います） = Mengadakan, melangsungkan"
     },
     {
       "id": 13,
-      "question": "「Mengekspor」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ゆしゅつします]」（輸出します） ?",
       "options": [
-        "デート",
-        "招待します（しょうたいします）",
-        "麦（むぎ）",
-        "輸出します（ゆしゅつします）"
+        "Mengekspor",
+        "Mencuri",
+        "Gandum",
+        "Menculik"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "輸出します（ゆしゅつします） berarti mengekspor."
+      "answer": 0,
+      "meaning": "Mengekspor",
+      "explanation": "ゆしゅつします（輸出します） = Mengekspor"
     },
     {
       "id": 14,
-      "question": "「Mengimpor」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ゆにゅうします]」（輸入します） ?",
       "options": [
-        "起こします（おこします）",
-        "輸入します（ゆにゅうします）",
-        "建築家（けんちくか）",
-        "撃つ（うつ）"
+        "Seekorpun tidak ada",
+        "Komik, kartun",
+        "Mengimpor",
+        "Menggigit"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "輸入します（ゆにゅうします） berarti mengimpor."
+      "answer": 2,
+      "meaning": "Mengimpor",
+      "explanation": "ゆにゅうします（輸入します） = Mengimpor"
     },
     {
       "id": 15,
-      "question": "「Menerjemahkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ほんやくします]」（翻訳します） ?",
       "options": [
-        "～世紀（～せいき）",
-        "壊します（こわします）",
-        "翻訳します（ほんやくします）",
-        "追突する（ついとつする）"
+        "Menerjemahkan",
+        "Tanah",
+        "Seni ukir, seni pahat",
+        "Menemukan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "翻訳します（ほんやくします） berarti menerjemahkan."
+      "answer": 0,
+      "meaning": "Menerjemahkan",
+      "explanation": "ほんやくします（翻訳します） = Menerjemahkan"
     },
     {
       "id": 16,
-      "question": "「Menciptakan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[はつめいします]」（発明します） ?",
       "options": [
-        "そのあと",
-        "技術（ぎじゅつ）",
-        "発明します（はつめいします）",
-        "彫刻（ちょうこく）"
+        "Meminta",
+        "Menciptakan",
+        "Gandum",
+        "Membunuh"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "発明します（はつめいします） berarti menciptakan."
+      "answer": 1,
+      "meaning": "Menciptakan",
+      "explanation": "はつめいします（発明します） = Menciptakan"
     },
     {
       "id": 17,
-      "question": "「Menemukan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[はっけんします]」（発見します） ?",
       "options": [
-        "彫ります（ほります）",
-        "発見します（はっけんします）",
-        "アクセス",
-        "～によって"
+        "Menimbun, menimbuni",
+        "Bahan mentah",
+        "Abad -",
+        "Menemukan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "発見します（はっけんします） berarti menemukan."
+      "answer": 3,
+      "meaning": "Menemukan",
+      "explanation": "はっけんします（発見します） = Menemukan"
     },
     {
       "id": 18,
-      "question": "「Merancang, mendesain」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[せっけいします]」（設計します） ?",
       "options": [
-        "殺す（ころす）",
-        "建築家（けんちくか）",
-        "とります",
-        "設計します（せっけいします）"
+        "Mengundang",
+        "Megah",
+        "Komik, kartun",
+        "Merancang, mendesain"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "設計します（せっけいします） berarti merancang, mendesain."
+      "meaning": "Merancang, mendesain",
+      "explanation": "せっけいします（設計します） = Merancang, mendesain"
     },
     {
       "id": 19,
-      "question": "「Beras」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[こめ]」（米） ?",
       "options": [
-        "米（こめ）",
-        "デート",
-        "騒音（そうおん）",
-        "～中（～じゅう）"
+        "Oleh -",
+        "Seni ukir, seni pahat",
+        "Beras",
+        "Membajak"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "米（こめ） berarti beras."
+      "answer": 2,
+      "meaning": "Beras",
+      "explanation": "こめ（米） = Beras"
     },
     {
       "id": 20,
-      "question": "「Gandum」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[むぎ]」（麦） ?",
       "options": [
-        "麦（むぎ）",
-        "かむ",
-        "助ける（たすける）",
-        "技術（ぎじゅつ）"
+        "Mengimpor",
+        "Gandum",
+        "Beras",
+        "Menabrak dari belakang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "麦（むぎ） berarti gandum."
+      "answer": 1,
+      "meaning": "Gandum",
+      "explanation": "むぎ（麦） = Gandum"
     },
     {
       "id": 21,
-      "question": "「Minyak tanah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[せきゆ]」（石油） ?",
       "options": [
-        "石油（せきゆ）",
-        "かむ",
-        "泥棒（どろぼう）",
-        "起こします（おこします）"
+        "Minyak tanah",
+        "Membawa",
+        "Jalan masuk, akses",
+        "Gandum"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "石油（せきゆ） berarti minyak tanah."
+      "meaning": "Minyak tanah",
+      "explanation": "せきゆ（石油） = Minyak tanah"
     },
     {
       "id": 22,
-      "question": "「Bahan mentah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[げんりょう]」（原料） ?",
       "options": [
-        "沈没する（ちんぼつする）",
-        "褒めます（ほめます）",
-        "利用します（りようします）",
-        "原料（げんりょう）"
+        "Minyak tanah",
+        "Bahan mentah",
+        "Meledak",
+        "Oleh -"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "原料（げんりょう） berarti bahan mentah."
+      "answer": 1,
+      "meaning": "Bahan mentah",
+      "explanation": "げんりょう（原料） = Bahan mentah"
     },
     {
       "id": 23,
-      "question": "「Kencan,pacaran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[デート]」 ?",
       "options": [
-        "アクセス",
-        "眠り猫（ねむりねこ）",
-        "デート",
-        "彫ります（ほります）"
+        "Kencan,pacaran",
+        "Sesudah itu",
+        "Komik, kartun",
+        "Mengadakan, melangsungkan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "デート berarti kencan,pacaran."
+      "answer": 0,
+      "meaning": "Kencan,pacaran",
+      "explanation": "デート = Kencan,pacaran"
     },
     {
       "id": 24,
-      "question": "「Pencuri」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[どろぼう]」（泥棒） ?",
       "options": [
-        "建築家（けんちくか）",
-        "科学者（かがくしゃ）",
-        "彫刻（ちょうこく）",
-        "泥棒（どろぼう）"
+        "Mengadakan, melangsungkan",
+        "Gandum",
+        "Sesudah itu",
+        "Pencuri"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "泥棒（どろぼう） berarti pencuri."
+      "meaning": "Pencuri",
+      "explanation": "どろぼう（泥棒） = Pencuri"
     },
     {
       "id": 25,
-      "question": "「Polisi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[けいかん]」（警官） ?",
       "options": [
-        "衝突する（しょうとつする）",
-        "追突する（ついとつする）",
-        "警官（けいかん）",
-        "仲間（なかま）"
+        "Mengimpor",
+        "Memakai, memanfaatkan",
+        "Polisi",
+        "Mengajak"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "警官（けいかん） berarti polisi."
+      "meaning": "Polisi",
+      "explanation": "けいかん（警官） = Polisi"
     },
     {
       "id": 26,
-      "question": "「Arsitek」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[けんちくか]」（建築家） ?",
       "options": [
-        "騒音（そうおん）",
-        "建築家（けんちくか）",
-        "ひく",
-        "衝突する（しょうとつする）"
+        "Memecahkan,merusakkan",
+        "Tenggelam",
+        "Bahan mentah",
+        "Arsitek"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "建築家（けんちくか） berarti arsitek."
+      "answer": 3,
+      "meaning": "Arsitek",
+      "explanation": "けんちくか（建築家） = Arsitek"
     },
     {
       "id": 27,
-      "question": "「Ahli ilmu pengetahuan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[かがくしゃ]」（科学者） ?",
       "options": [
-        "輸出します（ゆしゅつします）",
-        "米（こめ）",
-        "輸入します（ゆにゅうします）",
-        "科学者（かがくしゃ）"
+        "Memahat",
+        "Ahli ilmu pengetahuan",
+        "Membunuh",
+        "Gandum"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "科学者（かがくしゃ） berarti ahli ilmu pengetahuan."
+      "answer": 1,
+      "meaning": "Ahli ilmu pengetahuan",
+      "explanation": "かがくしゃ（科学者） = Ahli ilmu pengetahuan"
     },
     {
       "id": 28,
-      "question": "「Komik, kartun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[まんが]」（漫画） ?",
       "options": [
-        "しかります",
-        "撃つ（うつ）",
-        "漫画（まんが）",
-        "頼みます（たのみます）"
+        "Arsitek",
+        "Komik, kartun",
+        "Kencan,pacaran",
+        "Mengundang"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "漫画（まんが） berarti komik, kartun."
+      "answer": 1,
+      "meaning": "Komik, kartun",
+      "explanation": "まんが（漫画） = Komik, kartun"
     },
     {
       "id": 29,
-      "question": "「Seluruh dunia」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[せかいじゅう]」（世界中） ?",
       "options": [
-        "漫画（まんが）",
-        "起こします（おこします）",
-        "世界中（せかいじゅう）",
-        "米（こめ）"
+        "Seluruh dunia",
+        "Membawa",
+        "Seluruh -",
+        "Kucing tidur"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "世界中（せかいじゅう） berarti seluruh dunia."
+      "answer": 0,
+      "meaning": "Seluruh dunia",
+      "explanation": "せかいじゅう（世界中） = Seluruh dunia"
     },
     {
       "id": 30,
-      "question": "「Seluruh -」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[～じゅう]」（～中） ?",
       "options": [
-        "～によって",
-        "ひく",
-        "米（こめ）",
-        "～中（～じゅう）"
+        "Tabrakan",
+        "Minyak tanah",
+        "Gandum",
+        "Seluruh -"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "～中（～じゅう） berarti seluruh -."
+      "meaning": "Seluruh -",
+      "explanation": "～じゅう（～中） = Seluruh -"
     },
     {
       "id": 31,
-      "question": "「Oleh -」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[～によって]」 ?",
       "options": [
-        "～によって",
-        "かむ",
-        "設計します（せっけいします）",
-        "騒音（そうおん）"
+        "Seekorpun tidak ada",
+        "Mengadakan, melangsungkan",
+        "Oleh -",
+        "Komik, kartun"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "～によって berarti oleh -."
+      "answer": 2,
+      "meaning": "Oleh -",
+      "explanation": "～によって = Oleh -"
     },
     {
       "id": 32,
-      "question": "「Menimbun, menimbuni」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[うめたてます]」（埋め立てます） ?",
       "options": [
-        "運ぶ（はこぶ）",
-        "ハイジャックする",
-        "仲間（なかま）",
-        "埋め立てます（うめたてます）"
+        "Bahan mentah",
+        "Meminta",
+        "Menimbun, menimbuni",
+        "Menabrak dari belakang"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "埋め立てます（うめたてます） berarti menimbun, menimbuni."
+      "answer": 2,
+      "meaning": "Menimbun, menimbuni",
+      "explanation": "うめたてます（埋め立てます） = Menimbun, menimbuni"
     },
     {
       "id": 33,
-      "question": "「Teknik, teknologi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ぎじゅつ]」（技術） ?",
       "options": [
-        "技術（ぎじゅつ）",
-        "頼みます（たのみます）",
-        "漫画（まんが）",
-        "爆発する（ばくはつする）"
+        "Teknik, teknologi",
+        "Tidur",
+        "Membawa",
+        "Tenggelam"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "技術（ぎじゅつ） berarti teknik, teknologi."
+      "meaning": "Teknik, teknologi",
+      "explanation": "ぎじゅつ（技術） = Teknik, teknologi"
     },
     {
       "id": 34,
-      "question": "「Tanah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[とち]」（土地） ?",
       "options": [
-        "土地（とち）",
-        "踏みます（ふみます）",
-        "眠ります（ねむります）",
-        "そのあと"
+        "Polisi",
+        "Menggigit",
+        "Menemukan",
+        "Tanah"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "土地（とち） berarti tanah."
+      "answer": 3,
+      "meaning": "Tanah",
+      "explanation": "とち（土地） = Tanah"
     },
     {
       "id": 35,
-      "question": "「Suara bising」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[そうおん]」（騒音） ?",
       "options": [
-        "埋め立てます（うめたてます）",
-        "起こします（おこします）",
-        "一生懸命（いっしょうけんめい）",
-        "騒音（そうおん）"
+        "Teman, kawan",
+        "Menabrak dari belakang",
+        "Suara bising",
+        "Beras"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "騒音（そうおん） berarti suara bising."
+      "answer": 2,
+      "meaning": "Suara bising",
+      "explanation": "そうおん（騒音） = Suara bising"
     },
     {
       "id": 36,
-      "question": "「Memakai, memanfaatkan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[りようします]」（利用します） ?",
       "options": [
-        "褒めます（ほめます）",
-        "利用します（りようします）",
-        "発見します（はっけんします）",
-        "とります"
+        "Membawa",
+        "Tabrakan",
+        "Memakai, memanfaatkan",
+        "Menemukan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "利用します（りようします） berarti memakai, memanfaatkan."
+      "answer": 2,
+      "meaning": "Memakai, memanfaatkan",
+      "explanation": "りようします（利用します） = Memakai, memanfaatkan"
     },
     {
       "id": 37,
-      "question": "「Jalan masuk, akses」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[アクセス]」 ?",
       "options": [
-        "アクセス",
-        "デート",
-        "～によって",
-        "～中（～じゅう）"
+        "Mencuri",
+        "Jalan masuk, akses",
+        "Menculik",
+        "Memahat"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "アクセス berarti jalan masuk, akses."
+      "answer": 1,
+      "meaning": "Jalan masuk, akses",
+      "explanation": "アクセス = Jalan masuk, akses"
     },
     {
       "id": 38,
-      "question": "「Abad -」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[～せいき]」（～世紀） ?",
       "options": [
-        "土地（とち）",
-        "褒めます（ほめます）",
-        "しかります",
-        "～世紀（～せいき）"
+        "Pencuri",
+        "Seni ukir, seni pahat",
+        "Abad -",
+        "Mengekspor"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "～世紀（～せいき） berarti abad -."
+      "answer": 2,
+      "meaning": "Abad -",
+      "explanation": "～せいき（～世紀） = Abad -"
     },
     {
       "id": 39,
-      "question": "「Megah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ごうかな]」（豪華な） ?",
       "options": [
-        "翻訳します（ほんやくします）",
-        "設計します（せっけいします）",
-        "豪華な（ごうかな）",
-        "爆発する（ばくはつする）"
+        "Memberi peringatan,memperingatkan",
+        "Sesudah itu",
+        "Megah",
+        "Membawa"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "豪華な（ごうかな） berarti megah."
+      "meaning": "Megah",
+      "explanation": "ごうかな（豪華な） = Megah"
     },
     {
       "id": 40,
-      "question": "「Seni ukir, seni pahat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ちょうこく]」（彫刻） ?",
       "options": [
-        "とります",
-        "彫刻（ちょうこく）",
-        "豪華な（ごうかな）",
-        "建築家（けんちくか）"
+        "Memakai, memanfaatkan",
+        "Menerjemahkan",
+        "Meminta",
+        "Seni ukir, seni pahat"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "彫刻（ちょうこく） berarti seni ukir, seni pahat."
+      "answer": 3,
+      "meaning": "Seni ukir, seni pahat",
+      "explanation": "ちょうこく（彫刻） = Seni ukir, seni pahat"
     },
     {
       "id": 41,
-      "question": "「Tidur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ねむります]」（眠ります） ?",
       "options": [
-        "踏みます（ふみます）",
-        "眠ります（ねむります）",
-        "仲間（なかま）",
-        "豪華な（ごうかな）"
+        "Tidur",
+        "Tikus",
+        "Kucing tidur",
+        "Menusuk"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "眠ります（ねむります） berarti tidur."
+      "answer": 0,
+      "meaning": "Tidur",
+      "explanation": "ねむります（眠ります） = Tidur"
     },
     {
       "id": 42,
-      "question": "「Memahat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ほります]」（彫ります） ?",
       "options": [
-        "彫ります（ほります）",
-        "誘います（さそいます）",
-        "そのあと",
-        "～によって"
+        "Membunuh",
+        "Menolong",
+        "Memahat",
+        "Menginjak"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "彫ります（ほります） berarti memahat."
+      "answer": 2,
+      "meaning": "Memahat",
+      "explanation": "ほります（彫ります） = Memahat"
     },
     {
       "id": 43,
-      "question": "「Teman, kawan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[なかま]」（仲間） ?",
       "options": [
-        "ひく",
-        "仲間（なかま）",
-        "頼みます（たのみます）",
-        "爆発する（ばくはつする）"
+        "Kencan,pacaran",
+        "Seluruh -",
+        "Menolong",
+        "Teman, kawan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "仲間（なかま） berarti teman, kawan."
+      "answer": 3,
+      "meaning": "Teman, kawan",
+      "explanation": "なかま（仲間） = Teman, kawan"
     },
     {
       "id": 44,
-      "question": "「Sesudah itu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[そのあと]」 ?",
       "options": [
-        "刺す（さす）",
-        "～によって",
-        "そのあと",
-        "～中（～じゅう）"
+        "Kencan,pacaran",
+        "Sesudah itu",
+        "Seluruh dunia",
+        "Tabrakan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "そのあと berarti sesudah itu."
+      "answer": 1,
+      "meaning": "Sesudah itu",
+      "explanation": "そのあと = Sesudah itu"
     },
     {
       "id": 45,
-      "question": "「Dengan sekuat tenaga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[いっしょうけんめい]」（一生懸命） ?",
       "options": [
-        "刺す（さす）",
-        "注意します（ちゅういします）",
-        "一生懸命（いっしょうけんめい）",
-        "踏みます（ふみます）"
+        "Kencan,pacaran",
+        "Dengan sekuat tenaga",
+        "Mengotori",
+        "Ahli ilmu pengetahuan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "一生懸命（いっしょうけんめい） berarti dengan sekuat tenaga."
+      "answer": 1,
+      "meaning": "Dengan sekuat tenaga",
+      "explanation": "いっしょうけんめい（一生懸命） = Dengan sekuat tenaga"
     },
     {
       "id": 46,
-      "question": "「Tikus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ねずみ]」 ?",
       "options": [
-        "招待します（しょうたいします）",
-        "ねずみ",
-        "石油（せきゆ）",
-        "刺す（さす）"
+        "Oleh -",
+        "Teknik, teknologi",
+        "Meledak",
+        "Tikus"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ねずみ berarti tikus."
+      "answer": 3,
+      "meaning": "Tikus",
+      "explanation": "ねずみ = Tikus"
     },
     {
       "id": 47,
-      "question": "「Seekorpun tidak ada」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[いっぴきもいません]」（一匹もいません） ?",
       "options": [
-        "行います（おこないます）",
-        "技術（ぎじゅつ）",
-        "とります",
-        "一匹もいません（いっぴきもいません）"
+        "Sesudah itu",
+        "Menculik",
+        "Seekorpun tidak ada",
+        "Dengan sekuat tenaga"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "一匹もいません（いっぴきもいません） berarti seekorpun tidak ada."
+      "answer": 2,
+      "meaning": "Seekorpun tidak ada",
+      "explanation": "いっぴきもいません（一匹もいません） = Seekorpun tidak ada"
     },
     {
       "id": 48,
-      "question": "「Kucing tidur」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ねむりねこ]」（眠り猫） ?",
       "options": [
-        "科学者（かがくしゃ）",
-        "眠り猫（ねむりねこ）",
-        "豪華な（ごうかな）",
-        "そのあと"
+        "Kucing tidur",
+        "Menculik",
+        "Sesudah itu",
+        "Mengadakan, melangsungkan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "眠り猫（ねむりねこ） berarti kucing tidur."
+      "answer": 0,
+      "meaning": "Kucing tidur",
+      "explanation": "ねむりねこ（眠り猫） = Kucing tidur"
     },
     {
       "id": 49,
-      "question": "「Membunuh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ころす]」（殺す） ?",
       "options": [
-        "注意します（ちゅういします）",
-        "米（こめ）",
-        "殺す（ころす）",
-        "衝突する（しょうとつする）"
+        "Meminta",
+        "Membangunkan (orang)",
+        "Membunuh",
+        "Mengajak"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "殺す（ころす） berarti membunuh."
+      "meaning": "Membunuh",
+      "explanation": "ころす（殺す） = Membunuh"
     },
     {
       "id": 50,
-      "question": "「Menembak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[うつ]」（撃つ） ?",
       "options": [
-        "撃つ（うつ）",
-        "騒音（そうおん）",
-        "追突する（ついとつする）",
-        "とります"
+        "Minyak tanah",
+        "Jalan masuk, akses",
+        "Memecahkan,merusakkan",
+        "Menembak"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "撃つ（うつ） berarti menembak."
+      "answer": 3,
+      "meaning": "Menembak",
+      "explanation": "うつ（撃つ） = Menembak"
     },
     {
       "id": 51,
-      "question": "「Menusuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[さす]」（刺す） ?",
       "options": [
-        "刺す（さす）",
-        "助ける（たすける）",
-        "～によって",
-        "発見します（はっけんします）"
+        "Menolong",
+        "Membajak",
+        "Tenggelam",
+        "Menusuk"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "刺す（さす） berarti menusuk."
+      "answer": 3,
+      "meaning": "Menusuk",
+      "explanation": "さす（刺す） = Menusuk"
     },
     {
       "id": 52,
-      "question": "「Menggigit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[かむ]」 ?",
       "options": [
-        "かむ",
-        "輸入します（ゆにゅうします）",
-        "発明します（はつめいします）",
-        "原料（げんりょう）"
+        "Menginjak",
+        "Menggigit",
+        "Abad -",
+        "Mengimpor"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "かむ berarti menggigit."
+      "answer": 1,
+      "meaning": "Menggigit",
+      "explanation": "かむ = Menggigit"
     },
     {
       "id": 53,
-      "question": "「Menggilas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ひく]」 ?",
       "options": [
-        "ひく",
-        "踏みます（ふみます）",
-        "建築家（けんちくか）",
-        "彫ります（ほります）"
+        "Menggilas",
+        "Tanah",
+        "Teman, kawan",
+        "Komik, kartun"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "ひく berarti menggilas."
+      "meaning": "Menggilas",
+      "explanation": "ひく = Menggilas"
     },
     {
       "id": 54,
-      "question": "「Menabrak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[はねる]」 ?",
       "options": [
-        "はねる",
-        "米（こめ）",
-        "追突する（ついとつする）",
-        "誘拐する（ゆうかいする）"
+        "Menabrak",
+        "Memberi peringatan,memperingatkan",
+        "Menemukan",
+        "Memuji"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "はねる berarti menabrak."
+      "meaning": "Menabrak",
+      "explanation": "はねる = Menabrak"
     },
     {
       "id": 55,
-      "question": "「Tabrakan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[しょうとつする]」（衝突する） ?",
       "options": [
-        "米（こめ）",
-        "しかります",
-        "衝突する（しょうとつする）",
-        "そのあと"
+        "Mengajak",
+        "Seni ukir, seni pahat",
+        "Tabrakan",
+        "Arsitek"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "衝突する（しょうとつする） berarti tabrakan."
+      "meaning": "Tabrakan",
+      "explanation": "しょうとつする（衝突する） = Tabrakan"
     },
     {
       "id": 56,
-      "question": "「Menabrak dari belakang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ついとつする]」（追突する） ?",
       "options": [
-        "石油（せきゆ）",
-        "～世紀（～せいき）",
-        "アクセス",
-        "追突する（ついとつする）"
+        "Menabrak dari belakang",
+        "Menusuk",
+        "Mengadakan, melangsungkan",
+        "Bahan mentah"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "追突する（ついとつする） berarti menabrak dari belakang."
+      "answer": 0,
+      "meaning": "Menabrak dari belakang",
+      "explanation": "ついとつする（追突する） = Menabrak dari belakang"
     },
     {
       "id": 57,
-      "question": "「Mencuri」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ぬすむ]」（盗む） ?",
       "options": [
-        "盗む（ぬすむ）",
-        "そのあと",
-        "踏みます（ふみます）",
-        "ハイジャックする"
+        "Memecahkan,merusakkan",
+        "Memuji",
+        "Mencuri",
+        "Membajak"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "盗む（ぬすむ） berarti mencuri."
+      "answer": 2,
+      "meaning": "Mencuri",
+      "explanation": "ぬすむ（盗む） = Mencuri"
     },
     {
       "id": 58,
-      "question": "「Menculik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ゆうかいする]」（誘拐する） ?",
       "options": [
-        "誘拐する（ゆうかいする）",
-        "刺す（さす）",
-        "沈没する（ちんぼつする）",
-        "～によって"
+        "Tidur",
+        "Arsitek",
+        "Meminta",
+        "Menculik"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "誘拐する（ゆうかいする） berarti menculik."
+      "answer": 3,
+      "meaning": "Menculik",
+      "explanation": "ゆうかいする（誘拐する） = Menculik"
     },
     {
       "id": 59,
-      "question": "「Membajak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ハイジャックする]」 ?",
       "options": [
-        "原料（げんりょう）",
-        "豪華な（ごうかな）",
-        "輸入します（ゆにゅうします）",
-        "ハイジャックする"
+        "Mencuri",
+        "Meledak",
+        "Membajak",
+        "Memecahkan,merusakkan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ハイジャックする berarti membajak."
+      "answer": 2,
+      "meaning": "Membajak",
+      "explanation": "ハイジャックする = Membajak"
     },
     {
       "id": 60,
-      "question": "「Jatuh (kecelakaan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ついらくする]」（墜落する） ?",
       "options": [
-        "しかります",
-        "豪華な（ごうかな）",
-        "墜落する（ついらくする）",
-        "漫画（まんが）"
+        "Menabrak",
+        "Mengekspor",
+        "Arsitek",
+        "Jatuh (kecelakaan)"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "墜落する（ついらくする） berarti jatuh (kecelakaan)."
+      "answer": 3,
+      "meaning": "Jatuh (kecelakaan)",
+      "explanation": "ついらくする（墜落する） = Jatuh (kecelakaan)"
     },
     {
       "id": 61,
-      "question": "「Membawa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[はこぶ]」（運ぶ） ?",
       "options": [
-        "運ぶ（はこぶ）",
-        "眠ります（ねむります）",
-        "～中（～じゅう）",
-        "踏みます（ふみます）"
+        "Beras",
+        "Komik, kartun",
+        "Meledak",
+        "Membawa"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "運ぶ（はこぶ） berarti membawa."
+      "answer": 3,
+      "meaning": "Membawa",
+      "explanation": "はこぶ（運ぶ） = Membawa"
     },
     {
       "id": 62,
-      "question": "「Meledak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[たすける]」（助ける） ?",
       "options": [
-        "ねずみ",
-        "はねる",
-        "頼みます（たのみます）",
-        "助ける（たすける）"
+        "Menerjemahkan",
+        "Tenggelam",
+        "Tidur",
+        "Menolong"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "助ける（たすける） berarti meledak."
+      "meaning": "Menolong",
+      "explanation": "たすける（助ける） = Menolong"
     },
     {
       "id": 63,
-      "question": "「Menolong」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ばくはつする]」（爆発する） ?",
       "options": [
-        "爆発する（ばくはつする）",
-        "頼みます（たのみます）",
-        "彫刻（ちょうこく）",
-        "建築家（けんちくか）"
+        "Menggigit",
+        "Tanah",
+        "Memarahi",
+        "Meledak"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "爆発する（ばくはつする） berarti menolong."
+      "answer": 3,
+      "meaning": "Meledak",
+      "explanation": "ばくはつする（爆発する） = Meledak"
     },
     {
       "id": 64,
-      "question": "「Tenggelam」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 37",
+      "question": "Apa arti 「[ちんぼつする]」（沈没する） ?",
       "options": [
-        "～中（～じゅう）",
-        "沈没する（ちんぼつする）",
-        "かむ",
-        "しかります"
+        "Minyak tanah",
+        "Tenggelam",
+        "Tikus",
+        "Seluruh -"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "沈没する（ちんぼつする） berarti tenggelam."
+      "meaning": "Tenggelam",
+      "explanation": "ちんぼつする（沈没する） = Tenggelam"
     }
   ]
 }

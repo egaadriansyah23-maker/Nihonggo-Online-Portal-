@@ -1,1297 +1,1396 @@
 {
-  "title": "Bab 40 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 40 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 40",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 40 (PDF)",
+  "source": "みんなのにほんごのことば だい40か",
   "totalQuestions": 99,
   "questions": [
     {
       "id": 1,
-      "question": "「Menghitung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[かぞえます]」（数えます） ?",
       "options": [
-        "へいほうキロメートル",
-        "今でも（いまでも）",
-        "数えます（かぞえます）",
-        "かける"
+        "Lingkaran",
+        "Pesta tahun baru",
+        "Menghitung",
+        "Supir"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "数えます（かぞえます） berarti menghitung."
+      "meaning": "Menghitung",
+      "explanation": "かぞえます（数えます） = Menghitung"
     },
     {
       "id": 2,
-      "question": "「Mengukur, menimbang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[はかります]」（測ります、量ります） ?",
       "options": [
-        "動かします（うごかします）",
-        "測ります（はかります）",
-        "～ミリ",
-        "線（せん）"
+        "Tiba",
+        "Mengukur, menimbang",
+        "Mabuk",
+        "Menggunjing, menggosip"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "測ります（はかります） berarti mengukur, menimbang."
+      "meaning": "Mengukur, menimbang",
+      "explanation": "はかります（測ります、量ります） = Mengukur, menimbang"
     },
     {
       "id": 3,
-      "question": "「Memastikan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[たしかめます]」（確かめます） ?",
       "options": [
-        "測ります（はかります）",
-        "確かめます（たしかめます）",
-        "センチメートル",
-        "離れた（はなれた）"
+        "Perlu",
+        "Mililiter",
+        "Memastikan",
+        "Pesta akhir tahun"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "確かめます（たしかめます） berarti memastikan."
+      "answer": 2,
+      "meaning": "Memastikan",
+      "explanation": "たしかめます（確かめます） = Memastikan"
     },
     {
       "id": 4,
-      "question": "「Tepat,cocok」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[あいます（が）]」（合います） ?",
       "options": [
-        "へいほうキロメートル",
-        "曲線（きょくせん）",
-        "平方（へいほうセンチメートル）",
-        "合います（あいます）"
+        "Tingginya",
+        "Tepat,cocok",
+        "Miligram",
+        "Garis"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "合います（あいます） berarti tepat,cocok."
+      "answer": 1,
+      "meaning": "Tepat,cocok",
+      "explanation": "あいます（が）（合います） = Tepat,cocok"
     },
     {
       "id": 5,
-      "question": "「Berangkat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[しゅっぱつします]」（出発します） ?",
       "options": [
-        "出発します（しゅっぱつします）",
-        "～センチ",
-        "～以下（～いか）",
-        "平方（へいほうセンチメートル）"
+        "Pesta tahun baru",
+        "Mabuk",
+        "Milimeter",
+        "Berangkat"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "出発します（しゅっぱつします） berarti berangkat."
+      "answer": 3,
+      "meaning": "Berangkat",
+      "explanation": "しゅっぱつします（出発します） = Berangkat"
     },
     {
       "id": 6,
-      "question": "「Tiba」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[とうちゃくします]」（到着します） ?",
       "options": [
-        "面積（めんせき）",
-        "到着します（とうちゃくします）",
-        "～本（～ほん）",
-        "合います（あいます）"
+        "Ton",
+        "Tiba",
+        "Bentuk",
+        "Kilogram"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "到着します（とうちゃくします） berarti tiba."
+      "meaning": "Tiba",
+      "explanation": "とうちゃくします（到着します） = Tiba"
     },
     {
       "id": 7,
-      "question": "「Mabuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[よいます]」（酔います） ?",
       "options": [
-        "出発します（しゅっぱつします）",
-        "リットル",
-        "酔います（よいます）",
-        "マラソン"
+        "Segitiga",
+        "Bagaimana ? (bentuk sopan dari どうですか)",
+        "Pola",
+        "Mabuk"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "酔います（よいます） berarti mabuk."
+      "answer": 3,
+      "meaning": "Mabuk",
+      "explanation": "よいます（酔います） = Mabuk"
     },
     {
       "id": 8,
-      "question": "「Berbahaya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[きけんな]」（危険な） ?",
       "options": [
-        "体積（たいせき）",
-        "縦じま（たてじま）",
-        "爆弾（ばくだん）",
-        "危険な（きけんな）"
+        "Memastikan",
+        "Berbahaya",
+        "Kotak-kotak",
+        "Berangkat"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "危険な（きけんな） berarti berbahaya."
+      "answer": 1,
+      "meaning": "Berbahaya",
+      "explanation": "きけんな（危険な） = Berbahaya"
     },
     {
       "id": 9,
-      "question": "「Perlu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ひつような]」（必要な） ?",
       "options": [
-        "運転手（うんてんしゅ）",
-        "無地（むじ）",
-        "手に入れます（てにいれます）",
-        "必要な（ひつような）"
+        "Perlu",
+        "Mabuk",
+        "Berbahaya",
+        "Bumi"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "必要な（ひつような） berarti perlu."
+      "answer": 0,
+      "meaning": "Perlu",
+      "explanation": "ひつような（必要な） = Perlu"
     },
     {
       "id": 10,
-      "question": "「Luar angkasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[うちゅう]」（宇宙） ?",
       "options": [
-        "ミリメートル",
-        "測ります（はかります）",
-        "忘年会（ぼうねんかい）",
-        "宇宙（うちゅう）"
+        "Luar angkasa",
+        "Garis vertikal",
+        "Meter persegi",
+        "Kilometer"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "宇宙（うちゅう） berarti luar angkasa."
+      "answer": 0,
+      "meaning": "Luar angkasa",
+      "explanation": "うちゅう（宇宙） = Luar angkasa"
     },
     {
       "id": 11,
-      "question": "「Bumi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ちきゅう]」（地球） ?",
       "options": [
-        "キログラム",
-        "は",
-        "地球（ちきゅう）",
-        "新年会（しんねんかい）"
+        "Menjalankan",
+        "Mabuk",
+        "Bumi",
+        "Satuan barang panjang"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "地球（ちきゅう） berarti bumi."
+      "meaning": "Bumi",
+      "explanation": "ちきゅう（地球） = Bumi"
     },
     {
       "id": 12,
-      "question": "「Pesta akhir tahun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ぼうねんかい]」（忘年会） ?",
       "options": [
-        "忘年会（ぼうねんかい）",
-        "～以上（～いじょう）",
-        "キロメートル",
-        "ところで"
+        "Menjalankan",
+        "Bagaimana ? (bentuk sopan dari どうですか)",
+        "Pesta akhir tahun",
+        "Tingginya"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "忘年会（ぼうねんかい） berarti pesta akhir tahun."
+      "answer": 2,
+      "meaning": "Pesta akhir tahun",
+      "explanation": "ぼうねんかい（忘年会） = Pesta akhir tahun"
     },
     {
       "id": 13,
-      "question": "「Pesta tahun baru」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[しんねんかい]」（新年会） ?",
       "options": [
-        "新年会（しんねんかい）",
-        "ひく",
-        "大きさ（おおきさ）",
-        "縦じま（たてじま）"
+        "Milimeter",
+        "Pesta tahun baru",
+        "Tingginya",
+        "Ngomong-ngomong"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "新年会（しんねんかい） berarti pesta tahun baru."
+      "answer": 1,
+      "meaning": "Pesta tahun baru",
+      "explanation": "しんねんかい（新年会） = Pesta tahun baru"
     },
     {
       "id": 14,
-      "question": "「Perlombaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[にじかい]」（二次会） ?",
       "options": [
-        "返事（へんじ）",
-        "二次会（にじかい）",
-        "メートル",
-        "傷（きず）"
+        "Pertemuan berikutnya (acara lanjutan)",
+        "Meter",
+        "Ton",
+        "Tiba"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "二次会（にじかい） berarti perlombaan."
+      "answer": 0,
+      "meaning": "Pertemuan berikutnya (acara lanjutan)",
+      "explanation": "にじかい（二次会） = Pertemuan berikutnya (acara lanjutan)"
     },
     {
       "id": 15,
-      "question": "「Pertemuan berikutnya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[たいかい]」（大会） ?",
       "options": [
-        "大会（たいかい）",
-        "裏（うら）",
-        "ミリリットル",
-        "横じま（よこじま）"
+        "Perlombaan, kompetisi",
+        "Kurang",
+        "Berangkat",
+        "Panjangnya"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "大会（たいかい） berarti pertemuan berikutnya."
+      "meaning": "Perlombaan, kompetisi",
+      "explanation": "たいかい（大会） = Perlombaan, kompetisi"
     },
     {
       "id": 16,
-      "question": "「Lari maraton」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[マラソン]」 ?",
       "options": [
-        "離れた（はなれた）",
-        "縦じま（たてじま）",
-        "形（かたち）",
-        "マラソン"
+        "Tiba",
+        "Lari maraton",
+        "Luka",
+        "Satuan untuk cangkir, gelas"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "マラソン berarti lari maraton."
+      "answer": 1,
+      "meaning": "Lari maraton",
+      "explanation": "マラソン = Lari maraton"
     },
     {
       "id": 17,
-      "question": "「Lomba, kontes」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[コンテスト]」 ?",
       "options": [
-        "危険な（きけんな）",
-        "測ります（はかります）",
-        "コンテスト",
-        "ほんとう"
+        "Menghitung",
+        "Kesalahan",
+        "Bom",
+        "Lomba, kontes"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "コンテスト berarti lomba, kontes."
+      "answer": 3,
+      "meaning": "Lomba, kontes",
+      "explanation": "コンテスト = Lomba, kontes"
     },
     {
       "id": 18,
-      "question": "「Bagian muka/depan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[おもて]」（表） ?",
       "options": [
-        "～便（～びん）",
-        "表（おもて）",
-        "シーシー",
-        "線（せん）"
+        "Bagian muka/depan",
+        "Mendapat, memperoleh",
+        "Satuan benda kecil",
+        "Tepat,cocok"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "表（おもて） berarti bagian muka/depan."
+      "answer": 0,
+      "meaning": "Bagian muka/depan",
+      "explanation": "おもて（表） = Bagian muka/depan"
     },
     {
       "id": 19,
-      "question": "「Bagian belakang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[うら]」（裏） ?",
       "options": [
-        "～号（～ごう）",
-        "大きさ（おおきさ）",
-        "立方（りっぽうセンチメートル）",
-        "裏（うら）"
+        "Nomor pesawat terbang",
+        "Sama dengan",
+        "Mm",
+        "Bagian belakang"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "裏（うら） berarti bagian belakang."
+      "meaning": "Bagian belakang",
+      "explanation": "うら（裏） = Bagian belakang"
     },
     {
       "id": 20,
-      "question": "「Balasan, jawaban」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[へんじ]」（返事） ?",
       "options": [
-        "返事（へんじ）",
-        "大会（たいかい）",
-        "曲線（きょくせん）",
-        "運転手（うんてんしゅ）"
+        "Terpencil, jauh",
+        "Balasan, jawaban",
+        "Meter",
+        "Kilometer"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "返事（へんじ） berarti balasan, jawaban."
+      "answer": 1,
+      "meaning": "Balasan, jawaban",
+      "explanation": "へんじ（返事） = Balasan, jawaban"
     },
     {
       "id": 21,
-      "question": "「Lamaran, pendaftaran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[もうしこみ]」（申し込み） ?",
       "options": [
-        "うわさします",
-        "ミリリットル",
-        "申し込み（もうしこみ）",
-        "危険な（きけんな）"
+        "Mendapat, memperoleh",
+        "Sepeda motor",
+        "Lamaran, pendaftaran",
+        "Berangkat"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "申し込み（もうしこみ） berarti lamaran, pendaftaran."
+      "meaning": "Lamaran, pendaftaran",
+      "explanation": "もうしこみ（申し込み） = Lamaran, pendaftaran"
     },
     {
       "id": 22,
-      "question": "「Kebenaran, fakta」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ほんとう]」 ?",
       "options": [
-        "わる",
-        "ほんとう",
-        "返事（へんじ）",
-        "センチメートル"
+        "Kebenaran, fakta",
+        "Bumi",
+        "Cc",
+        "Kilometer"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ほんとう berarti kebenaran, fakta."
+      "answer": 0,
+      "meaning": "Kebenaran, fakta",
+      "explanation": "ほんとう = Kebenaran, fakta"
     },
     {
       "id": 23,
-      "question": "「Kesalahan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[まちがい]」 ?",
       "options": [
-        "キログラム",
-        "まちがい",
-        "忘年会（ぼうねんかい）",
-        "成績（せいせき）"
+        "Pertemuan berikutnya (acara lanjutan)",
+        "Kilogram",
+        "Kesalahan",
+        "Bagian muka/depan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "まちがい berarti kesalahan."
+      "answer": 2,
+      "meaning": "Kesalahan",
+      "explanation": "まちがい = Kesalahan"
     },
     {
       "id": 24,
-      "question": "「Luka」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[きず]」（傷） ?",
       "options": [
-        "～グラム",
-        "重さ（おもさ）",
-        "傷（きず）",
-        "～便（～びん）"
+        "Mabuk",
+        "Garis lengkung",
+        "Motif bunga",
+        "Luka"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "傷（きず） berarti luka."
+      "answer": 3,
+      "meaning": "Luka",
+      "explanation": "きず（傷） = Luka"
     },
     {
       "id": 25,
-      "question": "「Celana panjang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ズボン]」 ?",
       "options": [
-        "～号（～ごう）",
-        "運転手（うんてんしゅ）",
-        "トン",
-        "ズボン"
+        "Celana panjang",
+        "Tiba",
+        "Polkadot",
+        "Kg, km"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ズボン berarti celana panjang."
+      "answer": 0,
+      "meaning": "Celana panjang",
+      "explanation": "ズボン = Celana panjang"
     },
     {
       "id": 26,
-      "question": "「Panjangnya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ながさ]」（長さ） ?",
       "options": [
-        "長さ（ながさ）",
-        "立方（りっぽうセンチメートル）",
-        "宇宙（うちゅう）",
-        "～キロ"
+        "Berangkat",
+        "Sama dengan",
+        "Panjangnya",
+        "Kesalahan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "長さ（ながさ） berarti panjangnya."
+      "answer": 2,
+      "meaning": "Panjangnya",
+      "explanation": "ながさ（長さ） = Panjangnya"
     },
     {
       "id": 27,
-      "question": "「Beratnya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[おもさ]」（重さ） ?",
       "options": [
-        "平方（へいほうセンチメートル）",
-        "直線（ちょくせん）",
-        "キロメートル",
-        "重さ（おもさ）"
+        "Panjangnya",
+        "Bentuk",
+        "Pelaku kejahatan",
+        "Beratnya"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "重さ（おもさ） berarti beratnya."
+      "meaning": "Beratnya",
+      "explanation": "おもさ（重さ） = Beratnya"
     },
     {
       "id": 28,
-      "question": "「Tingginya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[たかさ]」（高さ） ?",
       "options": [
-        "高さ（たかさ）",
-        "～本（～ほん）",
-        "犯人（はんにん）",
-        "～グラム"
+        "Polos",
+        "Tingginya",
+        "Pola",
+        "Bagian belakang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "高さ（たかさ） berarti tingginya."
+      "answer": 1,
+      "meaning": "Tingginya",
+      "explanation": "たかさ（高さ） = Tingginya"
     },
     {
       "id": 29,
-      "question": "「Besarnya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[おおきさ]」（大きさ） ?",
       "options": [
-        "大きさ（おおきさ）",
-        "～ミリ",
-        "面積（めんせき）",
-        "平方（へいほうセンチメートル）"
+        "Lamaran, pendaftaran",
+        "Besarnya",
+        "Lomba, kontes",
+        "Kilogram"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "大きさ（おおきさ） berarti besarnya."
+      "answer": 1,
+      "meaning": "Besarnya",
+      "explanation": "おおきさ（大きさ） = Besarnya"
     },
     {
       "id": 30,
-      "question": "「Nomor pesawat terbang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[～びん]」（～便） ?",
       "options": [
-        "～便（～びん）",
-        "水玉（みずたま）",
-        "わる",
-        "ほんとう"
+        "Beratnya",
+        "Lamaran, pendaftaran",
+        "Sama dengan",
+        "Nomor pesawat terbang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "～便（～びん） berarti nomor pesawat terbang."
+      "answer": 3,
+      "meaning": "Nomor pesawat terbang",
+      "explanation": "～びん（～便） = Nomor pesawat terbang"
     },
     {
       "id": 31,
-      "question": "「Nomor kereta api」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[～ごう]」（～号） ?",
       "options": [
-        "無地（むじ）",
-        "～号（～ごう）",
-        "離れた（はなれた）",
-        "は"
+        "Milimeter",
+        "Nomor kereta api",
+        "Ujian",
+        "Bom"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "～号（～ごう） berarti nomor kereta api."
+      "meaning": "Nomor kereta api",
+      "explanation": "～ごう（～号） = Nomor kereta api"
     },
     {
       "id": 32,
-      "question": "「Satuan benda kecil」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[～こ]」（～個） ?",
       "options": [
-        "四角形（しかくけい）",
-        "～個（～こ）",
-        "様子（ようす）",
-        "測ります（はかります）"
+        "Satuan benda kecil",
+        "Ton",
+        "Kesalahan",
+        "Kurang"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～個（～こ） berarti satuan benda kecil."
+      "answer": 0,
+      "meaning": "Satuan benda kecil",
+      "explanation": "～こ（～個） = Satuan benda kecil"
     },
     {
       "id": 33,
-      "question": "「Satuan barang panjang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[～ほん、ぼん、ぽん]」（～本） ?",
       "options": [
-        "高さ（たかさ）",
-        "～本（～ほん）",
-        "シーシー",
-        "二次会（にじかい）"
+        "Berangkat",
+        "Polos",
+        "Satuan barang panjang",
+        "Segitiga"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～本（～ほん） berarti satuan barang panjang."
+      "answer": 2,
+      "meaning": "Satuan barang panjang",
+      "explanation": "～ほん、ぼん、ぽん（～本） = Satuan barang panjang"
     },
     {
       "id": 34,
-      "question": "「Satuan untuk cangkir, gelas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[～はい、ばい、ぱい]」（～杯） ?",
       "options": [
-        "りっぽうメートル",
-        "～杯（～はい）",
-        "動かします（うごかします）",
-        "トン"
+        "Pesta akhir tahun",
+        "Menjalankan",
+        "Satuan untuk cangkir, gelas",
+        "Tepat,cocok"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～杯（～はい） berarti satuan untuk cangkir, gelas."
+      "answer": 2,
+      "meaning": "Satuan untuk cangkir, gelas",
+      "explanation": "～はい、ばい、ぱい（～杯） = Satuan untuk cangkir, gelas"
     },
     {
       "id": 35,
-      "question": "「Kg, km」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[～キロ]」 ?",
       "options": [
-        "縦じま（たてじま）",
-        "～キロ",
-        "地球（ちきゅう）",
-        "四角形（しかくけい）"
+        "Garis lurus",
+        "Polkadot",
+        "Kg, km",
+        "Tingginya"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～キロ berarti kg, km."
+      "answer": 2,
+      "meaning": "Kg, km",
+      "explanation": "～キロ = Kg, km"
     },
     {
       "id": 36,
-      "question": "「Gram」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[～グラム]」 ?",
       "options": [
-        "手に入れます（てにいれます）",
-        "～グラム",
-        "曲線（きょくせん）",
-        "合います（あいます）"
+        "Motif bunga",
+        "Menggunjing, menggosip",
+        "Menghitung",
+        "Gram"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～グラム berarti gram."
+      "answer": 3,
+      "meaning": "Gram",
+      "explanation": "～グラム = Gram"
     },
     {
       "id": 37,
-      "question": "「Cm」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[～センチ]」 ?",
       "options": [
-        "ミリメートル",
-        "傷（きず）",
-        "円（えん）",
-        "～センチ"
+        "Ton",
+        "Mendapat, memperoleh",
+        "Cm",
+        "Kilometer"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "～センチ berarti cm."
+      "answer": 2,
+      "meaning": "Cm",
+      "explanation": "～センチ = Cm"
     },
     {
       "id": 38,
-      "question": "「Mm」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[～ミリ]」 ?",
       "options": [
-        "～以下（～いか）",
-        "～ミリ",
-        "表（おもて）",
-        "離れた（はなれた）"
+        "Ukuran",
+        "Garis vertikal",
+        "Mm",
+        "Volume"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～ミリ berarti mm."
+      "answer": 2,
+      "meaning": "Mm",
+      "explanation": "～ミリ = Mm"
     },
     {
       "id": 39,
-      "question": "「Lebih dari」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[～いじょう]」（～以上） ?",
       "options": [
-        "ほんとう",
-        "～以上（～いじょう）",
-        "爆弾（ばくだん）",
-        "～グラム"
+        "Cc",
+        "Pelaku kejahatan",
+        "Memuat",
+        "Lebih dari"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "～以上（～いじょう） berarti lebih dari."
+      "answer": 3,
+      "meaning": "Lebih dari",
+      "explanation": "～いじょう（～以上） = Lebih dari"
     },
     {
       "id": 40,
-      "question": "「Kurang dari」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[～いか]」（～以下） ?",
       "options": [
-        "大会（たいかい）",
-        "新年会（しんねんかい）",
-        "今でも（いまでも）",
-        "～以下（～いか）"
+        "Perlu",
+        "Beratnya",
+        "Kurang dari",
+        "Mendapat, memperoleh"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "～以下（～いか） berarti kurang dari."
+      "answer": 2,
+      "meaning": "Kurang dari",
+      "explanation": "～いか（～以下） = Kurang dari"
     },
     {
       "id": 41,
-      "question": "「Bagaimana ya?( jawaban yang belum pasti)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[さあ]」 ?",
       "options": [
-        "へいほうキロメートル",
-        "さあ",
-        "水玉（みずたま）",
-        "横じま（よこじま）"
+        "Tiba",
+        "Bagaimana ya?( jawaban yang belum pasti)",
+        "Kotak-kotak",
+        "Satuan benda kecil"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "さあ berarti bagaimana ya?( jawaban yang belum pasti)."
+      "meaning": "Bagaimana ya?( jawaban yang belum pasti)",
+      "explanation": "さあ = Bagaimana ya?( jawaban yang belum pasti)"
     },
     {
       "id": 42,
-      "question": "「Bagaimana ? (bentuk sopan dari どうですか)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[どうでしょうか]」 ?",
       "options": [
-        "どうでしょうか",
-        "急に（きゅうに）",
-        "体積（たいせき）",
-        "花柄（はながら）"
+        "Menghitung",
+        "Polos",
+        "Bagaimana ? (bentuk sopan dari どうですか)",
+        "Tiba"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "どうでしょうか berarti bagaimana ? (bentuk sopan dari どうですか)."
+      "answer": 2,
+      "meaning": "Bagaimana ? (bentuk sopan dari どうですか)",
+      "explanation": "どうでしょうか = Bagaimana ? (bentuk sopan dari どうですか)"
     },
     {
       "id": 43,
-      "question": "「Ujian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[テスト]」 ?",
       "options": [
-        "平方（へいほうセンチメートル）",
-        "酔います（よいます）",
-        "シーシー",
-        "テスト"
+        "Mengukur, menimbang",
+        "Terpencil, jauh",
+        "Ujian",
+        "Gram"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "テスト berarti ujian."
+      "answer": 2,
+      "meaning": "Ujian",
+      "explanation": "テスト = Ujian"
     },
     {
       "id": 44,
-      "question": "「Hasil, tanda prestasi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[せいせき]」（成績） ?",
       "options": [
-        "オートバイ",
-        "離れた（はなれた）",
-        "りっぽうメートル",
-        "成績（せいせき）"
+        "Kebenaran, fakta",
+        "Hasil, tanda prestasi",
+        "Sentimeter persegi",
+        "Menggunjing, menggosip"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "成績（せいせき） berarti hasil, tanda prestasi."
+      "answer": 1,
+      "meaning": "Hasil, tanda prestasi",
+      "explanation": "せいせき（成績） = Hasil, tanda prestasi"
     },
     {
       "id": 45,
-      "question": "「Ngomong-ngomong」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ところで]」 ?",
       "options": [
-        "点線（てんせん）",
-        "ところで",
-        "手に入れます（てにいれます）",
-        "立方（りっぽうセンチメートル）"
+        "Ngomong-ngomong",
+        "Menggunjing, menggosip",
+        "Polkadot",
+        "Supir"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ところで berarti ngomong-ngomong."
+      "answer": 0,
+      "meaning": "Ngomong-ngomong",
+      "explanation": "ところで = Ngomong-ngomong"
     },
     {
       "id": 46,
-      "question": "「Datang (bentuk sopan dari きます)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[いらっしゃいます]」 ?",
       "options": [
-        "いらっしゃいます",
-        "出発します（しゅっぱつします）",
-        "三角形（さんかくけい）",
-        "数えます（かぞえます）"
+        "Nomor pesawat terbang",
+        "Datang (bentuk sopan dari きます)",
+        "Mengukur, menimbang",
+        "Kali"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "いらっしゃいます berarti datang (bentuk sopan dari きます)."
+      "answer": 1,
+      "meaning": "Datang (bentuk sopan dari きます)",
+      "explanation": "いらっしゃいます = Datang (bentuk sopan dari きます)"
     },
     {
       "id": 47,
-      "question": "「Keadaan, sikap, tingkah laku」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ようす]」（様子） ?",
       "options": [
-        "チェック",
-        "様子（ようす）",
-        "～個（～こ）",
-        "積みます（つみます）"
+        "Nomor kereta api",
+        "Bagaimana ya?( jawaban yang belum pasti)",
+        "Lamaran, pendaftaran",
+        "Keadaan, sikap, tingkah laku"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "様子（ようす） berarti keadaan, sikap, tingkah laku."
+      "answer": 3,
+      "meaning": "Keadaan, sikap, tingkah laku",
+      "explanation": "ようす（様子） = Keadaan, sikap, tingkah laku"
     },
     {
       "id": 48,
-      "question": "「Peristiwa, perkara」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[じけん]」（事件） ?",
       "options": [
-        "事件（じけん）",
-        "積みます（つみます）",
-        "急に（きゅうに）",
-        "ミリメートル"
+        "Peristiwa, perkara",
+        "Celana panjang",
+        "Garis lurus",
+        "Meter persegi"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "事件（じけん） berarti peristiwa, perkara."
+      "meaning": "Peristiwa, perkara",
+      "explanation": "じけん（事件） = Peristiwa, perkara"
     },
     {
       "id": 49,
-      "question": "「Sepeda motor」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[オートバイ]」 ?",
       "options": [
-        "水玉（みずたま）",
-        "オートバイ",
-        "返事（へんじ）",
-        "二次会（にじかい）"
+        "Gram",
+        "Sama dengan",
+        "Sepeda motor",
+        "Miligram"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "オートバイ berarti sepeda motor."
+      "answer": 2,
+      "meaning": "Sepeda motor",
+      "explanation": "オートバイ = Sepeda motor"
     },
     {
       "id": 50,
-      "question": "「Bom」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ばくだん]」（爆弾） ?",
       "options": [
-        "爆弾（ばくだん）",
-        "三角形（さんかくけい）",
-        "～キロ",
-        "曲線（きょくせん）"
+        "Miligram",
+        "Luka",
+        "Bom",
+        "Motif bunga"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "爆弾（ばくだん） berarti bom."
+      "answer": 2,
+      "meaning": "Bom",
+      "explanation": "ばくだん（爆弾） = Bom"
     },
     {
       "id": 51,
-      "question": "「Memuat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[つみます]」（積みます） ?",
       "options": [
-        "平方（へいほうセンチメートル）",
-        "～センチ",
-        "へいほうメートル",
-        "積みます（つみます）"
+        "Gram",
+        "Liter",
+        "Lingkaran",
+        "Memuat"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "積みます（つみます） berarti memuat."
+      "meaning": "Memuat",
+      "explanation": "つみます（積みます） = Memuat"
     },
     {
       "id": 52,
-      "question": "「Supir」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[うんてんしゅ]」（運転手） ?",
       "options": [
-        "積みます（つみます）",
-        "～グラム",
-        "運転手（うんてんしゅ）",
-        "～以下（～いか）"
+        "Berangkat",
+        "Volume",
+        "Panjangnya",
+        "Supir"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "運転手（うんてんしゅ） berarti supir."
+      "answer": 3,
+      "meaning": "Supir",
+      "explanation": "うんてんしゅ（運転手） = Supir"
     },
     {
       "id": 53,
-      "question": "「Terpencil, jauh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[はなれた]」（離れた） ?",
       "options": [
-        "離れた（はなれた）",
-        "マラソン",
-        "～センチ",
-        "メートル"
+        "Beratnya",
+        "Terpencil, jauh",
+        "Liter",
+        "Satuan benda kecil"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "離れた（はなれた） berarti terpencil, jauh."
+      "answer": 1,
+      "meaning": "Terpencil, jauh",
+      "explanation": "はなれた（離れた） = Terpencil, jauh"
     },
     {
       "id": 54,
-      "question": "「Tiba-tiba」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[きゅうに]」（急に） ?",
       "options": [
-        "急に（きゅうに）",
-        "～キロ",
-        "トン",
-        "リットル"
+        "Perlu",
+        "Mengukur, menimbang",
+        "Tiba-tiba",
+        "Lari maraton"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "急に（きゅうに） berarti tiba-tiba."
+      "answer": 2,
+      "meaning": "Tiba-tiba",
+      "explanation": "きゅうに（急に） = Tiba-tiba"
     },
     {
       "id": 55,
-      "question": "「Menjalankan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[うごかします]」（動かします） ?",
       "options": [
-        "四角形（しかくけい）",
-        "動かします（うごかします）",
-        "今でも（いまでも）",
-        "合います（あいます）"
+        "Menjalankan",
+        "Tambah",
+        "Tiba",
+        "Pelaku kejahatan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "動かします（うごかします） berarti menjalankan."
+      "answer": 0,
+      "meaning": "Menjalankan",
+      "explanation": "うごかします（動かします） = Menjalankan"
     },
     {
       "id": 56,
-      "question": "「Pelaku kejahatan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[はんにん]」（犯人） ?",
       "options": [
-        "コンテスト",
-        "シーシー",
-        "縦じま（たてじま）",
-        "犯人（はんにん）"
+        "Mm",
+        "Berbahaya",
+        "Pelaku kejahatan",
+        "Sama dengan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "犯人（はんにん） berarti pelaku kejahatan."
+      "answer": 2,
+      "meaning": "Pelaku kejahatan",
+      "explanation": "はんにん（犯人） = Pelaku kejahatan"
     },
     {
       "id": 57,
-      "question": "「Mendapat, memperoleh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[てにいれます]」（手に入れます） ?",
       "options": [
-        "事件（じけん）",
-        "～本（～ほん）",
-        "手に入れます（てにいれます）",
-        "犯人（はんにん）"
+        "Mendapat, memperoleh",
+        "Tepat,cocok",
+        "Centimeter",
+        "Tingginya"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "手に入れます（てにいれます） berarti mendapat, memperoleh."
+      "answer": 0,
+      "meaning": "Mendapat, memperoleh",
+      "explanation": "てにいれます（手に入れます） = Mendapat, memperoleh"
     },
     {
       "id": 58,
-      "question": "「Sekarangpun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[いまでも]」（今でも） ?",
       "options": [
-        "今でも（いまでも）",
-        "模様（もよう）",
-        "危険な（きけんな）",
-        "申し込み（もうしこみ）"
+        "Kebenaran, fakta",
+        "Sekarangpun",
+        "Tepat,cocok",
+        "Garis vertikal"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "今でも（いまでも） berarti sekarangpun."
+      "answer": 1,
+      "meaning": "Sekarangpun",
+      "explanation": "いまでも（今でも） = Sekarangpun"
     },
     {
       "id": 59,
-      "question": "「Menggunjing, menggosip」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[うわさします]」 ?",
       "options": [
-        "うわさします",
-        "重さ（おもさ）",
-        "わる",
-        "無地（むじ）"
+        "Peristiwa, perkara",
+        "Menggunjing, menggosip",
+        "Cm",
+        "Sekarangpun"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "うわさします berarti menggunjing, menggosip."
+      "answer": 1,
+      "meaning": "Menggunjing, menggosip",
+      "explanation": "うわさします = Menggunjing, menggosip"
     },
     {
       "id": 60,
-      "question": "「Ukuran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[たんい]」（単位） ?",
       "options": [
-        "かける",
-        "単位（たんい）",
-        "離れた（はなれた）",
-        "高さ（たかさ）"
+        "Kilometer persegi",
+        "Tambah",
+        "Ukuran",
+        "Lebih dari"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "単位（たんい） berarti ukuran."
+      "answer": 2,
+      "meaning": "Ukuran",
+      "explanation": "たんい（単位） = Ukuran"
     },
     {
       "id": 61,
-      "question": "「Garis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[せん]」（線） ?",
       "options": [
-        "ミリメートル",
-        "合います（あいます）",
-        "へいほうメートル",
-        "線（せん）"
+        "Berangkat",
+        "Garis",
+        "Lebih dari",
+        "Satuan untuk cangkir, gelas"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "線（せん） berarti garis."
+      "answer": 1,
+      "meaning": "Garis",
+      "explanation": "せん（線） = Garis"
     },
     {
       "id": 62,
-      "question": "「Bentuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[かたち]」（形） ?",
       "options": [
-        "～以下（～いか）",
-        "マラソン",
-        "手に入れます（てにいれます）",
-        "形（かたち）"
+        "Polkadot",
+        "Garis horisontal",
+        "Lomba, kontes",
+        "Bentuk"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "形（かたち） berarti bentuk."
+      "meaning": "Bentuk",
+      "explanation": "かたち（形） = Bentuk"
     },
     {
       "id": 63,
-      "question": "「Pola」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[もよう]」（模様） ?",
       "options": [
-        "メートル",
-        "模様（もよう）",
-        "～キロ",
-        "マラソン"
+        "Gram",
+        "Pola",
+        "Beratnya",
+        "Berbahaya"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "模様（もよう） berarti pola."
+      "meaning": "Pola",
+      "explanation": "もよう（模様） = Pola"
     },
     {
       "id": 64,
-      "question": "「Luas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[めんせき]」（面積） ?",
       "options": [
-        "危険な（きけんな）",
-        "へいほうキロメートル",
-        "二次会（にじかい）",
-        "面積（めんせき）"
+        "Bagi",
+        "Bagaimana ya?( jawaban yang belum pasti)",
+        "Kg, km",
+        "Luas"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "面積（めんせき） berarti luas."
+      "meaning": "Luas",
+      "explanation": "めんせき（面積） = Luas"
     },
     {
       "id": 65,
-      "question": "「Sentimeter persegi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[へいほうセンチメートル]」（平方） ?",
       "options": [
-        "かける",
-        "大きさ（おおきさ）",
-        "へいほうメートル",
-        "平方（へいほうセンチメートル）"
+        "Bagaimana ? (bentuk sopan dari どうですか)",
+        "Tiba-tiba",
+        "Celana panjang",
+        "Sentimeter persegi"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "平方（へいほうセンチメートル） berarti sentimeter persegi."
+      "meaning": "Sentimeter persegi",
+      "explanation": "へいほうセンチメートル（平方） = Sentimeter persegi"
     },
     {
       "id": 66,
-      "question": "「Meter persegi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[へいほうメートル]」 ?",
       "options": [
-        "動かします（うごかします）",
-        "へいほうメートル",
-        "トン",
-        "シーシー"
+        "Meter persegi",
+        "Datang (bentuk sopan dari きます)",
+        "Keadaan, sikap, tingkah laku",
+        "Tiba-tiba"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "へいほうメートル berarti meter persegi."
+      "answer": 0,
+      "meaning": "Meter persegi",
+      "explanation": "へいほうメートル = Meter persegi"
     },
     {
       "id": 67,
-      "question": "「Kilometer persegi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[へいほうキロメートル]」 ?",
       "options": [
-        "へいほうキロメートル",
-        "申し込み（もうしこみ）",
-        "線（せん）",
-        "りっぽうメートル"
+        "Balasan, jawaban",
+        "Garis titik-titik",
+        "Kilometer persegi",
+        "Hitungan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "へいほうキロメートル berarti kilometer persegi."
+      "answer": 2,
+      "meaning": "Kilometer persegi",
+      "explanation": "へいほうキロメートル = Kilometer persegi"
     },
     {
       "id": 68,
-      "question": "「Milimeter」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ミリメートル]」 ?",
       "options": [
-        "ミリメートル",
-        "チェック",
-        "直線（ちょくせん）",
-        "リットル"
+        "Garis",
+        "Garis titik-titik",
+        "Gram",
+        "Milimeter"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ミリメートル berarti milimeter."
+      "answer": 3,
+      "meaning": "Milimeter",
+      "explanation": "ミリメートル = Milimeter"
     },
     {
       "id": 69,
-      "question": "「Centimeter」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[センチメートル]」 ?",
       "options": [
-        "センチメートル",
-        "爆弾（ばくだん）",
-        "忘年会（ぼうねんかい）",
-        "平方（へいほうセンチメートル）"
+        "Luar angkasa",
+        "Ton",
+        "Tambah",
+        "Centimeter"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "センチメートル berarti centimeter."
+      "answer": 3,
+      "meaning": "Centimeter",
+      "explanation": "センチメートル = Centimeter"
     },
     {
       "id": 70,
-      "question": "「Meter」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[メートル]」 ?",
       "options": [
-        "さあ",
-        "トン",
-        "キロメートル",
-        "メートル"
+        "Meter",
+        "Garis",
+        "Cm",
+        "Pesta akhir tahun"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "メートル berarti meter."
+      "answer": 0,
+      "meaning": "Meter",
+      "explanation": "メートル = Meter"
     },
     {
       "id": 71,
-      "question": "「Kilometer」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[キロメートル]」 ?",
       "options": [
-        "横じま（よこじま）",
-        "キロメートル",
-        "三角形（さんかくけい）",
-        "運転手（うんてんしゅ）"
+        "Kilometer",
+        "Tiba",
+        "Satuan barang panjang",
+        "Bom"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "キロメートル berarti kilometer."
+      "answer": 0,
+      "meaning": "Kilometer",
+      "explanation": "キロメートル = Kilometer"
     },
     {
       "id": 72,
-      "question": "「Volume」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[たいせき／ようせき]」（体積／容積） ?",
       "options": [
-        "新年会（しんねんかい）",
-        "地球（ちきゅう）",
-        "りっぽうメートル",
-        "体積（たいせき）"
+        "Volume",
+        "Nomor kereta api",
+        "Kg, km",
+        "Pertemuan berikutnya (acara lanjutan)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "体積（たいせき） berarti volume."
+      "answer": 0,
+      "meaning": "Volume",
+      "explanation": "たいせき／ようせき（体積／容積） = Volume"
     },
     {
       "id": 73,
-      "question": "「Sentimeter kubik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[りっぽうセンチメートル]」（立方） ?",
       "options": [
-        "立方（りっぽうセンチメートル）",
-        "～センチ",
-        "長さ（ながさ）",
-        "高さ（たかさ）"
+        "Pesta tahun baru",
+        "Lomba, kontes",
+        "Sentimeter kubik",
+        "Menjalankan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "立方（りっぽうセンチメートル） berarti sentimeter kubik."
+      "answer": 2,
+      "meaning": "Sentimeter kubik",
+      "explanation": "りっぽうセンチメートル（立方） = Sentimeter kubik"
     },
     {
       "id": 74,
-      "question": "「Meter kubik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[りっぽうメートル]」 ?",
       "options": [
-        "三角形（さんかくけい）",
-        "りっぽうメートル",
-        "線（せん）",
-        "酔います（よいます）"
+        "Centimeter",
+        "Milimeter",
+        "Menghitung",
+        "Meter kubik"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "りっぽうメートル berarti meter kubik."
+      "answer": 3,
+      "meaning": "Meter kubik",
+      "explanation": "りっぽうメートル = Meter kubik"
     },
     {
       "id": 75,
-      "question": "「Mililiter」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ミリリットル]」 ?",
       "options": [
-        "測ります（はかります）",
-        "ミリリットル",
-        "長さ（ながさ）",
-        "合います（あいます）"
+        "Lingkaran",
+        "Ujian",
+        "Ton",
+        "Mililiter"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "ミリリットル berarti mililiter."
+      "answer": 3,
+      "meaning": "Mililiter",
+      "explanation": "ミリリットル = Mililiter"
     },
     {
       "id": 76,
-      "question": "「Cc」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[シーシー]」 ?",
       "options": [
-        "シーシー",
-        "申し込み（もうしこみ）",
-        "メートル",
-        "いらっしゃいます"
+        "Cc",
+        "Bagian muka/depan",
+        "Luar angkasa",
+        "Bumi"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "シーシー berarti cc."
+      "meaning": "Cc",
+      "explanation": "シーシー = Cc"
     },
     {
       "id": 77,
-      "question": "「Liter」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[リットル]」 ?",
       "options": [
-        "ミリグラム",
-        "ところで",
-        "リットル",
-        "様子（ようす）"
+        "Polkadot",
+        "Luka",
+        "Liter",
+        "Gram"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "リットル berarti liter."
+      "meaning": "Liter",
+      "explanation": "リットル = Liter"
     },
     {
       "id": 78,
-      "question": "「Miligram」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ミリグラム]」 ?",
       "options": [
-        "ミリグラム",
-        "測ります（はかります）",
-        "表（おもて）",
-        "メートル"
+        "Bom",
+        "Memastikan",
+        "Garis lurus",
+        "Miligram"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ミリグラム berarti miligram."
+      "answer": 3,
+      "meaning": "Miligram",
+      "explanation": "ミリグラム = Miligram"
     },
     {
       "id": 79,
-      "question": "「Gram」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[グラム]」 ?",
       "options": [
-        "点線（てんせん）",
-        "裏（うら）",
-        "グラム",
-        "～以上（～いじょう）"
+        "Bagi",
+        "Gram",
+        "Tiba-tiba",
+        "Meter persegi"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "グラム berarti gram."
+      "answer": 1,
+      "meaning": "Gram",
+      "explanation": "グラム = Gram"
     },
     {
       "id": 80,
-      "question": "「Kilogram」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[キログラム]」 ?",
       "options": [
-        "形（かたち）",
-        "トン",
-        "無地（むじ）",
-        "キログラム"
+        "Lari maraton",
+        "Kilogram",
+        "Nomor kereta api",
+        "Berbahaya"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "キログラム berarti kilogram."
+      "answer": 1,
+      "meaning": "Kilogram",
+      "explanation": "キログラム = Kilogram"
     },
     {
       "id": 81,
-      "question": "「Ton」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[トン]」 ?",
       "options": [
-        "成績（せいせき）",
-        "トン",
-        "ひく",
-        "横じま（よこじま）"
+        "Memuat",
+        "Perlu",
+        "Ton",
+        "Ujian"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "トン berarti ton."
+      "answer": 2,
+      "meaning": "Ton",
+      "explanation": "トン = Ton"
     },
     {
       "id": 82,
-      "question": "「Hitungan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[けいさん]」（計算） ?",
       "options": [
-        "わる",
-        "手に入れます（てにいれます）",
-        "ところで",
-        "計算（けいさん）"
+        "Hitungan",
+        "Ngomong-ngomong",
+        "Lingkaran",
+        "Polos"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "計算（けいさん） berarti hitungan."
+      "answer": 0,
+      "meaning": "Hitungan",
+      "explanation": "けいさん（計算） = Hitungan"
     },
     {
       "id": 83,
-      "question": "「Tambah」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[たす]」 ?",
       "options": [
-        "危険な（きけんな）",
-        "平方（へいほうセンチメートル）",
-        "たす",
-        "体積（たいせき）"
+        "Panjangnya",
+        "Kilogram",
+        "Pertemuan berikutnya (acara lanjutan)",
+        "Tambah"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "たす berarti tambah."
+      "answer": 3,
+      "meaning": "Tambah",
+      "explanation": "たす = Tambah"
     },
     {
       "id": 84,
-      "question": "「Kurang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ひく]」 ?",
       "options": [
-        "センチメートル",
-        "たす",
-        "ひく",
-        "犯人（はんにん）"
+        "Kurang",
+        "Perlu",
+        "Sekarangpun",
+        "Kesalahan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ひく berarti kurang."
+      "answer": 0,
+      "meaning": "Kurang",
+      "explanation": "ひく = Kurang"
     },
     {
       "id": 85,
-      "question": "「Kali」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[かける]」 ?",
       "options": [
-        "積みます（つみます）",
-        "コンテスト",
-        "計算（けいさん）",
-        "かける"
+        "Tingginya",
+        "Kali",
+        "Sepeda motor",
+        "Meter"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "かける berarti kali."
+      "answer": 1,
+      "meaning": "Kali",
+      "explanation": "かける = Kali"
     },
     {
       "id": 86,
-      "question": "「Bagi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[わる]」 ?",
       "options": [
-        "点線（てんせん）",
-        "たす",
-        "傷（きず）",
-        "わる"
+        "Terpencil, jauh",
+        "Lari maraton",
+        "Bagi",
+        "Milimeter"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "わる berarti bagi."
+      "answer": 2,
+      "meaning": "Bagi",
+      "explanation": "わる = Bagi"
     },
     {
       "id": 87,
-      "question": "「Sama dengan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[は（イコール）]」 ?",
       "options": [
-        "新年会（しんねんかい）",
-        "センチメートル",
-        "は",
-        "必要な（ひつような）"
+        "Sama dengan",
+        "Besarnya",
+        "Hitungan",
+        "Kilogram"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "は berarti sama dengan."
+      "answer": 0,
+      "meaning": "Sama dengan",
+      "explanation": "は（イコール） = Sama dengan"
     },
     {
       "id": 88,
-      "question": "「Garis lurus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[ちょくせん]」（直線） ?",
       "options": [
-        "直線（ちょくせん）",
-        "～ミリ",
-        "縦じま（たてじま）",
-        "運転手（うんてんしゅ）"
+        "Menggunjing, menggosip",
+        "Ngomong-ngomong",
+        "Garis lurus",
+        "Satuan benda kecil"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "直線（ちょくせん） berarti garis lurus."
+      "answer": 2,
+      "meaning": "Garis lurus",
+      "explanation": "ちょくせん（直線） = Garis lurus"
     },
     {
       "id": 89,
-      "question": "「Garis lengkung」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[きょくせん]」（曲線） ?",
       "options": [
-        "曲線（きょくせん）",
-        "水玉（みずたま）",
-        "～センチ",
-        "コンテスト"
+        "Satuan benda kecil",
+        "Lomba, kontes",
+        "Luka",
+        "Garis lengkung"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "曲線（きょくせん） berarti garis lengkung."
+      "answer": 3,
+      "meaning": "Garis lengkung",
+      "explanation": "きょくせん（曲線） = Garis lengkung"
     },
     {
       "id": 90,
-      "question": "「Garis titik-titik」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[てんせん]」（点線） ?",
       "options": [
-        "キログラム",
-        "～ミリ",
-        "点線（てんせん）",
-        "急に（きゅうに）"
+        "Lamaran, pendaftaran",
+        "Kilometer persegi",
+        "Garis titik-titik",
+        "Motif bunga"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "点線（てんせん） berarti garis titik-titik."
+      "meaning": "Garis titik-titik",
+      "explanation": "てんせん（点線） = Garis titik-titik"
     },
     {
       "id": 91,
-      "question": "「Lingkaran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[えん（まる）]」（円（丸）） ?",
       "options": [
-        "形（かたち）",
-        "円（えん）",
-        "点線（てんせん）",
-        "傷（きず）"
+        "Bentuk",
+        "Lingkaran",
+        "Meter",
+        "Hasil, tanda prestasi"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "円（えん） berarti lingkaran."
+      "meaning": "Lingkaran",
+      "explanation": "えん（まる）（円（丸）） = Lingkaran"
     },
     {
       "id": 92,
-      "question": "「Segitiga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[さんかくけい]」（三角形） ?",
       "options": [
-        "手に入れます（てにいれます）",
-        "ズボン",
-        "様子（ようす）",
-        "三角形（さんかくけい）"
+        "Segitiga",
+        "Luka",
+        "Tiba",
+        "Tepat,cocok"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "三角形（さんかくけい） berarti segitiga."
+      "answer": 0,
+      "meaning": "Segitiga",
+      "explanation": "さんかくけい（三角形） = Segitiga"
     },
     {
       "id": 93,
-      "question": "「Segiempat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[しかくけい]」（四角形） ?",
       "options": [
-        "到着します（とうちゃくします）",
-        "四角形（しかくけい）",
-        "ズボン",
-        "ミリグラム"
+        "Bagaimana ? (bentuk sopan dari どうですか)",
+        "Motif bunga",
+        "Keadaan, sikap, tingkah laku",
+        "Segiempat"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "四角形（しかくけい） berarti segiempat."
+      "answer": 3,
+      "meaning": "Segiempat",
+      "explanation": "しかくけい（四角形） = Segiempat"
     },
     {
       "id": 94,
-      "question": "「Garis vertikal」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[たてじま]」（縦じま） ?",
       "options": [
-        "急に（きゅうに）",
-        "無地（むじ）",
-        "は",
-        "縦じま（たてじま）"
+        "Garis",
+        "Bagaimana ? (bentuk sopan dari どうですか)",
+        "Volume",
+        "Garis vertikal"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "縦じま（たてじま） berarti garis vertikal."
+      "meaning": "Garis vertikal",
+      "explanation": "たてじま（縦じま） = Garis vertikal"
     },
     {
       "id": 95,
-      "question": "「Garis horisontal」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[よこじま]」（横じま） ?",
       "options": [
-        "数えます（かぞえます）",
-        "形（かたち）",
-        "新年会（しんねんかい）",
-        "横じま（よこじま）"
+        "Mililiter",
+        "Mengukur, menimbang",
+        "Garis horisontal",
+        "Kesalahan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "横じま（よこじま） berarti garis horisontal."
+      "answer": 2,
+      "meaning": "Garis horisontal",
+      "explanation": "よこじま（横じま） = Garis horisontal"
     },
     {
       "id": 96,
-      "question": "「Kotak-kotak」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[チェック]」 ?",
       "options": [
-        "～以上（～いじょう）",
-        "チェック",
-        "うわさします",
-        "曲線（きょくせん）"
+        "Hitungan",
+        "Hasil, tanda prestasi",
+        "Terpencil, jauh",
+        "Kotak-kotak"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "チェック berarti kotak-kotak."
+      "answer": 3,
+      "meaning": "Kotak-kotak",
+      "explanation": "チェック = Kotak-kotak"
     },
     {
       "id": 97,
-      "question": "「Polkadot」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[みずたま]」（水玉） ?",
       "options": [
-        "水玉（みずたま）",
-        "ミリメートル",
-        "横じま（よこじま）",
-        "リットル"
+        "Ukuran",
+        "Polkadot",
+        "Pesta akhir tahun",
+        "Hasil, tanda prestasi"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "水玉（みずたま） berarti polkadot."
+      "answer": 1,
+      "meaning": "Polkadot",
+      "explanation": "みずたま（水玉） = Polkadot"
     },
     {
       "id": 98,
-      "question": "「Motif bunga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[はながら]」（花柄） ?",
       "options": [
-        "へいほうキロメートル",
-        "手に入れます（てにいれます）",
-        "花柄（はながら）",
-        "は"
+        "Memastikan",
+        "Motif bunga",
+        "Centimeter",
+        "Kilogram"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "花柄（はながら） berarti motif bunga."
+      "answer": 1,
+      "meaning": "Motif bunga",
+      "explanation": "はながら（花柄） = Motif bunga"
     },
     {
       "id": 99,
-      "question": "「Polos」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 40",
+      "question": "Apa arti 「[むじ]」（無地） ?",
       "options": [
-        "無地（むじ）",
-        "表（おもて）",
-        "花柄（はながら）",
-        "わる"
+        "Nomor kereta api",
+        "Menjalankan",
+        "Garis",
+        "Polos"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "無地（むじ） berarti polos."
+      "answer": 3,
+      "meaning": "Polos",
+      "explanation": "むじ（無地） = Polos"
     }
   ]
 }

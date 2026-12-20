@@ -1,699 +1,752 @@
 {
-  "title": "Bab 39 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 39 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 39",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 39 (PDF)",
+  "source": "みんなのにほんごのことば だい39か",
   "totalQuestions": 53,
   "questions": [
     {
       "id": 1,
-      "question": "「Menjawab (pertanyaan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[こたえます（に）]」（答えます） ?",
       "options": [
-        "わくわくする",
-        "死にます（しにます）",
-        "答えます（こたえます）",
-        "通ります（とおります）"
+        "Menjawab (pertanyaan)",
+        "Keringat (berkeringat)",
+        "Hati berdebar-debar dan merasa khawatir",
+        "Banyak orang"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "答えます（こたえます） berarti menjawab (pertanyaan)."
+      "answer": 0,
+      "meaning": "Menjawab (pertanyaan)",
+      "explanation": "こたえます（に）（答えます） = Menjawab (pertanyaan)"
     },
     {
       "id": 2,
-      "question": "「Roboh, tumbang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[たおれます（が）]」（倒れます） ?",
       "options": [
-        "倒れます（たおれます）",
-        "大人（おとな）",
-        "並びます（ならびます）",
-        "うっとりする"
+        "Roboh, tumbang",
+        "Hati berdebar-debar dan merasa khawatir",
+        "Gangguan",
+        "Banyak orang"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "倒れます（たおれます） berarti roboh, tumbang."
+      "meaning": "Roboh, tumbang",
+      "explanation": "たおれます（が）（倒れます） = Roboh, tumbang"
     },
     {
       "id": 3,
-      "question": "「Terbakar, dipanggang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[やけます（が）]」（焼けます） ?",
       "options": [
-        "焼けます（やけます）",
-        "成人式（せいじんしき）",
-        "邪魔な（じゃまな）",
-        "うっとりする"
+        "Truk",
+        "Kesepian",
+        "Terlambat",
+        "Terbakar, dipanggang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "焼けます（やけます） berarti terbakar, dipanggang."
+      "answer": 3,
+      "meaning": "Terbakar, dipanggang",
+      "explanation": "やけます（が）（焼けます） = Terbakar, dipanggang"
     },
     {
       "id": 4,
-      "question": "「Lewat (jalan)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[とおります（を）]」（通ります） ?",
       "options": [
-        "がっかりします",
-        "通ります（とおります）",
-        "遅刻します（ちこくします）",
-        "死にます（しにます）"
+        "Topan, taifun",
+        "Lewat (jalan)",
+        "Ditengah perjalanan",
+        "Bersenang hati, merasa lega"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "通ります（とおります） berarti lewat (jalan)."
+      "meaning": "Lewat (jalan)",
+      "explanation": "とおります（を）（通ります） = Lewat (jalan)"
     },
     {
       "id": 5,
-      "question": "「Meninggal, mati」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[しにます]」（死にます） ?",
       "options": [
-        "楽しい（たのしい）",
-        "汗（あせ）",
-        "トラック",
-        "死にます（しにます）"
+        "Meninggal, mati",
+        "Westernisasi",
+        "Ditengah perjalanan",
+        "Tidak sabar menunggu"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "死にます（しにます） berarti meninggal, mati."
+      "answer": 0,
+      "meaning": "Meninggal, mati",
+      "explanation": "しにます（死にます） = Meninggal, mati"
     },
     {
       "id": 6,
-      "question": "「Terkejut」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[びっくりします]」 ?",
       "options": [
-        "がっかりします",
-        "安心します（あんしんします）",
-        "焼けます（やけます）",
-        "びっくりします"
+        "Bertengkar",
+        "Terkejut",
+        "Senang, gembira",
+        "Cocok, sesuai"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "びっくりします berarti terkejut."
+      "answer": 1,
+      "meaning": "Terkejut",
+      "explanation": "びっくりします = Terkejut"
     },
     {
       "id": 7,
-      "question": "「Kecewa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[がっかりします]」 ?",
       "options": [
-        "恥ずかしい（はずかしい）",
-        "～号室（～ごうしつ）",
-        "並びます（ならびます）",
-        "がっかりします"
+        "Bercerai",
+        "Kotor",
+        "Sabun",
+        "Kecewa"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "がっかりします berarti kecewa."
+      "meaning": "Kecewa",
+      "explanation": "がっかりします = Kecewa"
     },
     {
       "id": 8,
-      "question": "「Bersenang hati, merasa lega」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[あんしんします]」（安心します） ?",
       "options": [
-        "～号室（～ごうしつ）",
-        "安心します（あんしんします）",
-        "ぶつかります",
-        "離婚します（りこんします）"
+        "Truk",
+        "Bersenang hati, merasa lega",
+        "Meninggal, mati",
+        "Hati berdebar-debar dan merasa khawatir"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "安心します（あんしんします） berarti bersenang hati, merasa lega."
+      "meaning": "Bersenang hati, merasa lega",
+      "explanation": "あんしんします（安心します） = Bersenang hati, merasa lega"
     },
     {
       "id": 9,
-      "question": "「Terlambat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[ちこくします]」（遅刻します） ?",
       "options": [
-        "遅刻します（ちこくします）",
-        "大勢（おおぜい）",
-        "邪魔な（じゃまな）",
-        "けんかします"
+        "Terlambat",
+        "Bagian resepsionis di hotel",
+        "Kotor",
+        "Gelisah, kesal"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "遅刻します（ちこくします） berarti terlambat."
+      "meaning": "Terlambat",
+      "explanation": "ちこくします（遅刻します） = Terlambat"
     },
     {
       "id": 10,
-      "question": "「Pulang sebelum waktunya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[そうたいします]」（早退します） ?",
       "options": [
-        "早退します（そうたいします）",
-        "伺います（うかがいます）",
-        "複雑な（ふくざつな）",
-        "ぶつかります"
+        "Terpesona",
+        "Pulang sebelum waktunya",
+        "Bagian resepsionis di hotel",
+        "Terima kasih atas kerjasamanya"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "早退します（そうたいします） berarti pulang sebelum waktunya."
+      "answer": 1,
+      "meaning": "Pulang sebelum waktunya",
+      "explanation": "そうたいします（早退します） = Pulang sebelum waktunya"
     },
     {
       "id": 11,
-      "question": "「Bercerai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[りこんします]」（離婚します） ?",
       "options": [
-        "うれしい",
-        "お疲れさまでした（おつかれさまでした）",
-        "離婚します（りこんします）",
-        "フロント"
+        "Pulang sebelum waktunya",
+        "Sekarang",
+        "Meninggal, mati",
+        "Bercerai"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "離婚します（りこんします） berarti bercerai."
+      "answer": 3,
+      "meaning": "Bercerai",
+      "explanation": "りこんします（離婚します） = Bercerai"
     },
     {
       "id": 12,
-      "question": "「Bertengkar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[けんかします]」 ?",
       "options": [
-        "けんかします",
-        "汗（あせ）",
-        "楽しい（たのしい）",
-        "悲しい（かなしい）"
+        "Terlambat",
+        "Bagian resepsionis di hotel",
+        "Bertengkar",
+        "Banyak orang"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "けんかします berarti bertengkar."
+      "answer": 2,
+      "meaning": "Bertengkar",
+      "explanation": "けんかします = Bertengkar"
     },
     {
       "id": 13,
-      "question": "「Rumit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[ふくざつな]」（複雑な） ?",
       "options": [
-        "火事（かじ）",
-        "複雑な（ふくざつな）",
-        "西洋化します（せいようかします）",
-        "電話代（でんわだい）"
+        "Pulang sebelum waktunya",
+        "Handuk",
+        "Senang, gembira",
+        "Rumit"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "複雑な（ふくざつな） berarti rumit."
+      "answer": 3,
+      "meaning": "Rumit",
+      "explanation": "ふくざつな（複雑な） = Rumit"
     },
     {
       "id": 14,
-      "question": "「Gangguan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[じゃまな]」（邪魔な） ?",
       "options": [
-        "汚い（きたない）",
-        "邪魔な（じゃまな）",
-        "途中（とちゅう）",
-        "安心します（あんしんします）"
+        "Gangguan",
+        "Keringat (berkeringat)",
+        "Bersenang hati, merasa lega",
+        "Nomor kamar -"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "邪魔な（じゃまな） berarti gangguan."
+      "answer": 0,
+      "meaning": "Gangguan",
+      "explanation": "じゃまな（邪魔な） = Gangguan"
     },
     {
       "id": 15,
-      "question": "「Kotor」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[きたない]」（汚い） ?",
       "options": [
-        "合います（あいます）",
-        "電話代（でんわだい）",
-        "汚い（きたない）",
-        "西洋化します（せいようかします）"
+        "Kotor",
+        "Ditengah perjalanan",
+        "Senang, gembira",
+        "Truk"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "汚い（きたない） berarti kotor."
+      "answer": 0,
+      "meaning": "Kotor",
+      "explanation": "きたない（汚い） = Kotor"
     },
     {
       "id": 16,
-      "question": "「Senang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[うれしい]」 ?",
       "options": [
-        "安心します（あんしんします）",
-        "～号室（～ごうしつ）",
-        "うれしい",
-        "どきどきする"
+        "Gempa bumi",
+        "Menjawab (pertanyaan)",
+        "Roboh, tumbang",
+        "Senang"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "うれしい berarti senang."
+      "answer": 3,
+      "meaning": "Senang",
+      "explanation": "うれしい = Senang"
     },
     {
       "id": 17,
-      "question": "「Sedih」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[かなしい]」（悲しい） ?",
       "options": [
-        "ぶつかります",
-        "悲しい（かなしい）",
-        "がっかりします",
-        "タオル"
+        "Sedih",
+        "Terlambat",
+        "Kebakaran",
+        "Gangguan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "悲しい（かなしい） berarti sedih."
+      "answer": 0,
+      "meaning": "Sedih",
+      "explanation": "かなしい（悲しい） = Sedih"
     },
     {
       "id": 18,
-      "question": "「Malu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[はずかしい]」（恥ずかしい） ?",
       "options": [
-        "死にます（しにます）",
-        "並びます（ならびます）",
-        "恥ずかしい（はずかしい）",
-        "通ります（とおります）"
+        "Malu",
+        "Bagian resepsionis di hotel",
+        "Upacara hari dewasa",
+        "Sedih"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "恥ずかしい（はずかしい） berarti malu."
+      "answer": 0,
+      "meaning": "Malu",
+      "explanation": "はずかしい（恥ずかしい） = Malu"
     },
     {
       "id": 19,
-      "question": "「Gampe bumi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[じしん]」（地震） ?",
       "options": [
-        "早退します（そうたいします）",
-        "うっとりする",
-        "答えます（こたえます）",
-        "地震（じしん）"
+        "Gempa bumi",
+        "Tidak sabar menunggu",
+        "Kebakaran",
+        "Nomor kamar -"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "地震（じしん） berarti gampe bumi."
+      "answer": 0,
+      "meaning": "Gempa bumi",
+      "explanation": "じしん（地震） = Gempa bumi"
     },
     {
       "id": 20,
-      "question": "「Topan, taifun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[たいふう]」（台風） ?",
       "options": [
-        "台風（たいふう）",
-        "通ります（とおります）",
-        "びっくりします",
-        "ぶつかります"
+        "Kebakaran",
+        "Saya akan datang (bentuk hormat いきます)",
+        "Bercerai",
+        "Topan, taifun"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "台風（たいふう） berarti topan, taifun."
+      "answer": 3,
+      "meaning": "Topan, taifun",
+      "explanation": "たいふう（台風） = Topan, taifun"
     },
     {
       "id": 21,
-      "question": "「Kebakaran」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[かじ]」（火事） ?",
       "options": [
-        "うれしい",
-        "火事（かじ）",
-        "倒れます（たおれます）",
-        "わくわくする"
+        "Pulang sebelum waktunya",
+        "Kebakaran",
+        "Kotor",
+        "Gelisah, kesal"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "火事（かじ） berarti kebakaran."
+      "meaning": "Kebakaran",
+      "explanation": "かじ（火事） = Kebakaran"
     },
     {
       "id": 22,
-      "question": "「Kecelakaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[じこ]」（事故） ?",
       "options": [
-        "通ります（とおります）",
-        "事故（じこ）",
-        "わくわくする",
-        "洋服（ようふく）"
+        "Meninggal, mati",
+        "Kecelakaan",
+        "Truk",
+        "Iri"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "事故（じこ） berarti kecelakaan."
+      "meaning": "Kecelakaan",
+      "explanation": "じこ（事故） = Kecelakaan"
     },
     {
       "id": 23,
-      "question": "「Pertemuan pertama perjodohan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[おみあい]」（お見合い） ?",
       "options": [
-        "お見合い（おみあい）",
-        "死にます（しにます）",
-        "答えます（こたえます）",
-        "伺います（うかがいます）"
+        "Gempa bumi",
+        "Sabun",
+        "Terlambat",
+        "Pertemuan pertama perjodohan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "お見合い（おみあい） berarti pertemuan pertama perjodohan."
+      "answer": 3,
+      "meaning": "Pertemuan pertama perjodohan",
+      "explanation": "おみあい（お見合い） = Pertemuan pertama perjodohan"
     },
     {
       "id": 24,
-      "question": "「Rekening telepon, biaya telepon」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[でんわだい]」（電話代） ?",
       "options": [
-        "気持ち（きもち）",
-        "けんかします",
-        "うれしい",
-        "電話代（でんわだい）"
+        "Nomor kamar -",
+        "Malu",
+        "Rekening telepon, biaya telepon",
+        "Kecelakaan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "電話代（でんわだい） berarti rekening telepon, biaya telepon."
+      "answer": 2,
+      "meaning": "Rekening telepon, biaya telepon",
+      "explanation": "でんわだい（電話代） = Rekening telepon, biaya telepon"
     },
     {
       "id": 25,
-      "question": "「Rekening, ongkos, tarif, sewa, biaya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[～だい]」（～代） ?",
       "options": [
-        "答えます（こたえます）",
-        "～代（～だい）",
-        "びっくりします",
-        "ぶつかります"
+        "Kesepian",
+        "Rekening, ongkos, tarif, sewa, biaya",
+        "Pakaian ala barat",
+        "Bercerai"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "～代（～だい） berarti rekening, ongkos, tarif, sewa, biaya."
+      "meaning": "Rekening, ongkos, tarif, sewa, biaya",
+      "explanation": "～だい（～代） = Rekening, ongkos, tarif, sewa, biaya"
     },
     {
       "id": 26,
-      "question": "「Bagian resepsionis di hotel」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[フロント]」 ?",
       "options": [
-        "寂しい（さびしい）",
-        "フロント",
-        "成人式（せいじんしき）",
-        "うれしい"
+        "Hati berdebar-debar dan merasa khawatir",
+        "Upacara hari dewasa",
+        "Saya akan datang (bentuk hormat いきます)",
+        "Bagian resepsionis di hotel"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "フロント berarti bagian resepsionis di hotel."
+      "answer": 3,
+      "meaning": "Bagian resepsionis di hotel",
+      "explanation": "フロント = Bagian resepsionis di hotel"
     },
     {
       "id": 27,
-      "question": "「Nomor kamar -」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[～ごうしつ]」（～号室） ?",
       "options": [
-        "～号室（～ごうしつ）",
-        "電話代（でんわだい）",
-        "複雑な（ふくざつな）",
-        "けんかします"
+        "Tidak sabar menunggu",
+        "Pulang sebelum waktunya",
+        "Perasaan",
+        "Nomor kamar -"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "～号室（～ごうしつ） berarti nomor kamar -."
+      "answer": 3,
+      "meaning": "Nomor kamar -",
+      "explanation": "～ごうしつ（～号室） = Nomor kamar -"
     },
     {
       "id": 28,
-      "question": "「Keringat (berkeringat)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[あせ（あせをかきます）]」（汗） ?",
       "options": [
-        "安心します（あんしんします）",
-        "火事（かじ）",
-        "トラック",
-        "汗（あせ）"
+        "Senang, gembira",
+        "Keringat (berkeringat)",
+        "Topan, taifun",
+        "Senang"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "汗（あせ） berarti keringat (berkeringat)."
+      "answer": 1,
+      "meaning": "Keringat (berkeringat)",
+      "explanation": "あせ（あせをかきます）（汗） = Keringat (berkeringat)"
     },
     {
       "id": 29,
-      "question": "「Handuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[タオル]」 ?",
       "options": [
-        "洋服（ようふく）",
-        "タオル",
-        "今では（いまでは）",
-        "お疲れさまでした（おつかれさまでした）"
+        "Pakaian ala barat",
+        "Handuk",
+        "Antre",
+        "Rekening, ongkos, tarif, sewa, biaya"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "タオル berarti handuk."
+      "meaning": "Handuk",
+      "explanation": "タオル = Handuk"
     },
     {
       "id": 30,
-      "question": "「Sabun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[せっけん]」 ?",
       "options": [
-        "タオル",
-        "うらやましい",
-        "うれしい",
-        "せっけん"
+        "Terbakar, dipanggang",
+        "Perasaan",
+        "Sabun",
+        "Saya akan datang (bentuk hormat いきます)"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "せっけん berarti sabun."
+      "answer": 2,
+      "meaning": "Sabun",
+      "explanation": "せっけん = Sabun"
     },
     {
       "id": 31,
-      "question": "「Banyak orang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[おおぜい]」（大勢） ?",
       "options": [
-        "懐かしい（なつかしい）",
-        "うれしい",
-        "台風（たいふう）",
-        "大勢（おおぜい）"
+        "Banyak orang",
+        "Pakaian ala barat",
+        "Hati berdebar-debar dan merasa khawatir",
+        "Roboh, tumbang"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "大勢（おおぜい） berarti banyak orang."
+      "answer": 0,
+      "meaning": "Banyak orang",
+      "explanation": "おおぜい（大勢） = Banyak orang"
     },
     {
       "id": 32,
-      "question": "「Terima kasih atas kerjasamanya」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[おつかれさまでした]」（お疲れさまでした） ?",
       "options": [
-        "事故（じこ）",
-        "お疲れさまでした（おつかれさまでした）",
-        "トラック",
-        "倒れます（たおれます）"
+        "Tidak sabar menunggu",
+        "Bertubrukan",
+        "Kebakaran",
+        "Terima kasih atas kerjasamanya"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "お疲れさまでした（おつかれさまでした） berarti terima kasih atas kerjasamanya."
+      "answer": 3,
+      "meaning": "Terima kasih atas kerjasamanya",
+      "explanation": "おつかれさまでした（お疲れさまでした） = Terima kasih atas kerjasamanya"
     },
     {
       "id": 33,
-      "question": "「Saya akan datang (bentuk hormat いきます)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[うかがいます]」（伺います） ?",
       "options": [
-        "電話代（でんわだい）",
-        "伺います（うかがいます）",
-        "今では（いまでは）",
-        "悲しい（かなしい）"
+        "Pakaian ala barat",
+        "Sedih",
+        "Handuk",
+        "Saya akan datang (bentuk hormat いきます)"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "伺います（うかがいます） berarti saya akan datang (bentuk hormat いきます)."
+      "answer": 3,
+      "meaning": "Saya akan datang (bentuk hormat いきます)",
+      "explanation": "うかがいます（伺います） = Saya akan datang (bentuk hormat いきます)"
     },
     {
       "id": 34,
-      "question": "「Ditengah perjalanan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[とちゅう]」（途中） ?",
       "options": [
-        "わくわくする",
-        "楽しい（たのしい）",
-        "途中（とちゅう）",
-        "火事（かじ）"
+        "Ditengah perjalanan",
+        "Nomor kamar -",
+        "Saya akan datang (bentuk hormat いきます)",
+        "Terima kasih atas kerjasamanya"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "途中（とちゅう） berarti ditengah perjalanan."
+      "answer": 0,
+      "meaning": "Ditengah perjalanan",
+      "explanation": "とちゅう（途中） = Ditengah perjalanan"
     },
     {
       "id": 35,
-      "question": "「Truk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[トラック]」 ?",
       "options": [
-        "けんかします",
-        "並びます（ならびます）",
-        "通ります（とおります）",
-        "トラック"
+        "Truk",
+        "Senang, gembira",
+        "Roboh, tumbang",
+        "Pakaian ala barat"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "トラック berarti truk."
+      "answer": 0,
+      "meaning": "Truk",
+      "explanation": "トラック = Truk"
     },
     {
       "id": 36,
-      "question": "「Bertubrukan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[ぶつかります]」 ?",
       "options": [
-        "伺います（うかがいます）",
-        "ぶつかります",
-        "火事（かじ）",
-        "今では（いまでは）"
+        "Westernisasi",
+        "Bertubrukan",
+        "Kebakaran",
+        "Pulang sebelum waktunya"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "ぶつかります berarti bertubrukan."
+      "meaning": "Bertubrukan",
+      "explanation": "ぶつかります = Bertubrukan"
     },
     {
       "id": 37,
-      "question": "「Antre」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[ならびます]」（並びます） ?",
       "options": [
-        "うっとりする",
-        "並びます（ならびます）",
-        "事故（じこ）",
-        "懐かしい（なつかしい）"
+        "Keringat (berkeringat)",
+        "Berdebar-debar, dag dig dug",
+        "Malu",
+        "Antre"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "並びます（ならびます） berarti antre."
+      "answer": 3,
+      "meaning": "Antre",
+      "explanation": "ならびます（並びます） = Antre"
     },
     {
       "id": 38,
-      "question": "「Orang dewasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[おとな]」（大人） ?",
       "options": [
-        "大人（おとな）",
-        "安心します（あんしんします）",
-        "うっとりする",
-        "けんかします"
+        "Sedih",
+        "Pertemuan pertama perjodohan",
+        "Cocok, sesuai",
+        "Orang dewasa"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "大人（おとな） berarti orang dewasa."
+      "answer": 3,
+      "meaning": "Orang dewasa",
+      "explanation": "おとな（大人） = Orang dewasa"
     },
     {
       "id": 39,
-      "question": "「Pakaian ala barat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[ようふく]」（洋服） ?",
       "options": [
-        "洋服（ようふく）",
-        "わくわくする",
-        "懐かしい（なつかしい）",
-        "汚い（きたない）"
+        "Westernisasi",
+        "Terkejut",
+        "Pakaian ala barat",
+        "Rekening telepon, biaya telepon"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "洋服（ようふく） berarti pakaian ala barat."
+      "answer": 2,
+      "meaning": "Pakaian ala barat",
+      "explanation": "ようふく（洋服） = Pakaian ala barat"
     },
     {
       "id": 40,
-      "question": "「Westernisasi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[せいようかします]」（西洋化します） ?",
       "options": [
-        "西洋化します（せいようかします）",
-        "事故（じこ）",
-        "早退します（そうたいします）",
-        "いらいらする"
+        "Westernisasi",
+        "Bercerai",
+        "Keringat (berkeringat)",
+        "Rindu,kangen"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "西洋化します（せいようかします） berarti westernisasi."
+      "meaning": "Westernisasi",
+      "explanation": "せいようかします（西洋化します） = Westernisasi"
     },
     {
       "id": 41,
-      "question": "「Cocok, sesuai」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[あいます]」（合います） ?",
       "options": [
-        "複雑な（ふくざつな）",
-        "いらいらする",
-        "邪魔な（じゃまな）",
-        "合います（あいます）"
+        "Iri",
+        "Cocok, sesuai",
+        "Perasaan",
+        "Hati berdebar-debar dan merasa khawatir"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "合います（あいます） berarti cocok, sesuai."
+      "answer": 1,
+      "meaning": "Cocok, sesuai",
+      "explanation": "あいます（合います） = Cocok, sesuai"
     },
     {
       "id": 42,
-      "question": "「Sekarang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[いまでは]」（今では） ?",
       "options": [
-        "事故（じこ）",
-        "合います（あいます）",
-        "離婚します（りこんします）",
-        "今では（いまでは）"
+        "Handuk",
+        "Sekarang",
+        "Bersenang hati, merasa lega",
+        "Roboh, tumbang"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "今では（いまでは） berarti sekarang."
+      "answer": 1,
+      "meaning": "Sekarang",
+      "explanation": "いまでは（今では） = Sekarang"
     },
     {
       "id": 43,
-      "question": "「Upacara hari dewasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[せいじんしき]」（成人式） ?",
       "options": [
-        "フロント",
-        "火事（かじ）",
-        "成人式（せいじんしき）",
-        "うらやましい"
+        "Upacara hari dewasa",
+        "Rumit",
+        "Kebakaran",
+        "Pertemuan pertama perjodohan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "成人式（せいじんしき） berarti upacara hari dewasa."
+      "answer": 0,
+      "meaning": "Upacara hari dewasa",
+      "explanation": "せいじんしき（成人式） = Upacara hari dewasa"
     },
     {
       "id": 44,
-      "question": "「Perasaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[きもち]」（気持ち） ?",
       "options": [
-        "気持ち（きもち）",
-        "懐かしい（なつかしい）",
-        "いらいらする",
-        "悲しい（かなしい）"
+        "Perasaan",
+        "Upacara hari dewasa",
+        "Westernisasi",
+        "Iri"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "気持ち（きもち） berarti perasaan."
+      "meaning": "Perasaan",
+      "explanation": "きもち（気持ち） = Perasaan"
     },
     {
       "id": 45,
-      "question": "「Senang, gembira」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[たのしい]」（楽しい） ?",
       "options": [
-        "うっとりする",
-        "離婚します（りこんします）",
-        "楽しい（たのしい）",
-        "汚い（きたない）"
+        "Bertengkar",
+        "Hati berdebar-debar dan merasa khawatir",
+        "Kecewa",
+        "Senang, gembira"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "楽しい（たのしい） berarti senang, gembira."
+      "answer": 3,
+      "meaning": "Senang, gembira",
+      "explanation": "たのしい（楽しい） = Senang, gembira"
     },
     {
       "id": 46,
-      "question": "「Kesepian」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[さびしい]」（寂しい） ?",
       "options": [
-        "～号室（～ごうしつ）",
-        "けんかします",
-        "お疲れさまでした（おつかれさまでした）",
-        "寂しい（さびしい）"
+        "Terbakar, dipanggang",
+        "Kesepian",
+        "Tidak sabar menunggu",
+        "Nomor kamar -"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "寂しい（さびしい） berarti kesepian."
+      "answer": 1,
+      "meaning": "Kesepian",
+      "explanation": "さびしい（寂しい） = Kesepian"
     },
     {
       "id": 47,
-      "question": "「Iri」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[うらやましい]」 ?",
       "options": [
-        "わくわくする",
-        "伺います（うかがいます）",
-        "火事（かじ）",
-        "うらやましい"
+        "Keringat (berkeringat)",
+        "Kecelakaan",
+        "Iri",
+        "Sabun"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "うらやましい berarti iri."
+      "answer": 2,
+      "meaning": "Iri",
+      "explanation": "うらやましい = Iri"
     },
     {
       "id": 48,
-      "question": "「Rindu,kangen」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[なつかしい]」（懐かしい） ?",
       "options": [
-        "通ります（とおります）",
-        "離婚します（りこんします）",
-        "懐かしい（なつかしい）",
-        "事故（じこ）"
+        "Banyak orang",
+        "Bertengkar",
+        "Kesepian",
+        "Rindu,kangen"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "懐かしい（なつかしい） berarti rindu,kangen."
+      "answer": 3,
+      "meaning": "Rindu,kangen",
+      "explanation": "なつかしい（懐かしい） = Rindu,kangen"
     },
     {
       "id": 49,
-      "question": "「Terpesona」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[うっとりする]」 ?",
       "options": [
-        "うっとりする",
-        "離婚します（りこんします）",
-        "うらやましい",
-        "焼けます（やけます）"
+        "Handuk",
+        "Malu",
+        "Iri",
+        "Terpesona"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "うっとりする berarti terpesona."
+      "answer": 3,
+      "meaning": "Terpesona",
+      "explanation": "うっとりする = Terpesona"
     },
     {
       "id": 50,
-      "question": "「Gelisah, kesal」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[いらいらする]」 ?",
       "options": [
-        "いらいらする",
-        "うっとりする",
-        "お見合い（おみあい）",
-        "どきどきする"
+        "Rekening telepon, biaya telepon",
+        "Berdebar-debar, dag dig dug",
+        "Antre",
+        "Gelisah, kesal"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "いらいらする berarti gelisah, kesal."
+      "answer": 3,
+      "meaning": "Gelisah, kesal",
+      "explanation": "いらいらする = Gelisah, kesal"
     },
     {
       "id": 51,
-      "question": "「Berdebar-debar, dag dig dug」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[どきどきする]」 ?",
       "options": [
-        "どきどきする",
-        "早退します（そうたいします）",
-        "合います（あいます）",
-        "台風（たいふう）"
+        "Berdebar-debar, dag dig dug",
+        "Terbakar, dipanggang",
+        "Upacara hari dewasa",
+        "Hati berdebar-debar dan merasa khawatir"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "どきどきする berarti berdebar-debar, dag dig dug."
+      "meaning": "Berdebar-debar, dag dig dug",
+      "explanation": "どきどきする = Berdebar-debar, dag dig dug"
     },
     {
       "id": 52,
-      "question": "「Hati berdebar-debar dan merasa khawatir」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[はらはらする]」 ?",
       "options": [
-        "はらはらする",
-        "～代（～だい）",
-        "フロント",
-        "早退します（そうたいします）"
+        "Gempa bumi",
+        "Hati berdebar-debar dan merasa khawatir",
+        "Senang",
+        "Handuk"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "はらはらする berarti hati berdebar-debar dan merasa khawatir."
+      "answer": 1,
+      "meaning": "Hati berdebar-debar dan merasa khawatir",
+      "explanation": "はらはらする = Hati berdebar-debar dan merasa khawatir"
     },
     {
       "id": 53,
-      "question": "「Tidak sabar menunggu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 39",
+      "question": "Apa arti 「[わくわくする]」 ?",
       "options": [
-        "焼けます（やけます）",
-        "わくわくする",
-        "早退します（そうたいします）",
-        "安心します（あんしんします）"
+        "Gelisah, kesal",
+        "Rekening, ongkos, tarif, sewa, biaya",
+        "Nomor kamar -",
+        "Tidak sabar menunggu"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "わくわくする berarti tidak sabar menunggu."
+      "answer": 3,
+      "meaning": "Tidak sabar menunggu",
+      "explanation": "わくわくする = Tidak sabar menunggu"
     }
   ]
 }

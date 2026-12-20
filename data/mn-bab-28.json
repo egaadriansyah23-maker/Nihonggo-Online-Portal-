@@ -1,634 +1,682 @@
 {
-  "title": "Bab 28 (MN)",
-  "subtitle": "Minna no Nihongo · pilih kata Jepang yang tepat",
-  "level": "N5-N4",
+  "title": "Minna no Nihongo Bab 28 (Kotoba)",
+  "subtitle": "Kosakata Minna no Nihongo Bab 28",
+  "level": "N4",
   "category": "Kotoba",
-  "source": "Minna no Nihongo, kosakata Bab 28 (PDF)",
+  "source": "みんなのにほんごのことば だい28か",
   "totalQuestions": 48,
   "questions": [
     {
       "id": 1,
-      "question": "「Terjual」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[うれます（が）]」（売れます） ?",
       "options": [
-        "売れます（うれます）",
-        "ちょっとおねがいがある",
-        "それで",
-        "形（かたち）"
+        "Terjual",
+        "Acara, program",
+        "Bonus",
+        "Permen karet"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "売れます（うれます） berarti terjual."
+      "meaning": "Terjual",
+      "explanation": "うれます（が）（売れます） = Terjual"
     },
     {
       "id": 2,
-      "question": "「Menari」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[おどります]」（踊ります） ?",
       "options": [
-        "それに",
-        "踊ります（おどります）",
-        "それで",
-        "会話（かいわ）"
+        "Ngobrol",
+        "Sementara,sementara waktu,sebentar",
+        "Menari",
+        "Acara, program"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "踊ります（おどります） berarti menari."
+      "answer": 2,
+      "meaning": "Menari",
+      "explanation": "おどります（踊ります） = Menari"
     },
     {
       "id": 3,
-      "question": "「Mengunyah, menggigit」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[かみます]」 ?",
       "options": [
-        "それに",
-        "ガム",
-        "熱心な（ねっしんな）",
-        "かみます"
+        "Ada sedikit permintaan",
+        "Rajin,sungguh-sungguh",
+        "Berbeda",
+        "Mengunyah, menggigit"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "かみます berarti mengunyah, menggigit."
+      "meaning": "Mengunyah, menggigit",
+      "explanation": "かみます = Mengunyah, menggigit"
     },
     {
       "id": 4,
-      "question": "「Memilih」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[えらびます]」（選びます） ?",
       "options": [
-        "熱心な（ねっしんな）",
-        "息子さん（むすこさん）",
-        "しばらく",
-        "選びます（えらびます）"
+        "Memilih",
+        "Dan lagi",
+        "Pengawas, penjaga",
+        "Harga"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "選びます（えらびます） berarti memilih."
+      "answer": 0,
+      "meaning": "Memilih",
+      "explanation": "えらびます（選びます） = Memilih"
     },
     {
       "id": 5,
-      "question": "「Berbeda」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ちがいます]」（違います） ?",
       "options": [
-        "違います（ちがいます）",
-        "小説（しょうせつ）",
-        "歌手（かしゅ）",
-        "通います（かよいます）"
+        "Berbeda",
+        "Kebiasaan",
+        "Mengunyah, menggigit",
+        "Pengarang cerita novel"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "違います（ちがいます） berarti berbeda."
+      "meaning": "Berbeda",
+      "explanation": "ちがいます（違います） = Berbeda"
     },
     {
       "id": 6,
-      "question": "「Pulang pergi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[かよいます（に）]」（通います） ?",
       "options": [
-        "色（いろ）",
-        "通います（かよいます）",
-        "値段（ねだん）",
-        "日にち（ひにち）"
+        "Kebiasaan",
+        "Membuat catatan",
+        "Pulang pergi",
+        "Rajin,sungguh-sungguh"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "通います（かよいます） berarti pulang pergi."
+      "answer": 2,
+      "meaning": "Pulang pergi",
+      "explanation": "かよいます（に）（通います） = Pulang pergi"
     },
     {
       "id": 7,
-      "question": "「Membuat catatan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[メモします]」 ?",
       "options": [
-        "ガム",
-        "通います（かよいます）",
-        "メモします",
-        "おしゃべりします"
+        "Putra (orang lain)",
+        "Memilih",
+        "Membuat catatan",
+        "Rajin,sungguh-sungguh"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "メモします berarti membuat catatan."
+      "meaning": "Membuat catatan",
+      "explanation": "メモします = Membuat catatan"
     },
     {
       "id": 8,
-      "question": "「Rajin,sungguh-sungguh」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[まじめな]」 ?",
       "options": [
-        "まじめな",
-        "週間（しゅうかん）",
-        "管理人（かんりにん）",
-        "小説家（しょうせつか）"
+        "Sendiri",
+        "Popularitas",
+        "Pengumuman, pemberitahuan",
+        "Rajin,sungguh-sungguh"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "まじめな berarti rajin,sungguh-sungguh."
+      "answer": 3,
+      "meaning": "Rajin,sungguh-sungguh",
+      "explanation": "まじめな = Rajin,sungguh-sungguh"
     },
     {
       "id": 9,
-      "question": "「Tekun」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ねっしんな]」（熱心な） ?",
       "options": [
-        "体育館（たいいくかん）",
-        "品物（しなもの）",
-        "熱心な（ねっしんな）",
-        "しばらく"
+        "Berbeda",
+        "Tekun",
+        "Putri sendiri",
+        "Pengawas, penjaga"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "熱心な（ねっしんな） berarti tekun."
+      "answer": 1,
+      "meaning": "Tekun",
+      "explanation": "ねっしんな（熱心な） = Tekun"
     },
     {
       "id": 10,
-      "question": "「Lemah lembut, baik hati」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[やさしい]」（優しい） ?",
       "options": [
-        "色（いろ）",
-        "お知らせ（おしらせ）",
-        "息子さん（むすこさん）",
-        "優しい（やさしい）"
+        "Ada sedikit permintaan",
+        "Drama",
+        "Menari",
+        "Lemah lembut, baik hati"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "優しい（やさしい） berarti lemah lembut, baik hati."
+      "meaning": "Lemah lembut, baik hati",
+      "explanation": "やさしい（優しい） = Lemah lembut, baik hati"
     },
     {
       "id": 11,
-      "question": "「Hebat」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[えらい]」（偉い） ?",
       "options": [
-        "違います（ちがいます）",
-        "歌手（かしゅ）",
-        "偉い（えらい）",
-        "力（ちから）"
+        "Harga",
+        "Putra (sendiri)",
+        "Hebat",
+        "Dan lagi"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "偉い（えらい） berarti hebat."
+      "meaning": "Hebat",
+      "explanation": "えらい（偉い） = Hebat"
     },
     {
       "id": 12,
-      "question": "「Pas benar, cocok betul」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ちょうどいい]」 ?",
       "options": [
-        "給料（きゅうりょう）",
-        "無料（むりょう）",
-        "それで",
-        "ちょうどいい"
+        "Permen karet",
+        "Pas benar, cocok betul",
+        "Gratis",
+        "Membuat catatan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "ちょうどいい berarti pas benar, cocok betul."
+      "answer": 1,
+      "meaning": "Pas benar, cocok betul",
+      "explanation": "ちょうどいい = Pas benar, cocok betul"
     },
     {
       "id": 13,
-      "question": "「kebiasaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[しゅうかん]」（習慣） ?",
       "options": [
-        "週間（しゅうかん）",
-        "経験（けいけん）",
-        "息子さん（むすこさん）",
-        "まじめな"
+        "Sendiri",
+        "Bonus",
+        "Kebiasaan",
+        "Membuat catatan"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "週間（しゅうかん） berarti kebiasaan."
+      "answer": 2,
+      "meaning": "Kebiasaan",
+      "explanation": "しゅうかん（習慣） = Kebiasaan"
     },
     {
       "id": 14,
-      "question": "「Pengalaman」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[けいけん]」（経験） ?",
       "options": [
-        "偉い（えらい）",
-        "経験（けいけん）",
-        "形（かたち）",
-        "熱心な（ねっしんな）"
+        "Ngobrol",
+        "Menari",
+        "Harga",
+        "Pengalaman"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "経験（けいけん） berarti pengalaman."
+      "answer": 3,
+      "meaning": "Pengalaman",
+      "explanation": "けいけん（経験） = Pengalaman"
     },
     {
       "id": 15,
-      "question": "「Gaji」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[きゅうりょう]」（給料） ?",
       "options": [
-        "給料（きゅうりょう）",
-        "売れます（うれます）",
-        "息子（むすこ）",
-        "通います（かよいます）"
+        "Terjual",
+        "Gratis",
+        "Rajin,sungguh-sungguh",
+        "Gaji"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "給料（きゅうりょう） berarti gaji."
+      "answer": 3,
+      "meaning": "Gaji",
+      "explanation": "きゅうりょう（給料） = Gaji"
     },
     {
       "id": 16,
-      "question": "「Bonus」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ボーナス]」 ?",
       "options": [
-        "それで",
-        "ボーナス",
-        "自分（じぶん）",
-        "優しい（やさしい）"
+        "Tanggal",
+        "Bonus",
+        "Popularitas",
+        "Masa depan, hari depan"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "ボーナス berarti bonus."
+      "meaning": "Bonus",
+      "explanation": "ボーナス = Bonus"
     },
     {
       "id": 17,
-      "question": "「Acara, program」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ばんぐみ]」（番組） ?",
       "options": [
-        "優しい（やさしい）",
-        "経験（けいけん）",
-        "会話（かいわ）",
-        "番組（ばんぐみ）"
+        "Pengarang cerita novel",
+        "Acara, program",
+        "Gratis",
+        "Pengumuman, pemberitahuan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "番組（ばんぐみ） berarti acara, program."
+      "answer": 1,
+      "meaning": "Acara, program",
+      "explanation": "ばんぐみ（番組） = Acara, program"
     },
     {
       "id": 18,
-      "question": "「Drama」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ドラマ]」 ?",
       "options": [
-        "ドラマ",
-        "自分（じぶん）",
-        "踊ります（おどります）",
-        "かみます"
+        "Masa depan, hari depan",
+        "Kekuatan , tenaga",
+        "Putra (sendiri)",
+        "Drama"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "ドラマ berarti drama."
+      "answer": 3,
+      "meaning": "Drama",
+      "explanation": "ドラマ = Drama"
     },
     {
       "id": 19,
-      "question": "「Roman,novel」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[しょうせつ]」（小説） ?",
       "options": [
-        "小説（しょうせつ）",
-        "将来（しょうらい）",
-        "息子（むすこ）",
-        "メモします"
+        "Gratis",
+        "Roman,novel",
+        "Lemah lembut, baik hati",
+        "Gaji"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "小説（しょうせつ） berarti roman,novel."
+      "answer": 1,
+      "meaning": "Roman,novel",
+      "explanation": "しょうせつ（小説） = Roman,novel"
     },
     {
       "id": 20,
-      "question": "「Pengarang cerita novel」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[しょうせつか]」（小説家） ?",
       "options": [
-        "人気（にんき）",
-        "将来（しょうらい）",
-        "かみます",
-        "小説家（しょうせつか）"
+        "Terjual",
+        "Barang",
+        "Pengarang cerita novel",
+        "Bonus"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "小説家（しょうせつか） berarti pengarang cerita novel."
+      "answer": 2,
+      "meaning": "Pengarang cerita novel",
+      "explanation": "しょうせつか（小説家） = Pengarang cerita novel"
     },
     {
       "id": 21,
-      "question": "「Penyanyi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[かしゅ]」（歌手） ?",
       "options": [
-        "お知らせ（おしらせ）",
-        "歌手（かしゅ）",
-        "優しい（やさしい）",
-        "しばらく"
+        "Pengalaman",
+        "Popularitas",
+        "Penyanyi",
+        "Memilih"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "歌手（かしゅ） berarti penyanyi."
+      "answer": 2,
+      "meaning": "Penyanyi",
+      "explanation": "かしゅ（歌手） = Penyanyi"
     },
     {
       "id": 22,
-      "question": "「Pengawas, penjaga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[かんりにん]」（管理人） ?",
       "options": [
-        "値段（ねだん）",
-        "ボーナス",
-        "小説（しょうせつ）",
-        "管理人（かんりにん）"
+        "Menari",
+        "Pengawas, penjaga",
+        "Roman,novel",
+        "Biasanya, kebanyakan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "管理人（かんりにん） berarti pengawas, penjaga."
+      "answer": 1,
+      "meaning": "Pengawas, penjaga",
+      "explanation": "かんりにん（管理人） = Pengawas, penjaga"
     },
     {
       "id": 23,
-      "question": "「Putra (sendiri)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[むすこ]」（息子） ?",
       "options": [
-        "違います（ちがいます）",
-        "番組（ばんぐみ）",
-        "息子（むすこ）",
-        "小説家（しょうせつか）"
+        "Harga",
+        "Acara, program",
+        "Putra (sendiri)",
+        "Kebiasaan"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "息子（むすこ） berarti putra (sendiri)."
+      "meaning": "Putra (sendiri)",
+      "explanation": "むすこ（息子） = Putra (sendiri)"
     },
     {
       "id": 24,
-      "question": "「Putra (orang lain)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[むすこさん]」（息子さん） ?",
       "options": [
-        "体育館（たいいくかん）",
-        "息子さん（むすこさん）",
-        "品物（しなもの）",
-        "ドラマ"
+        "Barang",
+        "Sendiri",
+        "Putra (orang lain)",
+        "Roman,novel"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "息子さん（むすこさん） berarti putra (orang lain)."
+      "answer": 2,
+      "meaning": "Putra (orang lain)",
+      "explanation": "むすこさん（息子さん） = Putra (orang lain)"
     },
     {
       "id": 25,
-      "question": "「Putri sendiri」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[むすめ]」（娘） ?",
       "options": [
-        "将来（しょうらい）",
-        "経験（けいけん）",
-        "日にち（ひにち）",
-        "娘（むすめ）"
+        "Putra (sendiri)",
+        "Putra (orang lain)",
+        "Putri sendiri",
+        "Membuat catatan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "娘（むすめ） berarti putri sendiri."
+      "answer": 2,
+      "meaning": "Putri sendiri",
+      "explanation": "むすめ（娘） = Putri sendiri"
     },
     {
       "id": 26,
-      "question": "「Putri (orang lain)」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[むすめさん]」（娘さん） ?",
       "options": [
-        "通います（かよいます）",
-        "ドラマ",
-        "管理人（かんりにん）",
-        "娘さん（むすめさん）"
+        "Membuat catatan",
+        "Pengumuman, pemberitahuan",
+        "Barang",
+        "Putri (orang lain)"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "娘さん（むすめさん） berarti putri (orang lain)."
+      "meaning": "Putri (orang lain)",
+      "explanation": "むすめさん（娘さん） = Putri (orang lain)"
     },
     {
       "id": 27,
-      "question": "「Sendiri」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[じぶん]」（自分） ?",
       "options": [
-        "違います（ちがいます）",
-        "管理人（かんりにん）",
-        "会話（かいわ）",
-        "自分（じぶん）"
+        "Putra (orang lain)",
+        "Sendiri",
+        "Mengunyah, menggigit",
+        "Terjual"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "自分（じぶん） berarti sendiri."
+      "answer": 1,
+      "meaning": "Sendiri",
+      "explanation": "じぶん（自分） = Sendiri"
     },
     {
       "id": 28,
-      "question": "「Masa depan, hari depan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[しょうらい]」（将来） ?",
       "options": [
-        "形（かたち）",
-        "踊ります（おどります）",
-        "将来（しょうらい）",
-        "ガム"
+        "Permen karet",
+        "Pas benar, cocok betul",
+        "Masa depan, hari depan",
+        "Pulang pergi"
       ],
       "answer": 2,
-      "meaning": "",
-      "explanation": "将来（しょうらい） berarti masa depan, hari depan."
+      "meaning": "Masa depan, hari depan",
+      "explanation": "しょうらい（将来） = Masa depan, hari depan"
     },
     {
       "id": 29,
-      "question": "「Sementara,sementara waktu,sebentar」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[しばらく]」 ?",
       "options": [
-        "娘（むすめ）",
-        "しばらく",
-        "給料（きゅうりょう）",
-        "偉い（えらい）"
+        "Drama",
+        "Sementara,sementara waktu,sebentar",
+        "Berbeda",
+        "Lemah lembut, baik hati"
       ],
       "answer": 1,
-      "meaning": "",
-      "explanation": "しばらく berarti sementara,sementara waktu,sebentar."
+      "meaning": "Sementara,sementara waktu,sebentar",
+      "explanation": "しばらく = Sementara,sementara waktu,sebentar"
     },
     {
       "id": 30,
-      "question": "「Biasanya, kebanyakan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[たいてい]」 ?",
       "options": [
-        "娘（むすめ）",
-        "日にち（ひにち）",
-        "小説（しょうせつ）",
-        "たいてい"
+        "Kebiasaan",
+        "Menari",
+        "Warna",
+        "Biasanya, kebanyakan"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "たいてい berarti biasanya, kebanyakan."
+      "meaning": "Biasanya, kebanyakan",
+      "explanation": "たいてい = Biasanya, kebanyakan"
     },
     {
       "id": 31,
-      "question": "「Dan lagi」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[それに]」 ?",
       "options": [
-        "優しい（やさしい）",
-        "通います（かよいます）",
-        "体育館（たいいくかん）",
-        "それに"
+        "Kebiasaan",
+        "Dan lagi",
+        "Rasa",
+        "Biasanya, kebanyakan"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "それに berarti dan lagi."
+      "answer": 1,
+      "meaning": "Dan lagi",
+      "explanation": "それに = Dan lagi"
     },
     {
       "id": 32,
-      "question": "「Jadi,lalu」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[それで]」 ?",
       "options": [
-        "ちょうどいい",
-        "選びます（えらびます）",
-        "それで",
-        "ドラマ"
+        "Gaji",
+        "Jadi,lalu",
+        "Penyanyi",
+        "Ada sedikit permintaan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "それで berarti jadi,lalu."
+      "answer": 1,
+      "meaning": "Jadi,lalu",
+      "explanation": "それで = Jadi,lalu"
     },
     {
       "id": 33,
-      "question": "「Ada sedikit permintaan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ちょっとおねがいがある]」 ?",
       "options": [
-        "通います（かよいます）",
-        "週間（しゅうかん）",
-        "ちょっとおねがいがある",
-        "日にち（ひにち）"
+        "Mengunyah, menggigit",
+        "Ada sedikit permintaan",
+        "Tekun",
+        "Sementara,sementara waktu,sebentar"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ちょっとおねがいがある berarti ada sedikit permintaan."
+      "answer": 1,
+      "meaning": "Ada sedikit permintaan",
+      "explanation": "ちょっとおねがいがある = Ada sedikit permintaan"
     },
     {
       "id": 34,
-      "question": "「Homestay」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ホームステイ]」 ?",
       "options": [
-        "息子さん（むすこさん）",
-        "それに",
-        "ホームステイ",
-        "メモします"
+        "Homestay",
+        "Pulang pergi",
+        "Membuat catatan",
+        "Masa depan, hari depan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ホームステイ berarti homestay."
+      "answer": 0,
+      "meaning": "Homestay",
+      "explanation": "ホームステイ = Homestay"
     },
     {
       "id": 35,
-      "question": "「Percakapan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[かいわ]」（会話） ?",
       "options": [
-        "しばらく",
-        "会話（かいわ）",
-        "形（かたち）",
-        "ちょっとおねがいがある"
+        "Pas benar, cocok betul",
+        "Bentuk",
+        "Terjual",
+        "Percakapan"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "会話（かいわ） berarti percakapan."
+      "answer": 3,
+      "meaning": "Percakapan",
+      "explanation": "かいわ（会話） = Percakapan"
     },
     {
       "id": 36,
-      "question": "「Ngobrol」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[おしゃべりします]」 ?",
       "options": [
-        "給料（きゅうりょう）",
-        "おしゃべりします",
-        "通います（かよいます）",
-        "日にち（ひにち）"
+        "Gaji",
+        "Permen karet",
+        "Sementara,sementara waktu,sebentar",
+        "Ngobrol"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "おしゃべりします berarti ngobrol."
+      "answer": 3,
+      "meaning": "Ngobrol",
+      "explanation": "おしゃべりします = Ngobrol"
     },
     {
       "id": 37,
-      "question": "「Pengumuman, pemberitahuan」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[おしらせ]」（お知らせ） ?",
       "options": [
-        "体育館（たいいくかん）",
-        "それに",
-        "お知らせ（おしらせ）",
-        "色（いろ）"
+        "Jadi,lalu",
+        "Roman,novel",
+        "Gaji",
+        "Pengumuman, pemberitahuan"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "お知らせ（おしらせ） berarti pengumuman, pemberitahuan."
+      "answer": 3,
+      "meaning": "Pengumuman, pemberitahuan",
+      "explanation": "おしらせ（お知らせ） = Pengumuman, pemberitahuan"
     },
     {
       "id": 38,
-      "question": "「Tanggal」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ひにち]」（日にち） ?",
       "options": [
-        "色（いろ）",
-        "味（あじ）",
-        "人気（にんき）",
-        "日にち（ひにち）"
+        "Biasanya, kebanyakan",
+        "Tanggal",
+        "Ada sedikit permintaan",
+        "Tekun"
       ],
-      "answer": 3,
-      "meaning": "",
-      "explanation": "日にち（ひにち） berarti tanggal."
+      "answer": 1,
+      "meaning": "Tanggal",
+      "explanation": "ひにち（日にち） = Tanggal"
     },
     {
       "id": 39,
-      "question": "「Ruang/gedung olahraga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[たいいくかん]」（体育館） ?",
       "options": [
-        "体育館（たいいくかん）",
-        "たいてい",
-        "売れます（うれます）",
-        "ガム"
+        "Kebiasaan",
+        "Ruang/gedung olahraga",
+        "Tekun",
+        "Jadi,lalu"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "体育館（たいいくかん） berarti ruang/gedung olahraga."
+      "answer": 1,
+      "meaning": "Ruang/gedung olahraga",
+      "explanation": "たいいくかん（体育館） = Ruang/gedung olahraga"
     },
     {
       "id": 40,
-      "question": "「Gratis」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[むりょう]」（無料） ?",
       "options": [
-        "選びます（えらびます）",
-        "日にち（ひにち）",
-        "無料（むりょう）",
-        "自分（じぶん）"
+        "Gratis",
+        "Pengarang cerita novel",
+        "Ada sedikit permintaan",
+        "Lemah lembut, baik hati"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "無料（むりょう） berarti gratis."
+      "answer": 0,
+      "meaning": "Gratis",
+      "explanation": "むりょう（無料） = Gratis"
     },
     {
       "id": 41,
-      "question": "「Kekuatan, tenaga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ちから]」（力） ?",
       "options": [
-        "力（ちから）",
-        "ドラマ",
-        "しばらく",
-        "娘（むすめ）"
+        "Rasa",
+        "Penyanyi",
+        "Gaji",
+        "Kekuatan , tenaga"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "力（ちから） berarti kekuatan, tenaga."
+      "answer": 3,
+      "meaning": "Kekuatan , tenaga",
+      "explanation": "ちから（力） = Kekuatan , tenaga"
     },
     {
       "id": 42,
-      "question": "「Popularitas」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[にんき]」（人気） ?",
       "options": [
-        "人気（にんき）",
-        "ボーナス",
-        "息子（むすこ）",
-        "お知らせ（おしらせ）"
+        "Pengawas, penjaga",
+        "Putra (orang lain)",
+        "Rajin,sungguh-sungguh",
+        "Popularitas"
       ],
-      "answer": 0,
-      "meaning": "",
-      "explanation": "人気（にんき） berarti popularitas."
+      "answer": 3,
+      "meaning": "Popularitas",
+      "explanation": "にんき（人気） = Popularitas"
     },
     {
       "id": 43,
-      "question": "「Bentuk」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[かたち]」（形） ?",
       "options": [
-        "形（かたち）",
-        "ドラマ",
-        "おしゃべりします",
-        "お知らせ（おしらせ）"
+        "Bentuk",
+        "Putra (sendiri)",
+        "Ngobrol",
+        "Penyanyi"
       ],
       "answer": 0,
-      "meaning": "",
-      "explanation": "形（かたち） berarti bentuk."
+      "meaning": "Bentuk",
+      "explanation": "かたち（形） = Bentuk"
     },
     {
       "id": 44,
-      "question": "「Warna」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[いろ]」（色） ?",
       "options": [
-        "無料（むりょう）",
-        "色（いろ）",
-        "踊ります（おどります）",
-        "ちょっとおねがいがある"
+        "Warna",
+        "Terjual",
+        "Membuat catatan",
+        "Homestay"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "色（いろ） berarti warna."
+      "answer": 0,
+      "meaning": "Warna",
+      "explanation": "いろ（色） = Warna"
     },
     {
       "id": 45,
-      "question": "「Rasa」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[あじ]」（味） ?",
       "options": [
-        "週間（しゅうかん）",
-        "メモします",
-        "力（ちから）",
-        "味（あじ）"
+        "Pas benar, cocok betul",
+        "Tekun",
+        "Kekuatan , tenaga",
+        "Rasa"
       ],
       "answer": 3,
-      "meaning": "",
-      "explanation": "味（あじ） berarti rasa."
+      "meaning": "Rasa",
+      "explanation": "あじ（味） = Rasa"
     },
     {
       "id": 46,
-      "question": "「Permen karet」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ガム]」 ?",
       "options": [
-        "人気（にんき）",
-        "力（ちから）",
-        "ガム",
-        "色（いろ）"
+        "Permen karet",
+        "Terjual",
+        "Membuat catatan",
+        "Warna"
       ],
-      "answer": 2,
-      "meaning": "",
-      "explanation": "ガム berarti permen karet."
+      "answer": 0,
+      "meaning": "Permen karet",
+      "explanation": "ガム = Permen karet"
     },
     {
       "id": 47,
-      "question": "「Barang」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[しなもの]」（品物） ?",
       "options": [
-        "違います（ちがいます）",
-        "品物（しなもの）",
-        "力（ちから）",
-        "番組（ばんぐみ）"
+        "Biasanya, kebanyakan",
+        "Pengarang cerita novel",
+        "Tekun",
+        "Barang"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "品物（しなもの） berarti barang."
+      "answer": 3,
+      "meaning": "Barang",
+      "explanation": "しなもの（品物） = Barang"
     },
     {
       "id": 48,
-      "question": "「Harga」dalam bahasa Jepang adalah…?",
+      "mondai": "Kotoba Bab 28",
+      "question": "Apa arti 「[ねだん]」（値段） ?",
       "options": [
-        "ホームステイ",
-        "値段（ねだん）",
-        "息子（むすこ）",
-        "将来（しょうらい）"
+        "Harga",
+        "Putra (orang lain)",
+        "Bentuk",
+        "Warna"
       ],
-      "answer": 1,
-      "meaning": "",
-      "explanation": "値段（ねだん） berarti harga."
+      "answer": 0,
+      "meaning": "Harga",
+      "explanation": "ねだん（値段） = Harga"
     }
   ]
 }

@@ -1,0 +1,285 @@
+{
+ "id": "choukai-bab-21",
+ "title": "Choukai Tasuku 25 · Bab 21",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b21-t1-1",
+   "question": "Tugas 1 (CD B-29) · 何と言いましたか。どこのことばですか\n1) おおきに → artinya?",
+   "options": [
+    "a. また来てください",
+    "b. いい天気だ",
+    "c. こんばんは",
+    "d. ありがとう"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b21-t1.webp",
+   "audio": "audio/bab-21/tugas-1.mp3",
+   "track": "B-29",
+   "chapter": 21,
+   "explanation": "Kunci: d. ありがとう"
+  },
+  {
+   "id": "b21-t1-2",
+   "question": "Tugas 1 (CD B-29) · 何と言いましたか。どこのことばですか\n1) おおきに → daerah mana?",
+   "options": [
+    "a. 大阪",
+    "b. 岡山",
+    "c. 秋田",
+    "d. 福岡"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b21-t1.webp",
+   "audio": "audio/bab-21/tugas-1.mp3",
+   "track": "B-29",
+   "chapter": 21,
+   "explanation": "Kunci: a. 大阪"
+  },
+  {
+   "id": "b21-t1-3",
+   "question": "Tugas 1 (CD B-29) · 何と言いましたか。どこのことばですか\n2) またおいでんせい → artinya?",
+   "options": [
+    "a. また来てください",
+    "b. いい天気だ",
+    "c. こんばんは",
+    "d. ありがとう"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b21-t1.webp",
+   "audio": "audio/bab-21/tugas-1.mp3",
+   "track": "B-29",
+   "chapter": 21,
+   "explanation": "Kunci: a. また来てください"
+  },
+  {
+   "id": "b21-t1-4",
+   "question": "Tugas 1 (CD B-29) · 何と言いましたか。どこのことばですか\n2) またおいでんせい → daerah mana?",
+   "options": [
+    "a. 大阪",
+    "b. 岡山",
+    "c. 秋田",
+    "d. 福岡"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b21-t1.webp",
+   "audio": "audio/bab-21/tugas-1.mp3",
+   "track": "B-29",
+   "chapter": 21,
+   "explanation": "Kunci: b. 岡山"
+  },
+  {
+   "id": "b21-t1-5",
+   "question": "Tugas 1 (CD B-29) · 何と言いましたか。どこのことばですか\n3) おばんです → artinya?",
+   "options": [
+    "a. また来てください",
+    "b. いい天気だ",
+    "c. こんばんは",
+    "d. ありがとう"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b21-t1.webp",
+   "audio": "audio/bab-21/tugas-1.mp3",
+   "track": "B-29",
+   "chapter": 21,
+   "explanation": "Kunci: c. こんばんは"
+  },
+  {
+   "id": "b21-t1-6",
+   "question": "Tugas 1 (CD B-29) · 何と言いましたか。どこのことばですか\n3) おばんです → daerah mana?",
+   "options": [
+    "a. 大阪",
+    "b. 岡山",
+    "c. 秋田",
+    "d. 福岡"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b21-t1.webp",
+   "audio": "audio/bab-21/tugas-1.mp3",
+   "track": "B-29",
+   "chapter": 21,
+   "explanation": "Kunci: c. 秋田"
+  },
+  {
+   "id": "b21-t2-1",
+   "question": "Tugas 2 (CD B-30) · 留学生はアルバイトについて話しました。留学生の意見はどうですか。どうしてですか\n1) カリナ · Pendapat tentang arubaito",
+   "options": [
+    "○ (いい)",
+    "× (よくない)"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b21-t2.webp",
+   "audio": "audio/bab-21/tugas-2.mp3",
+   "track": "B-30",
+   "chapter": 21,
+   "explanation": "Kunci: ○ (いい)"
+  },
+  {
+   "id": "b21-t2-2",
+   "question": "Tugas 2 (CD B-30) · 留学生はアルバイトについて話しました。留学生の意見はどうですか。どうしてですか\n1) カリナ · Alasannya",
+   "options": [
+    "a. いろいろな人に会うことができる",
+    "b. 勉強の時間が少なくなる",
+    "c. 日本語が上手になった",
+    "d. 疲れるから、勉強ができない"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b21-t2.webp",
+   "audio": "audio/bab-21/tugas-2.mp3",
+   "track": "B-30",
+   "chapter": 21,
+   "explanation": "Kunci: c. 日本語が上手になった"
+  },
+  {
+   "id": "b21-t2-3",
+   "question": "Tugas 2 (CD B-30) · 留学生はアルバイトについて話しました。留学生の意見はどうですか。どうしてですか\n2) キム · Pendapat tentang arubaito",
+   "options": [
+    "○ (いい)",
+    "× (よくない)"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b21-t2.webp",
+   "audio": "audio/bab-21/tugas-2.mp3",
+   "track": "B-30",
+   "chapter": 21,
+   "explanation": "Kunci: × (よくない)"
+  },
+  {
+   "id": "b21-t2-4",
+   "question": "Tugas 2 (CD B-30) · 留学生はアルバイトについて話しました。留学生の意見はどうですか。どうしてですか\n2) キム · Alasannya",
+   "options": [
+    "a. いろいろな人に会うことができる",
+    "b. 勉強の時間が少なくなる",
+    "c. 日本語が上手になった",
+    "d. 疲れるから、勉強ができない"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b21-t2.webp",
+   "audio": "audio/bab-21/tugas-2.mp3",
+   "track": "B-30",
+   "chapter": 21,
+   "explanation": "Kunci: d. 疲れるから、勉強ができない"
+  },
+  {
+   "id": "b21-t2-5",
+   "question": "Tugas 2 (CD B-30) · 留学生はアルバイトについて話しました。留学生の意見はどうですか。どうしてですか\n3) エド · Pendapat tentang arubaito",
+   "options": [
+    "○ (いい)",
+    "× (よくない)"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b21-t2.webp",
+   "audio": "audio/bab-21/tugas-2.mp3",
+   "track": "B-30",
+   "chapter": 21,
+   "explanation": "Kunci: ○ (いい)"
+  },
+  {
+   "id": "b21-t2-6",
+   "question": "Tugas 2 (CD B-30) · 留学生はアルバイトについて話しました。留学生の意見はどうですか。どうしてですか\n3) エド · Alasannya",
+   "options": [
+    "a. いろいろな人に会うことができる",
+    "b. 勉強の時間が少なくなる",
+    "c. 日本語が上手になった",
+    "d. 疲れるから、勉強ができない"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b21-t2.webp",
+   "audio": "audio/bab-21/tugas-2.mp3",
+   "track": "B-30",
+   "chapter": 21,
+   "explanation": "Kunci: a. いろいろな人に会うことができる"
+  },
+  {
+   "id": "b21-t3-1",
+   "question": "Tugas 3 (CD B-31) · 田中さんはカリナさんと日本人の生活について話しました。田中さんとカリナさんの見方は同じですか\n1) Pandangan sama (○) atau tidak sama (×)?",
+   "options": [
+    "○ 同じ",
+    "× 同じじゃない"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b21-t3.webp",
+   "audio": "audio/bab-21/tugas-3.mp3",
+   "track": "B-31",
+   "chapter": 21,
+   "explanation": "Kunci: ○ 同じ"
+  },
+  {
+   "id": "b21-t3-2",
+   "question": "Tugas 3 (CD B-31) · 田中さんはカリナさんと日本人の生活について話しました。田中さんとカリナさんの見方は同じですか\n2) Pandangan sama (○) atau tidak sama (×)?",
+   "options": [
+    "○ 同じ",
+    "× 同じじゃない"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b21-t3.webp",
+   "audio": "audio/bab-21/tugas-3.mp3",
+   "track": "B-31",
+   "chapter": 21,
+   "explanation": "Kunci: × 同じじゃない"
+  },
+  {
+   "id": "b21-t4-1",
+   "question": "Tugas 4 (CD B-32) · ジャンさんは学校のクラブで話を聞いて、あい子さんに手紙を書きました。( ) の中にことばを書いてください\n1) 相撲クラブの人は相撲は ( ) と言いました。",
+   "options": [
+    "痛い",
+    "易しい",
+    "楽しい",
+    "難しい"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b21-t4.webp",
+   "audio": "audio/bab-21/tugas-4.mp3",
+   "track": "B-32",
+   "chapter": 21,
+   "explanation": "Kunci: 楽しい"
+  },
+  {
+   "id": "b21-t4-2",
+   "question": "Tugas 4 (CD B-32) · ジャンさんは学校のクラブで話を聞いて、あい子さんに手紙を書きました。( ) の中にことばを書いてください\n1) 下着を脱がなければなりませんから、( ) と思います。",
+   "options": [
+    "簡単だ",
+    "好きだ",
+    "できない",
+    "できる"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b21-t4.webp",
+   "audio": "audio/bab-21/tugas-4.mp3",
+   "track": "B-32",
+   "chapter": 21,
+   "explanation": "Kunci: できない"
+  },
+  {
+   "id": "b21-t4-3",
+   "question": "Tugas 4 (CD B-32) · ジャンさんは学校のクラブで話を聞いて、あい子さんに手紙を書きました。( ) の中にことばを書いてください\n2) お茶は、たたみに座らなければなりませんから、( ) と思います。",
+   "options": [
+    "無理だ",
+    "大丈夫だ",
+    "簡単だ",
+    "上手だ"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b21-t4.webp",
+   "audio": "audio/bab-21/tugas-4.mp3",
+   "track": "B-32",
+   "chapter": 21,
+   "explanation": "Kunci: 無理だ"
+  },
+  {
+   "id": "b21-t4-4",
+   "question": "Tugas 4 (CD B-32) · ジャンさんは学校のクラブで話を聞いて、あい子さんに手紙を書きました。( ) の中にことばを書いてください\n3) 書道は字がきれいになりますから、きっと ( ) と思います。",
+   "options": [
+    "役に立つ",
+    "難しい",
+    "役に立たない",
+    "痛い"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b21-t4.webp",
+   "audio": "audio/bab-21/tugas-4.mp3",
+   "track": "B-32",
+   "chapter": 21,
+   "explanation": "Kunci: 役に立つ"
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "id": "choukai-bab-20",
+ "title": "Choukai Tasuku 25 · Bab 20",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b20-t1-1",
+   "question": "Tugas 1 (CD B-25) · 鈴木さんはどうしますか\n1) 日曜日、花見に…",
+   "options": [
+    "a. 行きます",
+    "b. 行きません"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b20-t1.webp",
+   "audio": "audio/bab-20/tugas-1.mp3",
+   "track": "B-25",
+   "chapter": 20,
+   "explanation": "Kunci: a. 行きます"
+  },
+  {
+   "id": "b20-t1-2",
+   "question": "Tugas 1 (CD B-25) · 鈴木さんはどうしますか\n2) 料理を…",
+   "options": [
+    "a. 手伝います",
+    "b. 手伝いません"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b20-t1.webp",
+   "audio": "audio/bab-20/tugas-1.mp3",
+   "track": "B-25",
+   "chapter": 20,
+   "explanation": "Kunci: b. 手伝いません"
+  },
+  {
+   "id": "b20-t1-3",
+   "question": "Tugas 1 (CD B-25) · 鈴木さんはどうしますか\n3) …",
+   "options": [
+    "a. 地図をかきます",
+    "b. パン屋へ行きます"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b20-t1.webp",
+   "audio": "audio/bab-20/tugas-1.mp3",
+   "track": "B-25",
+   "chapter": 20,
+   "explanation": "Kunci: b. パン屋へ行きます"
+  },
+  {
+   "id": "b20-t2-1",
+   "question": "Tugas 2 (CD B-26) · なな子ちゃんは絵日記をかきました。きょうはどんな1日でしたか\n1) けんちゃんは きょうも げんきだ。ミルクをたくさん ( )。",
+   "options": [
+    "たべた",
+    "ねた",
+    "かいた",
+    "のんだ"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b20-t2.webp",
+   "audio": "audio/bab-20/tugas-2.mp3",
+   "track": "B-26",
+   "chapter": 20,
+   "explanation": "Kunci: のんだ"
+  },
+  {
+   "id": "b20-t2-2",
+   "question": "Tugas 2 (CD B-26) · なな子ちゃんは絵日記をかきました。きょうはどんな1日でしたか\n1) いっしょに うちの近くを ( )。",
+   "options": [
+    "そうじした",
+    "さんぽした",
+    "かいものした",
+    "うんてんした"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b20-t2.webp",
+   "audio": "audio/bab-20/tugas-2.mp3",
+   "track": "B-26",
+   "chapter": 20,
+   "explanation": "Kunci: さんぽした"
+  },
+  {
+   "id": "b20-t2-3",
+   "question": "Tugas 2 (CD B-26) · なな子ちゃんは絵日記をかきました。きょうはどんな1日でしたか\n2) きょうの ばんごはんは ( )。",
+   "options": [
+    "カレーだった",
+    "てんぷらだった",
+    "ラーメンだった",
+    "すしだった"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b20-t2.webp",
+   "audio": "audio/bab-20/tugas-2.mp3",
+   "track": "B-26",
+   "chapter": 20,
+   "explanation": "Kunci: カレーだった"
+  },
+  {
+   "id": "b20-t2-4",
+   "question": "Tugas 2 (CD B-26) · なな子ちゃんは絵日記をかきました。きょうはどんな1日でしたか\n2) とても ( )。",
+   "options": [
+    "すっぱかった",
+    "からかった",
+    "あまかった",
+    "つめたかった"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b20-t2.webp",
+   "audio": "audio/bab-20/tugas-2.mp3",
+   "track": "B-26",
+   "chapter": 20,
+   "explanation": "Kunci: からかった"
+  },
+  {
+   "id": "b20-t2-5",
+   "question": "Tugas 2 (CD B-26) · なな子ちゃんは絵日記をかきました。きょうはどんな1日でしたか\n3) 日よう日 ディズニーランドへ ( ) けど…",
+   "options": [
+    "行きたい",
+    "行かない",
+    "行きます",
+    "行った"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b20-t2.webp",
+   "audio": "audio/bab-20/tugas-2.mp3",
+   "track": "B-26",
+   "chapter": 20,
+   "explanation": "Kunci: 行きたい"
+  },
+  {
+   "id": "b20-t3-1",
+   "question": "Tugas 3 (CD B-27) · 小学生の生活はどんな生活ですか\n(1) 毎朝 早く起きますか。",
+   "options": [
+    "a. はい",
+    "b. いいえ"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b20-t3.webp",
+   "audio": "audio/bab-20/tugas-3.mp3",
+   "track": "B-27",
+   "chapter": 20,
+   "explanation": "Kunci: b. いいえ"
+  },
+  {
+   "id": "b20-t3-2",
+   "question": "Tugas 3 (CD B-27) · 小学生の生活はどんな生活ですか\n(2) 学校でいちばん楽しい時間はいつですか。",
+   "options": [
+    "a. 音楽の時間",
+    "b. 昼休み"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b20-t3.webp",
+   "audio": "audio/bab-20/tugas-3.mp3",
+   "track": "B-27",
+   "chapter": 20,
+   "explanation": "Kunci: b. 昼休み"
+  },
+  {
+   "id": "b20-t3-3",
+   "question": "Tugas 3 (CD B-27) · 小学生の生活はどんな生活ですか\n(3) 土曜日は何をしますか。",
+   "options": [
+    "a. 学校で勉強する",
+    "b. パソコンをしたり、サッカーの練習をしたりする"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b20-t3.webp",
+   "audio": "audio/bab-20/tugas-3.mp3",
+   "track": "B-27",
+   "chapter": 20,
+   "explanation": "Kunci: b. パソコンをしたり、サッカーの練習をしたりする"
+  },
+  {
+   "id": "b20-t4-1",
+   "question": "Tugas 4 (CD B-28) · グプタさんは何をしますか。あとの文を聞いて、○、×を選んでください\n1) Dengarkan kalimat berikutnya. Benar (○) atau salah (×)?",
+   "options": [
+    "○",
+    "×"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b20-t4.webp",
+   "audio": "audio/bab-20/tugas-4.mp3",
+   "track": "B-28",
+   "chapter": 20,
+   "explanation": "Kunci: ×"
+  },
+  {
+   "id": "b20-t4-2",
+   "question": "Tugas 4 (CD B-28) · グプタさんは何をしますか。あとの文を聞いて、○、×を選んでください\n2) Dengarkan kalimat berikutnya. Benar (○) atau salah (×)?",
+   "options": [
+    "○",
+    "×"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b20-t4.webp",
+   "audio": "audio/bab-20/tugas-4.mp3",
+   "track": "B-28",
+   "chapter": 20,
+   "explanation": "Kunci: ×"
+  }
+ ]
+}

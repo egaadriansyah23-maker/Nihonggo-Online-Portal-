@@ -1,0 +1,181 @@
+{
+ "id": "choukai-bab-25",
+ "title": "Choukai Tasuku 25 · Bab 25",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b25-t1-1",
+   "question": "Tugas 1 (CD B-45) · ミラーさんは友達と話しました。あとでミラーさんは電話で何と言いますか\n1) Pilih ucapan yang tepat.",
+   "options": [
+    "a",
+    "b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b25-t1.webp",
+   "audio": "audio/bab-25/tugas-1.mp3",
+   "track": "B-45",
+   "chapter": 25,
+   "explanation": "Kunci: a"
+  },
+  {
+   "id": "b25-t1-2",
+   "question": "Tugas 1 (CD B-45) · ミラーさんは友達と話しました。あとでミラーさんは電話で何と言いますか\n2) Pilih ucapan yang tepat.",
+   "options": [
+    "a",
+    "b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b25-t1.webp",
+   "audio": "audio/bab-25/tugas-1.mp3",
+   "track": "B-45",
+   "chapter": 25,
+   "explanation": "Kunci: b"
+  },
+  {
+   "id": "b25-t1-3",
+   "question": "Tugas 1 (CD B-45) · ミラーさんは友達と話しました。あとでミラーさんは電話で何と言いますか\n3) Pilih ucapan yang tepat.",
+   "options": [
+    "a",
+    "b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b25-t1.webp",
+   "audio": "audio/bab-25/tugas-1.mp3",
+   "track": "B-45",
+   "chapter": 25,
+   "explanation": "Kunci: a"
+  },
+  {
+   "id": "b25-t2-1",
+   "question": "Tugas 2 (CD B-46) · あしたの予定を書いてください\n① 9:00 朝の会議 (b) → ( ① )",
+   "options": [
+    "a. テレビ会議をする",
+    "b. 出張の資料を作る",
+    "c. 空港へ行く",
+    "d. ホテルへ行く",
+    "e. 部長に見せる",
+    "f. 課長に電話をかける"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b25-t2.webp",
+   "audio": "audio/bab-25/tugas-2.mp3",
+   "track": "B-46",
+   "chapter": 25,
+   "explanation": "Kunci: e. 部長に見せる"
+  },
+  {
+   "id": "b25-t2-2",
+   "question": "Tugas 2 (CD B-46) · あしたの予定を書いてください\n② 1:00 〜 3:00 ( ② )",
+   "options": [
+    "a. テレビ会議をする",
+    "b. 出張の資料を作る",
+    "c. 空港へ行く",
+    "d. ホテルへ行く",
+    "e. 部長に見せる",
+    "f. 課長に電話をかける"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b25-t2.webp",
+   "audio": "audio/bab-25/tugas-2.mp3",
+   "track": "B-46",
+   "chapter": 25,
+   "explanation": "Kunci: a. テレビ会議をする"
+  },
+  {
+   "id": "b25-t2-3",
+   "question": "Tugas 2 (CD B-46) · あしたの予定を書いてください\n③ 3:00 〜 5:30 ( ③ )",
+   "options": [
+    "a. テレビ会議をする",
+    "b. 出張の資料を作る",
+    "c. 空港へ行く",
+    "d. ホテルへ行く",
+    "e. 部長に見せる",
+    "f. 課長に電話をかける"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b25-t2.webp",
+   "audio": "audio/bab-25/tugas-2.mp3",
+   "track": "B-46",
+   "chapter": 25,
+   "explanation": "Kunci: c. 空港へ行く"
+  },
+  {
+   "id": "b25-t2-4",
+   "question": "Tugas 2 (CD B-46) · あしたの予定を書いてください\n④ ホワイトさんに会う → ( ④ )",
+   "options": [
+    "a. テレビ会議をする",
+    "b. 出張の資料を作る",
+    "c. 空港へ行く",
+    "d. ホテルへ行く",
+    "e. 部長に見せる",
+    "f. 課長に電話をかける"
+   ],
+   "answer": 5,
+   "image": "images/choukai/b25-t2.webp",
+   "audio": "audio/bab-25/tugas-2.mp3",
+   "track": "B-46",
+   "chapter": 25,
+   "explanation": "Kunci: f. 課長に電話をかける"
+  },
+  {
+   "id": "b25-t2-5",
+   "question": "Tugas 2 (CD B-46) · あしたの予定を書いてください\n⑤ ( ④ ) → ( ⑤ )",
+   "options": [
+    "a. テレビ会議をする",
+    "b. 出張の資料を作る",
+    "c. 空港へ行く",
+    "d. ホテルへ行く",
+    "e. 部長に見せる",
+    "f. 課長に電話をかける"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b25-t2.webp",
+   "audio": "audio/bab-25/tugas-2.mp3",
+   "track": "B-46",
+   "chapter": 25,
+   "explanation": "Kunci: d. ホテルへ行く"
+  },
+  {
+   "id": "b25-t3-1",
+   "question": "Tugas 3 (CD B-47) · 木村いずみさんはどちらがいいと思いましたか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b25-t3.webp",
+   "audio": "audio/bab-25/tugas-3.mp3",
+   "track": "B-47",
+   "chapter": 25,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b25-t3-2",
+   "question": "Tugas 3 (CD B-47) · 木村いずみさんはどちらがいいと思いましたか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b25-t3.webp",
+   "audio": "audio/bab-25/tugas-3.mp3",
+   "track": "B-47",
+   "chapter": 25,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b25-t3-3",
+   "question": "Tugas 3 (CD B-47) · 木村いずみさんはどちらがいいと思いましたか\n3) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b25-t3.webp",
+   "audio": "audio/bab-25/tugas-3.mp3",
+   "track": "B-47",
+   "chapter": 25,
+   "explanation": "Kunci: Gambar b"
+  }
+ ]
+}

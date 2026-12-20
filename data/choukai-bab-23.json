@@ -1,0 +1,240 @@
+{
+ "id": "choukai-bab-23",
+ "title": "Choukai Tasuku 25 · Bab 23",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b23-t1-1",
+   "question": "Tugas 1 (CD B-37) · 出張にいろいろな物を持って行きます。どんなとき、使いますか\n1) ① 黒い眼鏡",
+   "options": [
+    "a. 町を歩くとき",
+    "b. パソコンを使うとき",
+    "c. 飛行機で寝るとき"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b23-t1.webp",
+   "audio": "audio/bab-23/tugas-1.mp3",
+   "track": "B-37",
+   "chapter": 23,
+   "explanation": "Kunci: c. 飛行機で寝るとき"
+  },
+  {
+   "id": "b23-t1-2",
+   "question": "Tugas 1 (CD B-37) · 出張にいろいろな物を持って行きます。どんなとき、使いますか\n1) ② 小さい眼鏡",
+   "options": [
+    "a. 町を歩くとき",
+    "b. パソコンを使うとき",
+    "c. 飛行機で寝るとき"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b23-t1.webp",
+   "audio": "audio/bab-23/tugas-1.mp3",
+   "track": "B-37",
+   "chapter": 23,
+   "explanation": "Kunci: b. パソコンを使うとき"
+  },
+  {
+   "id": "b23-t1-3",
+   "question": "Tugas 1 (CD B-37) · 出張にいろいろな物を持って行きます。どんなとき、使いますか\n1) ③ 大きい眼鏡",
+   "options": [
+    "a. 町を歩くとき",
+    "b. パソコンを使うとき",
+    "c. 飛行機で寝るとき"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b23-t1.webp",
+   "audio": "audio/bab-23/tugas-1.mp3",
+   "track": "B-37",
+   "chapter": 23,
+   "explanation": "Kunci: a. 町を歩くとき"
+  },
+  {
+   "id": "b23-t1-4",
+   "question": "Tugas 1 (CD B-37) · 出張にいろいろな物を持って行きます。どんなとき、使いますか\n2) ① 小さい帽子",
+   "options": [
+    "a. パーティーのとき",
+    "b. 野球を見に行くとき",
+    "c. 雨のとき"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b23-t1.webp",
+   "audio": "audio/bab-23/tugas-1.mp3",
+   "track": "B-37",
+   "chapter": 23,
+   "explanation": "Kunci: c. 雨のとき"
+  },
+  {
+   "id": "b23-t1-5",
+   "question": "Tugas 1 (CD B-37) · 出張にいろいろな物を持って行きます。どんなとき、使いますか\n2) ② 白い帽子",
+   "options": [
+    "a. パーティーのとき",
+    "b. 野球を見に行くとき",
+    "c. 雨のとき"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b23-t1.webp",
+   "audio": "audio/bab-23/tugas-1.mp3",
+   "track": "B-37",
+   "chapter": 23,
+   "explanation": "Kunci: a. パーティーのとき"
+  },
+  {
+   "id": "b23-t1-6",
+   "question": "Tugas 1 (CD B-37) · 出張にいろいろな物を持って行きます。どんなとき、使いますか\n2) ③ 青い帽子",
+   "options": [
+    "a. パーティーのとき",
+    "b. 野球を見に行くとき",
+    "c. 雨のとき"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b23-t1.webp",
+   "audio": "audio/bab-23/tugas-1.mp3",
+   "track": "B-37",
+   "chapter": 23,
+   "explanation": "Kunci: b. 野球を見に行くとき"
+  },
+  {
+   "id": "b23-t2-1",
+   "question": "Tugas 2 (CD B-38) · マザーテレサはいつ何をしましたか\n① インドへ行った → kapan?",
+   "options": [
+    "a. 15歳のとき",
+    "b. 18歳のとき"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b23-t2.webp",
+   "audio": "audio/bab-23/tugas-2.mp3",
+   "track": "B-38",
+   "chapter": 23,
+   "explanation": "Kunci: b. 18歳のとき"
+  },
+  {
+   "id": "b23-t2-2",
+   "question": "Tugas 2 (CD B-38) · マザーテレサはいつ何をしましたか\n② 1931年〜1948年",
+   "options": [
+    "a. 学校の先生だった",
+    "b. 病院や子どものうちを作った"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b23-t2.webp",
+   "audio": "audio/bab-23/tugas-2.mp3",
+   "track": "B-38",
+   "chapter": 23,
+   "explanation": "Kunci: a. 学校の先生だった"
+  },
+  {
+   "id": "b23-t2-3",
+   "question": "Tugas 2 (CD B-38) · マザーテレサはいつ何をしましたか\n③ ノーベル賞をもらった → kapan?",
+   "options": [
+    "a. 1969年",
+    "b. 1979年"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b23-t2.webp",
+   "audio": "audio/bab-23/tugas-2.mp3",
+   "track": "B-38",
+   "chapter": 23,
+   "explanation": "Kunci: b. 1979年"
+  },
+  {
+   "id": "b23-t2-4",
+   "question": "Tugas 2 (CD B-38) · マザーテレサはいつ何をしましたか\n④ 長崎でお祈りをした → kapan?",
+   "options": [
+    "a. 71歳のとき",
+    "b. 72歳のとき",
+    "c. 74歳のとき"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b23-t2.webp",
+   "audio": "audio/bab-23/tugas-2.mp3",
+   "track": "B-38",
+   "chapter": 23,
+   "explanation": "Kunci: b. 72歳のとき"
+  },
+  {
+   "id": "b23-t3-1",
+   "question": "Tugas 3 (CD B-39) · どうやって使いますか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b23-t3.webp",
+   "audio": "audio/bab-23/tugas-3.mp3",
+   "track": "B-39",
+   "chapter": 23,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b23-t3-2",
+   "question": "Tugas 3 (CD B-39) · どうやって使いますか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b23-t3.webp",
+   "audio": "audio/bab-23/tugas-3.mp3",
+   "track": "B-39",
+   "chapter": 23,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b23-t3-3",
+   "question": "Tugas 3 (CD B-39) · どうやって使いますか\n3) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b23-t3.webp",
+   "audio": "audio/bab-23/tugas-3.mp3",
+   "track": "B-39",
+   "chapter": 23,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b23-t4-1",
+   "question": "Tugas 4 (CD B-40) · どこですか\n1) Tempatnya di mana? (huruf pada peta)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "k",
+    "m"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b23-t4.webp",
+   "audio": "audio/bab-23/tugas-4.mp3",
+   "track": "B-40",
+   "chapter": 23,
+   "explanation": "Kunci: c"
+  },
+  {
+   "id": "b23-t4-2",
+   "question": "Tugas 4 (CD B-40) · どこですか\n2) Tempatnya di mana? (huruf pada peta)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "k",
+    "m"
+   ],
+   "answer": 9,
+   "image": "images/choukai/b23-t4.webp",
+   "audio": "audio/bab-23/tugas-4.mp3",
+   "track": "B-40",
+   "chapter": 23,
+   "explanation": "Kunci: m"
+  }
+ ]
+}

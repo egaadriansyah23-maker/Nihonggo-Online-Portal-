@@ -1,0 +1,244 @@
+{
+ "id": "choukai-bab-22",
+ "title": "Choukai Tasuku 25 · Bab 22",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b22-t1-1",
+   "question": "Tugas 1 (CD B-33) · 女の人が言った物はどれですか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b22-t1.webp",
+   "audio": "audio/bab-22/tugas-1.mp3",
+   "track": "B-33",
+   "chapter": 22,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b22-t1-2",
+   "question": "Tugas 1 (CD B-33) · 女の人が言った物はどれですか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b22-t1.webp",
+   "audio": "audio/bab-22/tugas-1.mp3",
+   "track": "B-33",
+   "chapter": 22,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b22-t1-3",
+   "question": "Tugas 1 (CD B-33) · 女の人が言った物はどれですか\n3) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b",
+    "Gambar c"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b22-t1.webp",
+   "audio": "audio/bab-22/tugas-1.mp3",
+   "track": "B-33",
+   "chapter": 22,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b22-t2-1",
+   "question": "Tugas 2 (CD B-34) · パーティーをしています。どの人ですか。だれですか\n1) 豊田さん adalah orang yang mana? (a–i pada gambar)",
+   "options": [
+    "Orang a",
+    "Orang b",
+    "Orang c",
+    "Orang d",
+    "Orang e",
+    "Orang f",
+    "Orang g",
+    "Orang h",
+    "Orang i"
+   ],
+   "answer": 4,
+   "image": "images/choukai/b22-t2.webp",
+   "audio": "audio/bab-22/tugas-2.mp3",
+   "track": "B-34",
+   "chapter": 22,
+   "explanation": "Kunci: Orang e"
+  },
+  {
+   "id": "b22-t2-2",
+   "question": "Tugas 2 (CD B-34) · パーティーをしています。どの人ですか。だれですか\n2) 小山さん adalah orang yang mana? (a–i pada gambar)",
+   "options": [
+    "Orang a",
+    "Orang b",
+    "Orang c",
+    "Orang d",
+    "Orang e",
+    "Orang f",
+    "Orang g",
+    "Orang h",
+    "Orang i"
+   ],
+   "answer": 6,
+   "image": "images/choukai/b22-t2.webp",
+   "audio": "audio/bab-22/tugas-2.mp3",
+   "track": "B-34",
+   "chapter": 22,
+   "explanation": "Kunci: Orang g"
+  },
+  {
+   "id": "b22-t2-3",
+   "question": "Tugas 2 (CD B-34) · パーティーをしています。どの人ですか。だれですか\n3) 山田さん adalah orang yang mana? (a–i pada gambar)",
+   "options": [
+    "Orang a",
+    "Orang b",
+    "Orang c",
+    "Orang d",
+    "Orang e",
+    "Orang f",
+    "Orang g",
+    "Orang h",
+    "Orang i"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b22-t2.webp",
+   "audio": "audio/bab-22/tugas-2.mp3",
+   "track": "B-34",
+   "chapter": 22,
+   "explanation": "Kunci: Orang a"
+  },
+  {
+   "id": "b22-t2-4",
+   "question": "Tugas 2 (CD B-34) · パーティーをしています。どの人ですか。だれですか\n4) 松本さん adalah orang yang mana? (a–i pada gambar)",
+   "options": [
+    "Orang a",
+    "Orang b",
+    "Orang c",
+    "Orang d",
+    "Orang e",
+    "Orang f",
+    "Orang g",
+    "Orang h",
+    "Orang i"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b22-t2.webp",
+   "audio": "audio/bab-22/tugas-2.mp3",
+   "track": "B-34",
+   "chapter": 22,
+   "explanation": "Kunci: Orang b"
+  },
+  {
+   "id": "b22-t3-1",
+   "question": "Tugas 3 (CD B-35) · 女の人は何をしますか\n1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b22-t3.webp",
+   "audio": "audio/bab-22/tugas-3.mp3",
+   "track": "B-35",
+   "chapter": 22,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b22-t3-2",
+   "question": "Tugas 3 (CD B-35) · 女の人は何をしますか\n2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b22-t3.webp",
+   "audio": "audio/bab-22/tugas-3.mp3",
+   "track": "B-35",
+   "chapter": 22,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b22-t4-1",
+   "question": "Tugas 4 (CD B-36) · 最近の子どもについて話しています。ことばと数字を入れてください\n① ( ) を見る時間が多い",
+   "options": [
+    "テレビ",
+    "本",
+    "パソコン",
+    "ゲーム"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b22-t4.webp",
+   "audio": "audio/bab-22/tugas-4.mp3",
+   "track": "B-36",
+   "chapter": 22,
+   "explanation": "Kunci: テレビ"
+  },
+  {
+   "id": "b22-t4-2",
+   "question": "Tugas 4 (CD B-36) · 最近の子どもについて話しています。ことばと数字を入れてください\n② 遊ぶ所がない ( ) %",
+   "options": [
+    "35",
+    "25",
+    "45",
+    "53"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b22-t4.webp",
+   "audio": "audio/bab-22/tugas-4.mp3",
+   "track": "B-36",
+   "chapter": 22,
+   "explanation": "Kunci: 35"
+  },
+  {
+   "id": "b22-t4-3",
+   "question": "Tugas 4 (CD B-36) · 最近の子どもについて話しています。ことばと数字を入れてください\n③ いっしょに遊ぶ ( ) がいない",
+   "options": [
+    "両親",
+    "先生",
+    "友達",
+    "兄弟"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b22-t4.webp",
+   "audio": "audio/bab-22/tugas-4.mp3",
+   "track": "B-36",
+   "chapter": 22,
+   "explanation": "Kunci: 友達"
+  },
+  {
+   "id": "b22-t4-4",
+   "question": "Tugas 4 (CD B-36) · 最近の子どもについて話しています。ことばと数字を入れてください\n④ ( ) が遊んではいけないと言う",
+   "options": [
+    "友達",
+    "先生",
+    "両親",
+    "兄弟"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b22-t4.webp",
+   "audio": "audio/bab-22/tugas-4.mp3",
+   "track": "B-36",
+   "chapter": 22,
+   "explanation": "Kunci: 両親"
+  },
+  {
+   "id": "b22-t4-5",
+   "question": "Tugas 4 (CD B-36) · 最近の子どもについて話しています。ことばと数字を入れてください\n⑤ 外は危ない ( ) %",
+   "options": [
+    "12",
+    "21",
+    "20",
+    "31"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b22-t4.webp",
+   "audio": "audio/bab-22/tugas-4.mp3",
+   "track": "B-36",
+   "chapter": 22,
+   "explanation": "Kunci: 21"
+  }
+ ]
+}

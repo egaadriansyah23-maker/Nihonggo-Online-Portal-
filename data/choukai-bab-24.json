@@ -1,0 +1,229 @@
+{
+ "id": "choukai-bab-24",
+ "title": "Choukai Tasuku 25 · Bab 24",
+ "source": "Minna no Nihongo Shokyuu I Choukai Tasuku 25",
+ "questions": [
+  {
+   "id": "b24-t1-1",
+   "question": "Tugas 1 (CD B-41) · エドさんは誕生日のプレゼントについて日記を書きました。何をもらいましたか\n1) キムさんは自分で作った ( ) を…",
+   "options": [
+    "ネクタイ",
+    "セーター",
+    "帽子",
+    "ワイン"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b24-t1.webp",
+   "audio": "audio/bab-24/tugas-1.mp3",
+   "track": "B-41",
+   "chapter": 24,
+   "explanation": "Kunci: セーター"
+  },
+  {
+   "id": "b24-t1-2",
+   "question": "Tugas 1 (CD B-41) · エドさんは誕生日のプレゼントについて日記を書きました。何をもらいましたか\n1) キムさんは…を ( )。",
+   "options": [
+    "くれた",
+    "もらった"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b24-t1.webp",
+   "audio": "audio/bab-24/tugas-1.mp3",
+   "track": "B-41",
+   "chapter": 24,
+   "explanation": "Kunci: くれた"
+  },
+  {
+   "id": "b24-t1-3",
+   "question": "Tugas 1 (CD B-41) · エドさんは誕生日のプレゼントについて日記を書きました。何をもらいましたか\n2) ミゲル君はメキシコの ( ) を…",
+   "options": [
+    "セーター",
+    "帽子",
+    "かばん",
+    "ワイン"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b24-t1.webp",
+   "audio": "audio/bab-24/tugas-1.mp3",
+   "track": "B-41",
+   "chapter": 24,
+   "explanation": "Kunci: 帽子"
+  },
+  {
+   "id": "b24-t1-4",
+   "question": "Tugas 1 (CD B-41) · エドさんは誕生日のプレゼントについて日記を書きました。何をもらいましたか\n2) ミゲル君は…を ( )。",
+   "options": [
+    "くれた",
+    "もらった"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b24-t1.webp",
+   "audio": "audio/bab-24/tugas-1.mp3",
+   "track": "B-41",
+   "chapter": 24,
+   "explanation": "Kunci: くれた"
+  },
+  {
+   "id": "b24-t1-5",
+   "question": "Tugas 1 (CD B-41) · エドさんは誕生日のプレゼントについて日記を書きました。何をもらいましたか\n3) ケリー先生にオーストラリアの ( ) を…",
+   "options": [
+    "帽子",
+    "セーター",
+    "ワイン",
+    "お茶"
+   ],
+   "answer": 2,
+   "image": "images/choukai/b24-t1.webp",
+   "audio": "audio/bab-24/tugas-1.mp3",
+   "track": "B-41",
+   "chapter": 24,
+   "explanation": "Kunci: ワイン"
+  },
+  {
+   "id": "b24-t1-6",
+   "question": "Tugas 1 (CD B-41) · エドさんは誕生日のプレゼントについて日記を書きました。何をもらいましたか\n3) ケリー先生に…を ( )。",
+   "options": [
+    "もらった",
+    "くれた"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b24-t1.webp",
+   "audio": "audio/bab-24/tugas-1.mp3",
+   "track": "B-41",
+   "chapter": 24,
+   "explanation": "Kunci: もらった"
+  },
+  {
+   "id": "b24-t2-1",
+   "question": "Tugas 2 (CD B-42) · きょう日本語のクラスが終わります。外国人は日本語のボランティアに何をしてもらいましたか\n(1) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b24-t2.webp",
+   "audio": "audio/bab-24/tugas-2.mp3",
+   "track": "B-42",
+   "chapter": 24,
+   "explanation": "Kunci: Gambar b"
+  },
+  {
+   "id": "b24-t2-2",
+   "question": "Tugas 2 (CD B-42) · きょう日本語のクラスが終わります。外国人は日本語のボランティアに何をしてもらいましたか\n(2) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b24-t2.webp",
+   "audio": "audio/bab-24/tugas-2.mp3",
+   "track": "B-42",
+   "chapter": 24,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b24-t2-3",
+   "question": "Tugas 2 (CD B-42) · きょう日本語のクラスが終わります。外国人は日本語のボランティアに何をしてもらいましたか\n(3) Pilih gambar yang sesuai.",
+   "options": [
+    "Gambar a",
+    "Gambar b"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b24-t2.webp",
+   "audio": "audio/bab-24/tugas-2.mp3",
+   "track": "B-42",
+   "chapter": 24,
+   "explanation": "Kunci: Gambar a"
+  },
+  {
+   "id": "b24-t3-1",
+   "question": "Tugas 3 (CD B-43) · ボランティアはお年寄りに何をしてあげましたか。レポートを書いてください\n1) 吉田さん: 部屋を ( ) あげた。",
+   "options": [
+    "掃除して",
+    "借りて",
+    "片づけないで",
+    "洗って"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b24-t3.webp",
+   "audio": "audio/bab-24/tugas-3.mp3",
+   "track": "B-43",
+   "chapter": 24,
+   "explanation": "Kunci: 掃除して"
+  },
+  {
+   "id": "b24-t3-2",
+   "question": "Tugas 3 (CD B-43) · ボランティアはお年寄りに何をしてあげましたか。レポートを書いてください\n1) 吉田さん: 晩ごはんも ( ) あげた。",
+   "options": [
+    "作って",
+    "頼んで",
+    "買って",
+    "食べて"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b24-t3.webp",
+   "audio": "audio/bab-24/tugas-3.mp3",
+   "track": "B-43",
+   "chapter": 24,
+   "explanation": "Kunci: 作って"
+  },
+  {
+   "id": "b24-t3-3",
+   "question": "Tugas 3 (CD B-43) · ボランティアはお年寄りに何をしてあげましたか。レポートを書いてください\n2) 田村さん: 病院へ薬を ( ) あげた。",
+   "options": [
+    "渡して",
+    "買って",
+    "飲んで",
+    "取りに行って"
+   ],
+   "answer": 3,
+   "image": "images/choukai/b24-t3.webp",
+   "audio": "audio/bab-24/tugas-3.mp3",
+   "track": "B-43",
+   "chapter": 24,
+   "explanation": "Kunci: 取りに行って"
+  },
+  {
+   "id": "b24-t4-1",
+   "question": "Tugas 4 (CD B-44) · だれがだれにしてあげましたか。してもらいましたか\n1) 傘を借りました。Siapa → siapa?",
+   "options": [
+    "山田さんは チンさんに",
+    "チンさんは 山田さんに"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b24-t4.webp",
+   "audio": "audio/bab-24/tugas-4.mp3",
+   "track": "B-44",
+   "chapter": 24,
+   "explanation": "Kunci: チンさんは 山田さんに"
+  },
+  {
+   "id": "b24-t4-2",
+   "question": "Tugas 4 (CD B-44) · だれがだれにしてあげましたか。してもらいましたか\n2) 荷物を持ちました。Siapa → siapa?",
+   "options": [
+    "チンさんは 男の人の",
+    "男の人は チンさんの"
+   ],
+   "answer": 1,
+   "image": "images/choukai/b24-t4.webp",
+   "audio": "audio/bab-24/tugas-4.mp3",
+   "track": "B-44",
+   "chapter": 24,
+   "explanation": "Kunci: 男の人は チンさんの"
+  },
+  {
+   "id": "b24-t4-3",
+   "question": "Tugas 4 (CD B-44) · だれがだれにしてあげましたか。してもらいましたか\n3) パソコンの使い方を習います。Siapa → siapa?",
+   "options": [
+    "チンさんは 佐藤さんに",
+    "佐藤さんは チンさんに"
+   ],
+   "answer": 0,
+   "image": "images/choukai/b24-t4.webp",
+   "audio": "audio/bab-24/tugas-4.mp3",
+   "track": "B-44",
+   "chapter": 24,
+   "explanation": "Kunci: チンさんは 佐藤さんに"
+  }
+ ]
+}

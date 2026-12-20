@@ -59,6 +59,14 @@ html[data-theme=dark] th,html[data-theme=dark] td{border-top-color:#24314d}
 html[data-theme=dark] .me{background:#16294a}
 
 /* ---- Riwayat soal ---- */
+.sq{padding:12px 0 2px;border-top:2px dashed rgba(128,128,128,.35)}
+.sq-q{font-weight:700;font-size:16px;line-height:1.6;margin-bottom:8px;white-space:pre-line}
+.sq-tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:rgba(128,128,128,.18);margin-bottom:6px}
+.sq-active .sq-tag{background:#dbeafe;color:#1e3a8a}
+.sq-past{opacity:.7}.sq-wait{opacity:.5}
+.tg-title{font-weight:800;font-size:15px;line-height:1.6;margin-bottom:6px}
+.tg-note{display:flex;gap:8px;align-items:center;background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:700;line-height:1.5;margin:6px 0}
+html[data-theme=dark] .tg-note{background:#172a52;border-color:#2f4a86;color:#dbeafe}
 .qaud{display:block;width:100%;margin:8px 0}.qimg{display:block;max-width:100%;height:auto;margin:10px 0 14px;border-radius:10px;background:#fff;border:1px solid rgba(128,128,128,.35)}
 .rv-head{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
 .rv-f{background:#eaf0ff;color:#1d4ed8;padding:8px 14px;font-size:13px}
@@ -206,23 +214,19 @@ provider.setCustomParameters({ prompt: "select_account" });
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtQ = s => esc(s).replace(/\[([^\]]+)\]/g, "<u>$1</u>");
-// Standarisasi gambar Choukai: images/choukai/bXX-tX.webp
-const resolveQuestionImage = q => {
-  const raw = String((q && q.image) || "").trim();
-  if (!raw) return "";
-  const clean = raw.split(/[?#]/)[0];
-  const file = clean.split("/").pop();
-  if (/^b\d{2}-t\d+\.webp$/i.test(file) || /^(?:gambar-choukai|images\/choukai)\//i.test(clean)) {
-    return "images/choukai/" + file;
-  }
-  return raw;
-};
-const qImg = q => {
-  if (!q) return "";
-  const image = resolveQuestionImage(q);
-  return (q.audio ? '<audio class="qaud" controls preload="none" src="' + esc(q.audio) + '"></audio>' : "") +
-    (image ? '<img class="qimg" src="' + esc(image) + '" alt="Gambar soal" loading="lazy">' : "");
-};
+const qImg = q => q ? ((q.audio ? '<audio class="qaud" controls preload="none" src="' + esc(q.audio) + '"></audio>' : "") + (q.image ? '<img class="qimg" src="' + esc(q.image) + '" alt="Gambar soal" loading="lazy">' : "")) : "";
+const splitQ = q => { const t = String(q.question || ""), k = t.indexOf("\n"); return k < 0 ? { head: "", body: t } : { head: t.slice(0, k), body: t.slice(k + 1) }; };
+// Soal Choukai: judul tugas, keterangan dengarkan audio, audio, gambar, lalu soalnya. Soal lain tetap seperti biasa.
+const qFull = q => (q && q.audio)
+  ? (splitQ(q).head ? '<div class="tg-title">' + fmtQ(splitQ(q).head) + '</div>' : "") +
+    '<div class="tg-note">🎧 Dengarkan audio untuk menjawab soal di bawah.</div>' + qImg(q) + fmtQ(splitQ(q).body || q.question)
+  : qImg(q) + fmtQ(q.question);
+const gKey = q => (q.audio || "") + "|" + (q.image || "") + "|" + splitQ(q).head;
+const subText = q => fmtQ(splitQ(q).body || q.question);
+const gHead = q => (splitQ(q).head ? '<div class="tg-title">' + fmtQ(splitQ(q).head) + '</div>' : "") +
+  (q.audio ? '<div class="tg-note">🎧 Dengarkan audio untuk menjawab soal di bawah.</div>' : "") + qImg(q);
+// di riwayat: soal berikutnya dalam tugas yang sama tidak mengulang audio dan gambar
+const qFullR = (q, prev) => (q && q.audio && prev && prev.audio && gKey(prev) === gKey(q)) ? '<div class="sq-q">' + subText(q) + '</div>' : qFull(q);
 const LETTERS = ["A","B","C","D","E","F","G","H","I","J"];
 
 let me = null, rooms = {}, joined = new Set(), cur = null, qs = [], ans = [], idx = 0, tick = null;
@@ -436,6 +440,10 @@ async function startPlay() {
       built.push({ ...q, deckId: set.deckId });
     }
   }
+  // Choukai: soal satu tugas dikumpulkan berdekatan (urutan tugas mengikuti kemunculan pertama)
+  { const order = [], by = new Map();
+    built.forEach(q => { const k = q.audio ? gKey(q) + "|" + q.deckId : "solo" + order.length; if (!by.has(k)) { by.set(k, []); order.push(k); } by.get(k).push(q); });
+    built.length = 0; order.forEach(k => built.push(...by.get(k))); }
   qs = built;
   try { ans = JSON.parse(localStorage.getItem(ansKey(cur.id)) || "null") || Array(qs.length).fill(null); }
   catch (e) { ans = Array(qs.length).fill(null); }
@@ -451,25 +459,38 @@ async function startPlay() {
     if (left <= 0) submit(true);
   }, 250);
 }
+const gRange = i => {
+  let s = i, e = i;
+  if (qs[i] && qs[i].audio) { const k = gKey(qs[i]); while (s > 0 && qs[s - 1].audio && gKey(qs[s - 1]) === k) s--; while (e < qs.length - 1 && qs[e + 1].audio && gKey(qs[e + 1]) === k) e++; }
+  return [s, e];
+};
 function renderQ() {
-  const q = qs[idx];
-  $("pProg").textContent = "Soal " + (idx + 1) + " / " + qs.length + " · terjawab " + ans.filter(a => a !== null).length;
-  $("pDeck").textContent = "Deck: " + ((setsOf(cur).find(s => s.deckId === q.deckId) || {}).deckTitle || q.deckId);
-  $("pQ").innerHTML = qImg(q) + fmtQ(q.question);
-  $("pOpts").innerHTML = q.options.map((o, i) =>
-    `<button class="opt ${ans[idx] === i ? "sel" : ""}" data-i="${i}"><b>${LETTERS[i]}.</b> ${esc(o)}</button>`).join("");
-  $("pPrev").disabled = idx === 0;
-  $("pNext").disabled = idx === qs.length - 1;
+  const q = qs[idx], [s, e] = gRange(idx);
+  $("pProg").textContent = "Soal " + (s + 1) + (e > s ? "–" + (e + 1) : "") + " / " + qs.length + " · terjawab " + ans.filter(a => a !== null).length;
+  $("pDeck").textContent = "Deck: " + ((setsOf(cur).find(x => x.deckId === q.deckId) || {}).deckTitle || q.deckId);
+  if (!q.audio) {
+    { const k = String(q.id) + "#" + idx; if ($("pQ").dataset.k !== k) { $("pQ").innerHTML = qFull(q); $("pQ").dataset.k = k; } }
+    $("pOpts").innerHTML = q.options.map((o, i) =>
+      `<button class="opt ${ans[idx] === i ? "sel" : ""}" data-i="${i}"><b>${LETTERS[i]}.</b> ${esc(o)}</button>`).join("");
+  } else {   // Choukai: semua soal satu tugas tampil sekaligus
+    const k = "g" + s + "#" + q.id; if ($("pQ").dataset.k !== k) { $("pQ").innerHTML = gHead(qs[s]); $("pQ").dataset.k = k; }   // audio tidak diulang saat memilih jawaban
+    let h = ""; for (let m = s; m <= e; m++) h += `<div class="sq" data-k="${m}"><div class="sq-q">${subText(qs[m])}</div>` +
+      qs[m].options.map((o, i) => `<button class="opt ${ans[m] === i ? "sel" : ""}" data-i="${i}"><b>${LETTERS[i]}.</b> ${esc(o)}</button>`).join("") + `</div>`;
+    $("pOpts").innerHTML = h;
+  }
+  $("pPrev").disabled = s === 0;
+  $("pNext").disabled = e === qs.length - 1;
 }
 $("pOpts").addEventListener("click", e => {
   const b = e.target.closest(".opt"); if (!b) return;
-  const i = +b.dataset.i; ans[idx] = ans[idx] === i ? null : i;
+  const sq = b.closest(".sq"), k = sq ? +sq.dataset.k : idx;
+  const i = +b.dataset.i; ans[k] = ans[k] === i ? null : i;
   localStorage.setItem(ansKey(cur.id), JSON.stringify(ans));
   renderQ();
   if (Date.now() - lastProg > 8000) pushProgress("playing");
 });
-$("pPrev").addEventListener("click", () => { if (idx > 0) { idx--; renderQ(); } });
-$("pNext").addEventListener("click", () => { if (idx < qs.length - 1) { idx++; renderQ(); } });
+$("pPrev").addEventListener("click", () => { const [s] = gRange(idx); if (s > 0) { idx = gRange(s - 1)[0]; renderQ(); window.scrollTo(0, 0); } });
+$("pNext").addEventListener("click", () => { const [, e] = gRange(idx); if (e < qs.length - 1) { idx = e + 1; renderQ(); window.scrollTo(0, 0); } });
 $("pSubmit").addEventListener("click", () => {
   const blank = ans.filter(a => a === null).length;
   if (confirm(blank ? blank + " soal belum dijawab. Tetap kumpulkan?" : "Kumpulkan jawaban sekarang?")) submit(false);
@@ -589,10 +610,10 @@ function drawReview() {
     : reveal ? "" : `Kunci jawaban dan penjelasan dibuka setelah room selesai pada ${new Date(t.endAtMs).toLocaleString("id-ID")}.`;
   box.innerHTML = `<h2 style="margin-top:22px">Riwayat soal</h2>
     ${note ? `<div class="muted">${note}</div>` : ""}${filters}
-    ${shown.length ? shown.map(it => `<div class="rv-item">
+    ${shown.length ? shown.map((it, ix) => `<div class="rv-item">
       <div class="rv-top"><b>Soal ${it.i + 1}</b><span class="rv-st ${it.st}">${label[it.st]}</span></div>
       <div class="muted">${esc(it.deckTitle || "")}</div>
-      <div class="rv-q">${qImg(it)}${fmtQ(it.question)}</div>
+      <div class="rv-q">${qFullR(it, shown[ix - 1])}</div>
       ${it.options.map((o, j) => {
         let c = "", tag = "";
         if (known && it.picked === j) { c = it.st === "ok" ? "rv-ok" : "rv-bad"; tag = "← jawabanmu"; }

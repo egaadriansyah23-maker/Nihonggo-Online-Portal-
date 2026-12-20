@@ -64,6 +64,14 @@ html[data-theme=dark] .draw{color:#cbd5e1}
 html[data-theme=dark] .err{color:#f87171}
 
 /* ---- Riwayat soal ---- */
+.sq{padding:12px 0 2px;border-top:2px dashed rgba(128,128,128,.35)}
+.sq-q{font-weight:700;font-size:16px;line-height:1.6;margin-bottom:8px;white-space:pre-line}
+.sq-tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:rgba(128,128,128,.18);margin-bottom:6px}
+.sq-active .sq-tag{background:#dbeafe;color:#1e3a8a}
+.sq-past{opacity:.7}.sq-wait{opacity:.5}
+.tg-title{font-weight:800;font-size:15px;line-height:1.6;margin-bottom:6px}
+.tg-note{display:flex;gap:8px;align-items:center;background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:700;line-height:1.5;margin:6px 0}
+html[data-theme=dark] .tg-note{background:#172a52;border-color:#2f4a86;color:#dbeafe}
 .qaud{display:block;width:100%;margin:8px 0}.qimg{display:block;max-width:100%;height:auto;margin:10px 0 14px;border-radius:10px;background:#fff;border:1px solid rgba(128,128,128,.35)}
 .rv-head{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
 .rv-f{border:0;border-radius:12px;font:inherit;font-weight:700;cursor:pointer;background:#eaf0ff;color:#1d4ed8;padding:8px 14px;font-size:13px}
@@ -206,23 +214,19 @@ provider.setCustomParameters({ prompt: "select_account" });
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtQ = s => esc(s).replace(/\[([^\]]+)\]/g, "<u>$1</u>");
-// Standarisasi gambar Choukai: images/choukai/bXX-tX.webp
-const resolveQuestionImage = q => {
-  const raw = String((q && q.image) || "").trim();
-  if (!raw) return "";
-  const clean = raw.split(/[?#]/)[0];
-  const file = clean.split("/").pop();
-  if (/^b\d{2}-t\d+\.webp$/i.test(file) || /^(?:gambar-choukai|images\/choukai)\//i.test(clean)) {
-    return "images/choukai/" + file;
-  }
-  return raw;
-};
-const qImg = q => {
-  if (!q) return "";
-  const image = resolveQuestionImage(q);
-  return (q.audio ? '<audio class="qaud" controls preload="none" src="' + esc(q.audio) + '"></audio>' : "") +
-    (image ? '<img class="qimg" src="' + esc(image) + '" alt="Gambar soal" loading="lazy">' : "");
-};
+const qImg = q => q ? ((q.audio ? '<audio class="qaud" controls preload="none" src="' + esc(q.audio) + '"></audio>' : "") + (q.image ? '<img class="qimg" src="' + esc(q.image) + '" alt="Gambar soal" loading="lazy">' : "")) : "";
+const splitQ = q => { const t = String(q.question || ""), k = t.indexOf("\n"); return k < 0 ? { head: "", body: t } : { head: t.slice(0, k), body: t.slice(k + 1) }; };
+// Soal Choukai: judul tugas, keterangan dengarkan audio, audio, gambar, lalu soalnya. Soal lain tetap seperti biasa.
+const qFull = q => (q && q.audio)
+  ? (splitQ(q).head ? '<div class="tg-title">' + fmtQ(splitQ(q).head) + '</div>' : "") +
+    '<div class="tg-note">🎧 Dengarkan audio untuk menjawab soal di bawah.</div>' + qImg(q) + fmtQ(splitQ(q).body || q.question)
+  : qImg(q) + fmtQ(q.question);
+const gKey = q => (q.audio || "") + "|" + (q.image || "") + "|" + splitQ(q).head;
+const subText = q => fmtQ(splitQ(q).body || q.question);
+const gHead = q => (splitQ(q).head ? '<div class="tg-title">' + fmtQ(splitQ(q).head) + '</div>' : "") +
+  (q.audio ? '<div class="tg-note">🎧 Dengarkan audio untuk menjawab soal di bawah.</div>' : "") + qImg(q);
+// di riwayat: soal berikutnya dalam tugas yang sama tidak mengulang audio dan gambar
+const qFullR = (q, prev) => (q && q.audio && prev && prev.audio && gKey(prev) === gKey(q)) ? '<div class="sq-q">' + subText(q) + '</div>' : qFull(q);
 const LETTERS = ["A","B","C","D","E","F","G","H","I","J"];
 const SEC = 10000;                      // 10 detik per soal
 const TIERS = ["Genin","Chunin","Jonin","ANBU","Kage"], TOP = TIERS.length - 1;
@@ -237,7 +241,7 @@ const DECK_LIST = [
   ["soal-kanji-n5","Soal Kanji N5 (ankideck)"],["soal-kanji-n4","Soal Kanji N4 (ankideck)"]
 ];
 const DECK_W = { "moji-goi-n5":1,"soal-kanji-n5":1,"moji-goi-n4":1.5,"soal-kanji-n4":1.5,"bab-1":1,"bab-2":1,"bab-3":1,"bab-4":1,"moji-goi-n5-m2":1,"moji-goi-n5-m34":1,"moji-goi-n4-m3":1.5 };
-const CHOUKAI_READY = 19;
+const CHOUKAI_READY = 25;
 for (let n = 1; n <= CHOUKAI_READY; n++) { DECK_LIST.push(["choukai-bab-" + n, "Choukai Tasuku Bab " + n]); DECK_W["choukai-bab-" + n] = 1; }
 
 let me = null, B = null, code = null, qs = [], myAns = {}, tick = null, role = null, startAt = 0;
@@ -290,6 +294,12 @@ onAuthStateChanged(auth, async user => {
   show("menu");
 });
 
+// Choukai: soal satu tugas dipilih utuh dan berurutan (tugas diacak), supaya bisa tampil bersama
+function pickGroupedQs(deck, count) {
+  const groups = [];
+  deck.forEach(q => { const k = gKey(q), last = groups[groups.length - 1]; if (last && last.k === k) last.qs.push(q); else groups.push({ k, qs: [q] }); });
+  return groups.sort(() => Math.random() - 0.5).flatMap(g => g.qs).slice(0, count);
+}
 $("createBtn").addEventListener("click", async () => {
   const deckId = $("cDeck").value, count = Number($("cCount").value);
   const maxN = await deckSize(deckId);
@@ -297,7 +307,7 @@ $("createBtn").addEventListener("click", async () => {
   $("menuMsg").textContent = "Menyiapkan soal…";
   try {
     const deck = (await (await fetch("data/" + deckId + ".json", { cache: "no-cache" })).json()).questions || [];
-    const ids = [...deck].sort(() => Math.random() - 0.5).slice(0, count).map(q => q.id);
+    const ids = (deckId.startsWith("choukai") ? pickGroupedQs(deck, count) : [...deck].sort(() => Math.random() - 0.5).slice(0, count)).map(q => q.id);
     let c = randCode(); for (let k = 0; k < 5 && (await getDoc(doc(db, "battles", c))).exists(); k++) c = randCode();
     await setDoc(doc(db, "battles", c), {
       code: c, hostUid: me.uid, hostName: me.name, hostPhoto: me.photo, guestUid: "", guestName: "", guestPhoto: "",
@@ -388,6 +398,7 @@ async function startPlay() {
   qs = B.questionIds.map(id => byId.get(String(id)));
   if (qs.some(q => !q)) { alert("Soal battle tidak lengkap. Buat ulang room."); return loadMenu(); }
   startAt = B.startAtMs;
+  buildGroups();
   myAns = {};
   const prev = await getDocs(collection(db, "battles", code, "answers"));
   prev.docs.forEach(d => { const a = d.data(); if (a.uid === me.uid) myAns[a.qi] = a.choice; });
@@ -398,7 +409,7 @@ async function startPlay() {
 }
 function loop() {
   const now = Date.now();
-  if (now < startAt) { $("pTimer").textContent = Math.ceil((startAt - now) / 1000) + " s"; $("pQ").textContent = "Bersiap…"; $("pOpts").innerHTML = ""; return; }
+  if (now < startAt) { $("pTimer").textContent = Math.ceil((startAt - now) / 1000) + " s"; $("pQ").textContent = "Bersiap…"; delete $("pQ").dataset.k; $("pOpts").innerHTML = ""; return; }
   const qi = Math.floor((now - startAt) / SEC);
   if (qi >= qs.length) {
     stop();
@@ -412,14 +423,33 @@ function loop() {
   if (qi !== curQ) { curQ = qi; renderQ(qi); }
 }
 let curQ = -1;
+let qGroup = [];
+function buildGroups() {
+  qGroup = []; let g = -1, last = null;
+  qs.forEach((q, i) => { const k = q.audio ? gKey(q) : "solo" + i; if (k !== last) { g++; last = k; } qGroup[i] = g; });
+}
 function renderQ(qi) {
   const q = qs[qi];
   $("pProg").textContent = "Soal " + (qi + 1) + " / " + qs.length;
-  $("pQ").innerHTML = qImg(q) + fmtQ(q.question);
-  const locked = myAns[qi] !== undefined;
-  $("pOpts").innerHTML = q.options.map((o, i) =>
-    `<button class="opt ${myAns[qi] === i ? "sel" : ""}" data-i="${i}" ${locked ? "disabled" : ""}><b>${LETTERS[i]}.</b> ${esc(o)}</button>`).join("");
-  $("pMsg").textContent = locked ? "Jawabanmu terkirim. Tunggu waktu berikutnya." : "";
+  if (!q.audio) {
+    { const k = String(q.id) + "#" + qi; if ($("pQ").dataset.k !== k) { $("pQ").innerHTML = qFull(q); $("pQ").dataset.k = k; } }
+    const locked = myAns[qi] !== undefined;
+    $("pOpts").innerHTML = q.options.map((o, i) =>
+      `<button class="opt ${myAns[qi] === i ? "sel" : ""}" data-i="${i}" ${locked ? "disabled" : ""}><b>${LETTERS[i]}.</b> ${esc(o)}</button>`).join("");
+    $("pMsg").textContent = locked ? "Jawabanmu terkirim. Tunggu waktu berikutnya." : "";
+    return;
+  }
+  // Choukai: semua soal satu tugas tampil sekaligus; waktu tetap 10 detik per soal (soal aktif bergilir)
+  const g = qGroup[qi], mem = []; qs.forEach((_, i) => { if (qGroup[i] === g) mem.push(i); });
+  const k = "g" + g + "#" + mem[0] + "#" + qs[mem[0]].id;
+  if ($("pQ").dataset.k !== k) { $("pQ").innerHTML = gHead(qs[mem[0]]); $("pQ").dataset.k = k; }   // audio tidak diulang saat soal berganti
+  $("pOpts").innerHTML = mem.map(m => {
+    const mq = qs[m], st = m < qi ? "past" : m === qi ? "active" : "wait", locked = st !== "active" || myAns[m] !== undefined;
+    const tag = st === "wait" ? "Menunggu giliran" : st === "past" ? (myAns[m] === undefined ? "Waktu habis" : "Jawaban terkirim") : (locked ? "Jawaban terkirim" : "⏱ Soal ini sedang berjalan");
+    return `<div class="sq sq-${st}"><span class="sq-tag">${tag}</span><div class="sq-q">${subText(mq)}</div>` +
+      mq.options.map((o, i) => `<button class="opt ${myAns[m] === i ? "sel" : ""}" data-i="${i}" ${locked ? "disabled" : ""}><b>${LETTERS[i]}.</b> ${esc(o)}</button>`).join("") + `</div>`;
+  }).join("");
+  $("pMsg").textContent = myAns[qi] !== undefined ? "Jawabanmu terkirim. Tunggu soal berikutnya." : "";
 }
 $("pOpts").addEventListener("click", async e => {
   const b = e.target.closest(".opt"); if (!b || b.disabled) return;
@@ -529,9 +559,9 @@ function drawReview() {
   const filters = `<div class="rv-head">${[["all", "Semua (" + items.length + ")"], ["bad", "Salah (" + cnt("bad") + ")"], ["emp", "Kosong (" + cnt("emp") + ")"], ["ok", "Benar (" + cnt("ok") + ")"]]
     .map(([k, l]) => `<button type="button" class="rv-f ${rvFilter === k ? "on" : ""}" data-f="${k}">${l}</button>`).join("")}</div>`;
   box.innerHTML = `<h2 style="margin-top:22px">Riwayat soal</h2>${filters}
-    ${shown.length ? shown.map(it => `<div class="rv-item">
+    ${shown.length ? shown.map((it, ix) => `<div class="rv-item">
       <div class="rv-top"><b>Soal ${it.i + 1}</b><span class="rv-st ${it.st}">${label[it.st]}</span></div>
-      <div class="rv-q">${qImg(it)}${fmtQ(it.question)}</div>
+      <div class="rv-q">${qFullR(it, shown[ix - 1])}</div>
       ${it.options.map((o, j) => {
         let c = "", tags = [];
         if (it.mine === j) { c = it.st === "ok" ? "rv-ok" : "rv-bad"; tags.push("jawabanmu"); }
